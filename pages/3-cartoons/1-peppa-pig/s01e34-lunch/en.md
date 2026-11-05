@@ -1,5 +1,5 @@
 ---
-title: "Lunch (s01e34)"
+title: "1.34. Lunch"
 description: "On a trip to Granny and Grandpa Pig's house, George is hesitant and picky to eat vegetables."
 mediaLink: "https://archive.org/download/peppa-pig-all-episodes/s01e34-lunch.mp4"
 peaksLink: "https://archive.org/download/peppa-pig-all-episodes/s01e34-lunch.json"

@@ -1,5 +1,5 @@
 ---
-title: "Очень жаркий день. (s01e40)"
+title: "Очень жаркий день."
 description: "Семья придумывает способы охладиться в жаркий день после того, как грязные лужи высохли."
 mediaLink: "https://archive.org/download/peppa-pig-all-episodes/s01e40-very-hot-day.mp4"
 ---

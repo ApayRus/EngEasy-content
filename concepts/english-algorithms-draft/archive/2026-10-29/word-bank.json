@@ -1,0 +1,1996 @@
+{
+  "status": "unassigned",
+  "note": "Слова из предыдущего черновика, не назначенные текущим урокам. Это запас для отбора, не изученный словарь, не список обязательных будущих уроков.",
+  "words": [
+    {
+      "headword": "English",
+      "partOfSpeech": "properNoun",
+      "sourceTopic": "I've got: ещё один способ сказать «есть»"
+    },
+    {
+      "headword": "word",
+      "partOfSpeech": "noun",
+      "sourceTopic": "I've got: ещё один способ сказать «есть»"
+    },
+    {
+      "headword": "snow",
+      "partOfSpeech": "verb",
+      "sourceTopic": "Like doing, enjoy doing: действие как занятие"
+    },
+    {
+      "headword": "nose",
+      "partOfSpeech": "noun",
+      "sourceTopic": "After eating: форма действия после предлога"
+    },
+    {
+      "headword": "finger",
+      "partOfSpeech": "noun",
+      "sourceTopic": "After eating: форма действия после предлога"
+    },
+    {
+      "headword": "knee",
+      "partOfSpeech": "noun",
+      "sourceTopic": "After eating: форма действия после предлога"
+    },
+    {
+      "headword": "shoulder",
+      "partOfSpeech": "noun",
+      "sourceTopic": "After eating: форма действия после предлога"
+    },
+    {
+      "headword": "neck",
+      "partOfSpeech": "noun",
+      "sourceTopic": "After eating: форма действия после предлога"
+    },
+    {
+      "headword": "bone",
+      "partOfSpeech": "noun",
+      "sourceTopic": "After eating: форма действия после предлога"
+    },
+    {
+      "headword": "stomach",
+      "partOfSpeech": "noun",
+      "sourceTopic": "After eating: форма действия после предлога"
+    },
+    {
+      "headword": "skin",
+      "partOfSpeech": "noun",
+      "sourceTopic": "After eating: форма действия после предлога"
+    },
+    {
+      "headword": "blood",
+      "partOfSpeech": "noun",
+      "sourceTopic": "After eating: форма действия после предлога"
+    },
+    {
+      "headword": "goal",
+      "partOfSpeech": "noun",
+      "sourceTopic": "To help: действие как цель"
+    },
+    {
+      "headword": "aim",
+      "partOfSpeech": "noun",
+      "sourceTopic": "To help: действие как цель"
+    },
+    {
+      "headword": "way",
+      "partOfSpeech": "noun",
+      "sourceTopic": "To help: действие как цель"
+    },
+    {
+      "headword": "method",
+      "partOfSpeech": "noun",
+      "sourceTopic": "To help: действие как цель"
+    },
+    {
+      "headword": "action",
+      "partOfSpeech": "noun",
+      "sourceTopic": "To help: действие как цель"
+    },
+    {
+      "headword": "task",
+      "partOfSpeech": "noun",
+      "sourceTopic": "To help: действие как цель"
+    },
+    {
+      "headword": "course",
+      "partOfSpeech": "noun",
+      "sourceTopic": "To help: действие как цель"
+    },
+    {
+      "headword": "subject",
+      "partOfSpeech": "noun",
+      "sourceTopic": "To help: действие как цель"
+    },
+    {
+      "headword": "project",
+      "partOfSpeech": "noun",
+      "sourceTopic": "To help: действие как цель"
+    },
+    {
+      "headword": "test",
+      "partOfSpeech": "noun",
+      "sourceTopic": "To help: действие как цель"
+    },
+    {
+      "headword": "okay",
+      "partOfSpeech": "interjection",
+      "sourceTopic": "Are you ready? Вопрос с be"
+    },
+    {
+      "headword": "hungry",
+      "partOfSpeech": "adjective",
+      "sourceTopic": "Are you ready? Вопрос с be"
+    },
+    {
+      "headword": "chair",
+      "partOfSpeech": "noun",
+      "sourceTopic": "Повторение 1: предмет, признак и вопрос"
+    },
+    {
+      "headword": "lamp",
+      "partOfSpeech": "noun",
+      "sourceTopic": "Повторение 1: предмет, признак и вопрос"
+    },
+    {
+      "headword": "mum",
+      "partOfSpeech": "noun",
+      "sourceTopic": "Повторение 3: семья и принадлежность"
+    },
+    {
+      "headword": "dad",
+      "partOfSpeech": "noun",
+      "sourceTopic": "Повторение 3: семья и принадлежность"
+    },
+    {
+      "headword": "granny",
+      "partOfSpeech": "noun",
+      "sourceTopic": "Повторение 3: семья и принадлежность"
+    },
+    {
+      "headword": "grandpa",
+      "partOfSpeech": "noun",
+      "sourceTopic": "Повторение 3: семья и принадлежность"
+    },
+    {
+      "headword": "parent",
+      "partOfSpeech": "noun",
+      "sourceTopic": "Повторение 3: семья и принадлежность"
+    },
+    {
+      "headword": "son",
+      "partOfSpeech": "noun",
+      "sourceTopic": "Повторение 3: семья и принадлежность"
+    },
+    {
+      "headword": "daughter",
+      "partOfSpeech": "noun",
+      "sourceTopic": "Повторение 3: семья и принадлежность"
+    },
+    {
+      "headword": "husband",
+      "partOfSpeech": "noun",
+      "sourceTopic": "Повторение 3: семья и принадлежность"
+    },
+    {
+      "headword": "wife",
+      "partOfSpeech": "noun",
+      "sourceTopic": "Повторение 3: семья и принадлежность"
+    },
+    {
+      "headword": "cousin",
+      "partOfSpeech": "noun",
+      "sourceTopic": "Повторение 3: семья и принадлежность"
+    },
+    {
+      "headword": "breakfast",
+      "partOfSpeech": "noun",
+      "sourceTopic": "Do you like…? Вопрос об обычном действии"
+    },
+    {
+      "headword": "lunch",
+      "partOfSpeech": "noun",
+      "sourceTopic": "Do you like…? Вопрос об обычном действии"
+    },
+    {
+      "headword": "dinner",
+      "partOfSpeech": "noun",
+      "sourceTopic": "Do you like…? Вопрос об обычном действии"
+    },
+    {
+      "headword": "tea",
+      "partOfSpeech": "noun",
+      "sourceTopic": "Do you like…? Вопрос об обычном действии"
+    },
+    {
+      "headword": "coffee",
+      "partOfSpeech": "noun",
+      "sourceTopic": "Do you like…? Вопрос об обычном действии"
+    },
+    {
+      "headword": "always",
+      "partOfSpeech": "adverb",
+      "sourceTopic": "Повторение 4: действия и частота"
+    },
+    {
+      "headword": "sometimes",
+      "partOfSpeech": "adverb",
+      "sourceTopic": "Повторение 4: действия и частота"
+    },
+    {
+      "headword": "day",
+      "partOfSpeech": "noun",
+      "sourceTopic": "Повторение 4: действия и частота"
+    },
+    {
+      "headword": "time",
+      "partOfSpeech": "noun",
+      "sourceTopic": "Повторение 4: действия и частота"
+    },
+    {
+      "headword": "banana",
+      "partOfSpeech": "noun",
+      "sourceTopic": "Повторение 5: желание и участники"
+    },
+    {
+      "headword": "tomato",
+      "partOfSpeech": "noun",
+      "sourceTopic": "Повторение 5: желание и участники"
+    },
+    {
+      "headword": "potato",
+      "partOfSpeech": "noun",
+      "sourceTopic": "Повторение 5: желание и участники"
+    },
+    {
+      "headword": "onion",
+      "partOfSpeech": "noun",
+      "sourceTopic": "Повторение 5: желание и участники"
+    },
+    {
+      "headword": "carrot",
+      "partOfSpeech": "noun",
+      "sourceTopic": "Повторение 5: желание и участники"
+    },
+    {
+      "headword": "sandwich",
+      "partOfSpeech": "noun",
+      "sourceTopic": "Повторение 5: желание и участники"
+    },
+    {
+      "headword": "cake",
+      "partOfSpeech": "noun",
+      "sourceTopic": "Повторение 5: желание и участники"
+    },
+    {
+      "headword": "chocolate",
+      "partOfSpeech": "noun",
+      "sourceTopic": "Повторение 5: желание и участники"
+    },
+    {
+      "headword": "butter",
+      "partOfSpeech": "noun",
+      "sourceTopic": "Повторение 5: желание и участники"
+    },
+    {
+      "headword": "careful",
+      "partOfSpeech": "adjective",
+      "sourceTopic": "I can swim: могу и умею"
+    },
+    {
+      "headword": "story",
+      "partOfSpeech": "noun",
+      "sourceTopic": "I can swim: могу и умею"
+    },
+    {
+      "headword": "hello",
+      "partOfSpeech": "interjection",
+      "sourceTopic": "Can you help? Умение, просьба и разрешение"
+    },
+    {
+      "headword": "sure",
+      "partOfSpeech": "adjective",
+      "sourceTopic": "Can you help? Умение, просьба и разрешение"
+    },
+    {
+      "headword": "both",
+      "partOfSpeech": "quantifier",
+      "sourceTopic": "Can you help? Умение, просьба и разрешение"
+    },
+    {
+      "headword": "eleven",
+      "partOfSpeech": "numeral",
+      "sourceTopic": "Повторение 6: количество и умение"
+    },
+    {
+      "headword": "twelve",
+      "partOfSpeech": "numeral",
+      "sourceTopic": "Повторение 6: количество и умение"
+    },
+    {
+      "headword": "thirteen",
+      "partOfSpeech": "numeral",
+      "sourceTopic": "Повторение 6: количество и умение"
+    },
+    {
+      "headword": "fourteen",
+      "partOfSpeech": "numeral",
+      "sourceTopic": "Повторение 6: количество и умение"
+    },
+    {
+      "headword": "fifteen",
+      "partOfSpeech": "numeral",
+      "sourceTopic": "Повторение 6: количество и умение"
+    },
+    {
+      "headword": "sixteen",
+      "partOfSpeech": "numeral",
+      "sourceTopic": "Повторение 6: количество и умение"
+    },
+    {
+      "headword": "seventeen",
+      "partOfSpeech": "numeral",
+      "sourceTopic": "Повторение 6: количество и умение"
+    },
+    {
+      "headword": "eighteen",
+      "partOfSpeech": "numeral",
+      "sourceTopic": "Повторение 6: количество и умение"
+    },
+    {
+      "headword": "nineteen",
+      "partOfSpeech": "numeral",
+      "sourceTopic": "Повторение 6: количество и умение"
+    },
+    {
+      "headword": "twenty",
+      "partOfSpeech": "numeral",
+      "sourceTopic": "Повторение 6: количество и умение"
+    },
+    {
+      "headword": "loud",
+      "partOfSpeech": "adjective",
+      "sourceTopic": "I can't: действие невозможно"
+    },
+    {
+      "headword": "safe",
+      "partOfSpeech": "adjective",
+      "sourceTopic": "I can't: действие невозможно"
+    },
+    {
+      "headword": "dangerous",
+      "partOfSpeech": "adjective",
+      "sourceTopic": "I can't: действие невозможно"
+    },
+    {
+      "headword": "real",
+      "partOfSpeech": "adjective",
+      "sourceTopic": "I can't: действие невозможно"
+    },
+    {
+      "headword": "possible",
+      "partOfSpeech": "adjective",
+      "sourceTopic": "I can't: действие невозможно"
+    },
+    {
+      "headword": "impossible",
+      "partOfSpeech": "adjective",
+      "sourceTopic": "I can't: действие невозможно"
+    },
+    {
+      "headword": "difficult",
+      "partOfSpeech": "adjective",
+      "sourceTopic": "I can't: действие невозможно"
+    },
+    {
+      "headword": "maybe",
+      "partOfSpeech": "adverb",
+      "sourceTopic": "I can't: действие невозможно"
+    },
+    {
+      "headword": "remember",
+      "partOfSpeech": "verb",
+      "sourceTopic": "I can't: действие невозможно"
+    },
+    {
+      "headword": "street",
+      "partOfSpeech": "noun",
+      "sourceTopic": "Повторение 7: люди и места"
+    },
+    {
+      "headword": "road",
+      "partOfSpeech": "noun",
+      "sourceTopic": "Повторение 7: люди и места"
+    },
+    {
+      "headword": "town",
+      "partOfSpeech": "noun",
+      "sourceTopic": "Повторение 7: люди и места"
+    },
+    {
+      "headword": "city",
+      "partOfSpeech": "noun",
+      "sourceTopic": "Повторение 7: люди и места"
+    },
+    {
+      "headword": "country",
+      "partOfSpeech": "noun",
+      "sourceTopic": "Повторение 7: люди и места"
+    },
+    {
+      "headword": "world",
+      "partOfSpeech": "noun",
+      "sourceTopic": "Повторение 7: люди и места"
+    },
+    {
+      "headword": "building",
+      "partOfSpeech": "noun",
+      "sourceTopic": "Повторение 7: люди и места"
+    },
+    {
+      "headword": "hospital",
+      "partOfSpeech": "noun",
+      "sourceTopic": "Повторение 7: люди и места"
+    },
+    {
+      "headword": "cafe",
+      "partOfSpeech": "noun",
+      "sourceTopic": "Повторение 7: люди и места"
+    },
+    {
+      "headword": "park",
+      "partOfSpeech": "noun",
+      "sourceTopic": "Повторение 7: люди и места"
+    },
+    {
+      "headword": "somewhere",
+      "partOfSpeech": "fixedAdverb",
+      "sourceTopic": "There is / are: что есть в каком месте"
+    },
+    {
+      "headword": "flower",
+      "partOfSpeech": "noun",
+      "sourceTopic": "There is / are: что есть в каком месте"
+    },
+    {
+      "headword": "bathroom",
+      "partOfSpeech": "noun",
+      "sourceTopic": "There is / are: что есть в каком месте"
+    },
+    {
+      "headword": "office",
+      "partOfSpeech": "noun",
+      "sourceTopic": "There is / are: что есть в каком месте"
+    },
+    {
+      "headword": "shop",
+      "partOfSpeech": "noun",
+      "sourceTopic": "There is / are: что есть в каком месте"
+    },
+    {
+      "headword": "station",
+      "partOfSpeech": "noun",
+      "sourceTopic": "There is / are: что есть в каком месте"
+    },
+    {
+      "headword": "pig",
+      "partOfSpeech": "noun",
+      "sourceTopic": "Повторение 8: наличие и описание"
+    },
+    {
+      "headword": "rabbit",
+      "partOfSpeech": "noun",
+      "sourceTopic": "Повторение 8: наличие и описание"
+    },
+    {
+      "headword": "horse",
+      "partOfSpeech": "noun",
+      "sourceTopic": "Повторение 8: наличие и описание"
+    },
+    {
+      "headword": "cow",
+      "partOfSpeech": "noun",
+      "sourceTopic": "Повторение 8: наличие и описание"
+    },
+    {
+      "headword": "bird",
+      "partOfSpeech": "noun",
+      "sourceTopic": "Повторение 8: наличие и описание"
+    },
+    {
+      "headword": "duck",
+      "partOfSpeech": "noun",
+      "sourceTopic": "Повторение 8: наличие и описание"
+    },
+    {
+      "headword": "chicken",
+      "partOfSpeech": "noun",
+      "sourceTopic": "Повторение 8: наличие и описание"
+    },
+    {
+      "headword": "frog",
+      "partOfSpeech": "noun",
+      "sourceTopic": "Повторение 8: наличие и описание"
+    },
+    {
+      "headword": "spider",
+      "partOfSpeech": "noun",
+      "sourceTopic": "Повторение 8: наличие и описание"
+    },
+    {
+      "headword": "butterfly",
+      "partOfSpeech": "noun",
+      "sourceTopic": "Повторение 8: наличие и описание"
+    },
+    {
+      "headword": "rice",
+      "partOfSpeech": "noun",
+      "sourceTopic": "Is there…? Спрашиваем о наличии"
+    },
+    {
+      "headword": "soup",
+      "partOfSpeech": "noun",
+      "sourceTopic": "Is there…? Спрашиваем о наличии"
+    },
+    {
+      "headword": "cheese",
+      "partOfSpeech": "noun",
+      "sourceTopic": "Is there…? Спрашиваем о наличии"
+    },
+    {
+      "headword": "meat",
+      "partOfSpeech": "noun",
+      "sourceTopic": "Is there…? Спрашиваем о наличии"
+    },
+    {
+      "headword": "fruit",
+      "partOfSpeech": "noun",
+      "sourceTopic": "Is there…? Спрашиваем о наличии"
+    },
+    {
+      "headword": "vegetable",
+      "partOfSpeech": "noun",
+      "sourceTopic": "Is there…? Спрашиваем о наличии"
+    },
+    {
+      "headword": "plate",
+      "partOfSpeech": "noun",
+      "sourceTopic": "Is there…? Спрашиваем о наличии"
+    },
+    {
+      "headword": "spoon",
+      "partOfSpeech": "noun",
+      "sourceTopic": "Is there…? Спрашиваем о наличии"
+    },
+    {
+      "headword": "fork",
+      "partOfSpeech": "noun",
+      "sourceTopic": "Is there…? Спрашиваем о наличии"
+    },
+    {
+      "headword": "pot",
+      "partOfSpeech": "noun",
+      "sourceTopic": "There isn't / aren't: чего здесь нет"
+    },
+    {
+      "headword": "kettle",
+      "partOfSpeech": "noun",
+      "sourceTopic": "There isn't / aren't: чего здесь нет"
+    },
+    {
+      "headword": "bowl",
+      "partOfSpeech": "noun",
+      "sourceTopic": "There isn't / aren't: чего здесь нет"
+    },
+    {
+      "headword": "stove",
+      "partOfSpeech": "noun",
+      "sourceTopic": "There isn't / aren't: чего здесь нет"
+    },
+    {
+      "headword": "pan",
+      "partOfSpeech": "noun",
+      "sourceTopic": "There isn't / aren't: чего здесь нет"
+    },
+    {
+      "headword": "empty",
+      "partOfSpeech": "adjective",
+      "sourceTopic": "There isn't / aren't: чего здесь нет"
+    },
+    {
+      "headword": "full",
+      "partOfSpeech": "adjective",
+      "sourceTopic": "There isn't / aren't: чего здесь нет"
+    },
+    {
+      "headword": "fresh",
+      "partOfSpeech": "adjective",
+      "sourceTopic": "There isn't / aren't: чего здесь нет"
+    },
+    {
+      "headword": "sweet",
+      "partOfSpeech": "adjective",
+      "sourceTopic": "There isn't / aren't: чего здесь нет"
+    },
+    {
+      "headword": "raincoat",
+      "partOfSpeech": "noun",
+      "sourceTopic": "Are you reading? Вопрос о процессе"
+    },
+    {
+      "headword": "boot",
+      "partOfSpeech": "noun",
+      "sourceTopic": "Are you reading? Вопрос о процессе"
+    },
+    {
+      "headword": "hat",
+      "partOfSpeech": "noun",
+      "sourceTopic": "Are you reading? Вопрос о процессе"
+    },
+    {
+      "headword": "jacket",
+      "partOfSpeech": "noun",
+      "sourceTopic": "Are you reading? Вопрос о процессе"
+    },
+    {
+      "headword": "shirt",
+      "partOfSpeech": "noun",
+      "sourceTopic": "Are you reading? Вопрос о процессе"
+    },
+    {
+      "headword": "dress",
+      "partOfSpeech": "noun",
+      "sourceTopic": "Are you reading? Вопрос о процессе"
+    },
+    {
+      "headword": "skirt",
+      "partOfSpeech": "noun",
+      "sourceTopic": "Are you reading? Вопрос о процессе"
+    },
+    {
+      "headword": "sock",
+      "partOfSpeech": "noun",
+      "sourceTopic": "Are you reading? Вопрос о процессе"
+    },
+    {
+      "headword": "towel",
+      "partOfSpeech": "noun",
+      "sourceTopic": "Are you reading? Вопрос о процессе"
+    },
+    {
+      "headword": "blanket",
+      "partOfSpeech": "noun",
+      "sourceTopic": "Are you reading? Вопрос о процессе"
+    },
+    {
+      "headword": "zero",
+      "partOfSpeech": "numeral",
+      "sourceTopic": "Повторение 9: количество и процесс"
+    },
+    {
+      "headword": "thirty",
+      "partOfSpeech": "numeral",
+      "sourceTopic": "Повторение 9: количество и процесс"
+    },
+    {
+      "headword": "forty",
+      "partOfSpeech": "numeral",
+      "sourceTopic": "Повторение 9: количество и процесс"
+    },
+    {
+      "headword": "fifty",
+      "partOfSpeech": "numeral",
+      "sourceTopic": "Повторение 9: количество и процесс"
+    },
+    {
+      "headword": "sixty",
+      "partOfSpeech": "numeral",
+      "sourceTopic": "Повторение 9: количество и процесс"
+    },
+    {
+      "headword": "seventy",
+      "partOfSpeech": "numeral",
+      "sourceTopic": "Повторение 9: количество и процесс"
+    },
+    {
+      "headword": "eighty",
+      "partOfSpeech": "numeral",
+      "sourceTopic": "Повторение 9: количество и процесс"
+    },
+    {
+      "headword": "ninety",
+      "partOfSpeech": "numeral",
+      "sourceTopic": "Повторение 9: количество и процесс"
+    },
+    {
+      "headword": "hundred",
+      "partOfSpeech": "numeral",
+      "sourceTopic": "Повторение 9: количество и процесс"
+    },
+    {
+      "headword": "thousand",
+      "partOfSpeech": "numeral",
+      "sourceTopic": "Повторение 9: количество и процесс"
+    },
+    {
+      "headword": "wet",
+      "partOfSpeech": "adjective",
+      "sourceTopic": "She isn't reading: процесс не происходит"
+    },
+    {
+      "headword": "dry",
+      "partOfSpeech": "adjective",
+      "sourceTopic": "She isn't reading: процесс не происходит"
+    },
+    {
+      "headword": "soft",
+      "partOfSpeech": "adjective",
+      "sourceTopic": "She isn't reading: процесс не происходит"
+    },
+    {
+      "headword": "dark",
+      "partOfSpeech": "adjective",
+      "sourceTopic": "She isn't reading: процесс не происходит"
+    },
+    {
+      "headword": "light",
+      "partOfSpeech": "adjective",
+      "sourceTopic": "She isn't reading: процесс не происходит"
+    },
+    {
+      "headword": "warm",
+      "partOfSpeech": "adjective",
+      "sourceTopic": "She isn't reading: процесс не происходит"
+    },
+    {
+      "headword": "cool",
+      "partOfSpeech": "adjective",
+      "sourceTopic": "She isn't reading: процесс не происходит"
+    },
+    {
+      "headword": "dirty",
+      "partOfSpeech": "adjective",
+      "sourceTopic": "She isn't reading: процесс не происходит"
+    },
+    {
+      "headword": "comfortable",
+      "partOfSpeech": "adjective",
+      "sourceTopic": "She isn't reading: процесс не происходит"
+    },
+    {
+      "headword": "wide",
+      "partOfSpeech": "adjective",
+      "sourceTopic": "She isn't reading: процесс не происходит"
+    },
+    {
+      "headword": "each",
+      "partOfSpeech": "quantifier",
+      "sourceTopic": "Many/much, a few/a little: считаем и измеряем"
+    },
+    {
+      "headword": "whole",
+      "partOfSpeech": "determiner",
+      "sourceTopic": "Many/much, a few/a little: считаем и измеряем"
+    },
+    {
+      "headword": "single",
+      "partOfSpeech": "determiner",
+      "sourceTopic": "Many/much, a few/a little: считаем и измеряем"
+    },
+    {
+      "headword": "grape",
+      "partOfSpeech": "noun",
+      "sourceTopic": "Повторение 10: признаки и количество"
+    },
+    {
+      "headword": "strawberry",
+      "partOfSpeech": "noun",
+      "sourceTopic": "Повторение 10: признаки и количество"
+    },
+    {
+      "headword": "pear",
+      "partOfSpeech": "noun",
+      "sourceTopic": "Повторение 10: признаки и количество"
+    },
+    {
+      "headword": "peach",
+      "partOfSpeech": "noun",
+      "sourceTopic": "Повторение 10: признаки и количество"
+    },
+    {
+      "headword": "sugar",
+      "partOfSpeech": "noun",
+      "sourceTopic": "Повторение 10: признаки и количество"
+    },
+    {
+      "headword": "salt",
+      "partOfSpeech": "noun",
+      "sourceTopic": "Повторение 10: признаки и количество"
+    },
+    {
+      "headword": "oil",
+      "partOfSpeech": "noun",
+      "sourceTopic": "Повторение 10: признаки и количество"
+    },
+    {
+      "headword": "juice",
+      "partOfSpeech": "noun",
+      "sourceTopic": "Повторение 10: признаки и количество"
+    },
+    {
+      "headword": "honey",
+      "partOfSpeech": "noun",
+      "sourceTopic": "Повторение 10: признаки и количество"
+    },
+    {
+      "headword": "jam",
+      "partOfSpeech": "noun",
+      "sourceTopic": "Повторение 10: признаки и количество"
+    },
+    {
+      "headword": "promise",
+      "partOfSpeech": "verb",
+      "sourceTopic": "Worked, played: обычное прошедшее время"
+    },
+    {
+      "headword": "collect",
+      "partOfSpeech": "verb",
+      "sourceTopic": "Worked, played: обычное прошедшее время"
+    },
+    {
+      "headword": "win",
+      "partOfSpeech": "verb",
+      "sourceTopic": "Went, saw, had: частые особые формы прошлого"
+    },
+    {
+      "headword": "cut",
+      "partOfSpeech": "verb",
+      "sourceTopic": "Went, saw, had: частые особые формы прошлого"
+    },
+    {
+      "headword": "event",
+      "partOfSpeech": "noun",
+      "sourceTopic": "Did you…? Вопрос о прошлом"
+    },
+    {
+      "headword": "memory",
+      "partOfSpeech": "noun",
+      "sourceTopic": "Did you…? Вопрос о прошлом"
+    },
+    {
+      "headword": "journey",
+      "partOfSpeech": "noun",
+      "sourceTopic": "Did you…? Вопрос о прошлом"
+    },
+    {
+      "headword": "history",
+      "partOfSpeech": "noun",
+      "sourceTopic": "Did you…? Вопрос о прошлом"
+    },
+    {
+      "headword": "period",
+      "partOfSpeech": "noun",
+      "sourceTopic": "Did you…? Вопрос о прошлом"
+    },
+    {
+      "headword": "season",
+      "partOfSpeech": "noun",
+      "sourceTopic": "Did you…? Вопрос о прошлом"
+    },
+    {
+      "headword": "holiday",
+      "partOfSpeech": "noun",
+      "sourceTopic": "Didn't: отрицание действия в прошлом"
+    },
+    {
+      "headword": "trip",
+      "partOfSpeech": "noun",
+      "sourceTopic": "Didn't: отрицание действия в прошлом"
+    },
+    {
+      "headword": "party",
+      "partOfSpeech": "noun",
+      "sourceTopic": "Didn't: отрицание действия в прошлом"
+    },
+    {
+      "headword": "birthday",
+      "partOfSpeech": "noun",
+      "sourceTopic": "Didn't: отрицание действия в прошлом"
+    },
+    {
+      "headword": "photo",
+      "partOfSpeech": "noun",
+      "sourceTopic": "Didn't: отрицание действия в прошлом"
+    },
+    {
+      "headword": "ticket",
+      "partOfSpeech": "noun",
+      "sourceTopic": "Didn't: отрицание действия в прошлом"
+    },
+    {
+      "headword": "map",
+      "partOfSpeech": "noun",
+      "sourceTopic": "Didn't: отрицание действия в прошлом"
+    },
+    {
+      "headword": "schedule",
+      "partOfSpeech": "noun",
+      "sourceTopic": "At, on, in: временной ориентир"
+    },
+    {
+      "headword": "noon",
+      "partOfSpeech": "noun",
+      "sourceTopic": "At, on, in: временной ориентир"
+    },
+    {
+      "headword": "midnight",
+      "partOfSpeech": "noun",
+      "sourceTopic": "At, on, in: временной ориентир"
+    },
+    {
+      "headword": "half",
+      "partOfSpeech": "noun",
+      "sourceTopic": "At, on, in: временной ориентир"
+    },
+    {
+      "headword": "quarter",
+      "partOfSpeech": "noun",
+      "sourceTopic": "At, on, in: временной ориентир"
+    },
+    {
+      "headword": "between",
+      "partOfSpeech": "preposition",
+      "sourceTopic": "At, on, in: временной ориентир"
+    },
+    {
+      "headword": "above",
+      "partOfSpeech": "preposition",
+      "sourceTopic": "At, on, in: временной ориентир"
+    },
+    {
+      "headword": "below",
+      "partOfSpeech": "preposition",
+      "sourceTopic": "At, on, in: временной ориентир"
+    },
+    {
+      "headword": "up",
+      "partOfSpeech": "adverb",
+      "sourceTopic": "Turn it on: частица и дополнение"
+    },
+    {
+      "headword": "down",
+      "partOfSpeech": "adverb",
+      "sourceTopic": "Turn it on: частица и дополнение"
+    },
+    {
+      "headword": "out",
+      "partOfSpeech": "adverb",
+      "sourceTopic": "Turn it on: частица и дополнение"
+    },
+    {
+      "headword": "back",
+      "partOfSpeech": "adverb",
+      "sourceTopic": "Turn it on: частица и дополнение"
+    },
+    {
+      "headword": "away",
+      "partOfSpeech": "adverb",
+      "sourceTopic": "Turn it on: частица и дополнение"
+    },
+    {
+      "headword": "off",
+      "partOfSpeech": "adverb",
+      "sourceTopic": "Turn it on: частица и дополнение"
+    },
+    {
+      "headword": "turn",
+      "partOfSpeech": "verb",
+      "sourceTopic": "Turn it on: частица и дополнение"
+    },
+    {
+      "headword": "pick",
+      "partOfSpeech": "verb",
+      "sourceTopic": "Turn it on: частица и дополнение"
+    },
+    {
+      "headword": "wake",
+      "partOfSpeech": "verb",
+      "sourceTopic": "Turn it on: частица и дополнение"
+    },
+    {
+      "headword": "into",
+      "partOfSpeech": "preposition",
+      "sourceTopic": "Turn it on: частица и дополнение"
+    },
+    {
+      "headword": "across",
+      "partOfSpeech": "preposition",
+      "sourceTopic": "Повторение 12: прошлое и маршрут"
+    },
+    {
+      "headword": "through",
+      "partOfSpeech": "preposition",
+      "sourceTopic": "Повторение 12: прошлое и маршрут"
+    },
+    {
+      "headword": "along",
+      "partOfSpeech": "preposition",
+      "sourceTopic": "Повторение 12: прошлое и маршрут"
+    },
+    {
+      "headword": "around",
+      "partOfSpeech": "preposition",
+      "sourceTopic": "Повторение 12: прошлое и маршрут"
+    },
+    {
+      "headword": "towards",
+      "partOfSpeech": "preposition",
+      "sourceTopic": "Повторение 12: прошлое и маршрут"
+    },
+    {
+      "headword": "opposite",
+      "partOfSpeech": "preposition",
+      "sourceTopic": "Повторение 12: прошлое и маршрут"
+    },
+    {
+      "headword": "over",
+      "partOfSpeech": "preposition",
+      "sourceTopic": "Повторение 12: прошлое и маршрут"
+    },
+    {
+      "headword": "past",
+      "partOfSpeech": "preposition",
+      "sourceTopic": "Повторение 12: прошлое и маршрут"
+    },
+    {
+      "headword": "next to",
+      "partOfSpeech": "preposition",
+      "sourceTopic": "Повторение 12: прошлое и маршрут"
+    },
+    {
+      "headword": "outside",
+      "partOfSpeech": "adverb",
+      "sourceTopic": "Повторение 12: прошлое и маршрут"
+    },
+    {
+      "headword": "inside",
+      "partOfSpeech": "adverb",
+      "sourceTopic": "Повторение 12: прошлое и маршрут"
+    },
+    {
+      "headword": "mistake",
+      "partOfSpeech": "noun",
+      "sourceTopic": "Have done: прошлое связано с настоящим"
+    },
+    {
+      "headword": "accident",
+      "partOfSpeech": "noun",
+      "sourceTopic": "Have done: прошлое связано с настоящим"
+    },
+    {
+      "headword": "result",
+      "partOfSpeech": "noun",
+      "sourceTopic": "Have done: прошлое связано с настоящим"
+    },
+    {
+      "headword": "abroad",
+      "partOfSpeech": "fixedAdverb",
+      "sourceTopic": "Have you seen…? Вопрос о результате и опыте"
+    },
+    {
+      "headword": "airport",
+      "partOfSpeech": "noun",
+      "sourceTopic": "Have you seen…? Вопрос о результате и опыте"
+    },
+    {
+      "headword": "hotel",
+      "partOfSpeech": "noun",
+      "sourceTopic": "Have you seen…? Вопрос о результате и опыте"
+    },
+    {
+      "headword": "beach",
+      "partOfSpeech": "noun",
+      "sourceTopic": "Have you seen…? Вопрос о результате и опыте"
+    },
+    {
+      "headword": "island",
+      "partOfSpeech": "noun",
+      "sourceTopic": "Have you seen…? Вопрос о результате и опыте"
+    },
+    {
+      "headword": "mountain",
+      "partOfSpeech": "noun",
+      "sourceTopic": "Have you seen…? Вопрос о результате и опыте"
+    },
+    {
+      "headword": "museum",
+      "partOfSpeech": "noun",
+      "sourceTopic": "Have you seen…? Вопрос о результате и опыте"
+    },
+    {
+      "headword": "adventure",
+      "partOfSpeech": "noun",
+      "sourceTopic": "Have you seen…? Вопрос о результате и опыте"
+    },
+    {
+      "headword": "tour",
+      "partOfSpeech": "noun",
+      "sourceTopic": "Have you seen…? Вопрос о результате и опыте"
+    },
+    {
+      "headword": "newspaper",
+      "partOfSpeech": "noun",
+      "sourceTopic": "Повторение 13: опыт и результат"
+    },
+    {
+      "headword": "magazine",
+      "partOfSpeech": "noun",
+      "sourceTopic": "Повторение 13: опыт и результат"
+    },
+    {
+      "headword": "page",
+      "partOfSpeech": "noun",
+      "sourceTopic": "Повторение 13: опыт и результат"
+    },
+    {
+      "headword": "chapter",
+      "partOfSpeech": "noun",
+      "sourceTopic": "Повторение 13: опыт и результат"
+    },
+    {
+      "headword": "title",
+      "partOfSpeech": "noun",
+      "sourceTopic": "Повторение 13: опыт и результат"
+    },
+    {
+      "headword": "list",
+      "partOfSpeech": "noun",
+      "sourceTopic": "Повторение 13: опыт и результат"
+    },
+    {
+      "headword": "note",
+      "partOfSpeech": "noun",
+      "sourceTopic": "Повторение 13: опыт и результат"
+    },
+    {
+      "headword": "diary",
+      "partOfSpeech": "noun",
+      "sourceTopic": "Повторение 13: опыт и результат"
+    },
+    {
+      "headword": "language",
+      "partOfSpeech": "noun",
+      "sourceTopic": "Повторение 13: опыт и результат"
+    },
+    {
+      "headword": "sentence",
+      "partOfSpeech": "noun",
+      "sourceTopic": "Повторение 13: опыт и результат"
+    },
+    {
+      "headword": "lock",
+      "partOfSpeech": "verb",
+      "sourceTopic": "Haven't done: результата пока нет"
+    },
+    {
+      "headword": "unlock",
+      "partOfSpeech": "verb",
+      "sourceTopic": "Haven't done: результата пока нет"
+    },
+    {
+      "headword": "charge",
+      "partOfSpeech": "verb",
+      "sourceTopic": "Haven't done: результата пока нет"
+    },
+    {
+      "headword": "repair",
+      "partOfSpeech": "verb",
+      "sourceTopic": "Haven't done: результата пока нет"
+    },
+    {
+      "headword": "save",
+      "partOfSpeech": "verb",
+      "sourceTopic": "Haven't done: результата пока нет"
+    },
+    {
+      "headword": "receive",
+      "partOfSpeech": "verb",
+      "sourceTopic": "Haven't done: результата пока нет"
+    },
+    {
+      "headword": "available",
+      "partOfSpeech": "adjective",
+      "sourceTopic": "Haven't done: результата пока нет"
+    },
+    {
+      "headword": "produce",
+      "partOfSpeech": "verb",
+      "sourceTopic": "Paper was invented in China: действие над предметом"
+    },
+    {
+      "headword": "machine",
+      "partOfSpeech": "noun",
+      "sourceTopic": "Was it invented here? Вопрос в пассиве"
+    },
+    {
+      "headword": "tool",
+      "partOfSpeech": "noun",
+      "sourceTopic": "Was it invented here? Вопрос в пассиве"
+    },
+    {
+      "headword": "camera",
+      "partOfSpeech": "noun",
+      "sourceTopic": "Was it invented here? Вопрос в пассиве"
+    },
+    {
+      "headword": "radio",
+      "partOfSpeech": "noun",
+      "sourceTopic": "Was it invented here? Вопрос в пассиве"
+    },
+    {
+      "headword": "television",
+      "partOfSpeech": "noun",
+      "sourceTopic": "Was it invented here? Вопрос в пассиве"
+    },
+    {
+      "headword": "charger",
+      "partOfSpeech": "noun",
+      "sourceTopic": "Was it invented here? Вопрос в пассиве"
+    },
+    {
+      "headword": "printer",
+      "partOfSpeech": "noun",
+      "sourceTopic": "Was it invented here? Вопрос в пассиве"
+    },
+    {
+      "headword": "laptop",
+      "partOfSpeech": "noun",
+      "sourceTopic": "Was it invented here? Вопрос в пассиве"
+    },
+    {
+      "headword": "keyboard",
+      "partOfSpeech": "noun",
+      "sourceTopic": "Was it invented here? Вопрос в пассиве"
+    },
+    {
+      "headword": "internet",
+      "partOfSpeech": "noun",
+      "sourceTopic": "Was it invented here? Вопрос в пассиве"
+    },
+    {
+      "headword": "deliver",
+      "partOfSpeech": "verb",
+      "sourceTopic": "It wasn't made here: отрицание в пассиве"
+    },
+    {
+      "headword": "print",
+      "partOfSpeech": "verb",
+      "sourceTopic": "It wasn't made here: отрицание в пассиве"
+    },
+    {
+      "headword": "recycle",
+      "partOfSpeech": "verb",
+      "sourceTopic": "It wasn't made here: отрицание в пассиве"
+    },
+    {
+      "headword": "protect",
+      "partOfSpeech": "verb",
+      "sourceTopic": "It wasn't made here: отрицание в пассиве"
+    },
+    {
+      "headword": "replace",
+      "partOfSpeech": "verb",
+      "sourceTopic": "It wasn't made here: отрицание в пассиве"
+    },
+    {
+      "headword": "destroy",
+      "partOfSpeech": "verb",
+      "sourceTopic": "It wasn't made here: отрицание в пассиве"
+    },
+    {
+      "headword": "damage",
+      "partOfSpeech": "verb",
+      "sourceTopic": "It wasn't made here: отрицание в пассиве"
+    },
+    {
+      "headword": "design",
+      "partOfSpeech": "verb",
+      "sourceTopic": "It wasn't made here: отрицание в пассиве"
+    },
+    {
+      "headword": "create",
+      "partOfSpeech": "verb",
+      "sourceTopic": "It wasn't made here: отрицание в пассиве"
+    },
+    {
+      "headword": "develop",
+      "partOfSpeech": "verb",
+      "sourceTopic": "It wasn't made here: отрицание в пассиве"
+    },
+    {
+      "headword": "example",
+      "partOfSpeech": "noun",
+      "sourceTopic": "Повторение 14: действие над предметом"
+    },
+    {
+      "headword": "fact",
+      "partOfSpeech": "noun",
+      "sourceTopic": "Повторение 14: действие над предметом"
+    },
+    {
+      "headword": "opinion",
+      "partOfSpeech": "noun",
+      "sourceTopic": "Повторение 14: действие над предметом"
+    },
+    {
+      "headword": "knowledge",
+      "partOfSpeech": "noun",
+      "sourceTopic": "Повторение 14: действие над предметом"
+    },
+    {
+      "headword": "ability",
+      "partOfSpeech": "noun",
+      "sourceTopic": "Повторение 14: действие над предметом"
+    },
+    {
+      "headword": "confidence",
+      "partOfSpeech": "noun",
+      "sourceTopic": "Повторение 14: действие над предметом"
+    },
+    {
+      "headword": "attention",
+      "partOfSpeech": "noun",
+      "sourceTopic": "Повторение 14: действие над предметом"
+    },
+    {
+      "headword": "meaning",
+      "partOfSpeech": "noun",
+      "sourceTopic": "Повторение 14: действие над предметом"
+    },
+    {
+      "headword": "quality",
+      "partOfSpeech": "noun",
+      "sourceTopic": "Повторение 14: действие над предметом"
+    },
+    {
+      "headword": "value",
+      "partOfSpeech": "noun",
+      "sourceTopic": "Повторение 14: действие над предметом"
+    },
+    {
+      "headword": "umbrella",
+      "partOfSpeech": "noun",
+      "sourceTopic": "I've got: ещё один способ сказать «есть»"
+    },
+    {
+      "headword": "wallet",
+      "partOfSpeech": "noun",
+      "sourceTopic": "I've got: ещё один способ сказать «есть»"
+    },
+    {
+      "headword": "present",
+      "partOfSpeech": "noun",
+      "sourceTopic": "I've got: ещё один способ сказать «есть»"
+    },
+    {
+      "headword": "address",
+      "partOfSpeech": "noun",
+      "sourceTopic": "I've got: ещё один способ сказать «есть»"
+    },
+    {
+      "headword": "number",
+      "partOfSpeech": "noun",
+      "sourceTopic": "I've got: ещё один способ сказать «есть»"
+    },
+    {
+      "headword": "email",
+      "partOfSpeech": "noun",
+      "sourceTopic": "I've got: ещё один способ сказать «есть»"
+    },
+    {
+      "headword": "passport",
+      "partOfSpeech": "noun",
+      "sourceTopic": "I've got: ещё один способ сказать «есть»"
+    },
+    {
+      "headword": "suitcase",
+      "partOfSpeech": "noun",
+      "sourceTopic": "I've got: ещё один способ сказать «есть»"
+    },
+    {
+      "headword": "contact",
+      "partOfSpeech": "noun",
+      "sourceTopic": "I've got: ещё один способ сказать «есть»"
+    },
+    {
+      "headword": "arrange",
+      "partOfSpeech": "verb",
+      "sourceTopic": "I'm going to…: намерение"
+    },
+    {
+      "headword": "camp",
+      "partOfSpeech": "verb",
+      "sourceTopic": "I'm going to…: намерение"
+    },
+    {
+      "headword": "sail",
+      "partOfSpeech": "verb",
+      "sourceTopic": "I'm going to…: намерение"
+    },
+    {
+      "headword": "fly",
+      "partOfSpeech": "verb",
+      "sourceTopic": "I'm going to…: намерение"
+    },
+    {
+      "headword": "tent",
+      "partOfSpeech": "noun",
+      "sourceTopic": "I'm going to…: намерение"
+    },
+    {
+      "headword": "flight",
+      "partOfSpeech": "noun",
+      "sourceTopic": "I'm going to…: намерение"
+    },
+    {
+      "headword": "sun",
+      "partOfSpeech": "noun",
+      "sourceTopic": "I'll help: решение, обещание и ожидание"
+    },
+    {
+      "headword": "wind",
+      "partOfSpeech": "noun",
+      "sourceTopic": "I'll help: решение, обещание и ожидание"
+    },
+    {
+      "headword": "cloud",
+      "partOfSpeech": "noun",
+      "sourceTopic": "I'll help: решение, обещание и ожидание"
+    },
+    {
+      "headword": "sky",
+      "partOfSpeech": "noun",
+      "sourceTopic": "I'll help: решение, обещание и ожидание"
+    },
+    {
+      "headword": "spring",
+      "partOfSpeech": "noun",
+      "sourceTopic": "I'll help: решение, обещание и ожидание"
+    },
+    {
+      "headword": "summer",
+      "partOfSpeech": "noun",
+      "sourceTopic": "I'll help: решение, обещание и ожидание"
+    },
+    {
+      "headword": "autumn",
+      "partOfSpeech": "noun",
+      "sourceTopic": "I'll help: решение, обещание и ожидание"
+    },
+    {
+      "headword": "winter",
+      "partOfSpeech": "noun",
+      "sourceTopic": "I'll help: решение, обещание и ожидание"
+    },
+    {
+      "headword": "explain",
+      "partOfSpeech": "verb",
+      "sourceTopic": "Will you…? Are you going to…?"
+    },
+    {
+      "headword": "teach",
+      "partOfSpeech": "verb",
+      "sourceTopic": "Will you…? Are you going to…?"
+    },
+    {
+      "headword": "choose",
+      "partOfSpeech": "verb",
+      "sourceTopic": "Will you…? Are you going to…?"
+    },
+    {
+      "headword": "important",
+      "partOfSpeech": "adjective",
+      "sourceTopic": "Will you…? Are you going to…?"
+    },
+    {
+      "headword": "necessary",
+      "partOfSpeech": "adjective",
+      "sourceTopic": "Will you…? Are you going to…?"
+    },
+    {
+      "headword": "optional",
+      "partOfSpeech": "adjective",
+      "sourceTopic": "Will you…? Are you going to…?"
+    },
+    {
+      "headword": "question",
+      "partOfSpeech": "noun",
+      "sourceTopic": "Will you…? Are you going to…?"
+    },
+    {
+      "headword": "invitation",
+      "partOfSpeech": "noun",
+      "sourceTopic": "Will you…? Are you going to…?"
+    },
+    {
+      "headword": "plane",
+      "partOfSpeech": "noun",
+      "sourceTopic": "Повторение 15: планы и путешествие"
+    },
+    {
+      "headword": "taxi",
+      "partOfSpeech": "noun",
+      "sourceTopic": "Повторение 15: планы и путешествие"
+    },
+    {
+      "headword": "boat",
+      "partOfSpeech": "noun",
+      "sourceTopic": "Повторение 15: планы и путешествие"
+    },
+    {
+      "headword": "ship",
+      "partOfSpeech": "noun",
+      "sourceTopic": "Повторение 15: планы и путешествие"
+    },
+    {
+      "headword": "port",
+      "partOfSpeech": "noun",
+      "sourceTopic": "Повторение 15: планы и путешествие"
+    },
+    {
+      "headword": "coast",
+      "partOfSpeech": "noun",
+      "sourceTopic": "Повторение 15: планы и путешествие"
+    },
+    {
+      "headword": "river",
+      "partOfSpeech": "noun",
+      "sourceTopic": "Повторение 15: планы и путешествие"
+    },
+    {
+      "headword": "sea",
+      "partOfSpeech": "noun",
+      "sourceTopic": "Повторение 15: планы и путешествие"
+    },
+    {
+      "headword": "forest",
+      "partOfSpeech": "noun",
+      "sourceTopic": "Повторение 15: планы и путешествие"
+    },
+    {
+      "headword": "countryside",
+      "partOfSpeech": "noun",
+      "sourceTopic": "Повторение 15: планы и путешествие"
+    },
+    {
+      "headword": "uncertain",
+      "partOfSpeech": "adjective",
+      "sourceTopic": "Won't и not going to: отрицание будущего"
+    },
+    {
+      "headword": "decision",
+      "partOfSpeech": "noun",
+      "sourceTopic": "Won't и not going to: отрицание будущего"
+    },
+    {
+      "headword": "solution",
+      "partOfSpeech": "noun",
+      "sourceTopic": "Won't и not going to: отрицание будущего"
+    },
+    {
+      "headword": "boil",
+      "partOfSpeech": "verb",
+      "sourceTopic": "If и when: условие и момент действия"
+    },
+    {
+      "headword": "sport",
+      "partOfSpeech": "noun",
+      "sourceTopic": "Повторение 16: условия и занятия"
+    },
+    {
+      "headword": "football",
+      "partOfSpeech": "noun",
+      "sourceTopic": "Повторение 16: условия и занятия"
+    },
+    {
+      "headword": "tennis",
+      "partOfSpeech": "noun",
+      "sourceTopic": "Повторение 16: условия и занятия"
+    },
+    {
+      "headword": "chess",
+      "partOfSpeech": "noun",
+      "sourceTopic": "Повторение 16: условия и занятия"
+    },
+    {
+      "headword": "art",
+      "partOfSpeech": "noun",
+      "sourceTopic": "Повторение 16: условия и занятия"
+    },
+    {
+      "headword": "science",
+      "partOfSpeech": "noun",
+      "sourceTopic": "Повторение 16: условия и занятия"
+    },
+    {
+      "headword": "nature",
+      "partOfSpeech": "noun",
+      "sourceTopic": "Повторение 16: условия и занятия"
+    },
+    {
+      "headword": "culture",
+      "partOfSpeech": "noun",
+      "sourceTopic": "Повторение 16: условия и занятия"
+    },
+    {
+      "headword": "technology",
+      "partOfSpeech": "noun",
+      "sourceTopic": "Повторение 16: условия и занятия"
+    },
+    {
+      "headword": "hobby",
+      "partOfSpeech": "noun",
+      "sourceTopic": "Повторение 16: условия и занятия"
+    },
+    {
+      "headword": "thank",
+      "partOfSpeech": "verb",
+      "sourceTopic": "Could you…? Would you like…?"
+    },
+    {
+      "headword": "follow",
+      "partOfSpeech": "verb",
+      "sourceTopic": "Slowly, carefully: как выполняют действие"
+    },
+    {
+      "headword": "company",
+      "partOfSpeech": "noun",
+      "sourceTopic": "Повторение 17: договорённости и просьбы"
+    },
+    {
+      "headword": "business",
+      "partOfSpeech": "noun",
+      "sourceTopic": "Повторение 17: договорённости и просьбы"
+    },
+    {
+      "headword": "team",
+      "partOfSpeech": "noun",
+      "sourceTopic": "Повторение 17: договорённости и просьбы"
+    },
+    {
+      "headword": "group",
+      "partOfSpeech": "noun",
+      "sourceTopic": "Повторение 17: договорённости и просьбы"
+    },
+    {
+      "headword": "member",
+      "partOfSpeech": "noun",
+      "sourceTopic": "Повторение 17: договорённости и просьбы"
+    },
+    {
+      "headword": "service",
+      "partOfSpeech": "noun",
+      "sourceTopic": "Повторение 17: договорённости и просьбы"
+    },
+    {
+      "headword": "price",
+      "partOfSpeech": "noun",
+      "sourceTopic": "Повторение 17: договорённости и просьбы"
+    },
+    {
+      "headword": "meeting",
+      "partOfSpeech": "noun",
+      "sourceTopic": "Повторение 17: договорённости и просьбы"
+    },
+    {
+      "headword": "appointment",
+      "partOfSpeech": "noun",
+      "sourceTopic": "Повторение 17: договорённости и просьбы"
+    },
+    {
+      "headword": "activity",
+      "partOfSpeech": "noun",
+      "sourceTopic": "Повторение 17: договорённости и просьбы"
+    },
+    {
+      "headword": "width",
+      "partOfSpeech": "noun",
+      "sourceTopic": "The red one: заменяем название предмета"
+    },
+    {
+      "headword": "height",
+      "partOfSpeech": "noun",
+      "sourceTopic": "The red one: заменяем название предмета"
+    },
+    {
+      "headword": "weight",
+      "partOfSpeech": "noun",
+      "sourceTopic": "The red one: заменяем название предмета"
+    },
+    {
+      "headword": "distance",
+      "partOfSpeech": "noun",
+      "sourceTopic": "The red one: заменяем название предмета"
+    },
+    {
+      "headword": "speed",
+      "partOfSpeech": "noun",
+      "sourceTopic": "The red one: заменяем название предмета"
+    },
+    {
+      "headword": "temperature",
+      "partOfSpeech": "noun",
+      "sourceTopic": "The red one: заменяем название предмета"
+    },
+    {
+      "headword": "degree",
+      "partOfSpeech": "noun",
+      "sourceTopic": "The red one: заменяем название предмета"
+    },
+    {
+      "headword": "heart",
+      "partOfSpeech": "noun",
+      "sourceTopic": "Myself: действие направлено на самого себя"
+    },
+    {
+      "headword": "smart",
+      "partOfSpeech": "adjective",
+      "sourceTopic": "Повторение 18: владелец и выбор предмета"
+    },
+    {
+      "headword": "simple",
+      "partOfSpeech": "adjective",
+      "sourceTopic": "Повторение 18: владелец и выбор предмета"
+    },
+    {
+      "headword": "lucky",
+      "partOfSpeech": "adjective",
+      "sourceTopic": "Повторение 18: владелец и выбор предмета"
+    },
+    {
+      "headword": "stupid",
+      "partOfSpeech": "adjective",
+      "sourceTopic": "Повторение 18: владелец и выбор предмета"
+    },
+    {
+      "headword": "careless",
+      "partOfSpeech": "adjective",
+      "sourceTopic": "Повторение 18: владелец и выбор предмета"
+    },
+    {
+      "headword": "special",
+      "partOfSpeech": "adjective",
+      "sourceTopic": "Повторение 18: владелец и выбор предмета"
+    },
+    {
+      "headword": "public",
+      "partOfSpeech": "adjective",
+      "sourceTopic": "Повторение 18: владелец и выбор предмета"
+    },
+    {
+      "headword": "private",
+      "partOfSpeech": "adjective",
+      "sourceTopic": "Повторение 18: владелец и выбор предмета"
+    },
+    {
+      "headword": "personal",
+      "partOfSpeech": "adjective",
+      "sourceTopic": "Повторение 18: владелец и выбор предмета"
+    },
+    {
+      "headword": "local",
+      "partOfSpeech": "adjective",
+      "sourceTopic": "Повторение 18: владелец и выбор предмета"
+    },
+    {
+      "headword": "manage",
+      "partOfSpeech": "verb",
+      "sourceTopic": "Want him to come: кто выполнит второе действие"
+    },
+    {
+      "headword": "January",
+      "partOfSpeech": "noun",
+      "sourceTopic": "Повторение 19: даты и связанные мысли"
+    },
+    {
+      "headword": "February",
+      "partOfSpeech": "noun",
+      "sourceTopic": "Повторение 19: даты и связанные мысли"
+    },
+    {
+      "headword": "March",
+      "partOfSpeech": "noun",
+      "sourceTopic": "Повторение 19: даты и связанные мысли"
+    },
+    {
+      "headword": "April",
+      "partOfSpeech": "noun",
+      "sourceTopic": "Повторение 19: даты и связанные мысли"
+    },
+    {
+      "headword": "June",
+      "partOfSpeech": "noun",
+      "sourceTopic": "Повторение 19: даты и связанные мысли"
+    },
+    {
+      "headword": "July",
+      "partOfSpeech": "noun",
+      "sourceTopic": "Повторение 19: даты и связанные мысли"
+    },
+    {
+      "headword": "August",
+      "partOfSpeech": "noun",
+      "sourceTopic": "Повторение 19: даты и связанные мысли"
+    },
+    {
+      "headword": "September",
+      "partOfSpeech": "noun",
+      "sourceTopic": "Повторение 19: даты и связанные мысли"
+    },
+    {
+      "headword": "October",
+      "partOfSpeech": "noun",
+      "sourceTopic": "Повторение 19: даты и связанные мысли"
+    },
+    {
+      "headword": "November",
+      "partOfSpeech": "noun",
+      "sourceTopic": "Повторение 19: даты и связанные мысли"
+    },
+    {
+      "headword": "December",
+      "partOfSpeech": "noun",
+      "sourceTopic": "Повторение 19: даты и связанные мысли"
+    },
+    {
+      "headword": "hall",
+      "partOfSpeech": "noun",
+      "sourceTopic": "Were you reading? Вопрос о прошлом процессе"
+    },
+    {
+      "headword": "square",
+      "partOfSpeech": "noun",
+      "sourceTopic": "Were you reading? Вопрос о прошлом процессе"
+    },
+    {
+      "headword": "concert",
+      "partOfSpeech": "noun",
+      "sourceTopic": "Were you reading? Вопрос о прошлом процессе"
+    },
+    {
+      "headword": "cinema",
+      "partOfSpeech": "noun",
+      "sourceTopic": "Were you reading? Вопрос о прошлом процессе"
+    },
+    {
+      "headword": "theatre",
+      "partOfSpeech": "noun",
+      "sourceTopic": "Were you reading? Вопрос о прошлом процессе"
+    },
+    {
+      "headword": "exhibition",
+      "partOfSpeech": "noun",
+      "sourceTopic": "Were you reading? Вопрос о прошлом процессе"
+    },
+    {
+      "headword": "zoo",
+      "partOfSpeech": "noun",
+      "sourceTopic": "Were you reading? Вопрос о прошлом процессе"
+    },
+    {
+      "headword": "playground",
+      "partOfSpeech": "noun",
+      "sourceTopic": "Were you reading? Вопрос о прошлом процессе"
+    },
+    {
+      "headword": "pool",
+      "partOfSpeech": "noun",
+      "sourceTopic": "Were you reading? Вопрос о прошлом процессе"
+    },
+    {
+      "headword": "lake",
+      "partOfSpeech": "noun",
+      "sourceTopic": "Were you reading? Вопрос о прошлом процессе"
+    },
+    {
+      "headword": "awake",
+      "partOfSpeech": "adjective",
+      "sourceTopic": "Wasn't reading: прошлого процесса не было"
+    },
+    {
+      "headword": "asleep",
+      "partOfSpeech": "adjective",
+      "sourceTopic": "Wasn't reading: прошлого процесса не было"
+    },
+    {
+      "headword": "nervous",
+      "partOfSpeech": "adjective",
+      "sourceTopic": "Wasn't reading: прошлого процесса не было"
+    },
+    {
+      "headword": "worried",
+      "partOfSpeech": "adjective",
+      "sourceTopic": "Wasn't reading: прошлого процесса не было"
+    },
+    {
+      "headword": "excited",
+      "partOfSpeech": "adjective",
+      "sourceTopic": "Wasn't reading: прошлого процесса не было"
+    },
+    {
+      "headword": "bored",
+      "partOfSpeech": "adjective",
+      "sourceTopic": "Wasn't reading: прошлого процесса не было"
+    },
+    {
+      "headword": "surprised",
+      "partOfSpeech": "adjective",
+      "sourceTopic": "Wasn't reading: прошлого процесса не было"
+    },
+    {
+      "headword": "proud",
+      "partOfSpeech": "adjective",
+      "sourceTopic": "Wasn't reading: прошлого процесса не было"
+    },
+    {
+      "headword": "calm",
+      "partOfSpeech": "adjective",
+      "sourceTopic": "Wasn't reading: прошлого процесса не было"
+    },
+    {
+      "headword": "brave",
+      "partOfSpeech": "adjective",
+      "sourceTopic": "Wasn't reading: прошлого процесса не было"
+    },
+    {
+      "headword": "meet",
+      "partOfSpeech": "verb",
+      "sourceTopic": "Повторение 20: процессы и события"
+    },
+    {
+      "headword": "hurry",
+      "partOfSpeech": "verb",
+      "sourceTopic": "Повторение 20: процессы и события"
+    },
+    {
+      "headword": "care",
+      "partOfSpeech": "verb",
+      "sourceTopic": "Повторение 20: процессы и события"
+    },
+    {
+      "headword": "trust",
+      "partOfSpeech": "verb",
+      "sourceTopic": "Повторение 20: процессы и события"
+    },
+    {
+      "headword": "share",
+      "partOfSpeech": "verb",
+      "sourceTopic": "Повторение 20: процессы и события"
+    },
+    {
+      "headword": "laugh",
+      "partOfSpeech": "verb",
+      "sourceTopic": "Повторение 20: процессы и события"
+    },
+    {
+      "headword": "shout",
+      "partOfSpeech": "verb",
+      "sourceTopic": "Повторение 20: процессы и события"
+    },
+    {
+      "headword": "whisper",
+      "partOfSpeech": "verb",
+      "sourceTopic": "Повторение 20: процессы и события"
+    },
+    {
+      "headword": "fight",
+      "partOfSpeech": "verb",
+      "sourceTopic": "Повторение 20: процессы и события"
+    },
+    {
+      "headword": "refuse",
+      "partOfSpeech": "verb",
+      "sourceTopic": "Повторение 20: процессы и события"
+    }
+  ]
+}

@@ -1,0 +1,205 @@
+# 1
+big
+small
+I | my
+you | your
+he | his
+she | her
+it | its
+we | our
+they | their
+be | am | are | is | are
+
+# 2
+good
+bad
+ready
+happy
+red
+blue
+green
+nice
+not
+yes
+no
+
+# 3
+tired
+busy
+hungry
+angry
+kind
+sad
+I'm | I am
+you're | you are
+he's | he is
+she's | she is
+it's | it is
+we're | we are
+they're | they are
+isn't | is not
+aren't | are not
+
+# 4
+yellow
+a
+an
+the
+please
+book | books
+apple | apples
+friend | friends
+teacher | teachers
+child | children
+person | people
+room | rooms
+
+# 5
+old
+new
+brown
+bag | bags
+key | keys
+box | boxes
+watch | watches
+bus | buses
+battery | batteries
+shelf | shelves
+knife | knives
+
+# 6
+pink
+man | men
+woman | women
+mouse | mice
+fish | fish
+sheep | sheep
+clothes
+
+# 7
+hot
+cold
+black
+white
+orange
+that's | that is
+this | these
+that | those
+bye
+hello
+
+# 8
+mother | mothers
+father | fathers
+brother | brothers
+sister | sisters
+window | windows
+
+# 9
+zero
+one
+two
+three
+four
+five
+six
+seven
+eight
+nine
+ten
+
+# 10
+very
+really
+also
+too
+and
+but
+or
+so
+today
+thanks
+okay
+
+# 11
+here
+there
+home | homes
+school | schools
+in
+on
+under
+near
+at
+from
+where
+
+# 12
+always
+sometimes
+home
+like | likes | liking
+want | wants | wanting
+need | needs | needing
+live | lives | living
+work | works | working
+play | plays | playing
+eat | eats | eating
+drink | drinks | drinking
+go | goes | going
+come | comes | coming
+
+# 13
+don't | do not
+doesn't | does not
+English
+word | words
+do | does | doing
+know | knows | knowing
+think | thinks | thinking
+see | sees | seeing
+read | reads | reading
+write | writes | writing
+understand | understands | understanding
+
+# 14
+now
+bed | beds
+wash | washes | washing
+clean | cleans | cleaning
+cook | cooks | cooking
+run | runs | running
+walk | walks | walking
+swim | swims | swimming
+sleep | sleeps | sleeping
+carry | carries | carrying
+look | looks | looking
+
+# 15
+because
+what's | what is
+where's | where is
+who's | who is
+name | names
+colour | colours
+what
+who
+when
+why
+how
+which
+whose
+
+# 16
+there's | there is
+water
+milk
+food
+table | tables
+chair | chairs
+cup | cups
+bread
+of
+some
+any
+there

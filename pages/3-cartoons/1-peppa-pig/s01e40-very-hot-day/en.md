@@ -1,5 +1,5 @@
 ---
-title: "Very Hot Day (s01e40)"
+title: "1.40. Very Hot Day"
 description: "The family find ways to stay cool on a hot day after the muddy puddles dry up."
 mediaLink: "https://archive.org/download/peppa-pig-all-episodes/s01e40-very-hot-day.mp4"
 peaksLink: "https://archive.org/download/peppa-pig-all-episodes/s01e40-very-hot-day.json"

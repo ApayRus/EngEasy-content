@@ -1,0 +1,247 @@
+import assert from 'node:assert/strict';
+import { createHash } from 'node:crypto';
+import { readFile, readdir, writeFile } from 'node:fs/promises';
+import { dirname, resolve } from 'node:path';
+import { fileURLToPath } from 'node:url';
+import { allowedForms, normalize } from './morphology.mjs';
+
+const folder = dirname(fileURLToPath(import.meta.url));
+const tokens = text => text.replace(/[\u2018\u2019\u02bc]/g, "'").match(/[A-Za-z]+(?:'[A-Za-z]+)*'?/g) || [];
+const units = text => (text.match(/[\p{L}\p{N}]+(?:['’-][\p{L}]+)*/gu) || []).length;
+const beContractions = new Set(["I'm", "you're", "he's", "she's", "it's", "we're", "they're", "isn't", "aren't"].map(normalize));
+const json = async path => JSON.parse(await readFile(resolve(folder, path), 'utf8'));
+const numericLessonIds = ['cardinal-teens', 'cardinal-tens', 'cardinal-scales'];
+const tens = '(?:twenty|thirty|forty|fifty|sixty|seventy|eighty|ninety)';
+const cardinalCompound = new RegExp(`\\b${tens}-(?:one|two|three|four|five|six|seven|eight|nine)\\b`, 'i');
+const ordinalCompound = new RegExp(`\\b${tens}-(?:first|second|third|fourth|fifth|sixth|seventh|eighth|ninth)\\b`, 'i');
+
+export async function check(course) {
+  const errors = [], stats = [];
+  const owners = new Map(), lexicon = new Map(), ids = new Map();
+  const knowledge = new Set(), explicit = new Set(), contractions = new Set(), senses = new Set();
+  if (!course || !Array.isArray(course.lessons) || !course.lessons.length) return { errors: ['Missing lessons'], stats };
+  if (course.version !== 3 || course.theoryPolicy?.mode !== 'summary') errors.push('Expected a version 3 plan with short summaries');
+  if (course.targetLessonCount !== null) errors.push('Lesson count must not be a target');
+  if (course.maxTheorySeconds !== 120) errors.push('Expected a 120-second upper guideline');
+  if (!Number.isInteger(course.targetNewWordsPerLesson) || course.targetNewWordsPerLesson < 1) errors.push('Invalid vocabulary target');
+  const addClass = (word, part) => {
+    const key = normalize(word);
+    if (!lexicon.has(key)) lexicon.set(key, new Set());
+    lexicon.get(key).add(part);
+  };
+  const knownTokens = text => {
+    const available = allowedForms(lexicon, knowledge, explicit);
+    return [...new Set(tokens(text).map(normalize))].filter(word => !available.has(word));
+  };
+  for (const [index, lesson] of course.lessons.entries()) {
+    const label = `Lesson ${index + 1} (${lesson?.id})`;
+    if (!lesson || typeof lesson !== 'object') { errors.push(`${label}: invalid lesson`); continue; }
+    if (lesson.number !== index + 1) errors.push(`${label}: incorrect numbering`);
+    if (typeof lesson.id !== 'string' || !/^[a-z0-9]+(?:-[a-z0-9]+)*$/.test(lesson.id) || ids.has(lesson.id)) errors.push(`${label}: invalid or duplicate id`);
+    if (lesson.kind !== 'new-material' || !['syntax', 'morphology'].includes(lesson.focus)) errors.push(`${label}: invalid kind or focus`);
+    for (const field of ['title', 'summary']) if (typeof lesson[field] !== 'string' || !lesson[field].trim()) errors.push(`${label}: missing ${field}`);
+    if (typeof lesson.summary === 'string' && (/\n\s*\n/.test(lesson.summary) || units(lesson.summary) > 180)) errors.push(`${label}: summary must be one short paragraph`);
+    if (!Array.isArray(lesson.requires)) errors.push(`${label}: requires must be an array`);
+    else {
+      if (new Set(lesson.requires).size !== lesson.requires.length) errors.push(`${label}: repeated prerequisite`);
+      for (const id of lesson.requires) if (!ids.has(id)) errors.push(`${label}: prerequisite ${id} is not known`);
+    }
+    const added = [];
+    for (const category of ['grammar', 'morphology']) {
+      const labels = lesson.knowledge?.[category];
+      if (!Array.isArray(labels)) { errors.push(`${label}: missing ${category}`); continue; }
+      for (const item of labels) {
+        if (typeof item !== 'string' || !item || knowledge.has(item)) errors.push(`${label}: repeated or invalid knowledge ${item}`);
+        knowledge.add(item); added.push(item);
+      }
+    }
+    if (!added.length) errors.push(`${label}: no new focus`);
+    const mapped = Array.isArray(lesson.sourceLessons) && lesson.sourceLessons.length > 0 && lesson.sourceLessons.every(n => Number.isInteger(n) && n >= 1 && n <= 60);
+    const introduced = Array.isArray(lesson.sourceLessons) && lesson.sourceLessons.length === 0 && /^\d{4}-\d{2}-\d{2}$/.test(lesson.introducedInRevision || '') && lesson.introducedInRevision <= course.revision?.date;
+    if (!mapped && !introduced) errors.push(`${label}: missing baseline mapping or dated introduction`);
+    const words = Array.isArray(lesson.words) ? lesson.words : [];
+    if (!words.length) errors.push(`${label}: empty vocabulary`);
+    if (words.length !== course.targetNewWordsPerLesson && !lesson.wordCountReason?.trim()) errors.push(`${label}: unexplained vocabulary size ${words.length}`);
+    if (numericLessonIds.includes(lesson.id)) {
+      if (words.length !== course.targetNewWordsPerLesson) errors.push(`${label}: numeric additions need exactly ten new spellings`);
+      if (/\band\b/i.test([lesson.summary, ...(lesson.anchors || [])].join(' '))) errors.push(`${label}: numeric lessons omit and`);
+    }
+    for (const word of words) {
+      if (!word || typeof word.headword !== 'string' || !word.headword.trim() || typeof word.partOfSpeech !== 'string' || !word.partOfSpeech.trim()) { errors.push(`${label}: invalid word`); continue; }
+      const key = normalize(word.headword);
+      if (owners.has(key)) errors.push(`${label}: duplicate ${word.headword}, first in ${owners.get(key)}`);
+      if (key.includes("'") && key !== "o'clock") errors.push(`${label}: contractions belong in contractions, not words`);
+      owners.set(key, lesson.number); addClass(key, word.partOfSpeech);
+    }
+    for (const sense of lesson.newSenses || []) {
+      if (!sense || typeof sense.headword !== 'string' || !allowedForms(lexicon, knowledge, explicit).has(normalize(sense.headword))) { errors.push(`${label}: new sense must refer to a known spelling`); continue; }
+      if (!sense.meaning?.trim() || !sense.partOfSpeech?.trim()) errors.push(`${label}: missing meaning or class for reused spelling`);
+      const key = `${normalize(sense.headword)}|${sense.partOfSpeech}|${sense.meaning}`;
+      if (senses.has(key)) errors.push(`${label}: repeated new sense ${sense.headword}`);
+      senses.add(key); addClass(sense.headword, sense.partOfSpeech);
+    }
+    for (const [base, forms] of Object.entries(lesson.forms || {})) {
+      if (!lexicon.has(normalize(base))) errors.push(`${label}: unknown base ${base}`);
+      if (!Array.isArray(forms)) { errors.push(`${label}: invalid forms`); continue; }
+      for (const form of forms) {
+        if (typeof form !== 'string' || !form.trim()) { errors.push(`${label}: empty form`); continue; }
+        if (form.includes("'")) errors.push(`${label}: ${form} must be an explicit contraction, not an inflection`);
+        for (const word of tokens(form)) explicit.add(normalize(word));
+      }
+    }
+    if (!Array.isArray(lesson.contractions)) errors.push(`${label}: contractions must be an array`);
+    for (const item of lesson.contractions || []) {
+      if (!item || typeof item.short !== 'string' || !item.short.includes("'") || !item.full?.trim() || item.partOfSpeech !== 'contraction') { errors.push(`${label}: invalid contraction`); continue; }
+      const key = `${normalize(item.short)}|${normalize(item.full)}`;
+      if (contractions.has(key)) errors.push(`${label}: repeated contraction ${item.short} = ${item.full}`);
+      if (beContractions.has(normalize(item.short)) && !knowledge.has('be.present.contraction')) errors.push(`${label}: premature be contraction ${item.short}`);
+      for (const word of knownTokens(item.full)) errors.push(`${label}: contraction expansion uses unknown word/form ${word}`);
+      contractions.add(key); explicit.add(normalize(item.short));
+    }
+    if (!knowledge.has('be.present.contraction') && tokens(`${lesson.title}\n${lesson.summary}`).some(word => beContractions.has(normalize(word)))) errors.push(`${label}: premature be contraction in title or summary`);
+    if (!Array.isArray(lesson.anchors) || lesson.anchors.length < 2) errors.push(`${label}: at least two diagnostic anchors are required`);
+    for (const anchor of lesson.anchors || []) {
+      if (typeof anchor !== 'string' || !anchor.trim() || /[А-Яа-яЁё]/u.test(anchor)) { errors.push(`${label}: anchor must be English text`); continue; }
+      for (const word of knownTokens(anchor)) errors.push(`${label}: anchor uses unknown word/form ${word}`);
+      // Check only the numeral patterns explicitly taught by this draft, not arbitrary syntax.
+      if (cardinalCompound.test(anchor) && !knowledge.has('numeral.compound.tens')) errors.push(`${label}: tens compound is not introduced`);
+      if (/\b(?:hundred|thousand|million|billion)\b/i.test(anchor) && !knowledge.has('numeral.compound.scales')) errors.push(`${label}: large-number construction is not introduced`);
+      if (ordinalCompound.test(anchor) && !knowledge.has('numeral.ordinal.compound')) errors.push(`${label}: ordinal compound is not introduced`);
+    }
+    stats.push({ number: lesson.number, id: lesson.id, newSpellings: words.length, newUses: lesson.newSenses?.length || 0, newContractions: lesson.contractions?.length || 0, cumulativeSpellings: owners.size, cumulativeKnowledge: knowledge.size, availableForms: allowedForms(lexicon, knowledge, explicit).size, anchors: lesson.anchors?.length || 0, summaryWords: units(lesson.summary || '') });
+    ids.set(lesson.id, lesson.number);
+  }
+  const adjacent = [['cardinal-numbers', ...numericLessonIds], ['plural-regular', 'plural-irregular'], ['comparison-regular', 'comparison-irregular'], ['past-regular', 'past-irregular'], ['have-statements', 'have-got'], ['to-infinitive', 'ing-activities'], ['can', 'will', 'modal-family', 'have-to'], ['past-participle', 'perfect', 'duration']];
+  for (const group of adjacent) for (let i = 1; i < group.length; i++) if (!ids.has(group[i - 1]) || ids.get(group[i]) !== ids.get(group[i - 1]) + 1) errors.push(`${group.join('/')}: related lessons must be adjacent`);
+  for (const id of ['passive', 'double-object', 'object-infinitive', 'polite-requests', 'of-and-details', 'tags-and-agreement', 'perfect-continuous']) if (ids.has(id)) errors.push(`${id}: obsolete standalone introduction`);
+  if (!course.lessons.find(l => l.id === 'will')?.contractions?.some(c => c.short === "won't" && c.full === 'will not')) errors.push("will: won't must be explicitly introduced as will not");
+  if (!course.lessons.find(l => l.id === 'adverb-manner')?.newSenses?.some(s => s.headword === 'hard' && s.partOfSpeech === 'adverb')) errors.push('adverb-manner: hard as an adverb must be explicit');
+  return { errors, stats, wordCount: owners.size, contractionCount: contractions.size, newUseCount: senses.size, anchorCount: stats.reduce((sum, s) => sum + s.anchors, 0) };
+}
+
+export function checkReserve(course, bank, baseline, originalBank) {
+  const taught = new Set(course.lessons.flatMap(l => l.words.map(w => normalize(w.headword))));
+  const reserve = new Set(), errors = [];
+  for (const word of bank.words) {
+    const key = normalize(word.headword);
+    if (taught.has(key) || reserve.has(key)) errors.push(`Assigned or repeated reserve word: ${key}`);
+    reserve.add(key);
+  }
+  for (const word of [...baseline.lessons.flatMap(l => l.words), ...originalBank.words]) {
+    const key = normalize(word.headword);
+    if (!taught.has(key) && !reserve.has(key)) errors.push(`Lost baseline word: ${key}`);
+  }
+  return errors;
+}
+
+function vocabulary(course) {
+  const lines = ['# Темы и слова по урокам', '', 'Источник — course.json. Краткий абзац обозначает смысл и границы правила, а не готовую развёрнутую теорию. Новые написания, сокращения и новые функции знакомых слов учитываются отдельно.', ''];
+  for (const l of course.lessons) {
+    lines.push(`## ${l.number}. ${l.title}`, '', `Тип: ${l.focus === 'morphology' ? 'морфологический алгоритм' : 'алгоритм конструкции'}.`, '', l.summary, '', `Слова: **${l.words.map(w => w.headword).join(', ')}**.`, '');
+    if (l.contractions.length) lines.push('Новые сокращения: '+l.contractions.map(c => `**${c.short}** = ${c.full}`).join('; ')+'.', '');
+    if (l.newSenses?.length) lines.push('Новые функции знакомых написаний: '+l.newSenses.map(s => `**${s.headword}** (${s.partOfSpeech}) — ${s.meaning}`).join('; ')+'.', '');
+    if (Object.keys(l.forms).length) lines.push('Явно открытые формы: '+Object.values(l.forms).flat().join(', ')+'.', '');
+    lines.push('Опорные фразы: '+l.anchors.map(t => `*${t}*`).join(' '), '');
+    if (l.wordCountReason) lines.push(l.wordCountReason, '');
+  }
+  return lines.join('\n');
+}
+
+function reviewMap(course) {
+  const n = new Map(course.lessons.map(l => [l.id, l.number]));
+  const lines = ['# Опоры и встроенное повторение', '', 'Связанные правила не разрываются уроками ради повторения. Опоры — минимальные предпосылки, а не полный список повторяемого материала. Словарь накапливается сквозным образом; резерв не разрешён в примерах.', '', '| Урок | Необходимые опоры | Новые знания |', '| --- | --- | --- |'];
+  for (const l of course.lessons) lines.push(`| ${l.number}. ${l.title} | ${l.requires.map(id => n.get(id)).join(', ') || '-'} | ${[...l.knowledge.grammar, ...l.knowledge.morphology].map(k => '`'+k+'`').join(', ')} |`);
+  return lines.join('\n')+'\n';
+}
+
+function changes(course, baseline, previous) {
+  const lines = [`# Изменения курса: ${course.revision.date}`, '', 'Архив исходного плана: archive/2026-10-29/. Основное содержание — vocabulary.md или course.html.', '', '## Последнее дополнение', '', ...course.revision.decisions.map(text => '- '+text), '', '## Переносы слов', '', 'Сравнение с редакцией из '+course.revision.previousBaseline+'. Простая смена номера не считается переносом слова в другую тему.', '', '| Слово | Прежнее первое введение | Новое первое введение |', '| --- | --- | --- |'];
+  const previousWords = new Map(previous.lessons.flatMap(l => l.words.map(w => [normalize(w.headword), l])));
+  for (const l of course.lessons) for (const w of l.words) {
+    const from = previousWords.get(normalize(w.headword));
+    if (from && from.id !== l.id) lines.push(`| ${w.headword} | ${from.number}. ${from.title} | ${l.number}. ${l.title} |`);
+  }
+  const newlyAssigned = course.lessons.flatMap(l => l.words).filter(w => !previousWords.has(normalize(w.headword)));
+  lines.push('', 'Впервые назначены в план: '+newlyAssigned.map(w => w.headword).join(', ')+'.', '', '## Сохранённые решения', '', '- Have и have got идут двумя соседними шагами; схемы вопросов различаются.', '- В повелительном наклонении: Give me the book / Give the book to me / Give it to me.', '- Want him to go включено в модель с to; рядом модель с -ing.', '- Can / could, will / would, остальные модальные и have to образуют четыре соседних урока.', '- Третья форма применяется сразу в пассиве настоящего и прошлого, затем идут Present Perfect и for / since.', '- Отрицательные вопросы, хвостики и краткое согласие ограничены первыми образцами с be / do.', '- В наречиях представлены разные модели и исключения; hard как наречие и отдельное hardly введены явно.', '- Present Perfect Continuous отложен. Полные прежние теории оставлены неизменными; модалка показывает краткую аннотацию.', '', '## Соответствие исходным 60 урокам', '', '| Прежний урок | Новый урок / решение |', '| --- | --- |');
+  for (const old of baseline.lessons) {
+    const targets = course.lessons.filter(l => l.sourceLessons.includes(old.number));
+    lines.push(`| ${old.number}. ${old.title} | ${targets.length ? targets.map(l => `${l.number}. ${l.title}`).join('; ') : 'Следующая ступень; слова перераспределены или сохранены в резерве'} |`);
+  }
+  lines.push('', 'Новые уроки без аналога в исходном плане: '+course.lessons.filter(l => l.sourceLessons.length === 0).map(l => `${l.number}. ${l.title}`).join('; ')+'.');
+  lines.push('', '## Пределы проверки', '', 'Проверены уникальность назначений, отсутствие потерь старого словаря, порядок опор, открытие форм, явные сокращения и словарь опорных фраз. Это не доказательство естественности всех будущих упражнений или полноты покрытия языка. Полные теории и упражнения ещё не перерабатывались.', '');
+  return lines.join('\n');
+}
+
+async function selfTest(course, bank, baseline, originalBank) {
+  const tests = [
+    ['duplicate word', p => { p.lessons[1].words[0].headword = ' I '; }, 'duplicate'],
+    ['future prerequisite', p => { p.lessons[0].requires = [p.lessons[1].id]; }, 'prerequisite'],
+    ['wrong number', p => { p.lessons[1].number = 100; }, 'numbering'],
+    ['duplicate id', p => { p.lessons[1].id = p.lessons[0].id; }, 'duplicate id'],
+    ['repeated rule', p => { p.lessons[1].knowledge.grammar.push(p.lessons[0].knowledge.grammar[0]); }, 'repeated or invalid knowledge'],
+    ['unknown base', p => { p.lessons[0].forms.invented = ['unexpected']; }, 'unknown base'],
+    ['missing summary', p => { p.lessons[0].summary = ''; }, 'missing summary'],
+    ['long summary', p => { p.lessons[0].summary = 'слово '.repeat(181); }, 'one short paragraph'],
+    ['missing anchors', p => { p.lessons[0].anchors = []; }, 'anchors'],
+    ['unknown sample word', p => { p.lessons[0].anchors.push('I am enormous.'); }, 'unknown word/form enormous'],
+    ['wrong vocabulary count', p => { p.lessons[1].words.pop(); }, 'vocabulary size'],
+    ['premature contraction', p => { p.lessons[0].contractions.push({ short: "I'm", full: 'I am', partOfSpeech: 'contraction' }); }, 'premature be contraction'],
+    ['inflection hiding contraction', p => { p.lessons.find(l => l.id === 'will').forms.will = ["won't"]; }, 'explicit contraction, not an inflection'],
+    ['unknown expansion', p => { p.lessons[2].contractions[0].full = 'I invent'; }, 'contraction expansion'],
+    ['duplicate contraction', p => { p.lessons[2].contractions.push(p.lessons[2].contractions[0]); }, 'repeated contraction'],
+    ['missing will not', p => { const l = p.lessons.find(l => l.id === 'will'); l.contractions = l.contractions.filter(c => c.short !== "won't"); }, "won't must be explicitly"],
+    ['unknown new sense', p => { p.lessons[0].newSenses = [{ headword: 'invented', partOfSpeech: 'verb', meaning: 'новое' }]; }, 'known spelling'],
+    ['hard adverb not implicit', p => { p.lessons.find(l => l.id === 'adverb-manner').newSenses = []; }, 'hard as an adverb'],
+    ['unopened ing', p => { const l = p.lessons.find(l => l.id === 'continuous-present'); l.knowledge.morphology = []; }, 'unknown word/form cooking'],
+    ['split models', p => { const i = p.lessons.findIndex(l => l.id === 'comparison-irregular'); [p.lessons[i], p.lessons[i + 1]] = [p.lessons[i + 1], p.lessons[i]]; p.lessons.forEach((l, i) => { l.number = i + 1; }); }, 'must be adjacent'],
+    ['scheduled review', p => { p.lessons[0].kind = 'review'; }, 'invalid kind'],
+    ['missing baseline mapping', p => { p.lessons[0].sourceLessons = []; }, 'baseline mapping'],
+    ['dated new lesson', p => { delete p.lessons.find(l => l.id === 'cardinal-teens').introducedInRevision; }, 'baseline mapping'],
+    ['future number spelling', p => { p.lessons.find(l => l.id === 'cardinal-teens').anchors.push('Thirty books.'); }, 'unknown word/form thirty'],
+    ['unopened compound rule', p => { const l = p.lessons.find(l => l.id === 'cardinal-tens'); l.knowledge.grammar = l.knowledge.grammar.filter(k => k !== 'numeral.compound.tens'); }, 'tens compound is not introduced'],
+    ['unopened large numbers', p => { p.lessons.find(l => l.id === 'cardinal-scales').knowledge.grammar = []; }, 'large-number construction is not introduced'],
+    ['exact hundreds do not pluralise', p => { p.lessons.find(l => l.id === 'cardinal-scales').anchors.push('Two hundreds.'); }, 'unknown word/form hundreds'],
+    ['no and in numeric additions', p => { p.lessons.find(l => l.id === 'cardinal-scales').anchors.push('One hundred and one.'); }, 'numeric lessons omit and'],
+    ['new number slots', p => { const l = p.lessons.find(l => l.id === 'cardinal-tens'); l.words.pop(); l.wordCountReason = 'temporary'; }, 'exactly ten new spellings'],
+    ['unopened compound ordinals', p => { p.lessons.find(l => l.id === 'ordinal-numbers').knowledge.grammar = []; }, 'ordinal compound is not introduced'],
+  ];
+  for (const [name, mutate, expected] of tests) {
+    const bad = structuredClone(course); mutate(bad);
+    assert.ok((await check(bad)).errors.some(e => e.includes(expected)), `Mutation not detected: ${name}`);
+  }
+  const duplicated = structuredClone(bank); duplicated.words.push(course.lessons[0].words[0]);
+  assert.ok(checkReserve(course, duplicated, baseline, originalBank).some(e => e.includes('Assigned or repeated')));
+  const lost = structuredClone(bank); lost.words.pop();
+  assert.ok(checkReserve(course, lost, baseline, originalBank).some(e => e.includes('Lost baseline')));
+  const ordinalForms = allowedForms(new Map(['twelve', 'twenty', 'forty', 'hundred', 'thousand', 'million', 'billion'].map(w => [w, new Set(['numeral'])])), new Set(['numeral.ordinal']), new Set());
+  for (const form of ['twelfth', 'twentieth', 'fortieth', 'hundredth', 'thousandth', 'millionth', 'billionth']) assert.ok(ordinalForms.has(form), `Missing ordinal: ${form}`);
+  assert.ok(!ordinalForms.has('fortyth'));
+  console.log(`${tests.length + 2} negative checks passed.`);
+  console.log('7 ordinal forms and rejection of fortyth checked.');
+}
+
+async function main() {
+  const args = process.argv.slice(2);
+  for (const arg of args) if (!['--write', '--check-generated', '--self-test'].includes(arg)) throw new Error(`Unknown argument: ${arg}`);
+  if (args.includes('--write') && args.includes('--check-generated')) throw new Error('Choose --write or --check-generated');
+  const course = await json('course.json'), bank = await json('word-bank.json');
+  const baseline = await json('archive/2026-10-29/course.json'), originalBank = await json('archive/2026-10-29/word-bank.json');
+  const previous = await json(course.revision.previousBaseline), previousBank = await json(course.revision.previousReserve);
+  const result = await check(course);
+  result.errors.push(...checkReserve(course, bank, baseline, originalBank));
+  result.errors.push(...checkReserve(course, bank, previous, previousBank));
+  const legacy = await json('theory-baseline.json');
+  assert.deepEqual((await readdir(resolve(folder, 'theory'))).filter(n => n.endsWith('.md')).sort(), Object.keys(legacy.files).sort(), 'Legacy theory inventory changed');
+  for (const [file, hash] of Object.entries(legacy.files)) assert.equal(createHash('sha256').update(await readFile(resolve(folder, 'theory', file))).digest('hex'), hash, `Legacy theory changed: ${file}`);
+  if (result.errors.length) throw new Error(result.errors.join('\n'));
+  if (args.includes('--self-test')) await selfTest(course, bank, baseline, originalBank);
+  const verification = { revision: course.revision.date, lessons: course.lessons.length, newSpellings: result.wordCount, contractionEntries: result.contractionCount, newUses: result.newUseCount, anchors: result.anchorCount, reserve: bank.words.length, legacyTheoriesUnchanged: Object.keys(legacy.files).length, scope: 'Checks assigned spellings, explicit forms and contraction expansions in diagnostic anchors; does not parse English syntax, validate all senses in prose, measure language coverage or validate legacy theories against the revised order.', lessonsDetail: result.stats };
+  const generated = { 'vocabulary.md': vocabulary(course), 'review-map.md': reviewMap(course), 'changes.md': changes(course, baseline, previous), 'verification.json': JSON.stringify(verification, null, 2)+'\n' };
+  for (const [name, content] of Object.entries(generated)) {
+    if (args.includes('--write')) await writeFile(resolve(folder, name), content, 'utf8');
+    if (args.includes('--check-generated')) assert.equal(await readFile(resolve(folder, name), 'utf8'), content, `${name} is stale`);
+  }
+  console.log(`OK: ${course.lessons.length} lessons; ${result.wordCount} assigned spellings, ${result.contractionCount} contraction entries, ${result.newUseCount} explicit new uses, ${result.anchorCount} checked anchors; ${bank.words.length} reserve words; all legacy words retained and 60 full theories unchanged.`);
+}
+
+if (process.argv[1] && resolve(process.argv[1]) === fileURLToPath(import.meta.url)) main().catch(error => { console.error(error.message); process.exitCode = 1; });

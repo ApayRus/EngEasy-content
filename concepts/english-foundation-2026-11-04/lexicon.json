@@ -1,0 +1,5690 @@
+{
+  "source": "Literal snapshot of content/lexemes/en layers; dates deliberately excluded",
+  "entries": {
+    "adjective:big": {
+      "headword": "big",
+      "partOfSpeech": "adjective",
+      "forms": {
+        "base": [
+          "big"
+        ],
+        "comparative": [
+          "bigger"
+        ],
+        "superlative": [
+          "biggest"
+        ]
+      },
+      "irregular": []
+    },
+    "adjective:small": {
+      "headword": "small",
+      "partOfSpeech": "adjective",
+      "forms": {
+        "base": [
+          "small"
+        ],
+        "comparative": [
+          "smaller"
+        ],
+        "superlative": [
+          "smallest"
+        ]
+      },
+      "irregular": []
+    },
+    "adjective:good": {
+      "headword": "good",
+      "partOfSpeech": "adjective",
+      "forms": {
+        "base": [
+          "good"
+        ],
+        "comparative.irregular": [
+          "better"
+        ],
+        "superlative.irregular": [
+          "best"
+        ]
+      },
+      "irregular": [
+        [
+          "comparative.irregular",
+          "better"
+        ],
+        [
+          "superlative.irregular",
+          "best"
+        ]
+      ]
+    },
+    "adjective:bad": {
+      "headword": "bad",
+      "partOfSpeech": "adjective",
+      "forms": {
+        "base": [
+          "bad"
+        ],
+        "comparative.irregular": [
+          "worse"
+        ],
+        "superlative.irregular": [
+          "worst"
+        ]
+      },
+      "irregular": [
+        [
+          "comparative.irregular",
+          "worse"
+        ],
+        [
+          "superlative.irregular",
+          "worst"
+        ]
+      ]
+    },
+    "adjective:ready": {
+      "headword": "ready",
+      "partOfSpeech": "adjective",
+      "forms": {
+        "base": [
+          "ready"
+        ],
+        "comparative": [
+          "readier"
+        ],
+        "superlative": [
+          "readiest"
+        ]
+      },
+      "irregular": []
+    },
+    "adjective:red": {
+      "headword": "red",
+      "partOfSpeech": "adjective",
+      "forms": {
+        "base": [
+          "red"
+        ],
+        "comparative": [
+          "redder"
+        ],
+        "superlative": [
+          "reddest"
+        ]
+      },
+      "irregular": []
+    },
+    "adjective:blue": {
+      "headword": "blue",
+      "partOfSpeech": "adjective",
+      "forms": {
+        "base": [
+          "blue"
+        ],
+        "comparative": [
+          "bluer"
+        ],
+        "superlative": [
+          "bluest"
+        ]
+      },
+      "irregular": []
+    },
+    "adjective:green": {
+      "headword": "green",
+      "partOfSpeech": "adjective",
+      "forms": {
+        "base": [
+          "green"
+        ],
+        "comparative": [
+          "greener"
+        ],
+        "superlative": [
+          "greenest"
+        ]
+      },
+      "irregular": []
+    },
+    "adjective:happy": {
+      "headword": "happy",
+      "partOfSpeech": "adjective",
+      "forms": {
+        "base": [
+          "happy"
+        ],
+        "comparative": [
+          "happier"
+        ],
+        "superlative": [
+          "happiest"
+        ],
+        "adverb": [
+          "happily"
+        ]
+      },
+      "irregular": []
+    },
+    "adjective:tired": {
+      "headword": "tired",
+      "partOfSpeech": "adjective",
+      "forms": {
+        "base": [
+          "tired"
+        ],
+        "comparative": [
+          "more tired"
+        ],
+        "superlative": [
+          "most tired"
+        ]
+      },
+      "irregular": []
+    },
+    "adjective:busy": {
+      "headword": "busy",
+      "partOfSpeech": "adjective",
+      "forms": {
+        "base": [
+          "busy"
+        ],
+        "comparative": [
+          "busier"
+        ],
+        "superlative": [
+          "busiest"
+        ]
+      },
+      "irregular": []
+    },
+    "adjective:hungry": {
+      "headword": "hungry",
+      "partOfSpeech": "adjective",
+      "forms": {
+        "base": [
+          "hungry"
+        ],
+        "comparative": [
+          "hungrier"
+        ],
+        "superlative": [
+          "hungriest"
+        ]
+      },
+      "irregular": []
+    },
+    "adjective:angry": {
+      "headword": "angry",
+      "partOfSpeech": "adjective",
+      "forms": {
+        "base": [
+          "angry"
+        ],
+        "comparative": [
+          "angrier"
+        ],
+        "superlative": [
+          "angriest"
+        ],
+        "adverb": [
+          "angrily"
+        ]
+      },
+      "irregular": []
+    },
+    "adjective:kind": {
+      "headword": "kind",
+      "partOfSpeech": "adjective",
+      "forms": {
+        "base": [
+          "kind"
+        ],
+        "comparative": [
+          "kinder"
+        ],
+        "superlative": [
+          "kindest"
+        ],
+        "adverb": [
+          "kindly"
+        ]
+      },
+      "irregular": []
+    },
+    "adjective:sad": {
+      "headword": "sad",
+      "partOfSpeech": "adjective",
+      "forms": {
+        "base": [
+          "sad"
+        ],
+        "comparative": [
+          "sadder"
+        ],
+        "superlative": [
+          "saddest"
+        ],
+        "adverb": [
+          "sadly"
+        ]
+      },
+      "irregular": []
+    },
+    "adjective:strong": {
+      "headword": "strong",
+      "partOfSpeech": "adjective",
+      "forms": {
+        "base": [
+          "strong"
+        ],
+        "comparative": [
+          "stronger"
+        ],
+        "superlative": [
+          "strongest"
+        ],
+        "adverb": [
+          "strongly"
+        ]
+      },
+      "irregular": []
+    },
+    "adjective:weak": {
+      "headword": "weak",
+      "partOfSpeech": "adjective",
+      "forms": {
+        "base": [
+          "weak"
+        ],
+        "comparative": [
+          "weaker"
+        ],
+        "superlative": [
+          "weakest"
+        ],
+        "adverb": [
+          "weakly"
+        ]
+      },
+      "irregular": []
+    },
+    "adjective:afraid": {
+      "headword": "afraid",
+      "partOfSpeech": "adjective",
+      "forms": {
+        "base": [
+          "afraid"
+        ],
+        "comparative": [
+          "more afraid"
+        ],
+        "superlative": [
+          "most afraid"
+        ]
+      },
+      "irregular": []
+    },
+    "adjective:funny": {
+      "headword": "funny",
+      "partOfSpeech": "adjective",
+      "forms": {
+        "base": [
+          "funny"
+        ],
+        "comparative": [
+          "funnier"
+        ],
+        "superlative": [
+          "funniest"
+        ]
+      },
+      "irregular": []
+    },
+    "adjective:old": {
+      "headword": "old",
+      "partOfSpeech": "adjective",
+      "forms": {
+        "base": [
+          "old"
+        ],
+        "comparative": [
+          "older"
+        ],
+        "superlative": [
+          "oldest"
+        ],
+        "comparative.irregular": [
+          "elder"
+        ],
+        "superlative.irregular": [
+          "eldest"
+        ]
+      },
+      "irregular": [
+        [
+          "comparative.irregular",
+          "elder"
+        ],
+        [
+          "superlative.irregular",
+          "eldest"
+        ]
+      ]
+    },
+    "adjective:new": {
+      "headword": "new",
+      "partOfSpeech": "adjective",
+      "forms": {
+        "base": [
+          "new"
+        ],
+        "comparative": [
+          "newer"
+        ],
+        "superlative": [
+          "newest"
+        ]
+      },
+      "irregular": []
+    },
+    "adjective:hot": {
+      "headword": "hot",
+      "partOfSpeech": "adjective",
+      "forms": {
+        "base": [
+          "hot"
+        ],
+        "comparative": [
+          "hotter"
+        ],
+        "superlative": [
+          "hottest"
+        ]
+      },
+      "irregular": []
+    },
+    "adjective:cold": {
+      "headword": "cold",
+      "partOfSpeech": "adjective",
+      "forms": {
+        "base": [
+          "cold"
+        ],
+        "comparative": [
+          "colder"
+        ],
+        "superlative": [
+          "coldest"
+        ]
+      },
+      "irregular": []
+    },
+    "adjective:black": {
+      "headword": "black",
+      "partOfSpeech": "adjective",
+      "forms": {
+        "base": [
+          "black"
+        ],
+        "comparative": [
+          "blacker"
+        ],
+        "superlative": [
+          "blackest"
+        ]
+      },
+      "irregular": []
+    },
+    "adjective:white": {
+      "headword": "white",
+      "partOfSpeech": "adjective",
+      "forms": {
+        "base": [
+          "white"
+        ],
+        "comparative": [
+          "whiter"
+        ],
+        "superlative": [
+          "whitest"
+        ]
+      },
+      "irregular": []
+    },
+    "adjective:open": {
+      "headword": "open",
+      "partOfSpeech": "adjective",
+      "forms": {
+        "base": [
+          "open"
+        ],
+        "comparative": [
+          "more open"
+        ],
+        "superlative": [
+          "most open"
+        ]
+      },
+      "irregular": []
+    },
+    "adjective:easy": {
+      "headword": "easy",
+      "partOfSpeech": "adjective",
+      "forms": {
+        "base": [
+          "easy"
+        ],
+        "comparative": [
+          "easier"
+        ],
+        "superlative": [
+          "easiest"
+        ],
+        "adverb": [
+          "easily"
+        ]
+      },
+      "irregular": []
+    },
+    "adjective:hard": {
+      "headword": "hard",
+      "partOfSpeech": "adjective",
+      "forms": {
+        "base": [
+          "hard"
+        ],
+        "comparative": [
+          "harder"
+        ],
+        "superlative": [
+          "hardest"
+        ]
+      },
+      "irregular": []
+    },
+    "adjective:heavy": {
+      "headword": "heavy",
+      "partOfSpeech": "adjective",
+      "forms": {
+        "base": [
+          "heavy"
+        ],
+        "comparative": [
+          "heavier"
+        ],
+        "superlative": [
+          "heaviest"
+        ],
+        "adverb": [
+          "heavily"
+        ]
+      },
+      "irregular": []
+    },
+    "adjective:long": {
+      "headword": "long",
+      "partOfSpeech": "adjective",
+      "forms": {
+        "base": [
+          "long"
+        ],
+        "comparative": [
+          "longer"
+        ],
+        "superlative": [
+          "longest"
+        ]
+      },
+      "irregular": []
+    },
+    "adjective:short": {
+      "headword": "short",
+      "partOfSpeech": "adjective",
+      "forms": {
+        "base": [
+          "short"
+        ],
+        "comparative": [
+          "shorter"
+        ],
+        "superlative": [
+          "shortest"
+        ]
+      },
+      "irregular": []
+    },
+    "adjective:young": {
+      "headword": "young",
+      "partOfSpeech": "adjective",
+      "forms": {
+        "base": [
+          "young"
+        ],
+        "comparative": [
+          "younger"
+        ],
+        "superlative": [
+          "youngest"
+        ]
+      },
+      "irregular": []
+    },
+    "adjective:interesting": {
+      "headword": "interesting",
+      "partOfSpeech": "adjective",
+      "forms": {
+        "base": [
+          "interesting"
+        ],
+        "comparative": [
+          "more interesting"
+        ],
+        "superlative": [
+          "most interesting"
+        ]
+      },
+      "irregular": []
+    },
+    "adjective:expensive": {
+      "headword": "expensive",
+      "partOfSpeech": "adjective",
+      "forms": {
+        "base": [
+          "expensive"
+        ],
+        "comparative": [
+          "more expensive"
+        ],
+        "superlative": [
+          "most expensive"
+        ]
+      },
+      "irregular": []
+    },
+    "adjective:cheap": {
+      "headword": "cheap",
+      "partOfSpeech": "adjective",
+      "forms": {
+        "base": [
+          "cheap"
+        ],
+        "comparative": [
+          "cheaper"
+        ],
+        "superlative": [
+          "cheapest"
+        ],
+        "adverb": [
+          "cheaply"
+        ]
+      },
+      "irregular": []
+    },
+    "adjective:far": {
+      "headword": "far",
+      "partOfSpeech": "adjective",
+      "forms": {
+        "base": [
+          "far"
+        ],
+        "comparative.irregular": [
+          "farther",
+          "further"
+        ],
+        "superlative.irregular": [
+          "farthest",
+          "furthest"
+        ]
+      },
+      "irregular": [
+        [
+          "comparative.irregular",
+          "farther"
+        ],
+        [
+          "comparative.irregular",
+          "further"
+        ],
+        [
+          "superlative.irregular",
+          "farthest"
+        ],
+        [
+          "superlative.irregular",
+          "furthest"
+        ]
+      ]
+    },
+    "adjective:favourite": {
+      "headword": "favourite",
+      "partOfSpeech": "adjective",
+      "forms": {
+        "base": [
+          "favourite"
+        ]
+      },
+      "irregular": []
+    },
+    "adjective:same": {
+      "headword": "same",
+      "partOfSpeech": "adjective",
+      "forms": {
+        "base": [
+          "same"
+        ]
+      },
+      "irregular": []
+    },
+    "adjective:different": {
+      "headword": "different",
+      "partOfSpeech": "adjective",
+      "forms": {
+        "base": [
+          "different"
+        ],
+        "comparative": [
+          "more different"
+        ],
+        "superlative": [
+          "most different"
+        ],
+        "adverb": [
+          "differently"
+        ]
+      },
+      "irregular": []
+    },
+    "adjective:English": {
+      "headword": "English",
+      "partOfSpeech": "adjective",
+      "forms": {
+        "base": [
+          "English"
+        ]
+      },
+      "irregular": []
+    },
+    "adjective:clean": {
+      "headword": "clean",
+      "partOfSpeech": "adjective",
+      "forms": {
+        "base": [
+          "clean"
+        ],
+        "comparative": [
+          "cleaner"
+        ],
+        "superlative": [
+          "cleanest"
+        ]
+      },
+      "irregular": []
+    },
+    "adjective:fast": {
+      "headword": "fast",
+      "partOfSpeech": "adjective",
+      "forms": {
+        "base": [
+          "fast"
+        ],
+        "comparative": [
+          "faster"
+        ],
+        "superlative": [
+          "fastest"
+        ]
+      },
+      "irregular": []
+    },
+    "adjective:slow": {
+      "headword": "slow",
+      "partOfSpeech": "adjective",
+      "forms": {
+        "base": [
+          "slow"
+        ],
+        "comparative": [
+          "slower"
+        ],
+        "superlative": [
+          "slowest"
+        ],
+        "adverb": [
+          "slowly"
+        ]
+      },
+      "irregular": []
+    },
+    "adjective:quick": {
+      "headword": "quick",
+      "partOfSpeech": "adjective",
+      "forms": {
+        "base": [
+          "quick"
+        ],
+        "comparative": [
+          "quicker"
+        ],
+        "superlative": [
+          "quickest"
+        ],
+        "adverb": [
+          "quickly"
+        ]
+      },
+      "irregular": []
+    },
+    "adjective:quiet": {
+      "headword": "quiet",
+      "partOfSpeech": "adjective",
+      "forms": {
+        "base": [
+          "quiet"
+        ],
+        "comparative": [
+          "quieter"
+        ],
+        "superlative": [
+          "quietest"
+        ],
+        "adverb": [
+          "quietly"
+        ]
+      },
+      "irregular": []
+    },
+    "adjective:careful": {
+      "headword": "careful",
+      "partOfSpeech": "adjective",
+      "forms": {
+        "base": [
+          "careful"
+        ],
+        "comparative": [
+          "more careful"
+        ],
+        "superlative": [
+          "most careful"
+        ],
+        "adverb": [
+          "carefully"
+        ]
+      },
+      "irregular": []
+    },
+    "adjective:polite": {
+      "headword": "polite",
+      "partOfSpeech": "adjective",
+      "forms": {
+        "base": [
+          "polite"
+        ],
+        "comparative": [
+          "politer",
+          "more polite"
+        ],
+        "superlative": [
+          "politest",
+          "most polite"
+        ],
+        "adverb": [
+          "politely"
+        ]
+      },
+      "irregular": []
+    },
+    "adjective:gentle": {
+      "headword": "gentle",
+      "partOfSpeech": "adjective",
+      "forms": {
+        "base": [
+          "gentle"
+        ],
+        "comparative": [
+          "gentler"
+        ],
+        "superlative": [
+          "gentlest"
+        ],
+        "adverb": [
+          "gently"
+        ]
+      },
+      "irregular": []
+    },
+    "adjective:free": {
+      "headword": "free",
+      "partOfSpeech": "adjective",
+      "forms": {
+        "base": [
+          "free"
+        ],
+        "comparative": [
+          "freer"
+        ],
+        "superlative": [
+          "freest"
+        ]
+      },
+      "irregular": []
+    },
+    "adjective:own": {
+      "headword": "own",
+      "partOfSpeech": "adjective",
+      "forms": {
+        "base": [
+          "own"
+        ]
+      },
+      "irregular": []
+    },
+    "adjective:last": {
+      "headword": "last",
+      "partOfSpeech": "adjective",
+      "forms": {
+        "base": [
+          "last"
+        ]
+      },
+      "irregular": []
+    },
+    "adjective:early": {
+      "headword": "early",
+      "partOfSpeech": "adjective",
+      "forms": {
+        "base": [
+          "early"
+        ],
+        "comparative": [
+          "earlier"
+        ],
+        "superlative": [
+          "earliest"
+        ]
+      },
+      "irregular": []
+    },
+    "adjective:late": {
+      "headword": "late",
+      "partOfSpeech": "adjective",
+      "forms": {
+        "base": [
+          "late"
+        ],
+        "comparative": [
+          "later"
+        ],
+        "superlative": [
+          "latest"
+        ]
+      },
+      "irregular": []
+    },
+    "adverb:not": {
+      "headword": "not",
+      "partOfSpeech": "adverb",
+      "forms": {
+        "base": [
+          "not"
+        ]
+      },
+      "irregular": []
+    },
+    "adverb:more": {
+      "headword": "more",
+      "partOfSpeech": "adverb",
+      "forms": {
+        "base": [
+          "more"
+        ]
+      },
+      "irregular": []
+    },
+    "adverb:most": {
+      "headword": "most",
+      "partOfSpeech": "adverb",
+      "forms": {
+        "base": [
+          "most"
+        ]
+      },
+      "irregular": []
+    },
+    "adverb:even": {
+      "headword": "even",
+      "partOfSpeech": "adverb",
+      "forms": {
+        "base": [
+          "even"
+        ]
+      },
+      "irregular": []
+    },
+    "adverb:very": {
+      "headword": "very",
+      "partOfSpeech": "adverb",
+      "forms": {
+        "base": [
+          "very"
+        ]
+      },
+      "irregular": []
+    },
+    "adverb:really": {
+      "headword": "really",
+      "partOfSpeech": "adverb",
+      "forms": {
+        "base": [
+          "really"
+        ]
+      },
+      "irregular": []
+    },
+    "adverb:also": {
+      "headword": "also",
+      "partOfSpeech": "adverb",
+      "forms": {
+        "base": [
+          "also"
+        ]
+      },
+      "irregular": []
+    },
+    "adverb:too": {
+      "headword": "too",
+      "partOfSpeech": "adverb",
+      "forms": {
+        "base": [
+          "too"
+        ]
+      },
+      "irregular": []
+    },
+    "adverb:only": {
+      "headword": "only",
+      "partOfSpeech": "adverb",
+      "forms": {
+        "base": [
+          "only"
+        ]
+      },
+      "irregular": []
+    },
+    "adverb:always": {
+      "headword": "always",
+      "partOfSpeech": "adverb",
+      "forms": {
+        "base": [
+          "always"
+        ]
+      },
+      "irregular": []
+    },
+    "adverb:sometimes": {
+      "headword": "sometimes",
+      "partOfSpeech": "adverb",
+      "forms": {
+        "base": [
+          "sometimes"
+        ]
+      },
+      "irregular": []
+    },
+    "adverb:home": {
+      "headword": "home",
+      "partOfSpeech": "adverb",
+      "forms": {
+        "base": [
+          "home"
+        ]
+      },
+      "irregular": []
+    },
+    "adverb:well": {
+      "headword": "well",
+      "partOfSpeech": "adverb",
+      "forms": {
+        "base": [
+          "well"
+        ],
+        "comparative": [
+          "better"
+        ],
+        "superlative": [
+          "best"
+        ]
+      },
+      "irregular": [
+        [
+          "comparative",
+          "better"
+        ],
+        [
+          "superlative",
+          "best"
+        ]
+      ]
+    },
+    "adverb:hardly": {
+      "headword": "hardly",
+      "partOfSpeech": "adverb",
+      "forms": {
+        "base": [
+          "hardly"
+        ]
+      },
+      "irregular": []
+    },
+    "adverb:almost": {
+      "headword": "almost",
+      "partOfSpeech": "adverb",
+      "forms": {
+        "base": [
+          "almost"
+        ]
+      },
+      "irregular": []
+    },
+    "adverb:hard": {
+      "headword": "hard",
+      "partOfSpeech": "adverb",
+      "forms": {
+        "base": [
+          "hard"
+        ],
+        "comparative": [
+          "harder"
+        ],
+        "superlative": [
+          "hardest"
+        ]
+      },
+      "irregular": []
+    },
+    "adverb:fast": {
+      "headword": "fast",
+      "partOfSpeech": "adverb",
+      "forms": {
+        "base": [
+          "fast"
+        ],
+        "comparative": [
+          "faster"
+        ],
+        "superlative": [
+          "fastest"
+        ]
+      },
+      "irregular": []
+    },
+    "adverb:else": {
+      "headword": "else",
+      "partOfSpeech": "adverb",
+      "forms": {
+        "base": [
+          "else"
+        ]
+      },
+      "irregular": []
+    },
+    "adverb:once": {
+      "headword": "once",
+      "partOfSpeech": "adverb",
+      "forms": {
+        "base": [
+          "once"
+        ]
+      },
+      "irregular": []
+    },
+    "adverb:twice": {
+      "headword": "twice",
+      "partOfSpeech": "adverb",
+      "forms": {
+        "base": [
+          "twice"
+        ]
+      },
+      "irregular": []
+    },
+    "adverb:early": {
+      "headword": "early",
+      "partOfSpeech": "adverb",
+      "forms": {
+        "base": [
+          "early"
+        ],
+        "comparative": [
+          "earlier"
+        ],
+        "superlative": [
+          "earliest"
+        ]
+      },
+      "irregular": []
+    },
+    "adverb:late": {
+      "headword": "late",
+      "partOfSpeech": "adverb",
+      "forms": {
+        "base": [
+          "late"
+        ],
+        "comparative": [
+          "later"
+        ],
+        "superlative": [
+          "latest"
+        ]
+      },
+      "irregular": []
+    },
+    "article:a": {
+      "headword": "a",
+      "partOfSpeech": "article",
+      "forms": {
+        "indefinite": [
+          "a"
+        ]
+      },
+      "irregular": []
+    },
+    "article:an": {
+      "headword": "an",
+      "partOfSpeech": "article",
+      "forms": {
+        "indefinite": [
+          "an"
+        ]
+      },
+      "irregular": []
+    },
+    "article:the": {
+      "headword": "the",
+      "partOfSpeech": "article",
+      "forms": {
+        "definite": [
+          "the"
+        ]
+      },
+      "irregular": []
+    },
+    "conjunction:than": {
+      "headword": "than",
+      "partOfSpeech": "conjunction",
+      "forms": {
+        "base": [
+          "than"
+        ]
+      },
+      "irregular": []
+    },
+    "conjunction:and": {
+      "headword": "and",
+      "partOfSpeech": "conjunction",
+      "forms": {
+        "base": [
+          "and"
+        ]
+      },
+      "irregular": []
+    },
+    "conjunction:but": {
+      "headword": "but",
+      "partOfSpeech": "conjunction",
+      "forms": {
+        "base": [
+          "but"
+        ]
+      },
+      "irregular": []
+    },
+    "conjunction:or": {
+      "headword": "or",
+      "partOfSpeech": "conjunction",
+      "forms": {
+        "base": [
+          "or"
+        ]
+      },
+      "irregular": []
+    },
+    "conjunction:so": {
+      "headword": "so",
+      "partOfSpeech": "conjunction",
+      "forms": {
+        "base": [
+          "so"
+        ]
+      },
+      "irregular": []
+    },
+    "conjunction:because": {
+      "headword": "because",
+      "partOfSpeech": "conjunction",
+      "forms": {
+        "base": [
+          "because"
+        ]
+      },
+      "irregular": []
+    },
+    "conjunction:that": {
+      "headword": "that",
+      "partOfSpeech": "conjunction",
+      "forms": {
+        "base": [
+          "that"
+        ]
+      },
+      "irregular": []
+    },
+    "conjunction:when": {
+      "headword": "when",
+      "partOfSpeech": "conjunction",
+      "forms": {
+        "base": [
+          "when"
+        ]
+      },
+      "irregular": []
+    },
+    "contraction:I'm": {
+      "headword": "I'm",
+      "partOfSpeech": "contraction",
+      "forms": {
+        "short": [
+          "I'm"
+        ],
+        "full": [
+          "I am"
+        ]
+      },
+      "irregular": []
+    },
+    "contraction:you're": {
+      "headword": "you're",
+      "partOfSpeech": "contraction",
+      "forms": {
+        "short": [
+          "you're"
+        ],
+        "full": [
+          "you are"
+        ]
+      },
+      "irregular": []
+    },
+    "contraction:he's": {
+      "headword": "he's",
+      "partOfSpeech": "contraction",
+      "forms": {
+        "short": [
+          "he's"
+        ],
+        "full": [
+          "he is",
+          "he has"
+        ]
+      },
+      "irregular": []
+    },
+    "contraction:she's": {
+      "headword": "she's",
+      "partOfSpeech": "contraction",
+      "forms": {
+        "short": [
+          "she's"
+        ],
+        "full": [
+          "she is",
+          "she has"
+        ]
+      },
+      "irregular": []
+    },
+    "contraction:it's": {
+      "headword": "it's",
+      "partOfSpeech": "contraction",
+      "forms": {
+        "short": [
+          "it's"
+        ],
+        "full": [
+          "it is",
+          "it has"
+        ]
+      },
+      "irregular": []
+    },
+    "contraction:we're": {
+      "headword": "we're",
+      "partOfSpeech": "contraction",
+      "forms": {
+        "short": [
+          "we're"
+        ],
+        "full": [
+          "we are"
+        ]
+      },
+      "irregular": []
+    },
+    "contraction:they're": {
+      "headword": "they're",
+      "partOfSpeech": "contraction",
+      "forms": {
+        "short": [
+          "they're"
+        ],
+        "full": [
+          "they are"
+        ]
+      },
+      "irregular": []
+    },
+    "contraction:isn't": {
+      "headword": "isn't",
+      "partOfSpeech": "contraction",
+      "forms": {
+        "short": [
+          "isn't"
+        ],
+        "full": [
+          "is not"
+        ]
+      },
+      "irregular": []
+    },
+    "contraction:aren't": {
+      "headword": "aren't",
+      "partOfSpeech": "contraction",
+      "forms": {
+        "short": [
+          "aren't"
+        ],
+        "full": [
+          "are not"
+        ]
+      },
+      "irregular": []
+    },
+    "contraction:that's": {
+      "headword": "that's",
+      "partOfSpeech": "contraction",
+      "forms": {
+        "short": [
+          "that's"
+        ],
+        "full": [
+          "that is"
+        ]
+      },
+      "irregular": []
+    },
+    "contraction:what's": {
+      "headword": "what's",
+      "partOfSpeech": "contraction",
+      "forms": {
+        "short": [
+          "what's"
+        ],
+        "full": [
+          "what is"
+        ]
+      },
+      "irregular": []
+    },
+    "contraction:where's": {
+      "headword": "where's",
+      "partOfSpeech": "contraction",
+      "forms": {
+        "short": [
+          "where's"
+        ],
+        "full": [
+          "where is"
+        ]
+      },
+      "irregular": []
+    },
+    "contraction:who's": {
+      "headword": "who's",
+      "partOfSpeech": "contraction",
+      "forms": {
+        "short": [
+          "who's"
+        ],
+        "full": [
+          "who is"
+        ]
+      },
+      "irregular": []
+    },
+    "contraction:there's": {
+      "headword": "there's",
+      "partOfSpeech": "contraction",
+      "forms": {
+        "short": [
+          "there's"
+        ],
+        "full": [
+          "there is"
+        ]
+      },
+      "irregular": []
+    },
+    "contraction:don't": {
+      "headword": "don't",
+      "partOfSpeech": "contraction",
+      "forms": {
+        "short": [
+          "don't"
+        ],
+        "full": [
+          "do not"
+        ]
+      },
+      "irregular": []
+    },
+    "contraction:doesn't": {
+      "headword": "doesn't",
+      "partOfSpeech": "contraction",
+      "forms": {
+        "short": [
+          "doesn't"
+        ],
+        "full": [
+          "does not"
+        ]
+      },
+      "irregular": []
+    },
+    "contraction:I've": {
+      "headword": "I've",
+      "partOfSpeech": "contraction",
+      "forms": {
+        "short": [
+          "I've"
+        ],
+        "full": [
+          "I have"
+        ]
+      },
+      "irregular": []
+    },
+    "contraction:you've": {
+      "headword": "you've",
+      "partOfSpeech": "contraction",
+      "forms": {
+        "short": [
+          "you've"
+        ],
+        "full": [
+          "you have"
+        ]
+      },
+      "irregular": []
+    },
+    "contraction:we've": {
+      "headword": "we've",
+      "partOfSpeech": "contraction",
+      "forms": {
+        "short": [
+          "we've"
+        ],
+        "full": [
+          "we have"
+        ]
+      },
+      "irregular": []
+    },
+    "contraction:they've": {
+      "headword": "they've",
+      "partOfSpeech": "contraction",
+      "forms": {
+        "short": [
+          "they've"
+        ],
+        "full": [
+          "they have"
+        ]
+      },
+      "irregular": []
+    },
+    "contraction:haven't": {
+      "headword": "haven't",
+      "partOfSpeech": "contraction",
+      "forms": {
+        "short": [
+          "haven't"
+        ],
+        "full": [
+          "have not"
+        ]
+      },
+      "irregular": []
+    },
+    "contraction:hasn't": {
+      "headword": "hasn't",
+      "partOfSpeech": "contraction",
+      "forms": {
+        "short": [
+          "hasn't"
+        ],
+        "full": [
+          "has not"
+        ]
+      },
+      "irregular": []
+    },
+    "contraction:wasn't": {
+      "headword": "wasn't",
+      "partOfSpeech": "contraction",
+      "forms": {
+        "short": [
+          "wasn't"
+        ],
+        "full": [
+          "was not"
+        ]
+      },
+      "irregular": []
+    },
+    "contraction:weren't": {
+      "headword": "weren't",
+      "partOfSpeech": "contraction",
+      "forms": {
+        "short": [
+          "weren't"
+        ],
+        "full": [
+          "were not"
+        ]
+      },
+      "irregular": []
+    },
+    "contraction:didn't": {
+      "headword": "didn't",
+      "partOfSpeech": "contraction",
+      "forms": {
+        "short": [
+          "didn't"
+        ],
+        "full": [
+          "did not"
+        ]
+      },
+      "irregular": []
+    },
+    "demonstrative:this": {
+      "headword": "this",
+      "partOfSpeech": "demonstrative",
+      "forms": {
+        "singular": [
+          "this"
+        ],
+        "plural": [
+          "these"
+        ]
+      },
+      "irregular": [
+        [
+          "plural",
+          "these"
+        ]
+      ]
+    },
+    "demonstrative:that": {
+      "headword": "that",
+      "partOfSpeech": "demonstrative",
+      "forms": {
+        "singular": [
+          "that"
+        ],
+        "plural": [
+          "those"
+        ]
+      },
+      "irregular": [
+        [
+          "plural",
+          "those"
+        ]
+      ]
+    },
+    "fixedAdverb:today": {
+      "headword": "today",
+      "partOfSpeech": "fixedAdverb",
+      "forms": {
+        "base": [
+          "today"
+        ]
+      },
+      "irregular": []
+    },
+    "fixedAdverb:here": {
+      "headword": "here",
+      "partOfSpeech": "fixedAdverb",
+      "forms": {
+        "base": [
+          "here"
+        ]
+      },
+      "irregular": []
+    },
+    "fixedAdverb:there": {
+      "headword": "there",
+      "partOfSpeech": "fixedAdverb",
+      "forms": {
+        "base": [
+          "there"
+        ]
+      },
+      "irregular": []
+    },
+    "fixedAdverb:now": {
+      "headword": "now",
+      "partOfSpeech": "fixedAdverb",
+      "forms": {
+        "base": [
+          "now"
+        ]
+      },
+      "irregular": []
+    },
+    "fixedAdverb:yesterday": {
+      "headword": "yesterday",
+      "partOfSpeech": "fixedAdverb",
+      "forms": {
+        "base": [
+          "yesterday"
+        ]
+      },
+      "irregular": []
+    },
+    "fixedAdverb:ago": {
+      "headword": "ago",
+      "partOfSpeech": "fixedAdverb",
+      "forms": {
+        "base": [
+          "ago"
+        ]
+      },
+      "irregular": []
+    },
+    "interjection:yes": {
+      "headword": "yes",
+      "partOfSpeech": "interjection",
+      "forms": {
+        "base": [
+          "yes"
+        ]
+      },
+      "irregular": []
+    },
+    "interjection:no": {
+      "headword": "no",
+      "partOfSpeech": "interjection",
+      "forms": {
+        "base": [
+          "no"
+        ]
+      },
+      "irregular": []
+    },
+    "interjection:please": {
+      "headword": "please",
+      "partOfSpeech": "interjection",
+      "forms": {
+        "base": [
+          "please"
+        ]
+      },
+      "irregular": []
+    },
+    "interjection:thanks": {
+      "headword": "thanks",
+      "partOfSpeech": "interjection",
+      "forms": {
+        "base": [
+          "thanks"
+        ]
+      },
+      "irregular": []
+    },
+    "noun:friend": {
+      "headword": "friend",
+      "partOfSpeech": "noun",
+      "forms": {
+        "singular": [
+          "friend"
+        ],
+        "plural": [
+          "friends"
+        ]
+      },
+      "irregular": []
+    },
+    "noun:student": {
+      "headword": "student",
+      "partOfSpeech": "noun",
+      "forms": {
+        "singular": [
+          "student"
+        ],
+        "plural": [
+          "students"
+        ]
+      },
+      "irregular": []
+    },
+    "noun:teacher": {
+      "headword": "teacher",
+      "partOfSpeech": "noun",
+      "forms": {
+        "singular": [
+          "teacher"
+        ],
+        "plural": [
+          "teachers"
+        ]
+      },
+      "irregular": []
+    },
+    "noun:doctor": {
+      "headword": "doctor",
+      "partOfSpeech": "noun",
+      "forms": {
+        "singular": [
+          "doctor"
+        ],
+        "plural": [
+          "doctors"
+        ]
+      },
+      "irregular": []
+    },
+    "noun:boy": {
+      "headword": "boy",
+      "partOfSpeech": "noun",
+      "forms": {
+        "singular": [
+          "boy"
+        ],
+        "plural": [
+          "boys"
+        ]
+      },
+      "irregular": []
+    },
+    "noun:girl": {
+      "headword": "girl",
+      "partOfSpeech": "noun",
+      "forms": {
+        "singular": [
+          "girl"
+        ],
+        "plural": [
+          "girls"
+        ]
+      },
+      "irregular": []
+    },
+    "noun:apple": {
+      "headword": "apple",
+      "partOfSpeech": "noun",
+      "forms": {
+        "singular": [
+          "apple"
+        ],
+        "plural": [
+          "apples"
+        ]
+      },
+      "irregular": []
+    },
+    "noun:egg": {
+      "headword": "egg",
+      "partOfSpeech": "noun",
+      "forms": {
+        "singular": [
+          "egg"
+        ],
+        "plural": [
+          "eggs"
+        ]
+      },
+      "irregular": []
+    },
+    "noun:book": {
+      "headword": "book",
+      "partOfSpeech": "noun",
+      "forms": {
+        "singular": [
+          "book"
+        ],
+        "plural": [
+          "books"
+        ]
+      },
+      "irregular": []
+    },
+    "noun:bag": {
+      "headword": "bag",
+      "partOfSpeech": "noun",
+      "forms": {
+        "singular": [
+          "bag"
+        ],
+        "plural": [
+          "bags"
+        ]
+      },
+      "irregular": []
+    },
+    "noun:key": {
+      "headword": "key",
+      "partOfSpeech": "noun",
+      "forms": {
+        "singular": [
+          "key"
+        ],
+        "plural": [
+          "keys"
+        ]
+      },
+      "irregular": []
+    },
+    "noun:box": {
+      "headword": "box",
+      "partOfSpeech": "noun",
+      "forms": {
+        "singular": [
+          "box"
+        ],
+        "plural": [
+          "boxes"
+        ]
+      },
+      "irregular": []
+    },
+    "noun:watch": {
+      "headword": "watch",
+      "partOfSpeech": "noun",
+      "forms": {
+        "singular": [
+          "watch"
+        ],
+        "plural": [
+          "watches"
+        ]
+      },
+      "irregular": []
+    },
+    "noun:bus": {
+      "headword": "bus",
+      "partOfSpeech": "noun",
+      "forms": {
+        "singular": [
+          "bus"
+        ],
+        "plural": [
+          "buses"
+        ]
+      },
+      "irregular": []
+    },
+    "noun:battery": {
+      "headword": "battery",
+      "partOfSpeech": "noun",
+      "forms": {
+        "singular": [
+          "battery"
+        ],
+        "plural": [
+          "batteries"
+        ]
+      },
+      "irregular": [
+        [
+          "plural",
+          "batteries"
+        ]
+      ]
+    },
+    "noun:shelf": {
+      "headword": "shelf",
+      "partOfSpeech": "noun",
+      "forms": {
+        "singular": [
+          "shelf"
+        ],
+        "plural": [
+          "shelves"
+        ]
+      },
+      "irregular": [
+        [
+          "plural",
+          "shelves"
+        ]
+      ]
+    },
+    "noun:knife": {
+      "headword": "knife",
+      "partOfSpeech": "noun",
+      "forms": {
+        "singular": [
+          "knife"
+        ],
+        "plural": [
+          "knives"
+        ]
+      },
+      "irregular": [
+        [
+          "plural",
+          "knives"
+        ]
+      ]
+    },
+    "noun:class": {
+      "headword": "class",
+      "partOfSpeech": "noun",
+      "forms": {
+        "singular": [
+          "class"
+        ],
+        "plural": [
+          "classes"
+        ]
+      },
+      "irregular": []
+    },
+    "noun:child": {
+      "headword": "child",
+      "partOfSpeech": "noun",
+      "forms": {
+        "singular": [
+          "child"
+        ],
+        "plural": [
+          "children"
+        ]
+      },
+      "irregular": [
+        [
+          "plural",
+          "children"
+        ]
+      ]
+    },
+    "noun:person": {
+      "headword": "person",
+      "partOfSpeech": "noun",
+      "forms": {
+        "singular": [
+          "person"
+        ],
+        "plural": [
+          "people"
+        ]
+      },
+      "irregular": [
+        [
+          "plural",
+          "people"
+        ]
+      ]
+    },
+    "noun:man": {
+      "headword": "man",
+      "partOfSpeech": "noun",
+      "forms": {
+        "singular": [
+          "man"
+        ],
+        "plural": [
+          "men"
+        ]
+      },
+      "irregular": [
+        [
+          "plural",
+          "men"
+        ]
+      ]
+    },
+    "noun:woman": {
+      "headword": "woman",
+      "partOfSpeech": "noun",
+      "forms": {
+        "singular": [
+          "woman"
+        ],
+        "plural": [
+          "women"
+        ]
+      },
+      "irregular": [
+        [
+          "plural",
+          "women"
+        ]
+      ]
+    },
+    "noun:foot": {
+      "headword": "foot",
+      "partOfSpeech": "noun",
+      "forms": {
+        "singular": [
+          "foot"
+        ],
+        "plural": [
+          "feet"
+        ]
+      },
+      "irregular": [
+        [
+          "plural",
+          "feet"
+        ]
+      ]
+    },
+    "noun:tooth": {
+      "headword": "tooth",
+      "partOfSpeech": "noun",
+      "forms": {
+        "singular": [
+          "tooth"
+        ],
+        "plural": [
+          "teeth"
+        ]
+      },
+      "irregular": [
+        [
+          "plural",
+          "teeth"
+        ]
+      ]
+    },
+    "noun:mouse": {
+      "headword": "mouse",
+      "partOfSpeech": "noun",
+      "forms": {
+        "singular": [
+          "mouse"
+        ],
+        "plural": [
+          "mice"
+        ]
+      },
+      "irregular": [
+        [
+          "plural",
+          "mice"
+        ]
+      ]
+    },
+    "noun:fish": {
+      "headword": "fish",
+      "partOfSpeech": "noun",
+      "forms": {
+        "singular": [
+          "fish"
+        ],
+        "plural": [
+          "fish"
+        ]
+      },
+      "irregular": [
+        [
+          "plural",
+          "fish"
+        ]
+      ]
+    },
+    "noun:sheep": {
+      "headword": "sheep",
+      "partOfSpeech": "noun",
+      "forms": {
+        "singular": [
+          "sheep"
+        ],
+        "plural": [
+          "sheep"
+        ]
+      },
+      "irregular": [
+        [
+          "plural",
+          "sheep"
+        ]
+      ]
+    },
+    "noun:clothes": {
+      "headword": "clothes",
+      "partOfSpeech": "noun",
+      "forms": {
+        "plural": [
+          "clothes"
+        ]
+      },
+      "irregular": [
+        [
+          "plural",
+          "clothes"
+        ]
+      ]
+    },
+    "noun:colour": {
+      "headword": "colour",
+      "partOfSpeech": "noun",
+      "forms": {
+        "singular": [
+          "colour"
+        ],
+        "plural": [
+          "colours"
+        ]
+      },
+      "irregular": []
+    },
+    "noun:room": {
+      "headword": "room",
+      "partOfSpeech": "noun",
+      "forms": {
+        "singular": [
+          "room"
+        ],
+        "plural": [
+          "rooms"
+        ]
+      },
+      "irregular": []
+    },
+    "noun:house": {
+      "headword": "house",
+      "partOfSpeech": "noun",
+      "forms": {
+        "singular": [
+          "house"
+        ],
+        "plural": [
+          "houses"
+        ]
+      },
+      "irregular": []
+    },
+    "noun:kitchen": {
+      "headword": "kitchen",
+      "partOfSpeech": "noun",
+      "forms": {
+        "singular": [
+          "kitchen"
+        ],
+        "plural": [
+          "kitchens"
+        ]
+      },
+      "irregular": []
+    },
+    "noun:bedroom": {
+      "headword": "bedroom",
+      "partOfSpeech": "noun",
+      "forms": {
+        "singular": [
+          "bedroom"
+        ],
+        "plural": [
+          "bedrooms"
+        ]
+      },
+      "irregular": []
+    },
+    "noun:door": {
+      "headword": "door",
+      "partOfSpeech": "noun",
+      "forms": {
+        "singular": [
+          "door"
+        ],
+        "plural": [
+          "doors"
+        ]
+      },
+      "irregular": []
+    },
+    "noun:window": {
+      "headword": "window",
+      "partOfSpeech": "noun",
+      "forms": {
+        "singular": [
+          "window"
+        ],
+        "plural": [
+          "windows"
+        ]
+      },
+      "irregular": []
+    },
+    "noun:floor": {
+      "headword": "floor",
+      "partOfSpeech": "noun",
+      "forms": {
+        "singular": [
+          "floor"
+        ],
+        "plural": [
+          "floors"
+        ]
+      },
+      "irregular": []
+    },
+    "noun:garden": {
+      "headword": "garden",
+      "partOfSpeech": "noun",
+      "forms": {
+        "singular": [
+          "garden"
+        ],
+        "plural": [
+          "gardens"
+        ]
+      },
+      "irregular": []
+    },
+    "noun:tree": {
+      "headword": "tree",
+      "partOfSpeech": "noun",
+      "forms": {
+        "singular": [
+          "tree"
+        ],
+        "plural": [
+          "trees"
+        ]
+      },
+      "irregular": []
+    },
+    "noun:bed": {
+      "headword": "bed",
+      "partOfSpeech": "noun",
+      "forms": {
+        "singular": [
+          "bed"
+        ],
+        "plural": [
+          "beds"
+        ]
+      },
+      "irregular": []
+    },
+    "noun:mother": {
+      "headword": "mother",
+      "partOfSpeech": "noun",
+      "forms": {
+        "singular": [
+          "mother"
+        ],
+        "plural": [
+          "mothers"
+        ]
+      },
+      "irregular": []
+    },
+    "noun:father": {
+      "headword": "father",
+      "partOfSpeech": "noun",
+      "forms": {
+        "singular": [
+          "father"
+        ],
+        "plural": [
+          "fathers"
+        ]
+      },
+      "irregular": []
+    },
+    "noun:brother": {
+      "headword": "brother",
+      "partOfSpeech": "noun",
+      "forms": {
+        "singular": [
+          "brother"
+        ],
+        "plural": [
+          "brothers"
+        ]
+      },
+      "irregular": []
+    },
+    "noun:sister": {
+      "headword": "sister",
+      "partOfSpeech": "noun",
+      "forms": {
+        "singular": [
+          "sister"
+        ],
+        "plural": [
+          "sisters"
+        ]
+      },
+      "irregular": []
+    },
+    "noun:day": {
+      "headword": "day",
+      "partOfSpeech": "noun",
+      "forms": {
+        "singular": [
+          "day"
+        ],
+        "plural": [
+          "days"
+        ]
+      },
+      "irregular": []
+    },
+    "noun:year": {
+      "headword": "year",
+      "partOfSpeech": "noun",
+      "forms": {
+        "singular": [
+          "year"
+        ],
+        "plural": [
+          "years"
+        ]
+      },
+      "irregular": []
+    },
+    "noun:hour": {
+      "headword": "hour",
+      "partOfSpeech": "noun",
+      "forms": {
+        "singular": [
+          "hour"
+        ],
+        "plural": [
+          "hours"
+        ]
+      },
+      "irregular": []
+    },
+    "noun:minute": {
+      "headword": "minute",
+      "partOfSpeech": "noun",
+      "forms": {
+        "singular": [
+          "minute"
+        ],
+        "plural": [
+          "minutes"
+        ]
+      },
+      "irregular": []
+    },
+    "noun:week": {
+      "headword": "week",
+      "partOfSpeech": "noun",
+      "forms": {
+        "singular": [
+          "week"
+        ],
+        "plural": [
+          "weeks"
+        ]
+      },
+      "irregular": []
+    },
+    "noun:month": {
+      "headword": "month",
+      "partOfSpeech": "noun",
+      "forms": {
+        "singular": [
+          "month"
+        ],
+        "plural": [
+          "months"
+        ]
+      },
+      "irregular": []
+    },
+    "noun:money": {
+      "headword": "money",
+      "partOfSpeech": "noun",
+      "forms": {
+        "singular": [
+          "money"
+        ]
+      },
+      "irregular": []
+    },
+    "noun:number": {
+      "headword": "number",
+      "partOfSpeech": "noun",
+      "forms": {
+        "singular": [
+          "number"
+        ],
+        "plural": [
+          "numbers"
+        ]
+      },
+      "irregular": []
+    },
+    "noun:time": {
+      "headword": "time",
+      "partOfSpeech": "noun",
+      "forms": {
+        "singular": [
+          "time"
+        ],
+        "plural": [
+          "times"
+        ]
+      },
+      "irregular": []
+    },
+    "noun:name": {
+      "headword": "name",
+      "partOfSpeech": "noun",
+      "forms": {
+        "singular": [
+          "name"
+        ],
+        "plural": [
+          "names"
+        ]
+      },
+      "irregular": []
+    },
+    "noun:home": {
+      "headword": "home",
+      "partOfSpeech": "noun",
+      "forms": {
+        "singular": [
+          "home"
+        ],
+        "plural": [
+          "homes"
+        ]
+      },
+      "irregular": []
+    },
+    "noun:school": {
+      "headword": "school",
+      "partOfSpeech": "noun",
+      "forms": {
+        "singular": [
+          "school"
+        ],
+        "plural": [
+          "schools"
+        ]
+      },
+      "irregular": []
+    },
+    "noun:park": {
+      "headword": "park",
+      "partOfSpeech": "noun",
+      "forms": {
+        "singular": [
+          "park"
+        ],
+        "plural": [
+          "parks"
+        ]
+      },
+      "irregular": []
+    },
+    "noun:sofa": {
+      "headword": "sofa",
+      "partOfSpeech": "noun",
+      "forms": {
+        "singular": [
+          "sofa"
+        ],
+        "plural": [
+          "sofas"
+        ]
+      },
+      "irregular": []
+    },
+    "noun:water": {
+      "headword": "water",
+      "partOfSpeech": "noun",
+      "forms": {
+        "singular": [
+          "water"
+        ]
+      },
+      "irregular": []
+    },
+    "noun:cup": {
+      "headword": "cup",
+      "partOfSpeech": "noun",
+      "forms": {
+        "singular": [
+          "cup"
+        ],
+        "plural": [
+          "cups"
+        ]
+      },
+      "irregular": []
+    },
+    "noun:table": {
+      "headword": "table",
+      "partOfSpeech": "noun",
+      "forms": {
+        "singular": [
+          "table"
+        ],
+        "plural": [
+          "tables"
+        ]
+      },
+      "irregular": []
+    },
+    "noun:chair": {
+      "headword": "chair",
+      "partOfSpeech": "noun",
+      "forms": {
+        "singular": [
+          "chair"
+        ],
+        "plural": [
+          "chairs"
+        ]
+      },
+      "irregular": []
+    },
+    "noun:food": {
+      "headword": "food",
+      "partOfSpeech": "noun",
+      "forms": {
+        "singular": [
+          "food"
+        ]
+      },
+      "irregular": []
+    },
+    "noun:milk": {
+      "headword": "milk",
+      "partOfSpeech": "noun",
+      "forms": {
+        "singular": [
+          "milk"
+        ]
+      },
+      "irregular": []
+    },
+    "noun:bread": {
+      "headword": "bread",
+      "partOfSpeech": "noun",
+      "forms": {
+        "singular": [
+          "bread"
+        ]
+      },
+      "irregular": []
+    },
+    "noun:ball": {
+      "headword": "ball",
+      "partOfSpeech": "noun",
+      "forms": {
+        "singular": [
+          "ball"
+        ],
+        "plural": [
+          "balls"
+        ]
+      },
+      "irregular": []
+    },
+    "noun:English": {
+      "headword": "English",
+      "partOfSpeech": "noun",
+      "forms": {
+        "singular": [
+          "English"
+        ]
+      },
+      "irregular": []
+    },
+    "noun:word": {
+      "headword": "word",
+      "partOfSpeech": "noun",
+      "forms": {
+        "singular": [
+          "word"
+        ],
+        "plural": [
+          "words"
+        ]
+      },
+      "irregular": []
+    },
+    "noun:car": {
+      "headword": "car",
+      "partOfSpeech": "noun",
+      "forms": {
+        "singular": [
+          "car"
+        ],
+        "plural": [
+          "cars"
+        ]
+      },
+      "irregular": []
+    },
+    "noun:dog": {
+      "headword": "dog",
+      "partOfSpeech": "noun",
+      "forms": {
+        "singular": [
+          "dog"
+        ],
+        "plural": [
+          "dogs"
+        ]
+      },
+      "irregular": []
+    },
+    "noun:cat": {
+      "headword": "cat",
+      "partOfSpeech": "noun",
+      "forms": {
+        "singular": [
+          "cat"
+        ],
+        "plural": [
+          "cats"
+        ]
+      },
+      "irregular": []
+    },
+    "noun:jacket": {
+      "headword": "jacket",
+      "partOfSpeech": "noun",
+      "forms": {
+        "singular": [
+          "jacket"
+        ],
+        "plural": [
+          "jackets"
+        ]
+      },
+      "irregular": []
+    },
+    "noun:shoe": {
+      "headword": "shoe",
+      "partOfSpeech": "noun",
+      "forms": {
+        "singular": [
+          "shoe"
+        ],
+        "plural": [
+          "shoes"
+        ]
+      },
+      "irregular": []
+    },
+    "noun:pocket": {
+      "headword": "pocket",
+      "partOfSpeech": "noun",
+      "forms": {
+        "singular": [
+          "pocket"
+        ],
+        "plural": [
+          "pockets"
+        ]
+      },
+      "irregular": []
+    },
+    "noun:coffee": {
+      "headword": "coffee",
+      "partOfSpeech": "noun",
+      "forms": {
+        "singular": [
+          "coffee"
+        ]
+      },
+      "irregular": []
+    },
+    "noun:picture": {
+      "headword": "picture",
+      "partOfSpeech": "noun",
+      "forms": {
+        "singular": [
+          "picture"
+        ],
+        "plural": [
+          "pictures"
+        ]
+      },
+      "irregular": []
+    },
+    "noun:computer": {
+      "headword": "computer",
+      "partOfSpeech": "noun",
+      "forms": {
+        "singular": [
+          "computer"
+        ],
+        "plural": [
+          "computers"
+        ]
+      },
+      "irregular": []
+    },
+    "noun:pen": {
+      "headword": "pen",
+      "partOfSpeech": "noun",
+      "forms": {
+        "singular": [
+          "pen"
+        ],
+        "plural": [
+          "pens"
+        ]
+      },
+      "irregular": []
+    },
+    "noun:family": {
+      "headword": "family",
+      "partOfSpeech": "noun",
+      "forms": {
+        "singular": [
+          "family"
+        ],
+        "plural": [
+          "families"
+        ]
+      },
+      "irregular": []
+    },
+    "noun:idea": {
+      "headword": "idea",
+      "partOfSpeech": "noun",
+      "forms": {
+        "singular": [
+          "idea"
+        ],
+        "plural": [
+          "ideas"
+        ]
+      },
+      "irregular": []
+    },
+    "noun:tea": {
+      "headword": "tea",
+      "partOfSpeech": "noun",
+      "forms": {
+        "singular": [
+          "tea"
+        ]
+      },
+      "irregular": []
+    },
+    "noun:phone": {
+      "headword": "phone",
+      "partOfSpeech": "noun",
+      "forms": {
+        "singular": [
+          "phone"
+        ],
+        "plural": [
+          "phones"
+        ]
+      },
+      "irregular": []
+    },
+    "noun:bike": {
+      "headword": "bike",
+      "partOfSpeech": "noun",
+      "forms": {
+        "singular": [
+          "bike"
+        ],
+        "plural": [
+          "bikes"
+        ]
+      },
+      "irregular": []
+    },
+    "noun:toy": {
+      "headword": "toy",
+      "partOfSpeech": "noun",
+      "forms": {
+        "singular": [
+          "toy"
+        ],
+        "plural": [
+          "toys"
+        ]
+      },
+      "irregular": []
+    },
+    "noun:thing": {
+      "headword": "thing",
+      "partOfSpeech": "noun",
+      "forms": {
+        "singular": [
+          "thing"
+        ],
+        "plural": [
+          "things"
+        ]
+      },
+      "irregular": []
+    },
+    "noun:body": {
+      "headword": "body",
+      "partOfSpeech": "noun",
+      "forms": {
+        "singular": [
+          "body"
+        ],
+        "plural": [
+          "bodies"
+        ]
+      },
+      "irregular": []
+    },
+    "noun:life": {
+      "headword": "life",
+      "partOfSpeech": "noun",
+      "forms": {
+        "singular": [
+          "life"
+        ],
+        "plural": [
+          "lives"
+        ]
+      },
+      "irregular": [
+        [
+          "plural",
+          "lives"
+        ]
+      ]
+    },
+    "noun:world": {
+      "headword": "world",
+      "partOfSpeech": "noun",
+      "forms": {
+        "singular": [
+          "world"
+        ],
+        "plural": [
+          "worlds"
+        ]
+      },
+      "irregular": []
+    },
+    "noun:place": {
+      "headword": "place",
+      "partOfSpeech": "noun",
+      "forms": {
+        "singular": [
+          "place"
+        ],
+        "plural": [
+          "places"
+        ]
+      },
+      "irregular": []
+    },
+    "noun:help": {
+      "headword": "help",
+      "partOfSpeech": "noun",
+      "forms": {
+        "singular": [
+          "help"
+        ]
+      },
+      "irregular": []
+    },
+    "noun:morning": {
+      "headword": "morning",
+      "partOfSpeech": "noun",
+      "forms": {
+        "singular": [
+          "morning"
+        ],
+        "plural": [
+          "mornings"
+        ]
+      },
+      "irregular": []
+    },
+    "noun:evening": {
+      "headword": "evening",
+      "partOfSpeech": "noun",
+      "forms": {
+        "singular": [
+          "evening"
+        ],
+        "plural": [
+          "evenings"
+        ]
+      },
+      "irregular": []
+    },
+    "noun:night": {
+      "headword": "night",
+      "partOfSpeech": "noun",
+      "forms": {
+        "singular": [
+          "night"
+        ],
+        "plural": [
+          "nights"
+        ]
+      },
+      "irregular": []
+    },
+    "noun:city": {
+      "headword": "city",
+      "partOfSpeech": "noun",
+      "forms": {
+        "singular": [
+          "city"
+        ],
+        "plural": [
+          "cities"
+        ]
+      },
+      "irregular": []
+    },
+    "noun:street": {
+      "headword": "street",
+      "partOfSpeech": "noun",
+      "forms": {
+        "singular": [
+          "street"
+        ],
+        "plural": [
+          "streets"
+        ]
+      },
+      "irregular": []
+    },
+    "noun:office": {
+      "headword": "office",
+      "partOfSpeech": "noun",
+      "forms": {
+        "singular": [
+          "office"
+        ],
+        "plural": [
+          "offices"
+        ]
+      },
+      "irregular": []
+    },
+    "noun:shop": {
+      "headword": "shop",
+      "partOfSpeech": "noun",
+      "forms": {
+        "singular": [
+          "shop"
+        ],
+        "plural": [
+          "shops"
+        ]
+      },
+      "irregular": []
+    },
+    "noun:way": {
+      "headword": "way",
+      "partOfSpeech": "noun",
+      "forms": {
+        "singular": [
+          "way"
+        ],
+        "plural": [
+          "ways"
+        ]
+      },
+      "irregular": []
+    },
+    "noun:work": {
+      "headword": "work",
+      "partOfSpeech": "noun",
+      "forms": {
+        "singular": [
+          "work"
+        ]
+      },
+      "irregular": []
+    },
+    "noun:button": {
+      "headword": "button",
+      "partOfSpeech": "noun",
+      "forms": {
+        "singular": [
+          "button"
+        ],
+        "plural": [
+          "buttons"
+        ]
+      },
+      "irregular": []
+    },
+    "noun:hand": {
+      "headword": "hand",
+      "partOfSpeech": "noun",
+      "forms": {
+        "singular": [
+          "hand"
+        ],
+        "plural": [
+          "hands"
+        ]
+      },
+      "irregular": []
+    },
+    "noun:head": {
+      "headword": "head",
+      "partOfSpeech": "noun",
+      "forms": {
+        "singular": [
+          "head"
+        ],
+        "plural": [
+          "heads"
+        ]
+      },
+      "irregular": []
+    },
+    "numeral:zero": {
+      "headword": "zero",
+      "partOfSpeech": "numeral",
+      "forms": {
+        "cardinal": [
+          "zero"
+        ],
+        "ordinal": [
+          "zeroth"
+        ]
+      },
+      "irregular": []
+    },
+    "numeral:one": {
+      "headword": "one",
+      "partOfSpeech": "numeral",
+      "forms": {
+        "cardinal": [
+          "one"
+        ],
+        "ordinal": [
+          "first"
+        ]
+      },
+      "irregular": [
+        [
+          "ordinal",
+          "first"
+        ]
+      ]
+    },
+    "numeral:two": {
+      "headword": "two",
+      "partOfSpeech": "numeral",
+      "forms": {
+        "cardinal": [
+          "two"
+        ],
+        "ordinal": [
+          "second"
+        ]
+      },
+      "irregular": [
+        [
+          "ordinal",
+          "second"
+        ]
+      ]
+    },
+    "numeral:three": {
+      "headword": "three",
+      "partOfSpeech": "numeral",
+      "forms": {
+        "cardinal": [
+          "three"
+        ],
+        "ordinal": [
+          "third"
+        ]
+      },
+      "irregular": [
+        [
+          "ordinal",
+          "third"
+        ]
+      ]
+    },
+    "numeral:four": {
+      "headword": "four",
+      "partOfSpeech": "numeral",
+      "forms": {
+        "cardinal": [
+          "four"
+        ],
+        "ordinal": [
+          "fourth"
+        ],
+        "cardinal.teens": [
+          "fourteen"
+        ]
+      },
+      "irregular": []
+    },
+    "numeral:five": {
+      "headword": "five",
+      "partOfSpeech": "numeral",
+      "forms": {
+        "cardinal": [
+          "five"
+        ],
+        "ordinal": [
+          "fifth"
+        ]
+      },
+      "irregular": [
+        [
+          "ordinal",
+          "fifth"
+        ]
+      ]
+    },
+    "numeral:six": {
+      "headword": "six",
+      "partOfSpeech": "numeral",
+      "forms": {
+        "cardinal": [
+          "six"
+        ],
+        "ordinal": [
+          "sixth"
+        ],
+        "cardinal.teens": [
+          "sixteen"
+        ],
+        "cardinal.tens": [
+          "sixty"
+        ]
+      },
+      "irregular": []
+    },
+    "numeral:seven": {
+      "headword": "seven",
+      "partOfSpeech": "numeral",
+      "forms": {
+        "cardinal": [
+          "seven"
+        ],
+        "ordinal": [
+          "seventh"
+        ],
+        "cardinal.teens": [
+          "seventeen"
+        ],
+        "cardinal.tens": [
+          "seventy"
+        ]
+      },
+      "irregular": []
+    },
+    "numeral:eight": {
+      "headword": "eight",
+      "partOfSpeech": "numeral",
+      "forms": {
+        "cardinal": [
+          "eight"
+        ],
+        "ordinal": [
+          "eighth"
+        ]
+      },
+      "irregular": [
+        [
+          "ordinal",
+          "eighth"
+        ]
+      ]
+    },
+    "numeral:nine": {
+      "headword": "nine",
+      "partOfSpeech": "numeral",
+      "forms": {
+        "cardinal": [
+          "nine"
+        ],
+        "ordinal": [
+          "ninth"
+        ],
+        "cardinal.teens": [
+          "nineteen"
+        ],
+        "cardinal.tens": [
+          "ninety"
+        ]
+      },
+      "irregular": [
+        [
+          "ordinal",
+          "ninth"
+        ]
+      ]
+    },
+    "numeral:ten": {
+      "headword": "ten",
+      "partOfSpeech": "numeral",
+      "forms": {
+        "cardinal": [
+          "ten"
+        ],
+        "ordinal": [
+          "tenth"
+        ]
+      },
+      "irregular": []
+    },
+    "numeral:eleven": {
+      "headword": "eleven",
+      "partOfSpeech": "numeral",
+      "forms": {
+        "cardinal": [
+          "eleven"
+        ],
+        "ordinal": [
+          "eleventh"
+        ]
+      },
+      "irregular": []
+    },
+    "numeral:twelve": {
+      "headword": "twelve",
+      "partOfSpeech": "numeral",
+      "forms": {
+        "cardinal": [
+          "twelve"
+        ],
+        "ordinal": [
+          "twelfth"
+        ]
+      },
+      "irregular": [
+        [
+          "ordinal",
+          "twelfth"
+        ]
+      ]
+    },
+    "numeral:thirteen": {
+      "headword": "thirteen",
+      "partOfSpeech": "numeral",
+      "forms": {
+        "cardinal": [
+          "thirteen"
+        ],
+        "ordinal": [
+          "thirteenth"
+        ],
+        "cardinal.tens": [
+          "thirty"
+        ]
+      },
+      "irregular": []
+    },
+    "numeral:fifteen": {
+      "headword": "fifteen",
+      "partOfSpeech": "numeral",
+      "forms": {
+        "cardinal": [
+          "fifteen"
+        ],
+        "ordinal": [
+          "fifteenth"
+        ],
+        "cardinal.tens": [
+          "fifty"
+        ]
+      },
+      "irregular": []
+    },
+    "numeral:eighteen": {
+      "headword": "eighteen",
+      "partOfSpeech": "numeral",
+      "forms": {
+        "cardinal": [
+          "eighteen"
+        ],
+        "ordinal": [
+          "eighteenth"
+        ],
+        "cardinal.tens": [
+          "eighty"
+        ]
+      },
+      "irregular": []
+    },
+    "numeral:twenty": {
+      "headword": "twenty",
+      "partOfSpeech": "numeral",
+      "forms": {
+        "cardinal": [
+          "twenty"
+        ],
+        "ordinal": [
+          "twentieth"
+        ]
+      },
+      "irregular": []
+    },
+    "numeral:forty": {
+      "headword": "forty",
+      "partOfSpeech": "numeral",
+      "forms": {
+        "cardinal": [
+          "forty"
+        ],
+        "ordinal": [
+          "fortieth"
+        ]
+      },
+      "irregular": []
+    },
+    "numeral:hundred": {
+      "headword": "hundred",
+      "partOfSpeech": "numeral",
+      "forms": {
+        "cardinal": [
+          "hundred"
+        ],
+        "ordinal": [
+          "hundredth"
+        ]
+      },
+      "irregular": []
+    },
+    "numeral:thousand": {
+      "headword": "thousand",
+      "partOfSpeech": "numeral",
+      "forms": {
+        "cardinal": [
+          "thousand"
+        ],
+        "ordinal": [
+          "thousandth"
+        ]
+      },
+      "irregular": []
+    },
+    "numeral:million": {
+      "headword": "million",
+      "partOfSpeech": "numeral",
+      "forms": {
+        "cardinal": [
+          "million"
+        ],
+        "ordinal": [
+          "millionth"
+        ]
+      },
+      "irregular": []
+    },
+    "numeral:billion": {
+      "headword": "billion",
+      "partOfSpeech": "numeral",
+      "forms": {
+        "cardinal": [
+          "billion"
+        ],
+        "ordinal": [
+          "billionth"
+        ]
+      },
+      "irregular": []
+    },
+    "preposition:in": {
+      "headword": "in",
+      "partOfSpeech": "preposition",
+      "forms": {
+        "base": [
+          "in"
+        ]
+      },
+      "irregular": []
+    },
+    "preposition:on": {
+      "headword": "on",
+      "partOfSpeech": "preposition",
+      "forms": {
+        "base": [
+          "on"
+        ]
+      },
+      "irregular": []
+    },
+    "preposition:under": {
+      "headword": "under",
+      "partOfSpeech": "preposition",
+      "forms": {
+        "base": [
+          "under"
+        ]
+      },
+      "irregular": []
+    },
+    "preposition:near": {
+      "headword": "near",
+      "partOfSpeech": "preposition",
+      "forms": {
+        "base": [
+          "near"
+        ]
+      },
+      "irregular": []
+    },
+    "preposition:at": {
+      "headword": "at",
+      "partOfSpeech": "preposition",
+      "forms": {
+        "base": [
+          "at"
+        ]
+      },
+      "irregular": []
+    },
+    "preposition:from": {
+      "headword": "from",
+      "partOfSpeech": "preposition",
+      "forms": {
+        "base": [
+          "from"
+        ]
+      },
+      "irregular": []
+    },
+    "preposition:to": {
+      "headword": "to",
+      "partOfSpeech": "preposition",
+      "forms": {
+        "base": [
+          "to"
+        ]
+      },
+      "irregular": []
+    },
+    "preposition:of": {
+      "headword": "of",
+      "partOfSpeech": "preposition",
+      "forms": {
+        "base": [
+          "of"
+        ]
+      },
+      "irregular": []
+    },
+    "preposition:with": {
+      "headword": "with",
+      "partOfSpeech": "preposition",
+      "forms": {
+        "base": [
+          "with"
+        ]
+      },
+      "irregular": []
+    },
+    "preposition:for": {
+      "headword": "for",
+      "partOfSpeech": "preposition",
+      "forms": {
+        "base": [
+          "for"
+        ]
+      },
+      "irregular": []
+    },
+    "preposition:before": {
+      "headword": "before",
+      "partOfSpeech": "preposition",
+      "forms": {
+        "base": [
+          "before"
+        ]
+      },
+      "irregular": []
+    },
+    "preposition:after": {
+      "headword": "after",
+      "partOfSpeech": "preposition",
+      "forms": {
+        "base": [
+          "after"
+        ]
+      },
+      "irregular": []
+    },
+    "preposition:behind": {
+      "headword": "behind",
+      "partOfSpeech": "preposition",
+      "forms": {
+        "base": [
+          "behind"
+        ]
+      },
+      "irregular": []
+    },
+    "pronoun:I": {
+      "headword": "I",
+      "partOfSpeech": "pronoun",
+      "forms": {
+        "subject": [
+          "I"
+        ],
+        "object": [
+          "me"
+        ],
+        "possessiveAdjective": [
+          "my"
+        ],
+        "possessivePronoun": [
+          "mine"
+        ],
+        "reflexive": [
+          "myself"
+        ]
+      },
+      "irregular": []
+    },
+    "pronoun:you": {
+      "headword": "you",
+      "partOfSpeech": "pronoun",
+      "forms": {
+        "subject": [
+          "you"
+        ],
+        "object": [
+          "you"
+        ],
+        "possessiveAdjective": [
+          "your"
+        ],
+        "possessivePronoun": [
+          "yours"
+        ],
+        "reflexive": [
+          "yourself",
+          "yourselves"
+        ]
+      },
+      "irregular": []
+    },
+    "pronoun:he": {
+      "headword": "he",
+      "partOfSpeech": "pronoun",
+      "forms": {
+        "subject": [
+          "he"
+        ],
+        "object": [
+          "him"
+        ],
+        "possessiveAdjective": [
+          "his"
+        ],
+        "possessivePronoun": [
+          "his"
+        ],
+        "reflexive": [
+          "himself"
+        ]
+      },
+      "irregular": []
+    },
+    "pronoun:she": {
+      "headword": "she",
+      "partOfSpeech": "pronoun",
+      "forms": {
+        "subject": [
+          "she"
+        ],
+        "object": [
+          "her"
+        ],
+        "possessiveAdjective": [
+          "her"
+        ],
+        "possessivePronoun": [
+          "hers"
+        ],
+        "reflexive": [
+          "herself"
+        ]
+      },
+      "irregular": []
+    },
+    "pronoun:it": {
+      "headword": "it",
+      "partOfSpeech": "pronoun",
+      "forms": {
+        "subject": [
+          "it"
+        ],
+        "object": [
+          "it"
+        ],
+        "possessiveAdjective": [
+          "its"
+        ],
+        "reflexive": [
+          "itself"
+        ]
+      },
+      "irregular": []
+    },
+    "pronoun:we": {
+      "headword": "we",
+      "partOfSpeech": "pronoun",
+      "forms": {
+        "subject": [
+          "we"
+        ],
+        "object": [
+          "us"
+        ],
+        "possessiveAdjective": [
+          "our"
+        ],
+        "possessivePronoun": [
+          "ours"
+        ],
+        "reflexive": [
+          "ourselves"
+        ]
+      },
+      "irregular": []
+    },
+    "pronoun:they": {
+      "headword": "they",
+      "partOfSpeech": "pronoun",
+      "forms": {
+        "subject": [
+          "they"
+        ],
+        "object": [
+          "them"
+        ],
+        "possessiveAdjective": [
+          "their"
+        ],
+        "possessivePronoun": [
+          "theirs"
+        ],
+        "reflexive": [
+          "themselves"
+        ]
+      },
+      "irregular": []
+    },
+    "pronoun:no one": {
+      "headword": "no one",
+      "partOfSpeech": "pronoun",
+      "forms": {
+        "indefinite": [
+          "no one"
+        ]
+      },
+      "irregular": []
+    },
+    "quantifier:much": {
+      "headword": "much",
+      "partOfSpeech": "quantifier",
+      "forms": {
+        "base": [
+          "much"
+        ],
+        "comparative": [
+          "more"
+        ],
+        "superlative": [
+          "most"
+        ]
+      },
+      "irregular": [
+        [
+          "comparative",
+          "more"
+        ],
+        [
+          "superlative",
+          "most"
+        ]
+      ]
+    },
+    "quantifier:many": {
+      "headword": "many",
+      "partOfSpeech": "quantifier",
+      "forms": {
+        "base": [
+          "many"
+        ],
+        "comparative": [
+          "more"
+        ],
+        "superlative": [
+          "most"
+        ]
+      },
+      "irregular": [
+        [
+          "comparative",
+          "more"
+        ],
+        [
+          "superlative",
+          "most"
+        ]
+      ]
+    },
+    "quantifier:little": {
+      "headword": "little",
+      "partOfSpeech": "quantifier",
+      "forms": {
+        "base": [
+          "little"
+        ],
+        "comparative": [
+          "less"
+        ],
+        "superlative": [
+          "least"
+        ]
+      },
+      "irregular": [
+        [
+          "comparative",
+          "less"
+        ],
+        [
+          "superlative",
+          "least"
+        ]
+      ]
+    },
+    "quantifier:enough": {
+      "headword": "enough",
+      "partOfSpeech": "quantifier",
+      "forms": {
+        "base": [
+          "enough"
+        ]
+      },
+      "irregular": []
+    },
+    "quantifier:other": {
+      "headword": "other",
+      "partOfSpeech": "quantifier",
+      "forms": {
+        "base": [
+          "other"
+        ]
+      },
+      "irregular": []
+    },
+    "quantifier:another": {
+      "headword": "another",
+      "partOfSpeech": "quantifier",
+      "forms": {
+        "base": [
+          "another"
+        ]
+      },
+      "irregular": []
+    },
+    "quantifier:some": {
+      "headword": "some",
+      "partOfSpeech": "quantifier",
+      "forms": {
+        "base": [
+          "some"
+        ],
+        "indefinite.one": [
+          "someone"
+        ],
+        "indefinite.body": [
+          "somebody"
+        ],
+        "indefinite.thing": [
+          "something"
+        ],
+        "indefinite.where": [
+          "somewhere"
+        ]
+      },
+      "irregular": []
+    },
+    "quantifier:any": {
+      "headword": "any",
+      "partOfSpeech": "quantifier",
+      "forms": {
+        "base": [
+          "any"
+        ],
+        "indefinite.one": [
+          "anyone"
+        ],
+        "indefinite.body": [
+          "anybody"
+        ],
+        "indefinite.thing": [
+          "anything"
+        ],
+        "indefinite.where": [
+          "anywhere"
+        ]
+      },
+      "irregular": []
+    },
+    "quantifier:every": {
+      "headword": "every",
+      "partOfSpeech": "quantifier",
+      "forms": {
+        "base": [
+          "every"
+        ],
+        "indefinite.one": [
+          "everyone"
+        ],
+        "indefinite.body": [
+          "everybody"
+        ],
+        "indefinite.thing": [
+          "everything"
+        ],
+        "indefinite.where": [
+          "everywhere"
+        ]
+      },
+      "irregular": []
+    },
+    "quantifier:each": {
+      "headword": "each",
+      "partOfSpeech": "quantifier",
+      "forms": {
+        "base": [
+          "each"
+        ]
+      },
+      "irregular": []
+    },
+    "quantifier:both": {
+      "headword": "both",
+      "partOfSpeech": "quantifier",
+      "forms": {
+        "base": [
+          "both"
+        ]
+      },
+      "irregular": []
+    },
+    "quantifier:no": {
+      "headword": "no",
+      "partOfSpeech": "quantifier",
+      "forms": {
+        "base": [
+          "no"
+        ],
+        "indefinite.body": [
+          "nobody"
+        ],
+        "indefinite.thing": [
+          "nothing"
+        ],
+        "indefinite.where": [
+          "nowhere"
+        ]
+      },
+      "irregular": []
+    },
+    "questionWord:what": {
+      "headword": "what",
+      "partOfSpeech": "questionWord",
+      "forms": {
+        "base": [
+          "what"
+        ]
+      },
+      "irregular": []
+    },
+    "questionWord:who": {
+      "headword": "who",
+      "partOfSpeech": "questionWord",
+      "forms": {
+        "base": [
+          "who"
+        ]
+      },
+      "irregular": []
+    },
+    "questionWord:where": {
+      "headword": "where",
+      "partOfSpeech": "questionWord",
+      "forms": {
+        "base": [
+          "where"
+        ]
+      },
+      "irregular": []
+    },
+    "questionWord:when": {
+      "headword": "when",
+      "partOfSpeech": "questionWord",
+      "forms": {
+        "base": [
+          "when"
+        ]
+      },
+      "irregular": []
+    },
+    "questionWord:why": {
+      "headword": "why",
+      "partOfSpeech": "questionWord",
+      "forms": {
+        "base": [
+          "why"
+        ]
+      },
+      "irregular": []
+    },
+    "questionWord:how": {
+      "headword": "how",
+      "partOfSpeech": "questionWord",
+      "forms": {
+        "base": [
+          "how"
+        ]
+      },
+      "irregular": []
+    },
+    "questionWord:which": {
+      "headword": "which",
+      "partOfSpeech": "questionWord",
+      "forms": {
+        "base": [
+          "which"
+        ]
+      },
+      "irregular": []
+    },
+    "questionWord:whose": {
+      "headword": "whose",
+      "partOfSpeech": "questionWord",
+      "forms": {
+        "base": [
+          "whose"
+        ]
+      },
+      "irregular": []
+    },
+    "verb:like": {
+      "headword": "like",
+      "partOfSpeech": "verb",
+      "forms": {
+        "base": [
+          "like"
+        ],
+        "present.singular.third": [
+          "likes"
+        ],
+        "past": [
+          "liked"
+        ],
+        "participle.past": [
+          "liked"
+        ],
+        "participle.present": [
+          "liking"
+        ]
+      },
+      "irregular": []
+    },
+    "verb:want": {
+      "headword": "want",
+      "partOfSpeech": "verb",
+      "forms": {
+        "base": [
+          "want"
+        ],
+        "present.singular.third": [
+          "wants"
+        ],
+        "past": [
+          "wanted"
+        ],
+        "participle.past": [
+          "wanted"
+        ],
+        "participle.present": [
+          "wanting"
+        ]
+      },
+      "irregular": []
+    },
+    "verb:need": {
+      "headword": "need",
+      "partOfSpeech": "verb",
+      "forms": {
+        "base": [
+          "need"
+        ],
+        "present.singular.third": [
+          "needs"
+        ],
+        "past": [
+          "needed"
+        ],
+        "participle.past": [
+          "needed"
+        ],
+        "participle.present": [
+          "needing"
+        ]
+      },
+      "irregular": []
+    },
+    "verb:live": {
+      "headword": "live",
+      "partOfSpeech": "verb",
+      "forms": {
+        "base": [
+          "live"
+        ],
+        "present.singular.third": [
+          "lives"
+        ],
+        "past": [
+          "lived"
+        ],
+        "participle.past": [
+          "lived"
+        ],
+        "participle.present": [
+          "living"
+        ]
+      },
+      "irregular": []
+    },
+    "verb:work": {
+      "headword": "work",
+      "partOfSpeech": "verb",
+      "forms": {
+        "base": [
+          "work"
+        ],
+        "present.singular.third": [
+          "works"
+        ],
+        "past": [
+          "worked"
+        ],
+        "participle.past": [
+          "worked"
+        ],
+        "participle.present": [
+          "working"
+        ]
+      },
+      "irregular": []
+    },
+    "verb:play": {
+      "headword": "play",
+      "partOfSpeech": "verb",
+      "forms": {
+        "base": [
+          "play"
+        ],
+        "present.singular.third": [
+          "plays"
+        ],
+        "past": [
+          "played"
+        ],
+        "participle.past": [
+          "played"
+        ],
+        "participle.present": [
+          "playing"
+        ]
+      },
+      "irregular": []
+    },
+    "verb:eat": {
+      "headword": "eat",
+      "partOfSpeech": "verb",
+      "forms": {
+        "base": [
+          "eat"
+        ],
+        "present.singular.third": [
+          "eats"
+        ],
+        "past": [
+          "ate"
+        ],
+        "participle.past": [
+          "eaten"
+        ],
+        "participle.present": [
+          "eating"
+        ]
+      },
+      "irregular": [
+        [
+          "past",
+          "ate"
+        ],
+        [
+          "participle.past",
+          "eaten"
+        ]
+      ]
+    },
+    "verb:drink": {
+      "headword": "drink",
+      "partOfSpeech": "verb",
+      "forms": {
+        "base": [
+          "drink"
+        ],
+        "present.singular.third": [
+          "drinks"
+        ],
+        "past": [
+          "drank"
+        ],
+        "participle.past": [
+          "drunk"
+        ],
+        "participle.present": [
+          "drinking"
+        ]
+      },
+      "irregular": [
+        [
+          "past",
+          "drank"
+        ],
+        [
+          "participle.past",
+          "drunk"
+        ]
+      ]
+    },
+    "verb:go": {
+      "headword": "go",
+      "partOfSpeech": "verb",
+      "forms": {
+        "base": [
+          "go"
+        ],
+        "present.singular.third": [
+          "goes"
+        ],
+        "past": [
+          "went"
+        ],
+        "participle.past": [
+          "gone"
+        ],
+        "participle.present": [
+          "going"
+        ]
+      },
+      "irregular": [
+        [
+          "past",
+          "went"
+        ],
+        [
+          "participle.past",
+          "gone"
+        ]
+      ]
+    },
+    "verb:find": {
+      "headword": "find",
+      "partOfSpeech": "verb",
+      "forms": {
+        "base": [
+          "find"
+        ],
+        "present.singular.third": [
+          "finds"
+        ],
+        "past": [
+          "found"
+        ],
+        "participle.past": [
+          "found"
+        ],
+        "participle.present": [
+          "finding"
+        ]
+      },
+      "irregular": [
+        [
+          "past",
+          "found"
+        ],
+        [
+          "participle.past",
+          "found"
+        ]
+      ]
+    },
+    "verb:do": {
+      "headword": "do",
+      "partOfSpeech": "verb",
+      "forms": {
+        "base": [
+          "do"
+        ],
+        "present.singular.third": [
+          "does"
+        ],
+        "past": [
+          "did"
+        ],
+        "participle.past": [
+          "done"
+        ],
+        "participle.present": [
+          "doing"
+        ]
+      },
+      "irregular": [
+        [
+          "present.singular.third",
+          "does"
+        ],
+        [
+          "past",
+          "did"
+        ],
+        [
+          "participle.past",
+          "done"
+        ]
+      ]
+    },
+    "verb:know": {
+      "headword": "know",
+      "partOfSpeech": "verb",
+      "forms": {
+        "base": [
+          "know"
+        ],
+        "present.singular.third": [
+          "knows"
+        ],
+        "past": [
+          "knew"
+        ],
+        "participle.past": [
+          "known"
+        ],
+        "participle.present": [
+          "knowing"
+        ]
+      },
+      "irregular": [
+        [
+          "past",
+          "knew"
+        ],
+        [
+          "participle.past",
+          "known"
+        ]
+      ]
+    },
+    "verb:think": {
+      "headword": "think",
+      "partOfSpeech": "verb",
+      "forms": {
+        "base": [
+          "think"
+        ],
+        "present.singular.third": [
+          "thinks"
+        ],
+        "past": [
+          "thought"
+        ],
+        "participle.past": [
+          "thought"
+        ],
+        "participle.present": [
+          "thinking"
+        ]
+      },
+      "irregular": [
+        [
+          "past",
+          "thought"
+        ],
+        [
+          "participle.past",
+          "thought"
+        ]
+      ]
+    },
+    "verb:see": {
+      "headword": "see",
+      "partOfSpeech": "verb",
+      "forms": {
+        "base": [
+          "see"
+        ],
+        "present.singular.third": [
+          "sees"
+        ],
+        "past": [
+          "saw"
+        ],
+        "participle.past": [
+          "seen"
+        ],
+        "participle.present": [
+          "seeing"
+        ]
+      },
+      "irregular": [
+        [
+          "past",
+          "saw"
+        ],
+        [
+          "participle.past",
+          "seen"
+        ]
+      ]
+    },
+    "verb:read": {
+      "headword": "read",
+      "partOfSpeech": "verb",
+      "forms": {
+        "base": [
+          "read"
+        ],
+        "present.singular.third": [
+          "reads"
+        ],
+        "past": [
+          "read"
+        ],
+        "participle.past": [
+          "read"
+        ],
+        "participle.present": [
+          "reading"
+        ]
+      },
+      "irregular": [
+        [
+          "past",
+          "read"
+        ],
+        [
+          "participle.past",
+          "read"
+        ]
+      ]
+    },
+    "verb:write": {
+      "headword": "write",
+      "partOfSpeech": "verb",
+      "forms": {
+        "base": [
+          "write"
+        ],
+        "present.singular.third": [
+          "writes"
+        ],
+        "past": [
+          "wrote"
+        ],
+        "participle.past": [
+          "written"
+        ],
+        "participle.present": [
+          "writing"
+        ]
+      },
+      "irregular": [
+        [
+          "past",
+          "wrote"
+        ],
+        [
+          "participle.past",
+          "written"
+        ]
+      ]
+    },
+    "verb:understand": {
+      "headword": "understand",
+      "partOfSpeech": "verb",
+      "forms": {
+        "base": [
+          "understand"
+        ],
+        "present.singular.third": [
+          "understands"
+        ],
+        "past": [
+          "understood"
+        ],
+        "participle.past": [
+          "understood"
+        ],
+        "participle.present": [
+          "understanding"
+        ]
+      },
+      "irregular": [
+        [
+          "past",
+          "understood"
+        ],
+        [
+          "participle.past",
+          "understood"
+        ]
+      ]
+    },
+    "verb:mean": {
+      "headword": "mean",
+      "partOfSpeech": "verb",
+      "forms": {
+        "base": [
+          "mean"
+        ],
+        "present.singular.third": [
+          "means"
+        ],
+        "past": [
+          "meant"
+        ],
+        "participle.past": [
+          "meant"
+        ],
+        "participle.present": [
+          "meaning"
+        ]
+      },
+      "irregular": [
+        [
+          "past",
+          "meant"
+        ],
+        [
+          "participle.past",
+          "meant"
+        ]
+      ]
+    },
+    "verb:wash": {
+      "headword": "wash",
+      "partOfSpeech": "verb",
+      "forms": {
+        "base": [
+          "wash"
+        ],
+        "present.singular.third": [
+          "washes"
+        ],
+        "past": [
+          "washed"
+        ],
+        "participle.past": [
+          "washed"
+        ],
+        "participle.present": [
+          "washing"
+        ]
+      },
+      "irregular": []
+    },
+    "verb:clean": {
+      "headword": "clean",
+      "partOfSpeech": "verb",
+      "forms": {
+        "base": [
+          "clean"
+        ],
+        "present.singular.third": [
+          "cleans"
+        ],
+        "past": [
+          "cleaned"
+        ],
+        "participle.past": [
+          "cleaned"
+        ],
+        "participle.present": [
+          "cleaning"
+        ]
+      },
+      "irregular": []
+    },
+    "verb:cook": {
+      "headword": "cook",
+      "partOfSpeech": "verb",
+      "forms": {
+        "base": [
+          "cook"
+        ],
+        "present.singular.third": [
+          "cooks"
+        ],
+        "past": [
+          "cooked"
+        ],
+        "participle.past": [
+          "cooked"
+        ],
+        "participle.present": [
+          "cooking"
+        ]
+      },
+      "irregular": []
+    },
+    "verb:run": {
+      "headword": "run",
+      "partOfSpeech": "verb",
+      "forms": {
+        "base": [
+          "run"
+        ],
+        "present.singular.third": [
+          "runs"
+        ],
+        "past": [
+          "ran"
+        ],
+        "participle.past": [
+          "run"
+        ],
+        "participle.present": [
+          "running"
+        ]
+      },
+      "irregular": [
+        [
+          "past",
+          "ran"
+        ],
+        [
+          "participle.past",
+          "run"
+        ]
+      ]
+    },
+    "verb:walk": {
+      "headword": "walk",
+      "partOfSpeech": "verb",
+      "forms": {
+        "base": [
+          "walk"
+        ],
+        "present.singular.third": [
+          "walks"
+        ],
+        "past": [
+          "walked"
+        ],
+        "participle.past": [
+          "walked"
+        ],
+        "participle.present": [
+          "walking"
+        ]
+      },
+      "irregular": []
+    },
+    "verb:swim": {
+      "headword": "swim",
+      "partOfSpeech": "verb",
+      "forms": {
+        "base": [
+          "swim"
+        ],
+        "present.singular.third": [
+          "swims"
+        ],
+        "past": [
+          "swam"
+        ],
+        "participle.past": [
+          "swum"
+        ],
+        "participle.present": [
+          "swimming"
+        ]
+      },
+      "irregular": [
+        [
+          "past",
+          "swam"
+        ],
+        [
+          "participle.past",
+          "swum"
+        ]
+      ]
+    },
+    "verb:wear": {
+      "headword": "wear",
+      "partOfSpeech": "verb",
+      "forms": {
+        "base": [
+          "wear"
+        ],
+        "present.singular.third": [
+          "wears"
+        ],
+        "past": [
+          "wore"
+        ],
+        "participle.past": [
+          "worn"
+        ],
+        "participle.present": [
+          "wearing"
+        ]
+      },
+      "irregular": [
+        [
+          "past",
+          "wore"
+        ],
+        [
+          "participle.past",
+          "worn"
+        ]
+      ]
+    },
+    "verb:carry": {
+      "headword": "carry",
+      "partOfSpeech": "verb",
+      "forms": {
+        "base": [
+          "carry"
+        ],
+        "present.singular.third": [
+          "carries"
+        ],
+        "past": [
+          "carried"
+        ],
+        "participle.past": [
+          "carried"
+        ],
+        "participle.present": [
+          "carrying"
+        ]
+      },
+      "irregular": []
+    },
+    "verb:sleep": {
+      "headword": "sleep",
+      "partOfSpeech": "verb",
+      "forms": {
+        "base": [
+          "sleep"
+        ],
+        "present.singular.third": [
+          "sleeps"
+        ],
+        "past": [
+          "slept"
+        ],
+        "participle.past": [
+          "slept"
+        ],
+        "participle.present": [
+          "sleeping"
+        ]
+      },
+      "irregular": [
+        [
+          "past",
+          "slept"
+        ],
+        [
+          "participle.past",
+          "slept"
+        ]
+      ]
+    },
+    "verb:look": {
+      "headword": "look",
+      "partOfSpeech": "verb",
+      "forms": {
+        "base": [
+          "look"
+        ],
+        "present.singular.third": [
+          "looks"
+        ],
+        "past": [
+          "looked"
+        ],
+        "participle.past": [
+          "looked"
+        ],
+        "participle.present": [
+          "looking"
+        ]
+      },
+      "irregular": []
+    },
+    "verb:come": {
+      "headword": "come",
+      "partOfSpeech": "verb",
+      "forms": {
+        "base": [
+          "come"
+        ],
+        "present.singular.third": [
+          "comes"
+        ],
+        "past": [
+          "came"
+        ],
+        "participle.past": [
+          "come"
+        ],
+        "participle.present": [
+          "coming"
+        ]
+      },
+      "irregular": [
+        [
+          "past",
+          "came"
+        ],
+        [
+          "participle.past",
+          "come"
+        ]
+      ]
+    },
+    "verb:open": {
+      "headword": "open",
+      "partOfSpeech": "verb",
+      "forms": {
+        "base": [
+          "open"
+        ],
+        "present.singular.third": [
+          "opens"
+        ],
+        "past": [
+          "opened"
+        ],
+        "participle.past": [
+          "opened"
+        ],
+        "participle.present": [
+          "opening"
+        ]
+      },
+      "irregular": []
+    },
+    "verb:hear": {
+      "headword": "hear",
+      "partOfSpeech": "verb",
+      "forms": {
+        "base": [
+          "hear"
+        ],
+        "present.singular.third": [
+          "hears"
+        ],
+        "past": [
+          "heard"
+        ],
+        "participle.past": [
+          "heard"
+        ],
+        "participle.present": [
+          "hearing"
+        ]
+      },
+      "irregular": [
+        [
+          "past",
+          "heard"
+        ],
+        [
+          "participle.past",
+          "heard"
+        ]
+      ]
+    },
+    "verb:put": {
+      "headword": "put",
+      "partOfSpeech": "verb",
+      "forms": {
+        "base": [
+          "put"
+        ],
+        "present.singular.third": [
+          "puts"
+        ],
+        "past": [
+          "put"
+        ],
+        "participle.past": [
+          "put"
+        ],
+        "participle.present": [
+          "putting"
+        ]
+      },
+      "irregular": [
+        [
+          "past",
+          "put"
+        ],
+        [
+          "participle.past",
+          "put"
+        ]
+      ]
+    },
+    "verb:get": {
+      "headword": "get",
+      "partOfSpeech": "verb",
+      "forms": {
+        "base": [
+          "get"
+        ],
+        "present.singular.third": [
+          "gets"
+        ],
+        "past": [
+          "got"
+        ],
+        "participle.past": [
+          "got"
+        ],
+        "participle.present": [
+          "getting"
+        ]
+      },
+      "irregular": [
+        [
+          "past",
+          "got"
+        ],
+        [
+          "participle.past",
+          "got"
+        ]
+      ]
+    },
+    "verb:help": {
+      "headword": "help",
+      "partOfSpeech": "verb",
+      "forms": {
+        "base": [
+          "help"
+        ],
+        "present.singular.third": [
+          "helps"
+        ],
+        "past": [
+          "helped"
+        ],
+        "participle.past": [
+          "helped"
+        ],
+        "participle.present": [
+          "helping"
+        ]
+      },
+      "irregular": []
+    },
+    "verb:take": {
+      "headword": "take",
+      "partOfSpeech": "verb",
+      "forms": {
+        "base": [
+          "take"
+        ],
+        "present.singular.third": [
+          "takes"
+        ],
+        "past": [
+          "took"
+        ],
+        "participle.past": [
+          "taken"
+        ],
+        "participle.present": [
+          "taking"
+        ]
+      },
+      "irregular": [
+        [
+          "past",
+          "took"
+        ],
+        [
+          "participle.past",
+          "taken"
+        ]
+      ]
+    },
+    "verb:show": {
+      "headword": "show",
+      "partOfSpeech": "verb",
+      "forms": {
+        "base": [
+          "show"
+        ],
+        "present.singular.third": [
+          "shows"
+        ],
+        "past": [
+          "showed"
+        ],
+        "participle.past": [
+          "shown"
+        ],
+        "participle.present": [
+          "showing"
+        ]
+      },
+      "irregular": [
+        [
+          "participle.past",
+          "shown"
+        ]
+      ]
+    },
+    "verb:say": {
+      "headword": "say",
+      "partOfSpeech": "verb",
+      "forms": {
+        "base": [
+          "say"
+        ],
+        "present.singular.third": [
+          "says"
+        ],
+        "past": [
+          "said"
+        ],
+        "participle.past": [
+          "said"
+        ],
+        "participle.present": [
+          "saying"
+        ]
+      },
+      "irregular": [
+        [
+          "present.singular.third",
+          "says"
+        ],
+        [
+          "past",
+          "said"
+        ],
+        [
+          "participle.past",
+          "said"
+        ]
+      ]
+    },
+    "verb:have": {
+      "headword": "have",
+      "partOfSpeech": "verb",
+      "forms": {
+        "base": [
+          "have"
+        ],
+        "present.singular.third": [
+          "has"
+        ],
+        "past": [
+          "had"
+        ],
+        "participle.past": [
+          "had"
+        ],
+        "participle.present": [
+          "having"
+        ]
+      },
+      "irregular": [
+        [
+          "present.singular.third",
+          "has"
+        ],
+        [
+          "past",
+          "had"
+        ],
+        [
+          "participle.past",
+          "had"
+        ]
+      ]
+    },
+    "verb:start": {
+      "headword": "start",
+      "partOfSpeech": "verb",
+      "forms": {
+        "base": [
+          "start"
+        ],
+        "present.singular.third": [
+          "starts"
+        ],
+        "past": [
+          "started"
+        ],
+        "participle.past": [
+          "started"
+        ],
+        "participle.present": [
+          "starting"
+        ]
+      },
+      "irregular": []
+    },
+    "verb:finish": {
+      "headword": "finish",
+      "partOfSpeech": "verb",
+      "forms": {
+        "base": [
+          "finish"
+        ],
+        "present.singular.third": [
+          "finishes"
+        ],
+        "past": [
+          "finished"
+        ],
+        "participle.past": [
+          "finished"
+        ],
+        "participle.present": [
+          "finishing"
+        ]
+      },
+      "irregular": []
+    },
+    "verb:use": {
+      "headword": "use",
+      "partOfSpeech": "verb",
+      "forms": {
+        "base": [
+          "use"
+        ],
+        "present.singular.third": [
+          "uses"
+        ],
+        "past": [
+          "used"
+        ],
+        "participle.past": [
+          "used"
+        ],
+        "participle.present": [
+          "using"
+        ]
+      },
+      "irregular": []
+    },
+    "verb:visit": {
+      "headword": "visit",
+      "partOfSpeech": "verb",
+      "forms": {
+        "base": [
+          "visit"
+        ],
+        "present.singular.third": [
+          "visits"
+        ],
+        "past": [
+          "visited"
+        ],
+        "participle.past": [
+          "visited"
+        ],
+        "participle.present": [
+          "visiting"
+        ]
+      },
+      "irregular": []
+    },
+    "verb:stop": {
+      "headword": "stop",
+      "partOfSpeech": "verb",
+      "forms": {
+        "base": [
+          "stop"
+        ],
+        "present.singular.third": [
+          "stops"
+        ],
+        "past": [
+          "stopped"
+        ],
+        "participle.past": [
+          "stopped"
+        ],
+        "participle.present": [
+          "stopping"
+        ]
+      },
+      "irregular": []
+    },
+    "verb:change": {
+      "headword": "change",
+      "partOfSpeech": "verb",
+      "forms": {
+        "base": [
+          "change"
+        ],
+        "present.singular.third": [
+          "changes"
+        ],
+        "past": [
+          "changed"
+        ],
+        "participle.past": [
+          "changed"
+        ],
+        "participle.present": [
+          "changing"
+        ]
+      },
+      "irregular": []
+    },
+    "verb:buy": {
+      "headword": "buy",
+      "partOfSpeech": "verb",
+      "forms": {
+        "base": [
+          "buy"
+        ],
+        "present.singular.third": [
+          "buys"
+        ],
+        "past": [
+          "bought"
+        ],
+        "participle.past": [
+          "bought"
+        ],
+        "participle.present": [
+          "buying"
+        ]
+      },
+      "irregular": [
+        [
+          "past",
+          "bought"
+        ],
+        [
+          "participle.past",
+          "bought"
+        ]
+      ]
+    },
+    "verb:bring": {
+      "headword": "bring",
+      "partOfSpeech": "verb",
+      "forms": {
+        "base": [
+          "bring"
+        ],
+        "present.singular.third": [
+          "brings"
+        ],
+        "past": [
+          "brought"
+        ],
+        "participle.past": [
+          "brought"
+        ],
+        "participle.present": [
+          "bringing"
+        ]
+      },
+      "irregular": [
+        [
+          "past",
+          "brought"
+        ],
+        [
+          "participle.past",
+          "brought"
+        ]
+      ]
+    },
+    "verb:leave": {
+      "headword": "leave",
+      "partOfSpeech": "verb",
+      "forms": {
+        "base": [
+          "leave"
+        ],
+        "present.singular.third": [
+          "leaves"
+        ],
+        "past": [
+          "left"
+        ],
+        "participle.past": [
+          "left"
+        ],
+        "participle.present": [
+          "leaving"
+        ]
+      },
+      "irregular": [
+        [
+          "past",
+          "left"
+        ],
+        [
+          "participle.past",
+          "left"
+        ]
+      ]
+    },
+    "verb:lose": {
+      "headword": "lose",
+      "partOfSpeech": "verb",
+      "forms": {
+        "base": [
+          "lose"
+        ],
+        "present.singular.third": [
+          "loses"
+        ],
+        "past": [
+          "lost"
+        ],
+        "participle.past": [
+          "lost"
+        ],
+        "participle.present": [
+          "losing"
+        ]
+      },
+      "irregular": [
+        [
+          "past",
+          "lost"
+        ],
+        [
+          "participle.past",
+          "lost"
+        ]
+      ]
+    },
+    "verb:make": {
+      "headword": "make",
+      "partOfSpeech": "verb",
+      "forms": {
+        "base": [
+          "make"
+        ],
+        "present.singular.third": [
+          "makes"
+        ],
+        "past": [
+          "made"
+        ],
+        "participle.past": [
+          "made"
+        ],
+        "participle.present": [
+          "making"
+        ]
+      },
+      "irregular": [
+        [
+          "past",
+          "made"
+        ],
+        [
+          "participle.past",
+          "made"
+        ]
+      ]
+    },
+    "verb:remember": {
+      "headword": "remember",
+      "partOfSpeech": "verb",
+      "forms": {
+        "base": [
+          "remember"
+        ],
+        "present.singular.third": [
+          "remembers"
+        ],
+        "past": [
+          "remembered"
+        ],
+        "participle.past": [
+          "remembered"
+        ],
+        "participle.present": [
+          "remembering"
+        ]
+      },
+      "irregular": []
+    },
+    "verb:meet": {
+      "headword": "meet",
+      "partOfSpeech": "verb",
+      "forms": {
+        "base": [
+          "meet"
+        ],
+        "present.singular.third": [
+          "meets"
+        ],
+        "past": [
+          "met"
+        ],
+        "participle.past": [
+          "met"
+        ],
+        "participle.present": [
+          "meeting"
+        ]
+      },
+      "irregular": [
+        [
+          "past",
+          "met"
+        ],
+        [
+          "participle.past",
+          "met"
+        ]
+      ]
+    },
+    "verb:forget": {
+      "headword": "forget",
+      "partOfSpeech": "verb",
+      "forms": {
+        "base": [
+          "forget"
+        ],
+        "present.singular.third": [
+          "forgets"
+        ],
+        "past": [
+          "forgot"
+        ],
+        "participle.past": [
+          "forgotten"
+        ],
+        "participle.present": [
+          "forgetting"
+        ]
+      },
+      "irregular": [
+        [
+          "past",
+          "forgot"
+        ],
+        [
+          "participle.past",
+          "forgotten"
+        ]
+      ]
+    },
+    "verb:drop": {
+      "headword": "drop",
+      "partOfSpeech": "verb",
+      "forms": {
+        "base": [
+          "drop"
+        ],
+        "present.singular.third": [
+          "drops"
+        ],
+        "past": [
+          "dropped"
+        ],
+        "participle.past": [
+          "dropped"
+        ],
+        "participle.present": [
+          "dropping"
+        ]
+      },
+      "irregular": []
+    },
+    "verb:push": {
+      "headword": "push",
+      "partOfSpeech": "verb",
+      "forms": {
+        "base": [
+          "push"
+        ],
+        "present.singular.third": [
+          "pushes"
+        ],
+        "past": [
+          "pushed"
+        ],
+        "participle.past": [
+          "pushed"
+        ],
+        "participle.present": [
+          "pushing"
+        ]
+      },
+      "irregular": []
+    },
+    "verb:pull": {
+      "headword": "pull",
+      "partOfSpeech": "verb",
+      "forms": {
+        "base": [
+          "pull"
+        ],
+        "present.singular.third": [
+          "pulls"
+        ],
+        "past": [
+          "pulled"
+        ],
+        "participle.past": [
+          "pulled"
+        ],
+        "participle.present": [
+          "pulling"
+        ]
+      },
+      "irregular": []
+    },
+    "verb:press": {
+      "headword": "press",
+      "partOfSpeech": "verb",
+      "forms": {
+        "base": [
+          "press"
+        ],
+        "present.singular.third": [
+          "presses"
+        ],
+        "past": [
+          "pressed"
+        ],
+        "participle.past": [
+          "pressed"
+        ],
+        "participle.present": [
+          "pressing"
+        ]
+      },
+      "irregular": []
+    },
+    "verb:hurt": {
+      "headword": "hurt",
+      "partOfSpeech": "verb",
+      "forms": {
+        "base": [
+          "hurt"
+        ],
+        "present.singular.third": [
+          "hurts"
+        ],
+        "past": [
+          "hurt"
+        ],
+        "participle.past": [
+          "hurt"
+        ],
+        "participle.present": [
+          "hurting"
+        ]
+      },
+      "irregular": [
+        [
+          "past",
+          "hurt"
+        ],
+        [
+          "participle.past",
+          "hurt"
+        ]
+      ]
+    },
+    "verb:fall": {
+      "headword": "fall",
+      "partOfSpeech": "verb",
+      "forms": {
+        "base": [
+          "fall"
+        ],
+        "present.singular.third": [
+          "falls"
+        ],
+        "past": [
+          "fell"
+        ],
+        "participle.past": [
+          "fallen"
+        ],
+        "participle.present": [
+          "falling"
+        ]
+      },
+      "irregular": [
+        [
+          "past",
+          "fell"
+        ],
+        [
+          "participle.past",
+          "fallen"
+        ]
+      ]
+    },
+    "verb:break": {
+      "headword": "break",
+      "partOfSpeech": "verb",
+      "forms": {
+        "base": [
+          "break"
+        ],
+        "present.singular.third": [
+          "breaks"
+        ],
+        "past": [
+          "broke"
+        ],
+        "participle.past": [
+          "broken"
+        ],
+        "participle.present": [
+          "breaking"
+        ]
+      },
+      "irregular": [
+        [
+          "past",
+          "broke"
+        ],
+        [
+          "participle.past",
+          "broken"
+        ]
+      ]
+    },
+    "verbBe:be": {
+      "headword": "be",
+      "partOfSpeech": "verbBe",
+      "forms": {
+        "base": [
+          "be"
+        ],
+        "present.singular.first": [
+          "am"
+        ],
+        "present.singular.second": [
+          "are"
+        ],
+        "present.singular.third": [
+          "is"
+        ],
+        "present.plural": [
+          "are"
+        ],
+        "past.singular.firstThird": [
+          "was"
+        ],
+        "past.singular.second": [
+          "were"
+        ],
+        "past.plural": [
+          "were"
+        ],
+        "participle.past": [
+          "been"
+        ],
+        "participle.present": [
+          "being"
+        ]
+      },
+      "irregular": []
+    }
+  }
+}

@@ -1,5 +1,5 @@
 ---
-title: Капсула времени (s02e09)
+title: Капсула времени
 description: ''
 type: richVideo
 mediaLink: >-

@@ -5,11 +5,50 @@ forms:
     name: base form
 ---
 
-# 10
+# 11
+
+in
+on
+under
+near
+at
+from
+
+# 16
+
+of
+
+# 18
+
+with
+for
+
+# 21
+
+to
+
+# 22
+
+about
+
+# 31
 
 behind
-next to
+between
 
-# 12
+# 41
 
-at
+by
+
+# 43
+
+since
+
+# 46
+
+like
+
+# 48
+
+before
+after

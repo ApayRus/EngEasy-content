@@ -1,6 +1,6 @@
 ---
 type: richVideo
-title: Best Friend (s01e03)
+title: 1.3. Best Friend
 description: >-
   George feels left out when Peppa's best friend Suzy Sheep comes to play. They
   soon notice they need a patient for their pretend doctor game.

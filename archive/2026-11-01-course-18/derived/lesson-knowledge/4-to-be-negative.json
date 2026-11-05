@@ -1,0 +1,45 @@
+{
+  "generatedAt": "2026-11-01T17:15:11.548Z",
+  "lesson": 4,
+  "slug": "4-to-be-negative",
+  "path": [
+    "course",
+    "to-be-negative"
+  ],
+  "sourceFile": "content/pages/1-course/4-to-be-negative/en.md",
+  "grammarIntroductions": {
+    "verbBe.present.statement": 1,
+    "verbBe.present.contracted": 2,
+    "verbBe.present.question": 3,
+    "verbBe.present.negative": 4
+  },
+  "sentenceCount": 82,
+  "knowledge": {
+    "added": {
+      "grammar": [
+        "verbBe.present.negative"
+      ],
+      "morphology": []
+    },
+    "cumulative": {
+      "grammar": [
+        "verbBe.present.statement",
+        "verbBe.present.contracted",
+        "verbBe.present.question",
+        "verbBe.present.negative"
+      ],
+      "morphology": [
+        "verbBe.base",
+        "verbBe.present.singular.first",
+        "verbBe.present.singular.second",
+        "verbBe.present.singular.third",
+        "verbBe.present.plural",
+        "adjective.base",
+        "pronoun.subject",
+        "contraction.short",
+        "contraction.full",
+        "interjection.base"
+      ]
+    }
+  }
+}

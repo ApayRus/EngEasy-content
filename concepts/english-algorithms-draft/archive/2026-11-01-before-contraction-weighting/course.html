@@ -1,0 +1,1153 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="color-scheme" content="light">
+  <title>EngEasy — содержание курса</title>
+  <style>
+    :root { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Arial, sans-serif; color: #242929; background: #fff; font-synthesis: none; line-height: 1.55; }
+    * { box-sizing: border-box; }
+    html { scrollbar-gutter: stable; }
+    body { margin: 0; }
+    button, input { font: inherit; }
+    button { cursor: pointer; }
+    button:disabled { cursor: default; }
+    button, a, input { -webkit-tap-highlight-color: transparent; }
+    :focus-visible { outline: 3px solid #27877c; outline-offset: 4px; }
+    [hidden] { display: none !important; }
+    .sr-only { position: absolute; width: 1px; height: 1px; padding: 0; margin: -1px; overflow: hidden; clip-path: inset(50%); white-space: nowrap; border: 0; }
+    .page { max-width: 1032px; margin: 0 auto; padding: 0 36px 64px; }
+    .masthead { padding: 40px 0 24px; }
+    .brand { margin: 0 0 14px; font-size: 14px; font-weight: 650; }
+    .brand span { color: #777d7c; font-weight: 400; margin-left: 10px; }
+    h1 { margin: 0 0 8px; font-size: 32px; line-height: 1.25; font-weight: 650; overflow-wrap: anywhere; }
+    .summary { color: #6c7271; margin: 0; font-size: 15px; }
+    .summary span + span::before { content: "·"; margin: 0 10px; color: #a1a6a4; }
+    .search-bar { position: sticky; top: 0; z-index: 2; background: #fff; padding: 12px 0; border-bottom: 1px solid #dce3e0; display: flex; gap: 16px; align-items: center; }
+    .search-field { position: relative; flex: 1; min-width: 0; max-width: 530px; }
+    input { width: 100%; height: 44px; padding: 0 44px 0 14px; border: 1px solid #cfd8d4; border-radius: 6px; background: #fafcfb; color: #242929; }
+    input::placeholder { color: #757e79; opacity: 1; }
+    .icon-button { display: inline-grid; place-items: center; width: 40px; height: 40px; padding: 0; border: 0; border-radius: 5px; background: transparent; color: #49564f; font-size: 25px; line-height: 1; flex-shrink: 0; }
+    .icon-button:hover:not(:disabled) { background: #edf2ef; }
+    .clear-search { position: absolute; right: 2px; top: 2px; }
+    .results { margin-left: auto; font-size: 13px; color: #737c77; font-variant-numeric: tabular-nums; white-space: nowrap; }
+    .lessons { list-style: none; padding: 0; margin: 0; }
+    .lesson { display: grid; grid-template-columns: 34px minmax(0, 1fr) 99px; gap: 22px; align-items: start; padding: 25px 0; border-bottom: 1px solid #e6eae7; scroll-margin-top: 90px; }
+    .lesson-number { color: #858c88; font-size: 14px; padding-top: 1px; font-variant-numeric: tabular-nums; }
+    .lesson-meta { display: flex; gap: 14px; color: #858b88; font-size: 12px; margin-bottom: 6px; }
+    .lesson-kind.syntax { color: #36786c; }
+    .lesson-kind.morphology { color: #95615f; }
+    .lesson-kind.lexicon { color: #766a43; }
+    .lesson h2 { font-size: 18px; font-weight: 600; margin: 0 0 8px; line-height: 1.45; overflow-wrap: anywhere; }
+    .words { margin: 0; color: #5f6862; font-size: 16px; overflow-wrap: anywhere; }
+    .senses { color: #727b76; font-size: 13px; margin: 8px 0 0; overflow-wrap: anywhere; }
+    .contractions, .forms { color: #5f6862; font-size: 13px; margin: 8px 0 0; overflow-wrap: anywhere; }
+    .theory-button { display: flex; align-items: center; justify-content: space-between; gap: 12px; min-height: 44px; margin-top: 20px; padding: 8px 4px 8px 8px; border: 0; background: transparent; color: #226c5f; border-radius: 4px; font-size: 14px; font-weight: 600; }
+    .theory-button:hover { background: #f0f6f2; }
+    .theory-button span { font-size: 20px; }
+    .empty { margin: 60px 0; color: #767d79; text-align: center; }
+    dialog { width: min(800px, calc(100% - 48px)); max-height: calc(100dvh - 64px); padding: 0; margin: auto; border: 1px solid #dce2de; border-radius: 8px; background: white; color: #242929; box-shadow: 0 20px 70px #15231b33; overflow: hidden; }
+    dialog[open] { display: flex; flex-direction: column; }
+    dialog::backdrop { background: #17221cc4; }
+    .modal-toolbar { display: flex; align-items: center; justify-content: space-between; flex-shrink: 0; min-height: 62px; padding: 10px 18px 10px 32px; border-bottom: 1px solid #e3e9e5; }
+    .counter { color: #707a73; font-size: 13px; font-variant-numeric: tabular-nums; }
+    .theory-scroll { overflow-y: auto; overscroll-behavior: contain; min-height: 0; padding: 26px 40px 34px; scrollbar-gutter: stable; }
+    .theory-scroll h2 { font-size: 25px; line-height: 1.35; font-weight: 650; margin: 0 0 20px; overflow-wrap: anywhere; }
+    .theory-scroll h3 { font-size: 18px; line-height: 1.4; font-weight: 650; margin: 27px 0 12px; }
+    .theory-scroll p { margin: 12px 0; overflow-wrap: anywhere; }
+    .theory-scroll ul, .theory-scroll ol { padding-left: 24px; margin: 12px 0; }
+    .theory-scroll li { margin: 7px 0; overflow-wrap: anywhere; }
+    .theory-scroll strong { font-weight: 650; }
+    .theory-scroll blockquote { margin: 14px 0 0; border-left: 3px solid #509d7c; padding: 3px 0 3px 18px; color: #354f41; }
+    .theory-scroll blockquote p { margin: 8px 0; }
+    .theory-scroll code { background: #f0f3f1; border-radius: 3px; padding: 2px 4px; font-size: 14px; }
+    .theory-scroll pre { overflow-x: auto; white-space: pre-wrap; overflow-wrap: anywhere; }
+    .theory-scroll a { color: #226c5f; }
+    .theory-scroll details { margin-top: 24px; }
+    .theory-scroll summary { cursor: pointer; color: #226c5f; font-size: 14px; padding: 8px 0; }
+    .modal-footer { min-height: 58px; flex-shrink: 0; border-top: 1px solid #e3e9e5; padding: 8px 20px; display: flex; align-items: center; justify-content: space-between; }
+    .modal-footer button { min-height: 40px; padding: 8px 12px; color: #476052; background: transparent; border: 0; border-radius: 4px; font-size: 14px; }
+    .modal-footer button:hover:not(:disabled) { background: #edf2ef; }
+    .modal-footer button:disabled { opacity: .35; }
+    @media (max-width: 600px) {
+      .page { padding: 0 18px 36px; }
+      .masthead { padding-top: 24px; }
+      h1 { font-size: 27px; }
+      .search-bar { gap: 8px; }
+      .results { font-size: 12px; }
+      .lesson { grid-template-columns: 26px minmax(0, 1fr); gap: 4px 12px; padding: 22px 0 16px; }
+      .lesson h2 { font-size: 17px; }
+      .theory-button { grid-column: 2; margin-top: 4px; width: 100px; }
+      dialog { width: calc(100% - 16px); max-height: calc(100dvh - 24px); }
+      .modal-toolbar { min-height: 56px; padding: 8px 10px 8px 20px; }
+      .theory-scroll { padding: 20px 20px 28px; }
+      .theory-scroll h2 { font-size: 22px; }
+      .theory-scroll h3 { font-size: 17px; }
+      .modal-footer { padding: 8px; }
+    }
+    @media print {
+      .search-bar, .theory-button, dialog { display: none !important; }
+      .lesson { break-inside: avoid; }
+    }
+  </style>
+</head>
+<body>
+  <main class="page">
+    <header class="masthead">
+      <p class="brand">EngEasy <span>Редакция от 1 ноября 2026 г.</span></p>
+      <h1>Темы и слова</h1>
+      <p class="summary"><span>Уроков: 55</span><span>Новых слов: 572</span></p>
+    </header>
+    <div class="search-bar" role="search">
+      <div class="search-field">
+        <label class="sr-only" for="search">Поиск по темам, словам и номеру урока</label>
+        <input id="search" type="text" placeholder="Найти тему или слово" autocomplete="off" spellcheck="false" aria-controls="lessons">
+        <button id="clear-search" class="icon-button clear-search" type="button" aria-label="Очистить поиск" title="Очистить поиск" hidden>×</button>
+      </div>
+      <span class="results" id="results" role="status" aria-live="polite">55 / 55</span>
+    </div>
+    <noscript><p>Для открытия теории в модальном окне включите JavaScript.</p></noscript>
+    <ol class="lessons" id="lessons"><li class="lesson" id="lesson-1" data-index="0" data-search="1 Am / is / are: называем признак Между человеком и его признаком ставим am, is или are. Форму выбираем по тому, о ком говорим: I am, he / she / it is, you / we / they are. Здесь используем только полное написание. I you he she it we they be big small   am, is, are   ">
+      <span class="lesson-number" aria-hidden="true">01</span>
+      <div class="lesson-details">
+        <div class="lesson-meta"><span class="lesson-kind syntax">Конструкция</span><span>10 слов</span></div>
+        <h2><span class="sr-only">Урок 1. </span>Am / is / are: называем признак</h2>
+        <p class="words" lang="en">I, you, he, she, it, we, they, be, big, small</p>
+        
+        
+        <p class="forms"><span>Новые формы:</span> <span lang="en">am, is, are</span></p>
+        
+        
+        
+        
+      </div>
+      <button class="theory-button" type="button" data-open="0" aria-haspopup="dialog" aria-controls="theory-dialog" aria-label="Теория урока 1">Теория <span aria-hidden="true">→</span></button>
+    </li>
+<li class="lesson" id="lesson-2" data-index="1" data-search="2 Are you ready? I am not ready: вопрос и отрицание В вопросе am / is / are ставим перед тем, о ком спрашиваем. Для отрицания добавляем not после этой формы. На Are you ready? отвечаем о себе: Yes, I am. yes no not good bad ready red blue green happy      ">
+      <span class="lesson-number" aria-hidden="true">02</span>
+      <div class="lesson-details">
+        <div class="lesson-meta"><span class="lesson-kind syntax">Конструкция</span><span>10 слов</span></div>
+        <h2><span class="sr-only">Урок 2. </span>Are you ready? I am not ready: вопрос и отрицание</h2>
+        <p class="words" lang="en">yes, no, not, good, bad, ready, red, blue, green, happy</p>
+        
+        
+        
+        
+        
+        
+        
+      </div>
+      <button class="theory-button" type="button" data-open="1" aria-haspopup="dialog" aria-controls="theory-dialog" aria-label="Теория урока 2">Теория <span aria-hidden="true">→</span></button>
+    </li>
+<li class="lesson" id="lesson-3" data-index="2" data-search="3 I&#39;m / you&#39;re / isn&#39;t / aren&#39;t: сокращения be Местоимение и am / is / are можно соединить: I am становится I&#39;m. Is not и are not сокращаются до isn&#39;t и aren&#39;t. Апостроф обозначает пропущенные буквы; смысл не меняется. tired busy hungry angry afraid kind strong weak funny sad  I&#39;m = I am; you&#39;re = you are; he&#39;s = he is; she&#39;s = she is; it&#39;s = it is; we&#39;re = we are; they&#39;re = they are; isn&#39;t = is not; aren&#39;t = are not    ">
+      <span class="lesson-number" aria-hidden="true">03</span>
+      <div class="lesson-details">
+        <div class="lesson-meta"><span class="lesson-kind morphology">Морфология</span><span>10 слов</span></div>
+        <h2><span class="sr-only">Урок 3. </span>I&#39;m / you&#39;re / isn&#39;t / aren&#39;t: сокращения be</h2>
+        <p class="words" lang="en">tired, busy, hungry, angry, afraid, kind, strong, weak, funny, sad</p>
+        
+        <p class="contractions"><span>Сокращения:</span> <span lang="en">I&#39;m = I am; you&#39;re = you are; he&#39;s = he is; she&#39;s = she is; it&#39;s = it is; we&#39;re = we are; they&#39;re = they are; isn&#39;t = is not; aren&#39;t = are not</span></p>
+        
+        
+        
+        
+        
+      </div>
+      <button class="theory-button" type="button" data-open="2" aria-haspopup="dialog" aria-controls="theory-dialog" aria-label="Теория урока 3">Теория <span aria-hidden="true">→</span></button>
+    </li>
+<li class="lesson" id="lesson-4" data-index="3" data-search="4 A / an: один предмет или человек Перед названием одного неопределённого исчисляемого предмета ставим a или an. Выбор зависит от первого звука следующего слова: a teacher, an apple. Прилагательное ставим перед названием предмета. a an friend student teacher doctor boy girl apple egg      ">
+      <span class="lesson-number" aria-hidden="true">04</span>
+      <div class="lesson-details">
+        <div class="lesson-meta"><span class="lesson-kind syntax">Конструкция</span><span>10 слов</span></div>
+        <h2><span class="sr-only">Урок 4. </span>A / an: один предмет или человек</h2>
+        <p class="words" lang="en">a, an, friend, student, teacher, doctor, boy, girl, apple, egg</p>
+        
+        
+        
+        
+        
+        
+        
+      </div>
+      <button class="theory-button" type="button" data-open="3" aria-haspopup="dialog" aria-controls="theory-dialog" aria-label="Теория урока 4">Теория <span aria-hidden="true">→</span></button>
+    </li>
+<li class="lesson" id="lesson-5" data-index="4" data-search="5 Books, boxes, batteries, shelves: модели множественного числа Обычно для нескольких предметов добавляем -s, после определённых окончаний — -es. Согласная перед -y даёт -ies, а у некоторых слов -f / -fe меняется на -ves. Это не означает, что каждое слово на -f меняется одинаково. book bag key box watch bus battery shelf knife class      ">
+      <span class="lesson-number" aria-hidden="true">05</span>
+      <div class="lesson-details">
+        <div class="lesson-meta"><span class="lesson-kind morphology">Морфология</span><span>10 слов</span></div>
+        <h2><span class="sr-only">Урок 5. </span>Books, boxes, batteries, shelves: модели множественного числа</h2>
+        <p class="words" lang="en">book, bag, key, box, watch, bus, battery, shelf, knife, class</p>
+        
+        
+        
+        
+        
+        
+        
+      </div>
+      <button class="theory-button" type="button" data-open="4" aria-haspopup="dialog" aria-controls="theory-dialog" aria-label="Теория урока 5">Теория <span aria-hidden="true">→</span></button>
+    </li>
+<li class="lesson" id="lesson-6" data-index="5" data-search="6 Children, people, feet: особые формы числа У некоторых существительных особое множественное число: child — children, person — people. У fish и sheep форма может не меняться. Clothes употребляется как множественное число. Частые исключения рассматриваем вместе. child person man woman foot tooth mouse fish sheep clothes      ">
+      <span class="lesson-number" aria-hidden="true">06</span>
+      <div class="lesson-details">
+        <div class="lesson-meta"><span class="lesson-kind morphology">Морфология</span><span>10 слов</span></div>
+        <h2><span class="sr-only">Урок 6. </span>Children, people, feet: особые формы числа</h2>
+        <p class="words" lang="en">child, person, man, woman, foot, tooth, mouse, fish, sheep, clothes</p>
+        
+        
+        
+        
+        
+        
+        
+      </div>
+      <button class="theory-button" type="button" data-open="5" aria-haspopup="dialog" aria-controls="theory-dialog" aria-label="Теория урока 6">Теория <span aria-hidden="true">→</span></button>
+    </li>
+<li class="lesson" id="lesson-7" data-index="6" data-search="7 This / that / these / those: этот, тот, эти, те This / that указывают на один предмет, these / those — на несколько. This / these обычно относятся к тому, что ближе, that / those — к тому, что дальше. Можно указывать отдельно или перед названием предмета. this that these those old new hot cold black white colour  that&#39;s = that is    ">
+      <span class="lesson-number" aria-hidden="true">07</span>
+      <div class="lesson-details">
+        <div class="lesson-meta"><span class="lesson-kind syntax">Конструкция</span><span>11 слов</span></div>
+        <h2><span class="sr-only">Урок 7. </span>This / that / these / those: этот, тот, эти, те</h2>
+        <p class="words" lang="en">this, that, these, those, old, new, hot, cold, black, white, colour</p>
+        
+        <p class="contractions"><span>Сокращения:</span> <span lang="en">that&#39;s = that is</span></p>
+        
+        
+        
+        
+        
+      </div>
+      <button class="theory-button" type="button" data-open="6" aria-haspopup="dialog" aria-controls="theory-dialog" aria-label="Теория урока 7">Теория <span aria-hidden="true">→</span></button>
+    </li>
+<li class="lesson" id="lesson-8" data-index="7" data-search="8 The: понятно, о каком предмете речь The ставим, когда собеседнику понятно, какой предмет имеется в виду. Артикль не меняется при множественном числе. Для первого неопределённого упоминания одного предмета подходит a / an, для конкретного — the. the room house kitchen bedroom door window floor garden tree open      ">
+      <span class="lesson-number" aria-hidden="true">08</span>
+      <div class="lesson-details">
+        <div class="lesson-meta"><span class="lesson-kind syntax">Конструкция</span><span>11 слов</span></div>
+        <h2><span class="sr-only">Урок 8. </span>The: понятно, о каком предмете речь</h2>
+        <p class="words" lang="en">the, room, house, kitchen, bedroom, door, window, floor, garden, tree, open</p>
+        
+        
+        
+        
+        
+        
+        
+      </div>
+      <button class="theory-button" type="button" data-open="7" aria-haspopup="dialog" aria-controls="theory-dialog" aria-label="Теория урока 8">Теория <span aria-hidden="true">→</span></button>
+    </li>
+<li class="lesson" id="lesson-9" data-index="8" data-search="9 My / your / his / her / its / our / their: чей предмет Перед названием предмета указываем владельца. My, your, his, her, its, our и their выбираем по владельцу, а не по числу предметов. Перед таким сочетанием не ставим артикль. my your his her its our their mother father brother sister      ">
+      <span class="lesson-number" aria-hidden="true">09</span>
+      <div class="lesson-details">
+        <div class="lesson-meta"><span class="lesson-kind morphology">Морфология</span><span>11 слов</span></div>
+        <h2><span class="sr-only">Урок 9. </span>My / your / his / her / its / our / their: чей предмет</h2>
+        <p class="words" lang="en">my, your, his, her, its, our, their, mother, father, brother, sister</p>
+        
+        
+        
+        
+        
+        
+        
+      </div>
+      <button class="theory-button" type="button" data-open="8" aria-haspopup="dialog" aria-controls="theory-dialog" aria-label="Теория урока 9">Теория <span aria-hidden="true">→</span></button>
+    </li>
+<li class="lesson" id="lesson-10" data-index="9" data-search="10 Zero — ten: числа 0–10 Число перед названием показывает количество. После one используем единственное число, после zero и чисел от two — множественное. Количество предметов не требует автоматически менять число их владельцев или мест. Названия чисел от zero до ten запоминаем как исходные основы. zero one two three four five six seven eight nine ten      ">
+      <span class="lesson-number" aria-hidden="true">10</span>
+      <div class="lesson-details">
+        <div class="lesson-meta"><span class="lesson-kind morphology">Морфология</span><span>11 слов</span></div>
+        <h2><span class="sr-only">Урок 10. </span>Zero — ten: числа 0–10</h2>
+        <p class="words" lang="en">zero, one, two, three, four, five, six, seven, eight, nine, ten</p>
+        
+        
+        
+        
+        
+        
+        
+      </div>
+      <button class="theory-button" type="button" data-open="9" aria-haspopup="dialog" aria-controls="theory-dialog" aria-label="Теория урока 10">Теория <span aria-hidden="true">→</span></button>
+    </li>
+<li class="lesson" id="lesson-11" data-index="10" data-search="11 Eleven — twenty: числа 11–20 Для обычных названий 13–19 добавляем -teen к основе: six — sixteen, seven — seventeen. Eleven, twelve, thirteen, fifteen и eighteen запоминаем отдельно; twenty — основа следующего десятка. Возраст можно назвать числом после be, с years old или без него. Предсказуемые fourteen, sixteen, seventeen и nineteen не считаем новыми словами. eleven twelve thirteen fifteen eighteen twenty day year hour minute fourteen sixteen seventeen nineteen      ">
+      <span class="lesson-number" aria-hidden="true">11</span>
+      <div class="lesson-details">
+        <div class="lesson-meta"><span class="lesson-kind morphology">Морфология</span><span>10 слов</span></div>
+        <h2><span class="sr-only">Урок 11. </span>Eleven — twenty: числа 11–20</h2>
+        <p class="words" lang="en">eleven, twelve, thirteen, fifteen, eighteen, twenty, day, year, hour, minute</p>
+        <p class="forms derived-words"><span>По правилу:</span> <span lang="en">fourteen, sixteen, seventeen, nineteen</span></p>
+        
+        
+        
+        
+        
+        
+      </div>
+      <button class="theory-button" type="button" data-open="10" aria-haspopup="dialog" aria-controls="theory-dialog" aria-label="Теория урока 11">Теория <span aria-hidden="true">→</span></button>
+    </li>
+<li class="lesson" id="lesson-12" data-index="11" data-search="12 Thirty-five / two hundred: собираем составные числа Чтобы получить десяток, заменяем -teen на -ty: thirteen — thirty, fifteen — fifty, eighteen — eighty. Forty запоминаем как исключение. Затем собираем число от крупных частей к мелким: twenty-one, two hundred thirty-five. Hundred — сто, thousand — тысяча, million — миллион, billion — миллиард; в точном числе эти названия не получают -s. На письме десятки и единицы соединяем дефисом. forty hundred thousand million billion week month money number time thirty fifty sixty seventy eighty ninety      ">
+      <span class="lesson-number" aria-hidden="true">12</span>
+      <div class="lesson-details">
+        <div class="lesson-meta"><span class="lesson-kind syntax">Конструкция</span><span>10 слов</span></div>
+        <h2><span class="sr-only">Урок 12. </span>Thirty-five / two hundred: собираем составные числа</h2>
+        <p class="words" lang="en">forty, hundred, thousand, million, billion, week, month, money, number, time</p>
+        <p class="forms derived-words"><span>По правилу:</span> <span lang="en">thirty, fifty, sixty, seventy, eighty, ninety</span></p>
+        
+        
+        
+        
+        
+        
+      </div>
+      <button class="theory-button" type="button" data-open="11" aria-haspopup="dialog" aria-controls="theory-dialog" aria-label="Теория урока 12">Теория <span aria-hidden="true">→</span></button>
+    </li>
+<li class="lesson" id="lesson-13" data-index="12" data-search="13 Сравнение и превосходство: -er / -est, more / most Для сравнения используем сравнительную степень и при необходимости than. Для выделения среди группы — превосходную, обычно с the. Короткие прилагательные часто получают -er / -est, длинные — more / most; изменения написания входят в стандартный алгоритм. than more most easy hard heavy long short young interesting expensive cheap      ">
+      <span class="lesson-number" aria-hidden="true">13</span>
+      <div class="lesson-details">
+        <div class="lesson-meta"><span class="lesson-kind morphology">Морфология</span><span>12 слов</span></div>
+        <h2><span class="sr-only">Урок 13. </span>Сравнение и превосходство: -er / -est, more / most</h2>
+        <p class="words" lang="en">than, more, most, easy, hard, heavy, long, short, young, interesting, expensive, cheap</p>
+        
+        
+        
+        
+        
+        
+        
+      </div>
+      <button class="theory-button" type="button" data-open="12" aria-haspopup="dialog" aria-controls="theory-dialog" aria-label="Теория урока 13">Теория <span aria-hidden="true">→</span></button>
+    </li>
+<li class="lesson" id="lesson-14" data-index="13" data-search="14 Better / best, worse / worst, less / least: исключения Good — better — best и bad — worse — worst запоминаем как особые формы. Far допускает farther / further. Much / many дают more / most, little в значении количества — less / least; elder / eldest имеют ограниченное употребление старшинства. far favourite much many little enough other another same different more: больше по количеству; не только усиление прилагательного; most: больше всего по количеству     ">
+      <span class="lesson-number" aria-hidden="true">14</span>
+      <div class="lesson-details">
+        <div class="lesson-meta"><span class="lesson-kind morphology">Морфология</span><span>10 слов</span></div>
+        <h2><span class="sr-only">Урок 14. </span>Better / best, worse / worst, less / least: исключения</h2>
+        <p class="words" lang="en">far, favourite, much, many, little, enough, other, another, same, different</p>
+        
+        
+        
+        
+        
+        
+        <p class="senses">Новое значение: more: больше по количеству; не только усиление прилагательного; most: больше всего по количеству</p>
+      </div>
+      <button class="theory-button" type="button" data-open="13" aria-haspopup="dialog" aria-controls="theory-dialog" aria-label="Теория урока 14">Теория <span aria-hidden="true">→</span></button>
+    </li>
+<li class="lesson" id="lesson-15" data-index="14" data-search="15 And / but / or / so: связываем простые мысли And соединяет, but противопоставляет, or предлагает альтернативу, so связывает причину и следствие. Very / really усиливают признак, also / too добавляют факт. Здесь too означает «тоже», а не чрезмерность. and but or so very really also too only even      ">
+      <span class="lesson-number" aria-hidden="true">15</span>
+      <div class="lesson-details">
+        <div class="lesson-meta"><span class="lesson-kind syntax">Конструкция</span><span>10 слов</span></div>
+        <h2><span class="sr-only">Урок 15. </span>And / but / or / so: связываем простые мысли</h2>
+        <p class="words" lang="en">and, but, or, so, very, really, also, too, only, even</p>
+        
+        
+        
+        
+        
+        
+        
+      </div>
+      <button class="theory-button" type="button" data-open="14" aria-haspopup="dialog" aria-controls="theory-dialog" aria-label="Теория урока 15">Теория <span aria-hidden="true">→</span></button>
+    </li>
+<li class="lesson" id="lesson-16" data-index="15" data-search="16 What / who / where / when / why / how / which / whose: вопросы с be Вопросительное слово ставим перед am / is / are. What спрашивает, что это или какой признак, who — кто, where — где, when — когда, why — почему, how — как. Which выделяет вариант из понятного выбора, whose спрашивает владельца. Because начинает ответ о причине; here и today дают первые ответы о месте и времени. what who where when why how which whose because name today here what: какой перед существительным в открытом вопросе what&#39;s = what is; where&#39;s = where is; who&#39;s = who is    ">
+      <span class="lesson-number" aria-hidden="true">16</span>
+      <div class="lesson-details">
+        <div class="lesson-meta"><span class="lesson-kind syntax">Конструкция</span><span>12 слов</span></div>
+        <h2><span class="sr-only">Урок 16. </span>What / who / where / when / why / how / which / whose: вопросы с be</h2>
+        <p class="words" lang="en">what, who, where, when, why, how, which, whose, because, name, today, here</p>
+        
+        <p class="contractions"><span>Сокращения:</span> <span lang="en">what&#39;s = what is; where&#39;s = where is; who&#39;s = who is</span></p>
+        
+        
+        
+        
+        <p class="senses">Новое значение: what: какой перед существительным в открытом вопросе</p>
+      </div>
+      <button class="theory-button" type="button" data-open="15" aria-haspopup="dialog" aria-controls="theory-dialog" aria-label="Теория урока 16">Теория <span aria-hidden="true">→</span></button>
+    </li>
+<li class="lesson" id="lesson-17" data-index="16" data-search="17 Where is it? Место: in / on / under / near / behind / at Предлог показывает место или направление относительно другого предмета: in / on / under / near / at. From называет исходную точку, to — направление. Here — здесь, there — там. At home / at school используются без артикля. in on under near at from to there home school park there: там: самостоятельное указание места     ">
+      <span class="lesson-number" aria-hidden="true">17</span>
+      <div class="lesson-details">
+        <div class="lesson-meta"><span class="lesson-kind syntax">Конструкция</span><span>11 слов</span></div>
+        <h2><span class="sr-only">Урок 17. </span>Where is it? Место: in / on / under / near / behind / at</h2>
+        <p class="words" lang="en">in, on, under, near, at, from, to, there, home, school, park</p>
+        
+        
+        
+        
+        
+        
+        <p class="senses">Новое значение: there: там: самостоятельное указание места</p>
+      </div>
+      <button class="theory-button" type="button" data-open="16" aria-haspopup="dialog" aria-controls="theory-dialog" aria-label="Теория урока 17">Теория <span aria-hidden="true">→</span></button>
+    </li>
+<li class="lesson" id="lesson-18" data-index="17" data-search="18 There is / there are: что где-то есть There is / there are сообщает о наличии. Is подходит к одному предмету или неисчисляемому названию, are — к нескольким. Some обозначает неопределённое количество, any часто используется в вопросах и отрицаниях. Это не просто перевод слова «там». В a cup of water предлог of связывает ёмкость с содержимым. some any of water cup table chair food milk bread there: вводит сообщение о наличии, не просто переводится «там» there&#39;s = there is    ">
+      <span class="lesson-number" aria-hidden="true">18</span>
+      <div class="lesson-details">
+        <div class="lesson-meta"><span class="lesson-kind syntax">Конструкция</span><span>10 слов</span></div>
+        <h2><span class="sr-only">Урок 18. </span>There is / there are: что где-то есть</h2>
+        <p class="words" lang="en">some, any, of, water, cup, table, chair, food, milk, bread</p>
+        
+        <p class="contractions"><span>Сокращения:</span> <span lang="en">there&#39;s = there is</span></p>
+        
+        
+        
+        
+        <p class="senses">Новое значение: there: вводит сообщение о наличии, не просто переводится «там»</p>
+      </div>
+      <button class="theory-button" type="button" data-open="17" aria-haspopup="dialog" aria-controls="theory-dialog" aria-label="Теория урока 18">Теория <span aria-hidden="true">→</span></button>
+    </li>
+<li class="lesson" id="lesson-19" data-index="18" data-search="19 Present Simple: обычные действия и -s с he / she / it Present Simple описывает привычки и общие факты. С I / you / we / they используем исходную форму; с he / she / it — форму с -s или подходящим вариантом окончания. Always и sometimes обозначают частоту. like want need live work play eat drink go find always sometimes home: домой / дома без предлога с go / come / live     ">
+      <span class="lesson-number" aria-hidden="true">19</span>
+      <div class="lesson-details">
+        <div class="lesson-meta"><span class="lesson-kind syntax">Конструкция</span><span>12 слов</span></div>
+        <h2><span class="sr-only">Урок 19. </span>Present Simple: обычные действия и -s с he / she / it</h2>
+        <p class="words" lang="en">like, want, need, live, work, play, eat, drink, go, find, always, sometimes</p>
+        
+        
+        
+        
+        
+        
+        <p class="senses">Новое значение: home: домой / дома без предлога с go / come / live</p>
+      </div>
+      <button class="theory-button" type="button" data-open="18" aria-haspopup="dialog" aria-controls="theory-dialog" aria-label="Теория урока 19">Теория <span aria-hidden="true">→</span></button>
+    </li>
+<li class="lesson" id="lesson-20" data-index="19" data-search="20 Present Simple: вопросы и отрицания с do / does Вопрос и отрицание обычного действия строим с do / does. После does основной глагол не получает -s. Who в роли исполнителя не требует обычной перестановки с do. Можно кратко показать содержание мысли после think / know с that («что»), без согласования времён. do know think see hear read write understand mean English word come that: что: вводит содержание мысли; in: язык текста и речи: in English; English: английский: характеристика языка книги или текста don&#39;t = do not; doesn&#39;t = does not does   ">
+      <span class="lesson-number" aria-hidden="true">20</span>
+      <div class="lesson-details">
+        <div class="lesson-meta"><span class="lesson-kind syntax">Конструкция</span><span>12 слов</span></div>
+        <h2><span class="sr-only">Урок 20. </span>Present Simple: вопросы и отрицания с do / does</h2>
+        <p class="words" lang="en">do, know, think, see, hear, read, write, understand, mean, English, word, come</p>
+        
+        <p class="contractions"><span>Сокращения:</span> <span lang="en">don&#39;t = do not; doesn&#39;t = does not</span></p>
+        <p class="forms"><span>Новые формы:</span> <span lang="en">does</span></p>
+        
+        
+        
+        <p class="senses">Новое значение: that: что: вводит содержание мысли; in: язык текста и речи: in English; English: английский: характеристика языка книги или текста</p>
+      </div>
+      <button class="theory-button" type="button" data-open="19" aria-haspopup="dialog" aria-controls="theory-dialog" aria-label="Теория урока 20">Теория <span aria-hidden="true">→</span></button>
+    </li>
+<li class="lesson" id="lesson-21" data-index="20" data-search="21 Present Continuous: am / is / are + -ing Для действия в процессе сейчас или в текущий период используем am / is / are + -ing. Вопрос начинается с am / is / are, отрицание содержит not. Коротко сопоставляем привычку и текущий процесс, без обзора всех времён. now wash clean cook run walk swim wear carry sleep look open: открывать: действие, а не признак «открытый»; clean: чистый: признак, а не действие «чистить»     ">
+      <span class="lesson-number" aria-hidden="true">21</span>
+      <div class="lesson-details">
+        <div class="lesson-meta"><span class="lesson-kind syntax">Конструкция</span><span>11 слов</span></div>
+        <h2><span class="sr-only">Урок 21. </span>Present Continuous: am / is / are + -ing</h2>
+        <p class="words" lang="en">now, wash, clean, cook, run, walk, swim, wear, carry, sleep, look</p>
+        
+        
+        
+        
+        
+        
+        <p class="senses">Новое значение: open: открывать: действие, а не признак «открытый»; clean: чистый: признак, а не действие «чистить»</p>
+      </div>
+      <button class="theory-button" type="button" data-open="20" aria-haspopup="dialog" aria-controls="theory-dialog" aria-label="Теория урока 21">Теория <span aria-hidden="true">→</span></button>
+    </li>
+<li class="lesson" id="lesson-22" data-index="21" data-search="22 Наречия: -ly, fast / hard и good — well Наречие описывает действие: slow — slowly, quiet — quietly. Часто добавляем -ly; после согласной y меняется на i, а gentle даёт gently. Fast / hard могут совпадать с прилагательным, good соответствует well. Hardly значит «едва», а не «усердно». fast slow quick quiet careful polite gentle well hardly almost badly happily slowly quickly quietly carefully politely gently hard: усердно: новая наречная лексема, не прилагательное «трудный / твёрдый»; fast: быстро: характеристика выполнения действия     ">
+      <span class="lesson-number" aria-hidden="true">22</span>
+      <div class="lesson-details">
+        <div class="lesson-meta"><span class="lesson-kind morphology">Морфология</span><span>10 слов</span></div>
+        <h2><span class="sr-only">Урок 22. </span>Наречия: -ly, fast / hard и good — well</h2>
+        <p class="words" lang="en">fast, slow, quick, quiet, careful, polite, gentle, well, hardly, almost</p>
+        <p class="forms derived-words"><span>По правилу:</span> <span lang="en">badly, happily, slowly, quickly, quietly, carefully, politely, gently</span></p>
+        
+        
+        
+        
+        
+        <p class="senses">Новое значение: hard: усердно: новая наречная лексема, не прилагательное «трудный / твёрдый»; fast: быстро: характеристика выполнения действия</p>
+      </div>
+      <button class="theory-button" type="button" data-open="21" aria-haspopup="dialog" aria-controls="theory-dialog" aria-label="Теория урока 22">Теория <span aria-hidden="true">→</span></button>
+    </li>
+<li class="lesson" id="lesson-23" data-index="22" data-search="23 Me / him / her / us / them: кого и кому Для получателя действия используем объектную форму: me вместо I, him вместо he, us вместо we. После предлога тоже нужна такая форма. You и it не меняются; her здесь означает «её / ей», а не «её предмет». me him us them with for put get help take show say her: её / ей как получатель действия, не притяжательное определение     ">
+      <span class="lesson-number" aria-hidden="true">23</span>
+      <div class="lesson-details">
+        <div class="lesson-meta"><span class="lesson-kind morphology">Морфология</span><span>12 слов</span></div>
+        <h2><span class="sr-only">Урок 23. </span>Me / him / her / us / them: кого и кому</h2>
+        <p class="words" lang="en">me, him, us, them, with, for, put, get, help, take, show, say</p>
+        
+        
+        
+        
+        
+        
+        <p class="senses">Новое значение: her: её / ей как получатель действия, не притяжательное определение</p>
+      </div>
+      <button class="theory-button" type="button" data-open="22" aria-haspopup="dialog" aria-controls="theory-dialog" aria-label="Теория урока 23">Теория <span aria-hidden="true">→</span></button>
+    </li>
+<li class="lesson" id="lesson-24" data-index="23" data-search="24 Have / has: наличие; do / does в вопросе Наличие выражаем обычным глаголом have: I have, she has. В вопросе и отрицании используем do / does и исходное have: Does she have? She doesn&#39;t have. После does не оставляем has. have car dog cat jacket shoe pocket coffee picture computer   has   ">
+      <span class="lesson-number" aria-hidden="true">24</span>
+      <div class="lesson-details">
+        <div class="lesson-meta"><span class="lesson-kind syntax">Конструкция</span><span>10 слов</span></div>
+        <h2><span class="sr-only">Урок 24. </span>Have / has: наличие; do / does в вопросе</h2>
+        <p class="words" lang="en">have, car, dog, cat, jacket, shoe, pocket, coffee, picture, computer</p>
+        
+        
+        <p class="forms"><span>Новые формы:</span> <span lang="en">has</span></p>
+        
+        
+        
+        
+      </div>
+      <button class="theory-button" type="button" data-open="23" aria-haspopup="dialog" aria-controls="theory-dialog" aria-label="Теория урока 24">Теория <span aria-hidden="true">→</span></button>
+    </li>
+<li class="lesson" id="lesson-25" data-index="24" data-search="25 Have got / has got: второй способ сказать «есть» Have got / has got выражает наличие и принадлежность. Для вопроса переставляем have / has, для отрицания используем haven&#39;t got / hasn&#39;t got, без do. Смысл близок к have, но схемы вопроса и отрицания различаются. family idea tea phone bike toy ball bed pen sofa  I&#39;ve = I have; you&#39;ve = you have; we&#39;ve = we have; they&#39;ve = they have; haven&#39;t = have not; hasn&#39;t = has not; he&#39;s = he has; she&#39;s = she has; it&#39;s = it has   have got ">
+      <span class="lesson-number" aria-hidden="true">25</span>
+      <div class="lesson-details">
+        <div class="lesson-meta"><span class="lesson-kind syntax">Конструкция</span><span>10 слов</span></div>
+        <h2><span class="sr-only">Урок 25. </span>Have got / has got: второй способ сказать «есть»</h2>
+        <p class="words" lang="en">family, idea, tea, phone, bike, toy, ball, bed, pen, sofa</p>
+        
+        <p class="contractions"><span>Сокращения:</span> <span lang="en">I&#39;ve = I have; you&#39;ve = you have; we&#39;ve = we have; they&#39;ve = they have; haven&#39;t = have not; hasn&#39;t = has not; he&#39;s = he has; she&#39;s = she has; it&#39;s = it has</span></p>
+        
+        
+        
+        <p class="forms"><span>Конструкция, не новая основа:</span> <span lang="en">have got</span></p>
+        
+      </div>
+      <button class="theory-button" type="button" data-open="24" aria-haspopup="dialog" aria-controls="theory-dialog" aria-label="Теория урока 25">Теория <span aria-hidden="true">→</span></button>
+    </li>
+<li class="lesson" id="lesson-26" data-index="25" data-search="26 Someone / anything / nobody: кто-то, что-нибудь, никто Some / any / every / no соединяются с -one или -body для людей, -thing для вещей и -where для мест. Компоненты повторяются, поэтому формы выводим по общей модели, а не учим десятком разрозненных слов. No one пишется отдельно. Everyone / someone требуют единственного числа; each относится к каждому отдельно, both — к обоим. every thing body life world else each both own place no one someone somebody something somewhere anyone anybody anything anywhere everyone everybody everything everywhere nobody nothing nowhere      ">
+      <span class="lesson-number" aria-hidden="true">26</span>
+      <div class="lesson-details">
+        <div class="lesson-meta"><span class="lesson-kind morphology">Морфология</span><span>11 слов</span></div>
+        <h2><span class="sr-only">Урок 26. </span>Someone / anything / nobody: кто-то, что-нибудь, никто</h2>
+        <p class="words" lang="en">every, thing, body, life, world, else, each, both, own, place, no one</p>
+        <p class="forms derived-words"><span>По правилу:</span> <span lang="en">someone, somebody, something, somewhere, anyone, anybody, anything, anywhere, everyone, everybody, everything, everywhere, nobody, nothing, nowhere</span></p>
+        
+        
+        
+        
+        
+        
+      </div>
+      <button class="theory-button" type="button" data-open="25" aria-haspopup="dialog" aria-controls="theory-dialog" aria-label="Теория урока 26">Теория <span aria-hidden="true">→</span></button>
+    </li>
+<li class="lesson" id="lesson-27" data-index="26" data-search="27 Past Simple: обычное прошедшее с -ed Завершённое действие в прошлом у правильного глагола выражаем формой с -ed, одинаковой для всех лиц. Написание может меняться: -e даёт -d, согласная перед -y — -ied; у некоторых коротких слов удваивается конечная согласная. start finish use visit stop change yesterday morning evening night      ">
+      <span class="lesson-number" aria-hidden="true">27</span>
+      <div class="lesson-details">
+        <div class="lesson-meta"><span class="lesson-kind morphology">Морфология</span><span>10 слов</span></div>
+        <h2><span class="sr-only">Урок 27. </span>Past Simple: обычное прошедшее с -ed</h2>
+        <p class="words" lang="en">start, finish, use, visit, stop, change, yesterday, morning, evening, night</p>
+        
+        
+        
+        
+        
+        
+        
+      </div>
+      <button class="theory-button" type="button" data-open="26" aria-haspopup="dialog" aria-controls="theory-dialog" aria-label="Теория урока 27">Теория <span aria-hidden="true">→</span></button>
+    </li>
+<li class="lesson" id="lesson-28" data-index="27" data-search="28 Past Simple: was / were и неправильные глаголы У частых неправильных глаголов прошедшую форму запоминаем: go — went, buy — bought. Для be используем was с I / he / she / it и were с you / we / they. Здесь открыты только перечисленные формы; остальные глаголы не получают неизвестную форму автоматически. buy bring leave lose make city street office shop way    be → was were (прошедшая); go → went (прошедшая); come → came (прошедшая); get → got (прошедшая); put → put (прошедшая); have → had (прошедшая); do → did (прошедшая); buy → bought (прошедшая); bring → brought (прошедшая); leave → left (прошедшая); lose → lost (прошедшая); make → made (прошедшая)  ">
+      <span class="lesson-number" aria-hidden="true">28</span>
+      <div class="lesson-details">
+        <div class="lesson-meta"><span class="lesson-kind morphology">Морфология</span><span>10 слов</span></div>
+        <h2><span class="sr-only">Урок 28. </span>Past Simple: was / were и неправильные глаголы</h2>
+        <p class="words" lang="en">buy, bring, leave, lose, make, city, street, office, shop, way</p>
+        
+        
+        
+        <p class="forms"><span>Неправильные формы:</span> be → was were (прошедшая); go → went (прошедшая); come → came (прошедшая); get → got (прошедшая); put → put (прошедшая); have → had (прошедшая); do → did (прошедшая); buy → bought (прошедшая); bring → brought (прошедшая); leave → left (прошедшая); lose → lost (прошедшая); make → made (прошедшая)</p><p class="forms">Новых написаний сверх основ: 11.</p>
+        
+        
+        
+      </div>
+      <button class="theory-button" type="button" data-open="27" aria-haspopup="dialog" aria-controls="theory-dialog" aria-label="Теория урока 28">Теория <span aria-hidden="true">→</span></button>
+    </li>
+<li class="lesson" id="lesson-29" data-index="28" data-search="29 Past Simple: did / didn&#39;t + исходный глагол В вопросе и отрицании обычного действия используем did / didn&#39;t, а основной глагол возвращаем к исходной форме. Was / were не требуют did: их переставляем или добавляем not. Ago и last помогают обозначить завершённое прошлое. last ago before after early late once twice remember meet forget early: ранний / пришедший рано; кроме наречного употребления; late: поздний / опоздавший; кроме наречного употребления wasn&#39;t = was not; weren&#39;t = were not; didn&#39;t = did not  eat → ate (прошедшая); drink → drank (прошедшая); sleep → slept (прошедшая); read → read (прошедшая); meet → met (прошедшая); forget → forgot (прошедшая)  Read в прошедшем произносится /red/, хотя пишется так же.">
+      <span class="lesson-number" aria-hidden="true">29</span>
+      <div class="lesson-details">
+        <div class="lesson-meta"><span class="lesson-kind syntax">Конструкция</span><span>11 слов</span></div>
+        <h2><span class="sr-only">Урок 29. </span>Past Simple: did / didn&#39;t + исходный глагол</h2>
+        <p class="words" lang="en">last, ago, before, after, early, late, once, twice, remember, meet, forget</p>
+        
+        <p class="contractions"><span>Сокращения:</span> <span lang="en">wasn&#39;t = was not; weren&#39;t = were not; didn&#39;t = did not</span></p>
+        
+        <p class="forms"><span>Неправильные формы:</span> eat → ate (прошедшая); drink → drank (прошедшая); sleep → slept (прошедшая); read → read (прошедшая); meet → met (прошедшая); forget → forgot (прошедшая)</p><p class="forms">Новых написаний сверх основ: 5.</p>
+        <p class="forms">Read в прошедшем произносится /red/, хотя пишется так же.</p>
+        
+        <p class="senses">Новое значение: early: ранний / пришедший рано; кроме наречного употребления; late: поздний / опоздавший; кроме наречного употребления</p>
+      </div>
+      <button class="theory-button" type="button" data-open="28" aria-haspopup="dialog" aria-controls="theory-dialog" aria-label="Теория урока 29">Теория <span aria-hidden="true">→</span></button>
+    </li>
+<li class="lesson" id="lesson-30" data-index="29" data-search="30 Past Continuous: процесс в прошлом и событие на его фоне Для процесса в момент прошлого используем was / were + -ing. Отдельное событие на его фоне можно выразить Past Simple. When связывает части. В вопросе переставляем was / were, в отрицании добавляем not. drop push pull press hurt fall break button hand head behind when: когда: соединяет события, не только начинает вопрос   see → saw (прошедшая); hear → heard (прошедшая); run → ran (прошедшая); swim → swam (прошедшая); wear → wore (прошедшая); fall → fell (прошедшая); break → broke (прошедшая); hurt → hurt (прошедшая)  ">
+      <span class="lesson-number" aria-hidden="true">30</span>
+      <div class="lesson-details">
+        <div class="lesson-meta"><span class="lesson-kind syntax">Конструкция</span><span>11 слов</span></div>
+        <h2><span class="sr-only">Урок 30. </span>Past Continuous: процесс в прошлом и событие на его фоне</h2>
+        <p class="words" lang="en">drop, push, pull, press, hurt, fall, break, button, hand, head, behind</p>
+        
+        
+        
+        <p class="forms"><span>Неправильные формы:</span> see → saw (прошедшая); hear → heard (прошедшая); run → ran (прошедшая); swim → swam (прошедшая); wear → wore (прошедшая); fall → fell (прошедшая); break → broke (прошедшая); hurt → hurt (прошедшая)</p><p class="forms">Новых написаний сверх основ: 7.</p>
+        
+        
+        <p class="senses">Новое значение: when: когда: соединяет события, не только начинает вопрос</p>
+      </div>
+      <button class="theory-button" type="button" data-open="29" aria-haspopup="dialog" aria-controls="theory-dialog" aria-label="Теория урока 30">Теория <span aria-hidden="true">→</span></button>
+    </li>
+<li class="lesson" id="lesson-31" data-index="30" data-search="31 Isn&#39;t she ready? She&#39;s ready, isn&#39;t she? So am I Отрицательный вопрос проверяет ожидание, хвостик просит подтверждения, So / Neither выражают согласие. Все выбирают подходящий вспомогательный глагол. Ответ на отрицательный вопрос строим по факту: Yes, she is — готова; No, she isn&#39;t — не готова. Для начала достаточно образцов с be и do. right wrong sure silly neither either certainly tell worry truth wrongly so: краткое согласие с утверждением: So do I   know → knew (прошедшая); think → thought (прошедшая); understand → understood (прошедшая); write → wrote (прошедшая); say → said (прошедшая); tell → told (прошедшая); find → found (прошедшая); mean → meant (прошедшая)  ">
+      <span class="lesson-number" aria-hidden="true">31</span>
+      <div class="lesson-details">
+        <div class="lesson-meta"><span class="lesson-kind syntax">Конструкция</span><span>10 слов</span></div>
+        <h2><span class="sr-only">Урок 31. </span>Isn&#39;t she ready? She&#39;s ready, isn&#39;t she? So am I</h2>
+        <p class="words" lang="en">right, wrong, sure, silly, neither, either, certainly, tell, worry, truth</p>
+        <p class="forms derived-words"><span>По правилу:</span> <span lang="en">wrongly</span></p>
+        
+        
+        <p class="forms"><span>Неправильные формы:</span> know → knew (прошедшая); think → thought (прошедшая); understand → understood (прошедшая); write → wrote (прошедшая); say → said (прошедшая); tell → told (прошедшая); find → found (прошедшая); mean → meant (прошедшая)</p><p class="forms">Новых написаний сверх основ: 8.</p>
+        
+        
+        <p class="senses">Новое значение: so: краткое согласие с утверждением: So do I</p>
+      </div>
+      <button class="theory-button" type="button" data-open="30" aria-haspopup="dialog" aria-controls="theory-dialog" aria-label="Теория урока 31">Теория <span aria-hidden="true">→</span></button>
+    </li>
+<li class="lesson" id="lesson-32" data-index="31" data-search="32 Open it. Give it to me. Let&#39;s go: команды и предложения Команда использует исходный глагол без подлежащего; запрет начинается с don&#39;t. Получателя можно назвать двумя способами: Give me the book / Give the book to me, а с it — Give it to me. Let&#39;s предлагает совместное действие. let close sit stand wait give please thanks up down out back to: получатель после действия: give it to me; closed: закрытый: знакомое написание используется как признак let&#39;s = let us  take → took (прошедшая); give → gave (прошедшая); sit → sat (прошедшая); stand → stood (прошедшая); let → let (прошедшая)  ">
+      <span class="lesson-number" aria-hidden="true">32</span>
+      <div class="lesson-details">
+        <div class="lesson-meta"><span class="lesson-kind syntax">Конструкция</span><span>12 слов</span></div>
+        <h2><span class="sr-only">Урок 32. </span>Open it. Give it to me. Let&#39;s go: команды и предложения</h2>
+        <p class="words" lang="en">let, close, sit, stand, wait, give, please, thanks, up, down, out, back</p>
+        
+        <p class="contractions"><span>Сокращения:</span> <span lang="en">let&#39;s = let us</span></p>
+        
+        <p class="forms"><span>Неправильные формы:</span> take → took (прошедшая); give → gave (прошедшая); sit → sat (прошедшая); stand → stood (прошедшая); let → let (прошедшая)</p><p class="forms">Новых написаний сверх основ: 4.</p>
+        
+        
+        <p class="senses">Новое значение: to: получатель после действия: give it to me; closed: закрытый: знакомое написание используется как признак</p>
+      </div>
+      <button class="theory-button" type="button" data-open="31" aria-haspopup="dialog" aria-controls="theory-dialog" aria-label="Теория урока 32">Теория <span aria-hidden="true">→</span></button>
+    </li>
+<li class="lesson" id="lesson-33" data-index="32" data-search="33 Want to go / want him to go: второе действие с to После подходящих глаголов второе действие обозначаем через to и исходную форму. Другого исполнителя ставим перед to: want him to go. Инфинитив может назвать и цель: came to help. Эта модель подходит не ко всем первым глаголам. talk listen ask try about again together message answer question to: показатель инфинитива перед действием, не предлог направления или получателя     ">
+      <span class="lesson-number" aria-hidden="true">33</span>
+      <div class="lesson-details">
+        <div class="lesson-meta"><span class="lesson-kind syntax">Конструкция</span><span>10 слов</span></div>
+        <h2><span class="sr-only">Урок 33. </span>Want to go / want him to go: второе действие с to</h2>
+        <p class="words" lang="en">talk, listen, ask, try, about, again, together, message, answer, question</p>
+        
+        
+        
+        
+        
+        
+        <p class="senses">Новое значение: to: показатель инфинитива перед действием, не предлог направления или получателя</p>
+      </div>
+      <button class="theory-button" type="button" data-open="32" aria-haspopup="dialog" aria-controls="theory-dialog" aria-label="Теория урока 33">Теория <span aria-hidden="true">→</span></button>
+    </li>
+<li class="lesson" id="lesson-34" data-index="33" data-search="34 Like reading / enjoy playing: действие как занятие После enjoy / finish второе действие имеет форму на -ing; после предлога действие тоже может быть на -ing. Like to read и like reading могут передавать близкий смысл, но выбор двух вариантов нельзя переносить на все глаголы. enjoy love sing dance draw drive paint fix fun film watch: смотреть; ранее watch вводилось как существительное «наручные часы»   sing → sang (прошедшая); draw → drew (прошедшая); drive → drove (прошедшая)  ">
+      <span class="lesson-number" aria-hidden="true">34</span>
+      <div class="lesson-details">
+        <div class="lesson-meta"><span class="lesson-kind morphology">Морфология</span><span>10 слов</span></div>
+        <h2><span class="sr-only">Урок 34. </span>Like reading / enjoy playing: действие как занятие</h2>
+        <p class="words" lang="en">enjoy, love, sing, dance, draw, drive, paint, fix, fun, film</p>
+        
+        
+        
+        <p class="forms"><span>Неправильные формы:</span> sing → sang (прошедшая); draw → drew (прошедшая); drive → drove (прошедшая)</p><p class="forms">Новых написаний сверх основ: 3.</p>
+        
+        
+        <p class="senses">Новое значение: watch: смотреть; ранее watch вводилось как существительное «наручные часы»</p>
+      </div>
+      <button class="theory-button" type="button" data-open="33" aria-haspopup="dialog" aria-controls="theory-dialog" aria-label="Теория урока 34">Теория <span aria-hidden="true">→</span></button>
+    </li>
+<li class="lesson" id="lesson-35" data-index="34" data-search="35 Can / could: умение, возможность и просьба После can / could ставим исходный глагол без to и -s. Can выражает умение или возможность сейчас, could — в том числе общее умение в прошлом. В просьбе could может относиться к настоящему и звучать мягче. can could music song game sorry speak learn move hold  can&#39;t = can not; couldn&#39;t = could not cannot speak → spoke (прошедшая); hold → held (прошедшая)  ">
+      <span class="lesson-number" aria-hidden="true">35</span>
+      <div class="lesson-details">
+        <div class="lesson-meta"><span class="lesson-kind syntax">Конструкция</span><span>10 слов</span></div>
+        <h2><span class="sr-only">Урок 35. </span>Can / could: умение, возможность и просьба</h2>
+        <p class="words" lang="en">can, could, music, song, game, sorry, speak, learn, move, hold</p>
+        
+        <p class="contractions"><span>Сокращения:</span> <span lang="en">can&#39;t = can not; couldn&#39;t = could not</span></p>
+        <p class="forms"><span>Новые формы:</span> <span lang="en">cannot</span></p>
+        <p class="forms"><span>Неправильные формы:</span> speak → spoke (прошедшая); hold → held (прошедшая)</p><p class="forms">Новых написаний сверх основ: 2.</p>
+        
+        
+        
+      </div>
+      <button class="theory-button" type="button" data-open="34" aria-haspopup="dialog" aria-controls="theory-dialog" aria-label="Теория урока 35">Теория <span aria-hidden="true">→</span></button>
+    </li>
+<li class="lesson" id="lesson-36" data-index="35" data-search="36 Will / would: будущее, обещание и мягкая просьба Will сообщает о будущем, решении или обещании. Would смягчает просьбу, would like выражает вежливое желание. После самого модального глагола нет -s и to; в would like to показатель to относится ко второму действию. Won&#39;t — сокращение will not. will would tomorrow tonight next soon probably maybe promise hope free later: позже: регулярная сравнительная форма late, не новая основа I&#39;ll = I will; you&#39;ll = you will; he&#39;ll = he will; she&#39;ll = she will; it&#39;ll = it will; we&#39;ll = we will; they&#39;ll = they will; won&#39;t = will not; I&#39;d = I would    ">
+      <span class="lesson-number" aria-hidden="true">36</span>
+      <div class="lesson-details">
+        <div class="lesson-meta"><span class="lesson-kind syntax">Конструкция</span><span>11 слов</span></div>
+        <h2><span class="sr-only">Урок 36. </span>Will / would: будущее, обещание и мягкая просьба</h2>
+        <p class="words" lang="en">will, would, tomorrow, tonight, next, soon, probably, maybe, promise, hope, free</p>
+        
+        <p class="contractions"><span>Сокращения:</span> <span lang="en">I&#39;ll = I will; you&#39;ll = you will; he&#39;ll = he will; she&#39;ll = she will; it&#39;ll = it will; we&#39;ll = we will; they&#39;ll = they will; won&#39;t = will not; I&#39;d = I would</span></p>
+        
+        
+        
+        
+        <p class="senses">Новое значение: later: позже: регулярная сравнительная форма late, не новая основа</p>
+      </div>
+      <button class="theory-button" type="button" data-open="35" aria-haspopup="dialog" aria-controls="theory-dialog" aria-label="Теория урока 36">Теория <span aria-hidden="true">→</span></button>
+    </li>
+<li class="lesson" id="lesson-37" data-index="36" data-search="37 Should / must / may / might: общая схема, разные смыслы После модального используем исходный глагол без to и -s. Should даёт совет, must выражает необходимость, may / might — возможность; may также выражает разрешение. Mustn&#39;t означает запрет. Все значения этих слов одновременно не охватываем. should must may might useful safe dangerous possible important rest  mustn&#39;t = must not; shouldn&#39;t = should not    ">
+      <span class="lesson-number" aria-hidden="true">37</span>
+      <div class="lesson-details">
+        <div class="lesson-meta"><span class="lesson-kind syntax">Конструкция</span><span>10 слов</span></div>
+        <h2><span class="sr-only">Урок 37. </span>Should / must / may / might: общая схема, разные смыслы</h2>
+        <p class="words" lang="en">should, must, may, might, useful, safe, dangerous, possible, important, rest</p>
+        
+        <p class="contractions"><span>Сокращения:</span> <span lang="en">mustn&#39;t = must not; shouldn&#39;t = should not</span></p>
+        
+        
+        
+        
+        
+      </div>
+      <button class="theory-button" type="button" data-open="36" aria-haspopup="dialog" aria-controls="theory-dialog" aria-label="Теория урока 37">Теория <span aria-hidden="true">→</span></button>
+    </li>
+<li class="lesson" id="lesson-38" data-index="37" data-search="38 Have to / don&#39;t have to: необходимость и её отсутствие Have to выражает необходимость, но вопрос и отрицание строятся с do / does, в прошлом — с did. С he / she / it используем has to. Don&#39;t have to значит «не обязательно», а не запрет. job choice habit healthy sick check hospital reason rule problem      ">
+      <span class="lesson-number" aria-hidden="true">38</span>
+      <div class="lesson-details">
+        <div class="lesson-meta"><span class="lesson-kind syntax">Конструкция</span><span>10 слов</span></div>
+        <h2><span class="sr-only">Урок 38. </span>Have to / don&#39;t have to: необходимость и её отсутствие</h2>
+        <p class="words" lang="en">job, choice, habit, healthy, sick, check, hospital, reason, rule, problem</p>
+        
+        
+        
+        
+        
+        
+        
+      </div>
+      <button class="theory-button" type="button" data-open="37" aria-haspopup="dialog" aria-controls="theory-dialog" aria-label="Теория урока 38">Теория <span aria-hidden="true">→</span></button>
+    </li>
+<li class="lesson" id="lesson-39" data-index="38" data-search="39 Третья форма и пассив: is made / was made Пассив ставит в центр предмет, с которым выполняют действие: am / is / are + третья форма в настоящем, was / were + третья форма в прошлом. У правильных глаголов она совпадает с -ed, неправильные формы запоминаем. By называет исполнителя, made of — материал. Вопрос и отрицание строим через be. by build sell invent paper wood plastic China equipment information    build → built (прошедшая); build → built (третья); sell → sold (прошедшая); sell → sold (третья); make → made (третья); write → written (третья); see → seen (третья); take → taken (третья); give → given (третья); show → shown (третья); do → done (третья)  Третья форма не открывается автоматически для всех глаголов. Здесь перечислены первые опоры пассива; остальные формы вводятся в следующих уроках.">
+      <span class="lesson-number" aria-hidden="true">39</span>
+      <div class="lesson-details">
+        <div class="lesson-meta"><span class="lesson-kind syntax">Конструкция</span><span>10 слов</span></div>
+        <h2><span class="sr-only">Урок 39. </span>Третья форма и пассив: is made / was made</h2>
+        <p class="words" lang="en">by, build, sell, invent, paper, wood, plastic, China, equipment, information</p>
+        
+        
+        
+        <p class="forms"><span>Неправильные формы:</span> build → built (прошедшая); build → built (третья); sell → sold (прошедшая); sell → sold (третья); make → made (третья); write → written (третья); see → seen (третья); take → taken (третья); give → given (третья); show → shown (третья); do → done (третья)</p><p class="forms">Новых написаний сверх основ: 8.</p>
+        <p class="forms">Третья форма не открывается автоматически для всех глаголов. Здесь перечислены первые опоры пассива; остальные формы вводятся в следующих уроках.</p>
+        
+        
+      </div>
+      <button class="theory-button" type="button" data-open="38" aria-haspopup="dialog" aria-controls="theory-dialog" aria-label="Теория урока 39">Теория <span aria-hidden="true">→</span></button>
+    </li>
+<li class="lesson" id="lesson-40" data-index="39" data-search="40 Present Perfect: have / has + третья форма Present Perfect связывает прошлое с настоящим: актуальный результат, опыт до настоящего или продолжающаяся ситуация. Используем have / has + третья форма. Вопрос начинается с have / has, отрицание содержит not. Already / just / yet помогают выразить смысл, но не выбирают время автоматически. already just ever never yet still recently arrive return happen    be → been (третья); have → had (третья); go → gone (третья); come → come (третья); get → got (третья); put → put (третья); lose → lost (третья); find → found (третья); buy → bought (третья); bring → brought (третья); leave → left (третья); know → known (третья); read → read (третья); eat → eaten (третья); drink → drunk (третья)  ">
+      <span class="lesson-number" aria-hidden="true">40</span>
+      <div class="lesson-details">
+        <div class="lesson-meta"><span class="lesson-kind syntax">Конструкция</span><span>10 слов</span></div>
+        <h2><span class="sr-only">Урок 40. </span>Present Perfect: have / has + третья форма</h2>
+        <p class="words" lang="en">already, just, ever, never, yet, still, recently, arrive, return, happen</p>
+        
+        
+        
+        <p class="forms"><span>Неправильные формы:</span> be → been (третья); have → had (третья); go → gone (третья); come → come (третья); get → got (третья); put → put (третья); lose → lost (третья); find → found (третья); buy → bought (третья); bring → brought (третья); leave → left (третья); know → known (третья); read → read (третья); eat → eaten (третья); drink → drunk (третья)</p><p class="forms">Новых написаний сверх основ: 5.</p>
+        
+        
+        
+      </div>
+      <button class="theory-button" type="button" data-open="39" aria-haspopup="dialog" aria-controls="theory-dialog" aria-label="Теория урока 40">Теория <span aria-hidden="true">→</span></button>
+    </li>
+<li class="lesson" id="lesson-41" data-index="40" data-search="41 For / since: сколько длится и с какого момента For называет длительность, since — начало периода. Ситуация от прошлого до настоящего допускает Present Perfect: I have lived here for two years. Для завершённого прошлого периода подходит I lived here for two years. For само по себе не требует Perfect. since keep stay moment age experience adult weekend season history for: длительность: for two years, не получатель или назначение; since: начало периода, названное событием: since I was a child   keep → kept (прошедшая); keep → kept (третья); think → thought (третья); say → said (третья); tell → told (третья); hear → heard (третья); understand → understood (третья); sleep → slept (третья)  ">
+      <span class="lesson-number" aria-hidden="true">41</span>
+      <div class="lesson-details">
+        <div class="lesson-meta"><span class="lesson-kind syntax">Конструкция</span><span>10 слов</span></div>
+        <h2><span class="sr-only">Урок 41. </span>For / since: сколько длится и с какого момента</h2>
+        <p class="words" lang="en">since, keep, stay, moment, age, experience, adult, weekend, season, history</p>
+        
+        
+        
+        <p class="forms"><span>Неправильные формы:</span> keep → kept (прошедшая); keep → kept (третья); think → thought (третья); say → said (третья); tell → told (третья); hear → heard (третья); understand → understood (третья); sleep → slept (третья)</p><p class="forms">Новых написаний сверх основ: 1.</p>
+        
+        
+        <p class="senses">Новое значение: for: длительность: for two years, не получатель или назначение; since: начало периода, названное событием: since I was a child</p>
+      </div>
+      <button class="theory-button" type="button" data-open="40" aria-haspopup="dialog" aria-controls="theory-dialog" aria-label="Теория урока 41">Теория <span aria-hidden="true">→</span></button>
+    </li>
+<li class="lesson" id="lesson-42" data-index="41" data-search="42 Be going to: намерение и прогноз по видимым признакам Am / is / are going to + исходный глагол выражает намерение или прогноз по тому, что видно сейчас. Значение будущего закреплено за going to: это не любая форма Continuous с любым следующим глаголом. Вопрос и отрицание строим через be. plan prepare invite pack send travel call holiday party trip    send → sent (прошедшая); send → sent (третья); run → run (третья); sit → sat (третья); stand → stood (третья); let → let (третья)  ">
+      <span class="lesson-number" aria-hidden="true">42</span>
+      <div class="lesson-details">
+        <div class="lesson-meta"><span class="lesson-kind syntax">Конструкция</span><span>10 слов</span></div>
+        <h2><span class="sr-only">Урок 42. </span>Be going to: намерение и прогноз по видимым признакам</h2>
+        <p class="words" lang="en">plan, prepare, invite, pack, send, travel, call, holiday, party, trip</p>
+        
+        
+        
+        <p class="forms"><span>Неправильные формы:</span> send → sent (прошедшая); send → sent (третья); run → run (третья); sit → sat (третья); stand → stood (третья); let → let (третья)</p><p class="forms">Новых написаний сверх основ: 1.</p>
+        
+        
+        
+      </div>
+      <button class="theory-button" type="button" data-open="41" aria-haspopup="dialog" aria-controls="theory-dialog" aria-label="Теория урока 42">Теория <span aria-hidden="true">→</span></button>
+    </li>
+<li class="lesson" id="lesson-43" data-index="42" data-search="43 If / when / until / while: настоящее в условии о будущем В придаточной части условия или времени будущего обычно используем настоящее, а основное действие может содержать will. Until обозначает границу ожидания, while — период одновременности. Это не запрет will после этих слов в любой грамматической роли. if until while then rain warm wet dry snow weather else: иначе в or else; ранее «ещё / другой» после неопределённого местоимения   swim → swum (третья); wear → worn (третья); sing → sung (третья); draw → drawn (третья); drive → driven (третья); speak → spoken (третья); hold → held (третья); hurt → hurt (третья)  ">
+      <span class="lesson-number" aria-hidden="true">43</span>
+      <div class="lesson-details">
+        <div class="lesson-meta"><span class="lesson-kind syntax">Конструкция</span><span>10 слов</span></div>
+        <h2><span class="sr-only">Урок 43. </span>If / when / until / while: настоящее в условии о будущем</h2>
+        <p class="words" lang="en">if, until, while, then, rain, warm, wet, dry, snow, weather</p>
+        
+        
+        
+        <p class="forms"><span>Неправильные формы:</span> swim → swum (третья); wear → worn (третья); sing → sung (третья); draw → drawn (третья); drive → driven (третья); speak → spoken (третья); hold → held (третья); hurt → hurt (третья)</p><p class="forms">Новых написаний сверх основ: 6.</p>
+        
+        
+        <p class="senses">Новое значение: else: иначе в or else; ранее «ещё / другой» после неопределённого местоимения</p>
+      </div>
+      <button class="theory-button" type="button" data-open="42" aria-haspopup="dialog" aria-controls="theory-dialog" aria-label="Теория урока 43">Теория <span aria-hidden="true">→</span></button>
+    </li>
+<li class="lesson" id="lesson-44" data-index="43" data-search="44 First / twentieth / twenty-first: порядковые числа Порядковое число показывает место в последовательности. Запоминаем first / second / third / fifth / eighth / ninth / twelfth; остальные обычно строим с -th, меняя -ty на -tieth. В составном числе изменяем последнюю часть: twenty-one — twenty-first. Перед порядковым определением часто стоит the или владелец. first second third fifth eighth ninth twelfth date calendar birthday      ">
+      <span class="lesson-number" aria-hidden="true">44</span>
+      <div class="lesson-details">
+        <div class="lesson-meta"><span class="lesson-kind morphology">Морфология</span><span>10 слов</span></div>
+        <h2><span class="sr-only">Урок 44. </span>First / twentieth / twenty-first: порядковые числа</h2>
+        <p class="words" lang="en">first, second, third, fifth, eighth, ninth, twelfth, date, calendar, birthday</p>
+        
+        
+        
+        
+        
+        
+        
+      </div>
+      <button class="theory-button" type="button" data-open="43" aria-haspopup="dialog" aria-controls="theory-dialog" aria-label="Теория урока 44">Теория <span aria-hidden="true">→</span></button>
+    </li>
+<li class="lesson" id="lesson-45" data-index="44" data-search="45 At / on / in: время, день и период At часто обозначает точку на часах, on — день, in — широкий период. Сочетания at night, in the morning, on Monday запоминаем вместе. Before / after связывают моменты, during обозначает период, внутри которого происходит действие. Monday Tuesday Wednesday Thursday Friday Saturday Sunday clock during o&#39;clock      ">
+      <span class="lesson-number" aria-hidden="true">45</span>
+      <div class="lesson-details">
+        <div class="lesson-meta"><span class="lesson-kind syntax">Конструкция</span><span>10 слов</span></div>
+        <h2><span class="sr-only">Урок 45. </span>At / on / in: время, день и период</h2>
+        <p class="words" lang="en">Monday, Tuesday, Wednesday, Thursday, Friday, Saturday, Sunday, clock, during, o&#39;clock</p>
+        
+        
+        
+        
+        
+        
+        
+      </div>
+      <button class="theory-button" type="button" data-open="44" aria-haspopup="dialog" aria-controls="theory-dialog" aria-label="Теория урока 45">Теория <span aria-hidden="true">→</span></button>
+    </li>
+<li class="lesson" id="lesson-46" data-index="45" data-search="46 Some / many / much / a few / a little: количество Many / a few относятся к исчисляемым предметам, much / a little — к неисчисляемым. Some называет неопределённое количество и не обязательно значит «мало». A lot of подходит к обоим типам; piece / pair помогают назвать часть или пару. Every требует единственного числа. few all lot bit piece pair rice cheese fruit meat      ">
+      <span class="lesson-number" aria-hidden="true">46</span>
+      <div class="lesson-details">
+        <div class="lesson-meta"><span class="lesson-kind syntax">Конструкция</span><span>10 слов</span></div>
+        <h2><span class="sr-only">Урок 46. </span>Some / many / much / a few / a little: количество</h2>
+        <p class="words" lang="en">few, all, lot, bit, piece, pair, rice, cheese, fruit, meat</p>
+        
+        
+        
+        
+        
+        
+        
+      </div>
+      <button class="theory-button" type="button" data-open="45" aria-haspopup="dialog" aria-controls="theory-dialog" aria-label="Теория урока 46">Теория <span aria-hidden="true">→</span></button>
+    </li>
+<li class="lesson" id="lesson-47" data-index="46" data-search="47 Too / enough: слишком и достаточно Too перед признаком означает чрезмерность, enough после признака — достаточность. Перед существительным enough стоит до него. Это другой смысл too, не «тоже». Возможное продолжение с to называет действие, для которого признак достаточен или чрезмерен. deep thin thick high low full empty light dark soft too: слишком: чрезмерная степень признака, не «тоже»; enough: достаточно после признака; ранее определяло количество перед существительным; light: светлый; также лёгкий по весу — употребления разграничиваются примерами     ">
+      <span class="lesson-number" aria-hidden="true">47</span>
+      <div class="lesson-details">
+        <div class="lesson-meta"><span class="lesson-kind syntax">Конструкция</span><span>10 слов</span></div>
+        <h2><span class="sr-only">Урок 47. </span>Too / enough: слишком и достаточно</h2>
+        <p class="words" lang="en">deep, thin, thick, high, low, full, empty, light, dark, soft</p>
+        
+        
+        
+        
+        
+        
+        <p class="senses">Новое значение: too: слишком: чрезмерная степень признака, не «тоже»; enough: достаточно после признака; ранее определяло количество перед существительным; light: светлый; также лёгкий по весу — употребления разграничиваются примерами</p>
+      </div>
+      <button class="theory-button" type="button" data-open="46" aria-haspopup="dialog" aria-controls="theory-dialog" aria-label="Теория урока 47">Теория <span aria-hidden="true">→</span></button>
+    </li>
+<li class="lesson" id="lesson-48" data-index="47" data-search="48 As ... as / like: равенство и сходство As + признак + as сравнивает степень. Like перед предметом значит «похож на», а не действие «нравится». Look / sound / smell / taste могут соединять предмет с признаком или сравнением: look happy, taste good, look like a house. as smell taste sound sour bitter delicious beautiful normal strange normally like: подобно, похож на: не глагол «нравиться»; look: выглядеть: связка с признаком или сравнением     ">
+      <span class="lesson-number" aria-hidden="true">48</span>
+      <div class="lesson-details">
+        <div class="lesson-meta"><span class="lesson-kind syntax">Конструкция</span><span>10 слов</span></div>
+        <h2><span class="sr-only">Урок 48. </span>As ... as / like: равенство и сходство</h2>
+        <p class="words" lang="en">as, smell, taste, sound, sour, bitter, delicious, beautiful, normal, strange</p>
+        <p class="forms derived-words"><span>По правилу:</span> <span lang="en">normally</span></p>
+        
+        
+        
+        
+        
+        <p class="senses">Новое значение: like: подобно, похож на: не глагол «нравиться»; look: выглядеть: связка с признаком или сравнением</p>
+      </div>
+      <button class="theory-button" type="button" data-open="47" aria-haspopup="dialog" aria-controls="theory-dialog" aria-label="Теория урока 48">Теория <span aria-hidden="true">→</span></button>
+    </li>
+<li class="lesson" id="lesson-49" data-index="48" data-search="49 Car door / the top of the table: уточняем название предмета В сочетании двух существительных первое уточняет тип или назначение второго; главное название стоит последним. Уточнение может идти и после названия с предлогом: the book on the table, the top of the table. Для типа предмета апостроф обычно не нужен. wheel desk seat screen handle part top side front wall      ">
+      <span class="lesson-number" aria-hidden="true">49</span>
+      <div class="lesson-details">
+        <div class="lesson-meta"><span class="lesson-kind syntax">Конструкция</span><span>10 слов</span></div>
+        <h2><span class="sr-only">Урок 49. </span>Car door / the top of the table: уточняем название предмета</h2>
+        <p class="words" lang="en">wheel, desk, seat, screen, handle, part, top, side, front, wall</p>
+        
+        
+        
+        
+        
+        
+        
+      </div>
+      <button class="theory-button" type="button" data-open="48" aria-haspopup="dialog" aria-controls="theory-dialog" aria-label="Теория урока 49">Теория <span aria-hidden="true">→</span></button>
+    </li>
+<li class="lesson" id="lesson-50" data-index="49" data-search="50 Mother&#39;s phone / teachers&#39; room: принадлежность и число владельцев К названию владельца добавляем &#39;s. После обычного множественного на -s ставим только апостроф, после особого множественного — &#39;s. Число владельцев не определяет число предметов: несколько людей могут иметь один общий предмет. worker customer manager driver nurse company country team group owner      ">
+      <span class="lesson-number" aria-hidden="true">50</span>
+      <div class="lesson-details">
+        <div class="lesson-meta"><span class="lesson-kind morphology">Морфология</span><span>10 слов</span></div>
+        <h2><span class="sr-only">Урок 50. </span>Mother&#39;s phone / teachers&#39; room: принадлежность и число владельцев</h2>
+        <p class="words" lang="en">worker, customer, manager, driver, nurse, company, country, team, group, owner</p>
+        
+        
+        
+        
+        
+        
+        
+      </div>
+      <button class="theory-button" type="button" data-open="49" aria-haspopup="dialog" aria-controls="theory-dialog" aria-label="Теория урока 50">Теория <span aria-hidden="true">→</span></button>
+    </li>
+<li class="lesson" id="lesson-51" data-index="50" data-search="51 I know where he is: порядок во встроенном вопросе Внутри другой фразы вопрос имеет порядок утверждения: Where is he? — I know where he is. Внешний вопрос этого не меняет: Do you know where he is? Для содержания мысли после think / know / say можно использовать that или опустить его. believe guess seem feel notice agree honest true false opinion honestly mean: иметь в виду / подразумевать; не только значение слова   mean → meant (третья); feel → felt (третья); feel → felt (прошедшая)  ">
+      <span class="lesson-number" aria-hidden="true">51</span>
+      <div class="lesson-details">
+        <div class="lesson-meta"><span class="lesson-kind syntax">Конструкция</span><span>10 слов</span></div>
+        <h2><span class="sr-only">Урок 51. </span>I know where he is: порядок во встроенном вопросе</h2>
+        <p class="words" lang="en">believe, guess, seem, feel, notice, agree, honest, true, false, opinion</p>
+        <p class="forms derived-words"><span>По правилу:</span> <span lang="en">honestly</span></p>
+        
+        
+        <p class="forms"><span>Неправильные формы:</span> mean → meant (третья); feel → felt (третья); feel → felt (прошедшая)</p><p class="forms">Новых написаний сверх основ: 1.</p>
+        
+        
+        <p class="senses">Новое значение: mean: иметь в виду / подразумевать; не только значение слова</p>
+      </div>
+      <button class="theory-button" type="button" data-open="50" aria-haspopup="dialog" aria-controls="theory-dialog" aria-label="Теория урока 51">Теория <span aria-hidden="true">→</span></button>
+    </li>
+<li class="lesson" id="lesson-52" data-index="51" data-search="52 The person who ... / the book that ...: уточняющая часть После существительного можно добавить уточняющую часть с who / that / which; место можно уточнить через where. Если связующее слово само является подлежащим, дополнительное he / it не ставим. Здесь только основные ограничительные уточнения, без всех разновидностей относительных частей. neighbour colleague guest host village factory farm library restaurant bank that: связывает уточняющую часть с существительным     ">
+      <span class="lesson-number" aria-hidden="true">52</span>
+      <div class="lesson-details">
+        <div class="lesson-meta"><span class="lesson-kind syntax">Конструкция</span><span>10 слов</span></div>
+        <h2><span class="sr-only">Урок 52. </span>The person who ... / the book that ...: уточняющая часть</h2>
+        <p class="words" lang="en">neighbour, colleague, guest, host, village, factory, farm, library, restaurant, bank</p>
+        
+        
+        
+        
+        
+        
+        <p class="senses">Новое значение: that: связывает уточняющую часть с существительным</p>
+      </div>
+      <button class="theory-button" type="button" data-open="51" aria-haspopup="dialog" aria-controls="theory-dialog" aria-label="Теория урока 52">Теория <span aria-hidden="true">→</span></button>
+    </li>
+<li class="lesson" id="lesson-53" data-index="52" data-search="53 Mine / yours / hers / ours / theirs: без повторения предмета Если предмет понятен, используем самостоятельную притяжательную форму: my book — mine. После mine / yours и подобных форм существительное не ставим. His внешне совпадает с формой перед существительным, но может выполнять самостоятельную роль. size soap pillow carpet bottle pencil nice clever shirt dress nicely his: его без повторения названия предмета  mine, yours, hers, ours, theirs   ">
+      <span class="lesson-number" aria-hidden="true">53</span>
+      <div class="lesson-details">
+        <div class="lesson-meta"><span class="lesson-kind morphology">Морфология</span><span>10 слов</span></div>
+        <h2><span class="sr-only">Урок 53. </span>Mine / yours / hers / ours / theirs: без повторения предмета</h2>
+        <p class="words" lang="en">size, soap, pillow, carpet, bottle, pencil, nice, clever, shirt, dress</p>
+        <p class="forms derived-words"><span>По правилу:</span> <span lang="en">nicely</span></p>
+        
+        <p class="forms"><span>Новые формы:</span> <span lang="en">mine, yours, hers, ours, theirs</span></p>
+        
+        
+        
+        <p class="senses">Новое значение: his: его без повторения названия предмета</p>
+      </div>
+      <button class="theory-button" type="button" data-open="52" aria-haspopup="dialog" aria-controls="theory-dialog" aria-label="Теория урока 53">Теория <span aria-hidden="true">→</span></button>
+    </li>
+<li class="lesson" id="lesson-54" data-index="53" data-search="54 The red one / the small ones: заменяем название предмета One / ones заменяет понятное исчисляемое название, чтобы его не повторять. Форму выбираем по числу предметов. Это не просто числительное «один»; к неисчисляемому веществу эта модель обычно не подходит. yellow brown pink orange shape tall length round straight flat one: замена исчисляемого названия, не количество  ones   ">
+      <span class="lesson-number" aria-hidden="true">54</span>
+      <div class="lesson-details">
+        <div class="lesson-meta"><span class="lesson-kind morphology">Морфология</span><span>10 слов</span></div>
+        <h2><span class="sr-only">Урок 54. </span>The red one / the small ones: заменяем название предмета</h2>
+        <p class="words" lang="en">yellow, brown, pink, orange, shape, tall, length, round, straight, flat</p>
+        
+        
+        <p class="forms"><span>Новые формы:</span> <span lang="en">ones</span></p>
+        
+        
+        
+        <p class="senses">Новое значение: one: замена исчисляемого названия, не количество</p>
+      </div>
+      <button class="theory-button" type="button" data-open="53" aria-haspopup="dialog" aria-controls="theory-dialog" aria-label="Теория урока 54">Теория <span aria-hidden="true">→</span></button>
+    </li>
+<li class="lesson" id="lesson-55" data-index="54" data-search="55 Myself / yourself / himself: действие на себя Когда исполнитель и получатель действия совпадают, используем myself, yourself, himself, herself, itself, ourselves, yourselves, themselves. By myself может значить «самостоятельно / один». Не переводим каждое русское действие с -ся автоматически возвратным местоимением. face hair eye ear mouth arm leg mirror knee shoulder by: самостоятельно / без помощи в by myself  myself, yourself, yourselves, himself, herself, itself, ourselves, themselves   ">
+      <span class="lesson-number" aria-hidden="true">55</span>
+      <div class="lesson-details">
+        <div class="lesson-meta"><span class="lesson-kind morphology">Морфология</span><span>10 слов</span></div>
+        <h2><span class="sr-only">Урок 55. </span>Myself / yourself / himself: действие на себя</h2>
+        <p class="words" lang="en">face, hair, eye, ear, mouth, arm, leg, mirror, knee, shoulder</p>
+        
+        
+        <p class="forms"><span>Новые формы:</span> <span lang="en">myself, yourself, yourselves, himself, herself, itself, ourselves, themselves</span></p>
+        
+        
+        
+        <p class="senses">Новое значение: by: самостоятельно / без помощи в by myself</p>
+      </div>
+      <button class="theory-button" type="button" data-open="54" aria-haspopup="dialog" aria-controls="theory-dialog" aria-label="Теория урока 55">Теория <span aria-hidden="true">→</span></button>
+    </li></ol>
+    <p class="empty" id="empty" hidden>Ничего не найдено.</p>
+  </main>
+  <dialog id="theory-dialog" aria-labelledby="theory-title">
+    <div class="modal-toolbar">
+      <span class="counter" id="theory-counter"></span>
+      <button id="close-theory" class="icon-button" type="button" title="Закрыть" aria-label="Закрыть теорию" autofocus>×</button>
+    </div>
+    <article class="theory-scroll" id="theory-content"></article>
+    <nav class="modal-footer" aria-label="Переключение теорий">
+      <button id="previous" type="button"><span aria-hidden="true">←</span> Предыдущая</button>
+      <button id="next" type="button">Следующая <span aria-hidden="true">→</span></button>
+    </nav>
+  </dialog>
+  <template id="theory-0"><h2>Am / is / are: называем признак</h2><p>Между человеком и его признаком ставим am, is или are. Форму выбираем по тому, о ком говорим: I am, he / she / it is, you / we / they are. Здесь используем только полное написание.</p><details><summary>Опорные фразы</summary><ul lang="en"><li>I am big.</li><li>She is small.</li><li>We are small. They are big.</li></ul></details></template>
+<template id="theory-1"><h2>Are you ready? I am not ready: вопрос и отрицание</h2><p>В вопросе am / is / are ставим перед тем, о ком спрашиваем. Для отрицания добавляем not после этой формы. На Are you ready? отвечаем о себе: Yes, I am.</p><details><summary>Опорные фразы</summary><ul lang="en"><li>Are you ready? Yes, I am.</li><li>Is it green? No, it is red.</li><li>They are not happy.</li></ul></details></template>
+<template id="theory-2"><h2>I&#39;m / you&#39;re / isn&#39;t / aren&#39;t: сокращения be</h2><p>Местоимение и am / is / are можно соединить: I am становится I&#39;m. Is not и are not сокращаются до isn&#39;t и aren&#39;t. Апостроф обозначает пропущенные буквы; смысл не меняется.</p><details><summary>Опорные фразы</summary><ul lang="en"><li>I&#39;m hungry. She&#39;s tired.</li><li>He isn&#39;t angry. He&#39;s sad.</li><li>You&#39;re strong. We aren&#39;t weak.</li></ul></details></template>
+<template id="theory-3"><h2>A / an: один предмет или человек</h2><p>Перед названием одного неопределённого исчисляемого предмета ставим a или an. Выбор зависит от первого звука следующего слова: a teacher, an apple. Прилагательное ставим перед названием предмета.</p><details><summary>Опорные фразы</summary><ul lang="en"><li>She is a doctor. He is a teacher.</li><li>It is an egg. It is a small egg.</li><li>He is a kind boy.</li></ul></details></template>
+<template id="theory-4"><h2>Books, boxes, batteries, shelves: модели множественного числа</h2><p>Обычно для нескольких предметов добавляем -s, после определённых окончаний — -es. Согласная перед -y даёт -ies, а у некоторых слов -f / -fe меняется на -ves. Это не означает, что каждое слово на -f меняется одинаково.</p><details><summary>Опорные фразы</summary><ul lang="en"><li>It is a box. They are boxes.</li><li>It is a battery. They are batteries.</li><li>It is a knife. They are knives.</li></ul></details></template>
+<template id="theory-5"><h2>Children, people, feet: особые формы числа</h2><p>У некоторых существительных особое множественное число: child — children, person — people. У fish и sheep форма может не меняться. Clothes употребляется как множественное число. Частые исключения рассматриваем вместе.</p><details><summary>Опорные фразы</summary><ul lang="en"><li>She is a woman. They are women.</li><li>It is a mouse. They are mice.</li><li>They are children.</li></ul></details></template>
+<template id="theory-6"><h2>This / that / these / those: этот, тот, эти, те</h2><p>This / that указывают на один предмет, these / those — на несколько. This / these обычно относятся к тому, что ближе, that / those — к тому, что дальше. Можно указывать отдельно или перед названием предмета.</p><details><summary>Опорные фразы</summary><ul lang="en"><li>This watch is new. Those watches are old.</li><li>That bag is black. These bags are white.</li><li>This colour is good.</li></ul></details></template>
+<template id="theory-7"><h2>The: понятно, о каком предмете речь</h2><p>The ставим, когда собеседнику понятно, какой предмет имеется в виду. Артикль не меняется при множественном числе. Для первого неопределённого упоминания одного предмета подходит a / an, для конкретного — the.</p><details><summary>Опорные фразы</summary><ul lang="en"><li>It is a house. The windows are big.</li><li>The door is open.</li><li>The tree is big.</li></ul></details></template>
+<template id="theory-8"><h2>My / your / his / her / its / our / their: чей предмет</h2><p>Перед названием предмета указываем владельца. My, your, his, her, its, our и their выбираем по владельцу, а не по числу предметов. Перед таким сочетанием не ставим артикль.</p><details><summary>Опорные фразы</summary><ul lang="en"><li>This is our house. Our kitchen is small.</li><li>Her father is a doctor. His sister is a student.</li><li>My brother is happy.</li></ul></details></template>
+<template id="theory-9"><h2>Zero — ten: числа 0–10</h2><p>Число перед названием показывает количество. После one используем единственное число, после zero и чисел от two — множественное. Количество предметов не требует автоматически менять число их владельцев или мест. Названия чисел от zero до ten запоминаем как исходные основы.</p><details><summary>Опорные фразы</summary><ul lang="en"><li>These are three books.</li><li>Those are two girls.</li><li>This is one bag. Zero bags.</li></ul></details></template>
+<template id="theory-10"><h2>Eleven — twenty: числа 11–20</h2><p>Для обычных названий 13–19 добавляем -teen к основе: six — sixteen, seven — seventeen. Eleven, twelve, thirteen, fifteen и eighteen запоминаем отдельно; twenty — основа следующего десятка. Возраст можно назвать числом после be, с years old или без него. Предсказуемые fourteen, sixteen, seventeen и nineteen не считаем новыми словами.</p><details><summary>Опорные фразы</summary><ul lang="en"><li>Eleven books. Twelve bags.</li><li>Fourteen books. Sixteen bags. Seventeen minutes.</li><li>My brother is eighteen years old.</li><li>Nineteen days. Twenty hours.</li></ul></details></template>
+<template id="theory-11"><h2>Thirty-five / two hundred: собираем составные числа</h2><p>Чтобы получить десяток, заменяем -teen на -ty: thirteen — thirty, fifteen — fifty, eighteen — eighty. Forty запоминаем как исключение. Затем собираем число от крупных частей к мелким: twenty-one, two hundred thirty-five. Hundred — сто, thousand — тысяча, million — миллион, billion — миллиард; в точном числе эти названия не получают -s. На письме десятки и единицы соединяем дефисом.</p><details><summary>Опорные фразы</summary><ul lang="en"><li>Thirteen, thirty. Fifteen, fifty. Eighteen, eighty.</li><li>The number is two hundred thirty-five.</li><li>A thousand books. Two million people. Three billion.</li><li>One hundred days. Zero months.</li></ul></details></template>
+<template id="theory-12"><h2>Сравнение и превосходство: -er / -est, more / most</h2><p>Для сравнения используем сравнительную степень и при необходимости than. Для выделения среди группы — превосходную, обычно с the. Короткие прилагательные часто получают -er / -est, длинные — more / most; изменения написания входят в стандартный алгоритм.</p><details><summary>Опорные фразы</summary><ul lang="en"><li>My brother is younger than my sister.</li><li>This bag is heavier than that bag.</li><li>This is the most interesting book.</li><li>The longest book is the cheapest.</li></ul></details></template>
+<template id="theory-13"><h2>Better / best, worse / worst, less / least: исключения</h2><p>Good — better — best и bad — worse — worst запоминаем как особые формы. Far допускает farther / further. Much / many дают more / most, little в значении количества — less / least; elder / eldest имеют ограниченное употребление старшинства.</p><details><summary>Опорные фразы</summary><ul lang="en"><li>This book is better than that book.</li><li>It is the best book.</li><li>These rooms are different. This is my favourite room.</li></ul></details></template>
+<template id="theory-14"><h2>And / but / or / so: связываем простые мысли</h2><p>And соединяет, but противопоставляет, or предлагает альтернативу, so связывает причину и следствие. Very / really усиливают признак, also / too добавляют факт. Здесь too означает «тоже», а не чрезмерность.</p><details><summary>Опорные фразы</summary><ul lang="en"><li>The room is small, but the windows are big.</li><li>He is tired, so he is not ready.</li><li>My mother is happy. My father is happy too.</li></ul></details></template>
+<template id="theory-15"><h2>What / who / where / when / why / how / which / whose: вопросы с be</h2><p>Вопросительное слово ставим перед am / is / are. What спрашивает, что это или какой признак, who — кто, where — где, when — когда, why — почему, how — как. Which выделяет вариант из понятного выбора, whose спрашивает владельца. Because начинает ответ о причине; here и today дают первые ответы о месте и времени.</p><details><summary>Опорные фразы</summary><ul lang="en"><li>What is your name?</li><li>Where is my key? It is here.</li><li>When is the class? It is today.</li><li>What colour is your bag? It is black.</li></ul></details></template>
+<template id="theory-16"><h2>Where is it? Место: in / on / under / near / behind / at</h2><p>Предлог показывает место или направление относительно другого предмета: in / on / under / near / at. From называет исходную точку, to — направление. Here — здесь, there — там. At home / at school используются без артикля.</p><details><summary>Опорные фразы</summary><ul lang="en"><li>My brother is at school. My mother is at home.</li><li>Where is the park? It is near the school.</li><li>The key is under the book.</li></ul></details></template>
+<template id="theory-17"><h2>There is / there are: что где-то есть</h2><p>There is / there are сообщает о наличии. Is подходит к одному предмету или неисчисляемому названию, are — к нескольким. Some обозначает неопределённое количество, any часто используется в вопросах и отрицаниях. Это не просто перевод слова «там». В a cup of water предлог of связывает ёмкость с содержимым.</p><details><summary>Опорные фразы</summary><ul lang="en"><li>There is some bread on the table.</li><li>There is a cup of milk on the table.</li><li>Is there any water? No, there is not.</li><li>There are two chairs near the window.</li></ul></details></template>
+<template id="theory-18"><h2>Present Simple: обычные действия и -s с he / she / it</h2><p>Present Simple описывает привычки и общие факты. С I / you / we / they используем исходную форму; с he / she / it — форму с -s или подходящим вариантом окончания. Always и sometimes обозначают частоту.</p><details><summary>Опорные фразы</summary><ul lang="en"><li>We sometimes drink milk at school.</li><li>My brother likes fish. I like eggs.</li><li>She goes to the park. He goes home.</li><li>She always finds interesting books.</li></ul></details></template>
+<template id="theory-19"><h2>Present Simple: вопросы и отрицания с do / does</h2><p>Вопрос и отрицание обычного действия строим с do / does. После does основной глагол не получает -s. Who в роли исполнителя не требует обычной перестановки с do. Можно кратко показать содержание мысли после think / know с that («что»), без согласования времён.</p><details><summary>Опорные фразы</summary><ul lang="en"><li>What does this word mean?</li><li>Does she understand English? Yes, she does.</li><li>I do not know. Does he know?</li></ul></details></template>
+<template id="theory-20"><h2>Present Continuous: am / is / are + -ing</h2><p>Для действия в процессе сейчас или в текущий период используем am / is / are + -ing. Вопрос начинается с am / is / are, отрицание содержит not. Коротко сопоставляем привычку и текущий процесс, без обзора всех времён.</p><details><summary>Опорные фразы</summary><ul lang="en"><li>My father is cooking fish.</li><li>Is she carrying the bag? No, she is washing the cups.</li><li>The room is clean. He is opening the window.</li></ul></details></template>
+<template id="theory-21"><h2>Наречия: -ly, fast / hard и good — well</h2><p>Наречие описывает действие: slow — slowly, quiet — quietly. Часто добавляем -ly; после согласной y меняется на i, а gentle даёт gently. Fast / hard могут совпадать с прилагательным, good соответствует well. Hardly значит «едва», а не «усердно».</p><details><summary>Опорные фразы</summary><ul lang="en"><li>She walks slowly. He walks fast.</li><li>She reads quietly.</li><li>He works hard. She hardly works.</li><li>She reads carefully.</li></ul></details></template>
+<template id="theory-22"><h2>Me / him / her / us / them: кого и кому</h2><p>Для получателя действия используем объектную форму: me вместо I, him вместо he, us вместо we. После предлога тоже нужна такая форма. You и it не меняются; her здесь означает «её / ей», а не «её предмет».</p><details><summary>Опорные фразы</summary><ul lang="en"><li>She helps me. I help her.</li><li>This is for you.</li><li>We know them. They work with us.</li><li>He puts the key in the bag.</li></ul></details></template>
+<template id="theory-23"><h2>Have / has: наличие; do / does в вопросе</h2><p>Наличие выражаем обычным глаголом have: I have, she has. В вопросе и отрицании используем do / does и исходное have: Does she have? She doesn&#39;t have. После does не оставляем has.</p><details><summary>Опорные фразы</summary><ul lang="en"><li>My brother has a dog. I have a cat.</li><li>We have coffee. They have milk.</li><li>Does your sister have a computer?</li></ul></details></template>
+<template id="theory-24"><h2>Have got / has got: второй способ сказать «есть»</h2><p>Have got / has got выражает наличие и принадлежность. Для вопроса переставляем have / has, для отрицания используем haven&#39;t got / hasn&#39;t got, без do. Смысл близок к have, но схемы вопроса и отрицания различаются.</p><details><summary>Опорные фразы</summary><ul lang="en"><li>I&#39;ve got a big family.</li><li>Has she got a bike? Yes, she has.</li><li>We haven&#39;t got any tea.</li></ul></details></template>
+<template id="theory-25"><h2>Someone / anything / nobody: кто-то, что-нибудь, никто</h2><p>Some / any / every / no соединяются с -one или -body для людей, -thing для вещей и -where для мест. Компоненты повторяются, поэтому формы выводим по общей модели, а не учим десятком разрозненных слов. No one пишется отдельно. Everyone / someone требуют единственного числа; each относится к каждому отдельно, both — к обоим.</p><details><summary>Опорные фразы</summary><ul lang="en"><li>Everyone is ready. Is anyone here?</li><li>There is something in the box.</li><li>I do not know anything.</li><li>No one is here. There is nowhere to go.</li></ul></details></template>
+<template id="theory-26"><h2>Past Simple: обычное прошедшее с -ed</h2><p>Завершённое действие в прошлом у правильного глагола выражаем формой с -ed, одинаковой для всех лиц. Написание может меняться: -e даёт -d, согласная перед -y — -ied; у некоторых коротких слов удваивается конечная согласная.</p><details><summary>Опорные фразы</summary><ul lang="en"><li>My sister visited her friend yesterday.</li><li>We worked yesterday morning.</li><li>She cleaned the kitchen. I used the computer.</li></ul></details></template>
+<template id="theory-27"><h2>Past Simple: was / were и неправильные глаголы</h2><p>У частых неправильных глаголов прошедшую форму запоминаем: go — went, buy — bought. Для be используем was с I / he / she / it и were с you / we / they. Здесь открыты только перечисленные формы; остальные глаголы не получают неизвестную форму автоматически.</p><details><summary>Опорные фразы</summary><ul lang="en"><li>I was at home. They were at school.</li><li>He bought bread. She brought milk.</li><li>We went to the shop.</li><li>He lost his way in the city.</li></ul></details></template>
+<template id="theory-28"><h2>Past Simple: did / didn&#39;t + исходный глагол</h2><p>В вопросе и отрицании обычного действия используем did / didn&#39;t, а основной глагол возвращаем к исходной форме. Was / were не требуют did: их переставляем или добавляем not. Ago и last помогают обозначить завершённое прошлое.</p><details><summary>Опорные фразы</summary><ul lang="en"><li>What did you eat? I ate fish.</li><li>Did you drink coffee? No, I drank tea.</li><li>Were you at home? Yes, I was.</li><li>I forgot the key. I did not forget the bag.</li></ul></details></template>
+<template id="theory-29"><h2>Past Continuous: процесс в прошлом и событие на его фоне</h2><p>Для процесса в момент прошлого используем was / were + -ing. Отдельное событие на его фоне можно выразить Past Simple. When связывает части. В вопросе переставляем was / were, в отрицании добавляем not.</p><details><summary>Опорные фразы</summary><ul lang="en"><li>I was carrying a box when I dropped it on my foot.</li><li>She was using the computer when she pressed the button.</li><li>He was running when he fell.</li></ul></details></template>
+<template id="theory-30"><h2>Isn&#39;t she ready? She&#39;s ready, isn&#39;t she? So am I</h2><p>Отрицательный вопрос проверяет ожидание, хвостик просит подтверждения, So / Neither выражают согласие. Все выбирают подходящий вспомогательный глагол. Ответ на отрицательный вопрос строим по факту: Yes, she is — готова; No, she isn&#39;t — не готова. Для начала достаточно образцов с be и do.</p><details><summary>Опорные фразы</summary><ul lang="en"><li>Isn&#39;t this your bag? Yes, it is.</li><li>He tells the truth, doesn&#39;t he?</li><li>I don&#39;t know. Neither do I.</li><li>I knew his name. Did you know his name?</li></ul></details></template>
+<template id="theory-31"><h2>Open it. Give it to me. Let&#39;s go: команды и предложения</h2><p>Команда использует исходный глагол без подлежащего; запрет начинается с don&#39;t. Получателя можно назвать двумя способами: Give me the book / Give the book to me, а с it — Give it to me. Let&#39;s предлагает совместное действие.</p><details><summary>Опорные фразы</summary><ul lang="en"><li>Show me your picture.</li><li>Give it to me, please.</li><li>Stand up. Sit down.</li><li>Come back. Do not close the window.</li></ul></details></template>
+<template id="theory-32"><h2>Want to go / want him to go: второе действие с to</h2><p>После подходящих глаголов второе действие обозначаем через to и исходную форму. Другого исполнителя ставим перед to: want him to go. Инфинитив может назвать и цель: came to help. Эта модель подходит не ко всем первым глаголам.</p><details><summary>Опорные фразы</summary><ul lang="en"><li>I want to talk to you about this book.</li><li>She asked him to wait.</li><li>I tried to read the message.</li><li>He came to help.</li></ul></details></template>
+<template id="theory-33"><h2>Like reading / enjoy playing: действие как занятие</h2><p>После enjoy / finish второе действие имеет форму на -ing; после предлога действие тоже может быть на -ing. Like to read и like reading могут передавать близкий смысл, но выбор двух вариантов нельзя переносить на все глаголы.</p><details><summary>Опорные фразы</summary><ul lang="en"><li>I enjoy drawing. My sister enjoys painting.</li><li>She cleans the table before cooking.</li><li>I like watching films in English.</li></ul></details></template>
+<template id="theory-34"><h2>Can / could: умение, возможность и просьба</h2><p>После can / could ставим исходный глагол без to и -s. Can выражает умение или возможность сейчас, could — в том числе общее умение в прошлом. В просьбе could может относиться к настоящему и звучать мягче.</p><details><summary>Опорные фразы</summary><ul lang="en"><li>Can you speak English?</li><li>Could you hold this bag, please?</li><li>I could swim when I was a child.</li><li>I can learn English.</li></ul></details></template>
+<template id="theory-35"><h2>Will / would: будущее, обещание и мягкая просьба</h2><p>Will сообщает о будущем, решении или обещании. Would смягчает просьбу, would like выражает вежливое желание. После самого модального глагола нет -s и to; в would like to показатель to относится ко второму действию. Won&#39;t — сокращение will not.</p><details><summary>Опорные фразы</summary><ul lang="en"><li>I&#39;ll help you tomorrow.</li><li>I won&#39;t go. I will work here.</li><li>Would you like to play this game?</li><li>I hope he will come later.</li></ul></details></template>
+<template id="theory-36"><h2>Should / must / may / might: общая схема, разные смыслы</h2><p>После модального используем исходный глагол без to и -s. Should даёт совет, must выражает необходимость, may / might — возможность; may также выражает разрешение. Mustn&#39;t означает запрет. Все значения этих слов одновременно не охватываем.</p><details><summary>Опорные фразы</summary><ul lang="en"><li>You should rest because you are tired.</li><li>You must not play with that knife.</li><li>It might be dangerous.</li></ul></details></template>
+<template id="theory-37"><h2>Have to / don&#39;t have to: необходимость и её отсутствие</h2><p>Have to выражает необходимость, но вопрос и отрицание строятся с do / does, в прошлом — с did. С he / she / it используем has to. Don&#39;t have to значит «не обязательно», а не запрет.</p><details><summary>Опорные фразы</summary><ul lang="en"><li>I have to check the computer.</li><li>She has a job. She has to work today.</li><li>Do we have to go to the hospital?</li></ul></details></template>
+<template id="theory-38"><h2>Третья форма и пассив: is made / was made</h2><p>Пассив ставит в центр предмет, с которым выполняют действие: am / is / are + третья форма в настоящем, was / were + третья форма в прошлом. У правильных глаголов она совпадает с -ed, неправильные формы запоминаем. By называет исполнителя, made of — материал. Вопрос и отрицание строим через be.</p><details><summary>Опорные фразы</summary><ul lang="en"><li>The rooms are cleaned by my father.</li><li>The book was written here.</li><li>This table is made of wood.</li><li>This game was invented in China.</li></ul></details></template>
+<template id="theory-39"><h2>Present Perfect: have / has + третья форма</h2><p>Present Perfect связывает прошлое с настоящим: актуальный результат, опыт до настоящего или продолжающаяся ситуация. Используем have / has + третья форма. Вопрос начинается с have / has, отрицание содержит not. Already / just / yet помогают выразить смысл, но не выбирают время автоматически.</p><details><summary>Опорные фразы</summary><ul lang="en"><li>I have just finished.</li><li>Have you ever been here?</li><li>I lost the key yesterday. I have found it.</li><li>She has already eaten.</li></ul></details></template>
+<template id="theory-40"><h2>For / since: сколько длится и с какого момента</h2><p>For называет длительность, since — начало периода. Ситуация от прошлого до настоящего допускает Present Perfect: I have lived here for two years. Для завершённого прошлого периода подходит I lived here for two years. For само по себе не требует Perfect.</p><details><summary>Опорные фразы</summary><ul lang="en"><li>I have lived here for two years.</li><li>I have known her since I was a child.</li><li>We have had this problem for two months.</li><li>I lived here for two years.</li></ul></details></template>
+<template id="theory-41"><h2>Be going to: намерение и прогноз по видимым признакам</h2><p>Am / is / are going to + исходный глагол выражает намерение или прогноз по тому, что видно сейчас. Значение будущего закреплено за going to: это не любая форма Continuous с любым следующим глаголом. Вопрос и отрицание строим через be.</p><details><summary>Опорные фразы</summary><ul lang="en"><li>I&#39;m going to call my mother.</li><li>Are you going to travel?</li><li>I have sent you a picture. I&#39;m going to send a message.</li></ul></details></template>
+<template id="theory-42"><h2>If / when / until / while: настоящее в условии о будущем</h2><p>В придаточной части условия или времени будущего обычно используем настоящее, а основное действие может содержать will. Until обозначает границу ожидания, while — период одновременности. Это не запрет will после этих слов в любой грамматической роли.</p><details><summary>Опорные фразы</summary><ul lang="en"><li>If it rains, I will stay here.</li><li>I&#39;ll wait until you come.</li><li>I&#39;ll cook while you read.</li></ul></details></template>
+<template id="theory-43"><h2>First / twentieth / twenty-first: порядковые числа</h2><p>Порядковое число показывает место в последовательности. Запоминаем first / second / third / fifth / eighth / ninth / twelfth; остальные обычно строим с -th, меняя -ty на -tieth. В составном числе изменяем последнюю часть: twenty-one — twenty-first. Перед порядковым определением часто стоит the или владелец.</p><details><summary>Опорные фразы</summary><ul lang="en"><li>It is her twenty-first birthday.</li><li>The third day was cold.</li><li>This is the hundredth book.</li></ul></details></template>
+<template id="theory-44"><h2>At / on / in: время, день и период</h2><p>At часто обозначает точку на часах, on — день, in — широкий период. Сочетания at night, in the morning, on Monday запоминаем вместе. Before / after связывают моменты, during обозначает период, внутри которого происходит действие.</p><details><summary>Опорные фразы</summary><ul lang="en"><li>I work on Monday.</li><li>She came in the morning.</li><li>I sleep at night.</li><li>We met at five o&#39;clock.</li></ul></details></template>
+<template id="theory-45"><h2>Some / many / much / a few / a little: количество</h2><p>Many / a few относятся к исчисляемым предметам, much / a little — к неисчисляемым. Some называет неопределённое количество и не обязательно значит «мало». A lot of подходит к обоим типам; piece / pair помогают назвать часть или пару. Every требует единственного числа.</p><details><summary>Опорные фразы</summary><ul lang="en"><li>We have a few books and a little water.</li><li>There is a lot of rice.</li><li>She has a piece of cheese.</li></ul></details></template>
+<template id="theory-46"><h2>Too / enough: слишком и достаточно</h2><p>Too перед признаком означает чрезмерность, enough после признака — достаточность. Перед существительным enough стоит до него. Это другой смысл too, не «тоже». Возможное продолжение с to называет действие, для которого признак достаточен или чрезмерен.</p><details><summary>Опорные фразы</summary><ul lang="en"><li>This bag is too heavy.</li><li>The room is big enough.</li><li>This jacket is too thin. I am cold.</li></ul></details></template>
+<template id="theory-47"><h2>As ... as / like: равенство и сходство</h2><p>As + признак + as сравнивает степень. Like перед предметом значит «похож на», а не действие «нравится». Look / sound / smell / taste могут соединять предмет с признаком или сравнением: look happy, taste good, look like a house.</p><details><summary>Опорные фразы</summary><ul lang="en"><li>The coffee tastes bitter.</li><li>This garden is as beautiful as that garden.</li><li>It looks like a house.</li></ul></details></template>
+<template id="theory-48"><h2>Car door / the top of the table: уточняем название предмета</h2><p>В сочетании двух существительных первое уточняет тип или назначение второго; главное название стоит последним. Уточнение может идти и после названия с предлогом: the book on the table, the top of the table. Для типа предмета апостроф обычно не нужен.</p><details><summary>Опорные фразы</summary><ul lang="en"><li>The car door is open.</li><li>The computer screen is big.</li><li>The top of the table is clean.</li></ul></details></template>
+<template id="theory-49"><h2>Mother&#39;s phone / teachers&#39; room: принадлежность и число владельцев</h2><p>К названию владельца добавляем &#39;s. После обычного множественного на -s ставим только апостроф, после особого множественного — &#39;s. Число владельцев не определяет число предметов: несколько людей могут иметь один общий предмет.</p><details><summary>Опорные фразы</summary><ul lang="en"><li>The teachers&#39; room is near the kitchen.</li><li>The workers&#39; car is near the house.</li><li>The owner&#39;s dog is in the garden.</li></ul></details></template>
+<template id="theory-50"><h2>I know where he is: порядок во встроенном вопросе</h2><p>Внутри другой фразы вопрос имеет порядок утверждения: Where is he? — I know where he is. Внешний вопрос этого не меняет: Do you know where he is? Для содержания мысли после think / know / say можно использовать that или опустить его.</p><details><summary>Опорные фразы</summary><ul lang="en"><li>Where is he? I know where he is.</li><li>Do you know where she works?</li><li>I do not know how he feels.</li></ul></details></template>
+<template id="theory-51"><h2>The person who ... / the book that ...: уточняющая часть</h2><p>После существительного можно добавить уточняющую часть с who / that / which; место можно уточнить через where. Если связующее слово само является подлежащим, дополнительное he / it не ставим. Здесь только основные ограничительные уточнения, без всех разновидностей относительных частей.</p><details><summary>Опорные фразы</summary><ul lang="en"><li>The woman who works here is our neighbour.</li><li>The book that she bought is interesting.</li><li>The library where she works is near the bank.</li></ul></details></template>
+<template id="theory-52"><h2>Mine / yours / hers / ours / theirs: без повторения предмета</h2><p>Если предмет понятен, используем самостоятельную притяжательную форму: my book — mine. После mine / yours и подобных форм существительное не ставим. His внешне совпадает с формой перед существительным, но может выполнять самостоятельную роль.</p><details><summary>Опорные фразы</summary><ul lang="en"><li>This shirt is mine. Is that dress yours?</li><li>Your dog is clever. Mine is not clever.</li><li>Are you sure this pencil is yours?</li></ul></details></template>
+<template id="theory-53"><h2>The red one / the small ones: заменяем название предмета</h2><p>One / ones заменяет понятное исчисляемое название, чтобы его не повторять. Форму выбираем по числу предметов. Это не просто числительное «один»; к неисчисляемому веществу эта модель обычно не подходит.</p><details><summary>Опорные фразы</summary><ul lang="en"><li>I like the yellow one.</li><li>These are the small ones.</li><li>The straight one is mine.</li></ul></details></template>
+<template id="theory-54"><h2>Myself / yourself / himself: действие на себя</h2><p>Когда исполнитель и получатель действия совпадают, используем myself, yourself, himself, herself, itself, ourselves, yourselves, themselves. By myself может значить «самостоятельно / один». Не переводим каждое русское действие с -ся автоматически возвратным местоимением.</p><details><summary>Опорные фразы</summary><ul lang="en"><li>She can see herself in the mirror.</li><li>I washed my face myself.</li><li>We did it by ourselves.</li></ul></details></template>
+  <script>
+    const rows = [...document.querySelectorAll('.lesson')];
+    const search = document.querySelector('#search');
+    const clearSearch = document.querySelector('#clear-search');
+    const dialog = document.querySelector('#theory-dialog');
+    const content = document.querySelector('#theory-content');
+    const previous = document.querySelector('#previous');
+    const next = document.querySelector('#next');
+    let activeIndex = 0;
+    let opener = null;
+    let savedScroll = 0;
+    let backdropDown = false;
+
+    const normalize = text => text.toLocaleLowerCase('ru').normalize('NFKC').replaceAll('ё', 'е').replace(/[’‘]/g, "'");
+    const searchableRows = rows.map(row => ({ row, text: normalize(row.dataset.search) }));
+
+    function filterLessons() {
+      const terms = normalize(search.value).trim().split(/\s+/).filter(Boolean);
+      let count = 0;
+      for (const { row, text } of searchableRows) {
+        row.hidden = !terms.every(term => text.includes(term));
+        if (!row.hidden) count++;
+      }
+      clearSearch.hidden = search.value.length === 0;
+      document.querySelector('#results').textContent = count + ' / ' + rows.length;
+      document.querySelector('#empty').hidden = count !== 0;
+    }
+
+    function showTheory(index) {
+      const template = document.querySelector('#theory-' + index);
+      if (!template) return;
+      activeIndex = index;
+      content.replaceChildren(template.content.cloneNode(true));
+      content.querySelector('h2').id = 'theory-title';
+      content.scrollTop = 0;
+      document.querySelector('#theory-counter').textContent = 'Урок ' + (index + 1) + ' / ' + rows.length;
+      previous.disabled = index === 0;
+      next.disabled = index === rows.length - 1;
+    }
+
+    document.querySelector('#lessons').addEventListener('click', event => {
+      const button = event.target.closest('[data-open]');
+      if (!button) return;
+      opener = button;
+      savedScroll = window.scrollY;
+      showTheory(Number(button.dataset.open));
+      document.body.style.overflow = 'hidden';
+      dialog.showModal();
+    });
+    document.querySelector('#close-theory').addEventListener('click', () => dialog.close());
+    dialog.addEventListener('keydown', event => {
+      if (event.key !== 'Tab') return;
+      const controls = [...dialog.querySelectorAll('button:not([disabled]), summary, a[href], [tabindex="0"]')].filter(element => element.getClientRects().length);
+      const first = controls[0];
+      const last = controls[controls.length - 1];
+      if (event.shiftKey && document.activeElement === first) {
+        event.preventDefault();
+        last.focus();
+      } else if (!event.shiftKey && document.activeElement === last) {
+        event.preventDefault();
+        first.focus();
+      }
+    });
+    dialog.addEventListener('close', () => {
+      document.body.style.overflow = '';
+      opener?.focus({ preventScroll: true });
+      window.scrollTo(0, savedScroll);
+    });
+    dialog.addEventListener('pointerdown', event => {
+      const bounds = dialog.getBoundingClientRect();
+      backdropDown = event.clientX < bounds.left || event.clientX > bounds.right || event.clientY < bounds.top || event.clientY > bounds.bottom;
+    });
+    dialog.addEventListener('click', event => {
+      const bounds = dialog.getBoundingClientRect();
+      const outside = event.clientX < bounds.left || event.clientX > bounds.right || event.clientY < bounds.top || event.clientY > bounds.bottom;
+      if (backdropDown && outside) dialog.close();
+      backdropDown = false;
+    });
+    previous.addEventListener('click', () => {
+      showTheory(activeIndex - 1);
+      if (previous.disabled) document.querySelector('#close-theory').focus();
+    });
+    next.addEventListener('click', () => {
+      showTheory(activeIndex + 1);
+      if (next.disabled) document.querySelector('#close-theory').focus();
+    });
+    search.addEventListener('input', filterLessons);
+    search.addEventListener('keydown', event => {
+      if (event.key === 'Escape') { search.value = ''; filterLessons(); }
+    });
+    clearSearch.addEventListener('click', () => { search.value = ''; filterLessons(); search.focus(); });
+    filterLessons();
+  </script>
+</body>
+</html>

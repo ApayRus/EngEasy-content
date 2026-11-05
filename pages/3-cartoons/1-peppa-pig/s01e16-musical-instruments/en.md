@@ -1,6 +1,6 @@
 ---
 type: richVideo
-title: Musical Instruments (s01e16)
+title: 1.16. Musical Instruments
 description: >-
   Mummy and Daddy Pig find some musical instruments, and decide to let Peppa and
   George play around with them.

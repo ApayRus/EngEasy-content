@@ -1,0 +1,1890 @@
+{
+  "status": "unassigned",
+  "note": "Резерв, не изученная лексика. Все снятые назначения сохранены, но недоступны в примерах до явного введения.",
+  "words": [
+    {
+      "headword": "often",
+      "partOfSpeech": "adverb"
+    },
+    {
+      "headword": "usually",
+      "partOfSpeech": "adverb"
+    },
+    {
+      "headword": "coat",
+      "partOfSpeech": "noun"
+    },
+    {
+      "headword": "once",
+      "partOfSpeech": "adverb"
+    },
+    {
+      "headword": "twice",
+      "partOfSpeech": "adverb"
+    },
+    {
+      "headword": "jump",
+      "partOfSpeech": "verb"
+    },
+    {
+      "headword": "throw",
+      "partOfSpeech": "verb"
+    },
+    {
+      "headword": "catch",
+      "partOfSpeech": "verb"
+    },
+    {
+      "headword": "film",
+      "partOfSpeech": "noun"
+    },
+    {
+      "headword": "fridge",
+      "partOfSpeech": "noun"
+    },
+    {
+      "headword": "news",
+      "partOfSpeech": "noun"
+    },
+    {
+      "headword": "information",
+      "partOfSpeech": "noun"
+    },
+    {
+      "headword": "advice",
+      "partOfSpeech": "noun"
+    },
+    {
+      "headword": "homework",
+      "partOfSpeech": "noun"
+    },
+    {
+      "headword": "luggage",
+      "partOfSpeech": "noun"
+    },
+    {
+      "headword": "furniture",
+      "partOfSpeech": "noun"
+    },
+    {
+      "headword": "traffic",
+      "partOfSpeech": "noun"
+    },
+    {
+      "headword": "health",
+      "partOfSpeech": "noun"
+    },
+    {
+      "headword": "teenager",
+      "partOfSpeech": "noun"
+    },
+    {
+      "headword": "childhood",
+      "partOfSpeech": "noun"
+    },
+    {
+      "headword": "lifetime",
+      "partOfSpeech": "noun"
+    },
+    {
+      "headword": "future",
+      "partOfSpeech": "noun"
+    },
+    {
+      "headword": "perhaps",
+      "partOfSpeech": "adverb"
+    },
+    {
+      "headword": "problem",
+      "partOfSpeech": "noun"
+    },
+    {
+      "headword": "weather",
+      "partOfSpeech": "noun"
+    },
+    {
+      "headword": "chance",
+      "partOfSpeech": "noun"
+    },
+    {
+      "headword": "melt",
+      "partOfSpeech": "verb"
+    },
+    {
+      "headword": "freeze",
+      "partOfSpeech": "verb"
+    },
+    {
+      "headword": "burn",
+      "partOfSpeech": "verb"
+    },
+    {
+      "headword": "rule",
+      "partOfSpeech": "noun"
+    },
+    {
+      "headword": "case",
+      "partOfSpeech": "noun"
+    },
+    {
+      "headword": "engine",
+      "partOfSpeech": "noun"
+    },
+    {
+      "headword": "gate",
+      "partOfSpeech": "noun"
+    },
+    {
+      "headword": "fence",
+      "partOfSpeech": "noun"
+    },
+    {
+      "headword": "without",
+      "partOfSpeech": "preposition"
+    },
+    {
+      "headword": "bottom",
+      "partOfSpeech": "noun"
+    },
+    {
+      "headword": "middle",
+      "partOfSpeech": "noun"
+    },
+    {
+      "headword": "end",
+      "partOfSpeech": "noun"
+    },
+    {
+      "headword": "edge",
+      "partOfSpeech": "noun"
+    },
+    {
+      "headword": "material",
+      "partOfSpeech": "noun"
+    },
+    {
+      "headword": "grow",
+      "partOfSpeech": "verb"
+    },
+    {
+      "headword": "excuse",
+      "partOfSpeech": "verb"
+    },
+    {
+      "headword": "borrow",
+      "partOfSpeech": "verb"
+    },
+    {
+      "headword": "lend",
+      "partOfSpeech": "verb"
+    },
+    {
+      "headword": "prefer",
+      "partOfSpeech": "verb"
+    },
+    {
+      "headword": "favour",
+      "partOfSpeech": "noun"
+    },
+    {
+      "headword": "offer",
+      "partOfSpeech": "noun"
+    },
+    {
+      "headword": "welcome",
+      "partOfSpeech": "interjection"
+    },
+    {
+      "headword": "likely",
+      "partOfSpeech": "adjective"
+    },
+    {
+      "headword": "unlikely",
+      "partOfSpeech": "adjective"
+    },
+    {
+      "headword": "certain",
+      "partOfSpeech": "adjective"
+    },
+    {
+      "headword": "duty",
+      "partOfSpeech": "noun"
+    },
+    {
+      "headword": "permission",
+      "partOfSpeech": "noun"
+    },
+    {
+      "headword": "responsibility",
+      "partOfSpeech": "noun"
+    },
+    {
+      "headword": "obligation",
+      "partOfSpeech": "noun"
+    },
+    {
+      "headword": "ill",
+      "partOfSpeech": "adjective"
+    },
+    {
+      "headword": "have to",
+      "partOfSpeech": "phrase"
+    },
+    {
+      "headword": "send",
+      "partOfSpeech": "verb"
+    },
+    {
+      "headword": "keep",
+      "partOfSpeech": "verb"
+    },
+    {
+      "headword": "pay",
+      "partOfSpeech": "verb"
+    },
+    {
+      "headword": "cost",
+      "partOfSpeech": "verb"
+    },
+    {
+      "headword": "gift",
+      "partOfSpeech": "noun"
+    },
+    {
+      "headword": "message",
+      "partOfSpeech": "noun"
+    },
+    {
+      "headword": "letter",
+      "partOfSpeech": "noun"
+    },
+    {
+      "headword": "money",
+      "partOfSpeech": "noun"
+    },
+    {
+      "headword": "bill",
+      "partOfSpeech": "noun"
+    },
+    {
+      "headword": "rich",
+      "partOfSpeech": "adjective"
+    },
+    {
+      "headword": "poor",
+      "partOfSpeech": "adjective"
+    },
+    {
+      "headword": "luck",
+      "partOfSpeech": "noun"
+    },
+    {
+      "headword": "lie",
+      "partOfSpeech": "noun"
+    },
+    {
+      "headword": "completely",
+      "partOfSpeech": "adverb"
+    },
+    {
+      "headword": "mostly",
+      "partOfSpeech": "adverb"
+    },
+    {
+      "headword": "partly",
+      "partOfSpeech": "adverb"
+    },
+    {
+      "headword": "simply",
+      "partOfSpeech": "adverb"
+    },
+    {
+      "headword": "honestly",
+      "partOfSpeech": "adverb"
+    },
+    {
+      "headword": "normally",
+      "partOfSpeech": "adverb"
+    },
+    {
+      "headword": "usual",
+      "partOfSpeech": "adjective"
+    },
+    {
+      "headword": "quite",
+      "partOfSpeech": "adverb"
+    },
+    {
+      "headword": "body",
+      "partOfSpeech": "noun"
+    },
+    {
+      "headword": "allow",
+      "partOfSpeech": "verb"
+    },
+    {
+      "headword": "encourage",
+      "partOfSpeech": "verb"
+    },
+    {
+      "headword": "remind",
+      "partOfSpeech": "verb"
+    },
+    {
+      "headword": "warn",
+      "partOfSpeech": "verb"
+    },
+    {
+      "headword": "advise",
+      "partOfSpeech": "verb"
+    },
+    {
+      "headword": "force",
+      "partOfSpeech": "verb"
+    },
+    {
+      "headword": "order",
+      "partOfSpeech": "verb"
+    },
+    {
+      "headword": "cause",
+      "partOfSpeech": "verb"
+    },
+    {
+      "headword": "lately",
+      "partOfSpeech": "adverb"
+    },
+    {
+      "headword": "practise",
+      "partOfSpeech": "verb"
+    },
+    {
+      "headword": "exercise",
+      "partOfSpeech": "verb"
+    },
+    {
+      "headword": "study",
+      "partOfSpeech": "verb"
+    },
+    {
+      "headword": "search",
+      "partOfSpeech": "verb"
+    },
+    {
+      "headword": "train",
+      "partOfSpeech": "verb"
+    },
+    {
+      "headword": "practice",
+      "partOfSpeech": "noun"
+    },
+    {
+      "headword": "effort",
+      "partOfSpeech": "noun"
+    },
+    {
+      "headword": "progress",
+      "partOfSpeech": "noun"
+    },
+    {
+      "headword": "skill",
+      "partOfSpeech": "noun"
+    },
+    {
+      "headword": "English",
+      "partOfSpeech": "properNoun"
+    },
+    {
+      "headword": "word",
+      "partOfSpeech": "noun"
+    },
+    {
+      "headword": "nose",
+      "partOfSpeech": "noun"
+    },
+    {
+      "headword": "finger",
+      "partOfSpeech": "noun"
+    },
+    {
+      "headword": "knee",
+      "partOfSpeech": "noun"
+    },
+    {
+      "headword": "shoulder",
+      "partOfSpeech": "noun"
+    },
+    {
+      "headword": "neck",
+      "partOfSpeech": "noun"
+    },
+    {
+      "headword": "bone",
+      "partOfSpeech": "noun"
+    },
+    {
+      "headword": "stomach",
+      "partOfSpeech": "noun"
+    },
+    {
+      "headword": "skin",
+      "partOfSpeech": "noun"
+    },
+    {
+      "headword": "blood",
+      "partOfSpeech": "noun"
+    },
+    {
+      "headword": "goal",
+      "partOfSpeech": "noun"
+    },
+    {
+      "headword": "aim",
+      "partOfSpeech": "noun"
+    },
+    {
+      "headword": "way",
+      "partOfSpeech": "noun"
+    },
+    {
+      "headword": "method",
+      "partOfSpeech": "noun"
+    },
+    {
+      "headword": "action",
+      "partOfSpeech": "noun"
+    },
+    {
+      "headword": "task",
+      "partOfSpeech": "noun"
+    },
+    {
+      "headword": "course",
+      "partOfSpeech": "noun"
+    },
+    {
+      "headword": "subject",
+      "partOfSpeech": "noun"
+    },
+    {
+      "headword": "project",
+      "partOfSpeech": "noun"
+    },
+    {
+      "headword": "test",
+      "partOfSpeech": "noun"
+    },
+    {
+      "headword": "okay",
+      "partOfSpeech": "interjection"
+    },
+    {
+      "headword": "hungry",
+      "partOfSpeech": "adjective"
+    },
+    {
+      "headword": "lamp",
+      "partOfSpeech": "noun"
+    },
+    {
+      "headword": "mum",
+      "partOfSpeech": "noun"
+    },
+    {
+      "headword": "dad",
+      "partOfSpeech": "noun"
+    },
+    {
+      "headword": "granny",
+      "partOfSpeech": "noun"
+    },
+    {
+      "headword": "grandpa",
+      "partOfSpeech": "noun"
+    },
+    {
+      "headword": "parent",
+      "partOfSpeech": "noun"
+    },
+    {
+      "headword": "son",
+      "partOfSpeech": "noun"
+    },
+    {
+      "headword": "daughter",
+      "partOfSpeech": "noun"
+    },
+    {
+      "headword": "husband",
+      "partOfSpeech": "noun"
+    },
+    {
+      "headword": "wife",
+      "partOfSpeech": "noun"
+    },
+    {
+      "headword": "cousin",
+      "partOfSpeech": "noun"
+    },
+    {
+      "headword": "breakfast",
+      "partOfSpeech": "noun"
+    },
+    {
+      "headword": "lunch",
+      "partOfSpeech": "noun"
+    },
+    {
+      "headword": "dinner",
+      "partOfSpeech": "noun"
+    },
+    {
+      "headword": "tea",
+      "partOfSpeech": "noun"
+    },
+    {
+      "headword": "coffee",
+      "partOfSpeech": "noun"
+    },
+    {
+      "headword": "banana",
+      "partOfSpeech": "noun"
+    },
+    {
+      "headword": "tomato",
+      "partOfSpeech": "noun"
+    },
+    {
+      "headword": "potato",
+      "partOfSpeech": "noun"
+    },
+    {
+      "headword": "onion",
+      "partOfSpeech": "noun"
+    },
+    {
+      "headword": "carrot",
+      "partOfSpeech": "noun"
+    },
+    {
+      "headword": "sandwich",
+      "partOfSpeech": "noun"
+    },
+    {
+      "headword": "cake",
+      "partOfSpeech": "noun"
+    },
+    {
+      "headword": "chocolate",
+      "partOfSpeech": "noun"
+    },
+    {
+      "headword": "butter",
+      "partOfSpeech": "noun"
+    },
+    {
+      "headword": "story",
+      "partOfSpeech": "noun"
+    },
+    {
+      "headword": "hello",
+      "partOfSpeech": "interjection"
+    },
+    {
+      "headword": "sure",
+      "partOfSpeech": "adjective"
+    },
+    {
+      "headword": "both",
+      "partOfSpeech": "quantifier"
+    },
+    {
+      "headword": "eleven",
+      "partOfSpeech": "numeral"
+    },
+    {
+      "headword": "twelve",
+      "partOfSpeech": "numeral"
+    },
+    {
+      "headword": "thirteen",
+      "partOfSpeech": "numeral"
+    },
+    {
+      "headword": "fourteen",
+      "partOfSpeech": "numeral"
+    },
+    {
+      "headword": "fifteen",
+      "partOfSpeech": "numeral"
+    },
+    {
+      "headword": "sixteen",
+      "partOfSpeech": "numeral"
+    },
+    {
+      "headword": "seventeen",
+      "partOfSpeech": "numeral"
+    },
+    {
+      "headword": "eighteen",
+      "partOfSpeech": "numeral"
+    },
+    {
+      "headword": "nineteen",
+      "partOfSpeech": "numeral"
+    },
+    {
+      "headword": "twenty",
+      "partOfSpeech": "numeral"
+    },
+    {
+      "headword": "loud",
+      "partOfSpeech": "adjective"
+    },
+    {
+      "headword": "real",
+      "partOfSpeech": "adjective"
+    },
+    {
+      "headword": "impossible",
+      "partOfSpeech": "adjective"
+    },
+    {
+      "headword": "difficult",
+      "partOfSpeech": "adjective"
+    },
+    {
+      "headword": "remember",
+      "partOfSpeech": "verb"
+    },
+    {
+      "headword": "street",
+      "partOfSpeech": "noun"
+    },
+    {
+      "headword": "road",
+      "partOfSpeech": "noun"
+    },
+    {
+      "headword": "town",
+      "partOfSpeech": "noun"
+    },
+    {
+      "headword": "city",
+      "partOfSpeech": "noun"
+    },
+    {
+      "headword": "country",
+      "partOfSpeech": "noun"
+    },
+    {
+      "headword": "world",
+      "partOfSpeech": "noun"
+    },
+    {
+      "headword": "building",
+      "partOfSpeech": "noun"
+    },
+    {
+      "headword": "cafe",
+      "partOfSpeech": "noun"
+    },
+    {
+      "headword": "park",
+      "partOfSpeech": "noun"
+    },
+    {
+      "headword": "somewhere",
+      "partOfSpeech": "fixedAdverb"
+    },
+    {
+      "headword": "flower",
+      "partOfSpeech": "noun"
+    },
+    {
+      "headword": "bathroom",
+      "partOfSpeech": "noun"
+    },
+    {
+      "headword": "office",
+      "partOfSpeech": "noun"
+    },
+    {
+      "headword": "shop",
+      "partOfSpeech": "noun"
+    },
+    {
+      "headword": "station",
+      "partOfSpeech": "noun"
+    },
+    {
+      "headword": "pig",
+      "partOfSpeech": "noun"
+    },
+    {
+      "headword": "rabbit",
+      "partOfSpeech": "noun"
+    },
+    {
+      "headword": "horse",
+      "partOfSpeech": "noun"
+    },
+    {
+      "headword": "cow",
+      "partOfSpeech": "noun"
+    },
+    {
+      "headword": "bird",
+      "partOfSpeech": "noun"
+    },
+    {
+      "headword": "duck",
+      "partOfSpeech": "noun"
+    },
+    {
+      "headword": "chicken",
+      "partOfSpeech": "noun"
+    },
+    {
+      "headword": "frog",
+      "partOfSpeech": "noun"
+    },
+    {
+      "headword": "spider",
+      "partOfSpeech": "noun"
+    },
+    {
+      "headword": "butterfly",
+      "partOfSpeech": "noun"
+    },
+    {
+      "headword": "rice",
+      "partOfSpeech": "noun"
+    },
+    {
+      "headword": "soup",
+      "partOfSpeech": "noun"
+    },
+    {
+      "headword": "cheese",
+      "partOfSpeech": "noun"
+    },
+    {
+      "headword": "meat",
+      "partOfSpeech": "noun"
+    },
+    {
+      "headword": "fruit",
+      "partOfSpeech": "noun"
+    },
+    {
+      "headword": "vegetable",
+      "partOfSpeech": "noun"
+    },
+    {
+      "headword": "plate",
+      "partOfSpeech": "noun"
+    },
+    {
+      "headword": "spoon",
+      "partOfSpeech": "noun"
+    },
+    {
+      "headword": "fork",
+      "partOfSpeech": "noun"
+    },
+    {
+      "headword": "pot",
+      "partOfSpeech": "noun"
+    },
+    {
+      "headword": "kettle",
+      "partOfSpeech": "noun"
+    },
+    {
+      "headword": "bowl",
+      "partOfSpeech": "noun"
+    },
+    {
+      "headword": "stove",
+      "partOfSpeech": "noun"
+    },
+    {
+      "headword": "pan",
+      "partOfSpeech": "noun"
+    },
+    {
+      "headword": "empty",
+      "partOfSpeech": "adjective"
+    },
+    {
+      "headword": "full",
+      "partOfSpeech": "adjective"
+    },
+    {
+      "headword": "fresh",
+      "partOfSpeech": "adjective"
+    },
+    {
+      "headword": "sweet",
+      "partOfSpeech": "adjective"
+    },
+    {
+      "headword": "raincoat",
+      "partOfSpeech": "noun"
+    },
+    {
+      "headword": "boot",
+      "partOfSpeech": "noun"
+    },
+    {
+      "headword": "hat",
+      "partOfSpeech": "noun"
+    },
+    {
+      "headword": "shirt",
+      "partOfSpeech": "noun"
+    },
+    {
+      "headword": "dress",
+      "partOfSpeech": "noun"
+    },
+    {
+      "headword": "skirt",
+      "partOfSpeech": "noun"
+    },
+    {
+      "headword": "sock",
+      "partOfSpeech": "noun"
+    },
+    {
+      "headword": "towel",
+      "partOfSpeech": "noun"
+    },
+    {
+      "headword": "blanket",
+      "partOfSpeech": "noun"
+    },
+    {
+      "headword": "zero",
+      "partOfSpeech": "numeral"
+    },
+    {
+      "headword": "thirty",
+      "partOfSpeech": "numeral"
+    },
+    {
+      "headword": "forty",
+      "partOfSpeech": "numeral"
+    },
+    {
+      "headword": "fifty",
+      "partOfSpeech": "numeral"
+    },
+    {
+      "headword": "sixty",
+      "partOfSpeech": "numeral"
+    },
+    {
+      "headword": "seventy",
+      "partOfSpeech": "numeral"
+    },
+    {
+      "headword": "eighty",
+      "partOfSpeech": "numeral"
+    },
+    {
+      "headword": "ninety",
+      "partOfSpeech": "numeral"
+    },
+    {
+      "headword": "hundred",
+      "partOfSpeech": "numeral"
+    },
+    {
+      "headword": "thousand",
+      "partOfSpeech": "numeral"
+    },
+    {
+      "headword": "soft",
+      "partOfSpeech": "adjective"
+    },
+    {
+      "headword": "dark",
+      "partOfSpeech": "adjective"
+    },
+    {
+      "headword": "light",
+      "partOfSpeech": "adjective"
+    },
+    {
+      "headword": "cool",
+      "partOfSpeech": "adjective"
+    },
+    {
+      "headword": "dirty",
+      "partOfSpeech": "adjective"
+    },
+    {
+      "headword": "comfortable",
+      "partOfSpeech": "adjective"
+    },
+    {
+      "headword": "wide",
+      "partOfSpeech": "adjective"
+    },
+    {
+      "headword": "each",
+      "partOfSpeech": "quantifier"
+    },
+    {
+      "headword": "whole",
+      "partOfSpeech": "determiner"
+    },
+    {
+      "headword": "single",
+      "partOfSpeech": "determiner"
+    },
+    {
+      "headword": "grape",
+      "partOfSpeech": "noun"
+    },
+    {
+      "headword": "strawberry",
+      "partOfSpeech": "noun"
+    },
+    {
+      "headword": "pear",
+      "partOfSpeech": "noun"
+    },
+    {
+      "headword": "peach",
+      "partOfSpeech": "noun"
+    },
+    {
+      "headword": "sugar",
+      "partOfSpeech": "noun"
+    },
+    {
+      "headword": "salt",
+      "partOfSpeech": "noun"
+    },
+    {
+      "headword": "oil",
+      "partOfSpeech": "noun"
+    },
+    {
+      "headword": "juice",
+      "partOfSpeech": "noun"
+    },
+    {
+      "headword": "honey",
+      "partOfSpeech": "noun"
+    },
+    {
+      "headword": "jam",
+      "partOfSpeech": "noun"
+    },
+    {
+      "headword": "collect",
+      "partOfSpeech": "verb"
+    },
+    {
+      "headword": "win",
+      "partOfSpeech": "verb"
+    },
+    {
+      "headword": "cut",
+      "partOfSpeech": "verb"
+    },
+    {
+      "headword": "event",
+      "partOfSpeech": "noun"
+    },
+    {
+      "headword": "memory",
+      "partOfSpeech": "noun"
+    },
+    {
+      "headword": "journey",
+      "partOfSpeech": "noun"
+    },
+    {
+      "headword": "history",
+      "partOfSpeech": "noun"
+    },
+    {
+      "headword": "period",
+      "partOfSpeech": "noun"
+    },
+    {
+      "headword": "photo",
+      "partOfSpeech": "noun"
+    },
+    {
+      "headword": "ticket",
+      "partOfSpeech": "noun"
+    },
+    {
+      "headword": "map",
+      "partOfSpeech": "noun"
+    },
+    {
+      "headword": "schedule",
+      "partOfSpeech": "noun"
+    },
+    {
+      "headword": "noon",
+      "partOfSpeech": "noun"
+    },
+    {
+      "headword": "midnight",
+      "partOfSpeech": "noun"
+    },
+    {
+      "headword": "half",
+      "partOfSpeech": "noun"
+    },
+    {
+      "headword": "quarter",
+      "partOfSpeech": "noun"
+    },
+    {
+      "headword": "between",
+      "partOfSpeech": "preposition"
+    },
+    {
+      "headword": "above",
+      "partOfSpeech": "preposition"
+    },
+    {
+      "headword": "below",
+      "partOfSpeech": "preposition"
+    },
+    {
+      "headword": "up",
+      "partOfSpeech": "adverb"
+    },
+    {
+      "headword": "down",
+      "partOfSpeech": "adverb"
+    },
+    {
+      "headword": "out",
+      "partOfSpeech": "adverb"
+    },
+    {
+      "headword": "back",
+      "partOfSpeech": "adverb"
+    },
+    {
+      "headword": "away",
+      "partOfSpeech": "adverb"
+    },
+    {
+      "headword": "off",
+      "partOfSpeech": "adverb"
+    },
+    {
+      "headword": "turn",
+      "partOfSpeech": "verb"
+    },
+    {
+      "headword": "pick",
+      "partOfSpeech": "verb"
+    },
+    {
+      "headword": "wake",
+      "partOfSpeech": "verb"
+    },
+    {
+      "headword": "into",
+      "partOfSpeech": "preposition"
+    },
+    {
+      "headword": "across",
+      "partOfSpeech": "preposition"
+    },
+    {
+      "headword": "through",
+      "partOfSpeech": "preposition"
+    },
+    {
+      "headword": "along",
+      "partOfSpeech": "preposition"
+    },
+    {
+      "headword": "around",
+      "partOfSpeech": "preposition"
+    },
+    {
+      "headword": "towards",
+      "partOfSpeech": "preposition"
+    },
+    {
+      "headword": "opposite",
+      "partOfSpeech": "preposition"
+    },
+    {
+      "headword": "over",
+      "partOfSpeech": "preposition"
+    },
+    {
+      "headword": "past",
+      "partOfSpeech": "preposition"
+    },
+    {
+      "headword": "next to",
+      "partOfSpeech": "preposition"
+    },
+    {
+      "headword": "outside",
+      "partOfSpeech": "adverb"
+    },
+    {
+      "headword": "inside",
+      "partOfSpeech": "adverb"
+    },
+    {
+      "headword": "mistake",
+      "partOfSpeech": "noun"
+    },
+    {
+      "headword": "accident",
+      "partOfSpeech": "noun"
+    },
+    {
+      "headword": "result",
+      "partOfSpeech": "noun"
+    },
+    {
+      "headword": "abroad",
+      "partOfSpeech": "fixedAdverb"
+    },
+    {
+      "headword": "airport",
+      "partOfSpeech": "noun"
+    },
+    {
+      "headword": "hotel",
+      "partOfSpeech": "noun"
+    },
+    {
+      "headword": "beach",
+      "partOfSpeech": "noun"
+    },
+    {
+      "headword": "island",
+      "partOfSpeech": "noun"
+    },
+    {
+      "headword": "mountain",
+      "partOfSpeech": "noun"
+    },
+    {
+      "headword": "museum",
+      "partOfSpeech": "noun"
+    },
+    {
+      "headword": "adventure",
+      "partOfSpeech": "noun"
+    },
+    {
+      "headword": "tour",
+      "partOfSpeech": "noun"
+    },
+    {
+      "headword": "newspaper",
+      "partOfSpeech": "noun"
+    },
+    {
+      "headword": "magazine",
+      "partOfSpeech": "noun"
+    },
+    {
+      "headword": "page",
+      "partOfSpeech": "noun"
+    },
+    {
+      "headword": "chapter",
+      "partOfSpeech": "noun"
+    },
+    {
+      "headword": "title",
+      "partOfSpeech": "noun"
+    },
+    {
+      "headword": "list",
+      "partOfSpeech": "noun"
+    },
+    {
+      "headword": "note",
+      "partOfSpeech": "noun"
+    },
+    {
+      "headword": "diary",
+      "partOfSpeech": "noun"
+    },
+    {
+      "headword": "language",
+      "partOfSpeech": "noun"
+    },
+    {
+      "headword": "sentence",
+      "partOfSpeech": "noun"
+    },
+    {
+      "headword": "lock",
+      "partOfSpeech": "verb"
+    },
+    {
+      "headword": "unlock",
+      "partOfSpeech": "verb"
+    },
+    {
+      "headword": "charge",
+      "partOfSpeech": "verb"
+    },
+    {
+      "headword": "repair",
+      "partOfSpeech": "verb"
+    },
+    {
+      "headword": "save",
+      "partOfSpeech": "verb"
+    },
+    {
+      "headword": "receive",
+      "partOfSpeech": "verb"
+    },
+    {
+      "headword": "available",
+      "partOfSpeech": "adjective"
+    },
+    {
+      "headword": "produce",
+      "partOfSpeech": "verb"
+    },
+    {
+      "headword": "machine",
+      "partOfSpeech": "noun"
+    },
+    {
+      "headword": "tool",
+      "partOfSpeech": "noun"
+    },
+    {
+      "headword": "camera",
+      "partOfSpeech": "noun"
+    },
+    {
+      "headword": "radio",
+      "partOfSpeech": "noun"
+    },
+    {
+      "headword": "television",
+      "partOfSpeech": "noun"
+    },
+    {
+      "headword": "charger",
+      "partOfSpeech": "noun"
+    },
+    {
+      "headword": "printer",
+      "partOfSpeech": "noun"
+    },
+    {
+      "headword": "laptop",
+      "partOfSpeech": "noun"
+    },
+    {
+      "headword": "keyboard",
+      "partOfSpeech": "noun"
+    },
+    {
+      "headword": "internet",
+      "partOfSpeech": "noun"
+    },
+    {
+      "headword": "deliver",
+      "partOfSpeech": "verb"
+    },
+    {
+      "headword": "print",
+      "partOfSpeech": "verb"
+    },
+    {
+      "headword": "recycle",
+      "partOfSpeech": "verb"
+    },
+    {
+      "headword": "protect",
+      "partOfSpeech": "verb"
+    },
+    {
+      "headword": "replace",
+      "partOfSpeech": "verb"
+    },
+    {
+      "headword": "destroy",
+      "partOfSpeech": "verb"
+    },
+    {
+      "headword": "damage",
+      "partOfSpeech": "verb"
+    },
+    {
+      "headword": "design",
+      "partOfSpeech": "verb"
+    },
+    {
+      "headword": "create",
+      "partOfSpeech": "verb"
+    },
+    {
+      "headword": "develop",
+      "partOfSpeech": "verb"
+    },
+    {
+      "headword": "example",
+      "partOfSpeech": "noun"
+    },
+    {
+      "headword": "fact",
+      "partOfSpeech": "noun"
+    },
+    {
+      "headword": "opinion",
+      "partOfSpeech": "noun"
+    },
+    {
+      "headword": "knowledge",
+      "partOfSpeech": "noun"
+    },
+    {
+      "headword": "ability",
+      "partOfSpeech": "noun"
+    },
+    {
+      "headword": "confidence",
+      "partOfSpeech": "noun"
+    },
+    {
+      "headword": "attention",
+      "partOfSpeech": "noun"
+    },
+    {
+      "headword": "meaning",
+      "partOfSpeech": "noun"
+    },
+    {
+      "headword": "quality",
+      "partOfSpeech": "noun"
+    },
+    {
+      "headword": "value",
+      "partOfSpeech": "noun"
+    },
+    {
+      "headword": "umbrella",
+      "partOfSpeech": "noun"
+    },
+    {
+      "headword": "wallet",
+      "partOfSpeech": "noun"
+    },
+    {
+      "headword": "present",
+      "partOfSpeech": "noun"
+    },
+    {
+      "headword": "address",
+      "partOfSpeech": "noun"
+    },
+    {
+      "headword": "number",
+      "partOfSpeech": "noun"
+    },
+    {
+      "headword": "email",
+      "partOfSpeech": "noun"
+    },
+    {
+      "headword": "passport",
+      "partOfSpeech": "noun"
+    },
+    {
+      "headword": "suitcase",
+      "partOfSpeech": "noun"
+    },
+    {
+      "headword": "contact",
+      "partOfSpeech": "noun"
+    },
+    {
+      "headword": "arrange",
+      "partOfSpeech": "verb"
+    },
+    {
+      "headword": "camp",
+      "partOfSpeech": "verb"
+    },
+    {
+      "headword": "sail",
+      "partOfSpeech": "verb"
+    },
+    {
+      "headword": "fly",
+      "partOfSpeech": "verb"
+    },
+    {
+      "headword": "tent",
+      "partOfSpeech": "noun"
+    },
+    {
+      "headword": "flight",
+      "partOfSpeech": "noun"
+    },
+    {
+      "headword": "sun",
+      "partOfSpeech": "noun"
+    },
+    {
+      "headword": "wind",
+      "partOfSpeech": "noun"
+    },
+    {
+      "headword": "cloud",
+      "partOfSpeech": "noun"
+    },
+    {
+      "headword": "sky",
+      "partOfSpeech": "noun"
+    },
+    {
+      "headword": "spring",
+      "partOfSpeech": "noun"
+    },
+    {
+      "headword": "summer",
+      "partOfSpeech": "noun"
+    },
+    {
+      "headword": "autumn",
+      "partOfSpeech": "noun"
+    },
+    {
+      "headword": "winter",
+      "partOfSpeech": "noun"
+    },
+    {
+      "headword": "explain",
+      "partOfSpeech": "verb"
+    },
+    {
+      "headword": "teach",
+      "partOfSpeech": "verb"
+    },
+    {
+      "headword": "choose",
+      "partOfSpeech": "verb"
+    },
+    {
+      "headword": "necessary",
+      "partOfSpeech": "adjective"
+    },
+    {
+      "headword": "optional",
+      "partOfSpeech": "adjective"
+    },
+    {
+      "headword": "invitation",
+      "partOfSpeech": "noun"
+    },
+    {
+      "headword": "plane",
+      "partOfSpeech": "noun"
+    },
+    {
+      "headword": "taxi",
+      "partOfSpeech": "noun"
+    },
+    {
+      "headword": "boat",
+      "partOfSpeech": "noun"
+    },
+    {
+      "headword": "ship",
+      "partOfSpeech": "noun"
+    },
+    {
+      "headword": "port",
+      "partOfSpeech": "noun"
+    },
+    {
+      "headword": "coast",
+      "partOfSpeech": "noun"
+    },
+    {
+      "headword": "river",
+      "partOfSpeech": "noun"
+    },
+    {
+      "headword": "sea",
+      "partOfSpeech": "noun"
+    },
+    {
+      "headword": "forest",
+      "partOfSpeech": "noun"
+    },
+    {
+      "headword": "countryside",
+      "partOfSpeech": "noun"
+    },
+    {
+      "headword": "uncertain",
+      "partOfSpeech": "adjective"
+    },
+    {
+      "headword": "decision",
+      "partOfSpeech": "noun"
+    },
+    {
+      "headword": "solution",
+      "partOfSpeech": "noun"
+    },
+    {
+      "headword": "boil",
+      "partOfSpeech": "verb"
+    },
+    {
+      "headword": "sport",
+      "partOfSpeech": "noun"
+    },
+    {
+      "headword": "football",
+      "partOfSpeech": "noun"
+    },
+    {
+      "headword": "tennis",
+      "partOfSpeech": "noun"
+    },
+    {
+      "headword": "chess",
+      "partOfSpeech": "noun"
+    },
+    {
+      "headword": "art",
+      "partOfSpeech": "noun"
+    },
+    {
+      "headword": "science",
+      "partOfSpeech": "noun"
+    },
+    {
+      "headword": "nature",
+      "partOfSpeech": "noun"
+    },
+    {
+      "headword": "culture",
+      "partOfSpeech": "noun"
+    },
+    {
+      "headword": "technology",
+      "partOfSpeech": "noun"
+    },
+    {
+      "headword": "hobby",
+      "partOfSpeech": "noun"
+    },
+    {
+      "headword": "thank",
+      "partOfSpeech": "verb"
+    },
+    {
+      "headword": "follow",
+      "partOfSpeech": "verb"
+    },
+    {
+      "headword": "company",
+      "partOfSpeech": "noun"
+    },
+    {
+      "headword": "business",
+      "partOfSpeech": "noun"
+    },
+    {
+      "headword": "team",
+      "partOfSpeech": "noun"
+    },
+    {
+      "headword": "group",
+      "partOfSpeech": "noun"
+    },
+    {
+      "headword": "member",
+      "partOfSpeech": "noun"
+    },
+    {
+      "headword": "service",
+      "partOfSpeech": "noun"
+    },
+    {
+      "headword": "price",
+      "partOfSpeech": "noun"
+    },
+    {
+      "headword": "meeting",
+      "partOfSpeech": "noun"
+    },
+    {
+      "headword": "appointment",
+      "partOfSpeech": "noun"
+    },
+    {
+      "headword": "activity",
+      "partOfSpeech": "noun"
+    },
+    {
+      "headword": "width",
+      "partOfSpeech": "noun"
+    },
+    {
+      "headword": "height",
+      "partOfSpeech": "noun"
+    },
+    {
+      "headword": "weight",
+      "partOfSpeech": "noun"
+    },
+    {
+      "headword": "distance",
+      "partOfSpeech": "noun"
+    },
+    {
+      "headword": "speed",
+      "partOfSpeech": "noun"
+    },
+    {
+      "headword": "temperature",
+      "partOfSpeech": "noun"
+    },
+    {
+      "headword": "degree",
+      "partOfSpeech": "noun"
+    },
+    {
+      "headword": "heart",
+      "partOfSpeech": "noun"
+    },
+    {
+      "headword": "smart",
+      "partOfSpeech": "adjective"
+    },
+    {
+      "headword": "simple",
+      "partOfSpeech": "adjective"
+    },
+    {
+      "headword": "lucky",
+      "partOfSpeech": "adjective"
+    },
+    {
+      "headword": "stupid",
+      "partOfSpeech": "adjective"
+    },
+    {
+      "headword": "careless",
+      "partOfSpeech": "adjective"
+    },
+    {
+      "headword": "special",
+      "partOfSpeech": "adjective"
+    },
+    {
+      "headword": "public",
+      "partOfSpeech": "adjective"
+    },
+    {
+      "headword": "private",
+      "partOfSpeech": "adjective"
+    },
+    {
+      "headword": "personal",
+      "partOfSpeech": "adjective"
+    },
+    {
+      "headword": "local",
+      "partOfSpeech": "adjective"
+    },
+    {
+      "headword": "manage",
+      "partOfSpeech": "verb"
+    },
+    {
+      "headword": "January",
+      "partOfSpeech": "noun"
+    },
+    {
+      "headword": "February",
+      "partOfSpeech": "noun"
+    },
+    {
+      "headword": "March",
+      "partOfSpeech": "noun"
+    },
+    {
+      "headword": "April",
+      "partOfSpeech": "noun"
+    },
+    {
+      "headword": "June",
+      "partOfSpeech": "noun"
+    },
+    {
+      "headword": "July",
+      "partOfSpeech": "noun"
+    },
+    {
+      "headword": "August",
+      "partOfSpeech": "noun"
+    },
+    {
+      "headword": "September",
+      "partOfSpeech": "noun"
+    },
+    {
+      "headword": "October",
+      "partOfSpeech": "noun"
+    },
+    {
+      "headword": "November",
+      "partOfSpeech": "noun"
+    },
+    {
+      "headword": "December",
+      "partOfSpeech": "noun"
+    },
+    {
+      "headword": "hall",
+      "partOfSpeech": "noun"
+    },
+    {
+      "headword": "square",
+      "partOfSpeech": "noun"
+    },
+    {
+      "headword": "concert",
+      "partOfSpeech": "noun"
+    },
+    {
+      "headword": "cinema",
+      "partOfSpeech": "noun"
+    },
+    {
+      "headword": "theatre",
+      "partOfSpeech": "noun"
+    },
+    {
+      "headword": "exhibition",
+      "partOfSpeech": "noun"
+    },
+    {
+      "headword": "zoo",
+      "partOfSpeech": "noun"
+    },
+    {
+      "headword": "playground",
+      "partOfSpeech": "noun"
+    },
+    {
+      "headword": "pool",
+      "partOfSpeech": "noun"
+    },
+    {
+      "headword": "lake",
+      "partOfSpeech": "noun"
+    },
+    {
+      "headword": "awake",
+      "partOfSpeech": "adjective"
+    },
+    {
+      "headword": "asleep",
+      "partOfSpeech": "adjective"
+    },
+    {
+      "headword": "nervous",
+      "partOfSpeech": "adjective"
+    },
+    {
+      "headword": "worried",
+      "partOfSpeech": "adjective"
+    },
+    {
+      "headword": "excited",
+      "partOfSpeech": "adjective"
+    },
+    {
+      "headword": "bored",
+      "partOfSpeech": "adjective"
+    },
+    {
+      "headword": "surprised",
+      "partOfSpeech": "adjective"
+    },
+    {
+      "headword": "proud",
+      "partOfSpeech": "adjective"
+    },
+    {
+      "headword": "calm",
+      "partOfSpeech": "adjective"
+    },
+    {
+      "headword": "brave",
+      "partOfSpeech": "adjective"
+    },
+    {
+      "headword": "meet",
+      "partOfSpeech": "verb"
+    },
+    {
+      "headword": "hurry",
+      "partOfSpeech": "verb"
+    },
+    {
+      "headword": "care",
+      "partOfSpeech": "verb"
+    },
+    {
+      "headword": "trust",
+      "partOfSpeech": "verb"
+    },
+    {
+      "headword": "share",
+      "partOfSpeech": "verb"
+    },
+    {
+      "headword": "laugh",
+      "partOfSpeech": "verb"
+    },
+    {
+      "headword": "shout",
+      "partOfSpeech": "verb"
+    },
+    {
+      "headword": "whisper",
+      "partOfSpeech": "verb"
+    },
+    {
+      "headword": "fight",
+      "partOfSpeech": "verb"
+    },
+    {
+      "headword": "refuse",
+      "partOfSpeech": "verb"
+    }
+  ]
+}

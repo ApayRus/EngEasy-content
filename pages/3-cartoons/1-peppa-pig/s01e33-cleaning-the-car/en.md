@@ -1,5 +1,5 @@
 ---
-title: "Cleaning the Car (s01e33)"
+title: "1.33. Cleaning the Car"
 description: "The family want to go out for a drive, but the car is filthy."
 mediaLink: "https://archive.org/download/peppa-pig-all-episodes/s01e33-cleaning-the-car.mp4"
 peaksLink: "https://archive.org/download/peppa-pig-all-episodes/s01e33-cleaning-the-car.json"

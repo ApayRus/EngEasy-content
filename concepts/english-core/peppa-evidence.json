@@ -1,0 +1,155 @@
+{
+  "method": "Поиск регулярных шаблонов в en.txt; нормализация апострофов, удаление начального представления семьи, если оно распознано. Названия и рассказчик остаются; регистр не учитывается. Ниже снимок анализа, не полный грамматический парсер.",
+  "summary": {
+    "episodes": 199,
+    "words": 91421,
+    "introsRemoved": 163,
+    "uniqueTexts": 199,
+    "seasons": {
+      "s01": 43,
+      "s02": 52,
+      "s03": 52,
+      "s04": 52
+    }
+  },
+  "patterns": {
+    "lets": {
+      "matches": 241,
+      "episodes": 126
+    },
+    "can": {
+      "matches": 996,
+      "episodes": 194
+    },
+    "can_I_we_you": {
+      "matches": 294,
+      "episodes": 148
+    },
+    "have_got": {
+      "matches": 232,
+      "episodes": 112
+    },
+    "have_to": {
+      "matches": 149,
+      "episodes": 91
+    },
+    "want_to": {
+      "matches": 198,
+      "episodes": 101
+    },
+    "need_to": {
+      "matches": 72,
+      "episodes": 52
+    },
+    "would_like": {
+      "matches": 104,
+      "episodes": 73
+    },
+    "like_love_enjoy_ing": {
+      "matches": 213,
+      "episodes": 93
+    },
+    "like_this_that": {
+      "matches": 76,
+      "episodes": 47
+    },
+    "look_sound_like": {
+      "matches": 41,
+      "episodes": 35
+    },
+    "if": {
+      "matches": 145,
+      "episodes": 97
+    },
+    "when": {
+      "matches": 147,
+      "episodes": 89
+    },
+    "because": {
+      "matches": 70,
+      "episodes": 52
+    },
+    "shall": {
+      "matches": 29,
+      "episodes": 26
+    },
+    "should": {
+      "matches": 82,
+      "episodes": 63
+    },
+    "could": {
+      "matches": 82,
+      "episodes": 57
+    },
+    "must": {
+      "matches": 131,
+      "episodes": 83
+    },
+    "will_or_ll": {
+      "matches": 643,
+      "episodes": 182
+    },
+    "perfect_candidates": {
+      "matches": 624,
+      "episodes": 186
+    },
+    "continuous_candidates": {
+      "matches": 1191,
+      "episodes": 197
+    },
+    "did": {
+      "matches": 128,
+      "episodes": 86
+    },
+    "question_tags": {
+      "matches": 39,
+      "episodes": 33
+    },
+    "comparative_sample": {
+      "matches": 162,
+      "episodes": 93
+    },
+    "superlative_sample": {
+      "matches": 128,
+      "episodes": 71
+    },
+    "too": {
+      "matches": 273,
+      "episodes": 134
+    },
+    "again": {
+      "matches": 125,
+      "episodes": 70
+    },
+    "today": {
+      "matches": 119,
+      "episodes": 85
+    },
+    "already": {
+      "matches": 14,
+      "episodes": 14
+    },
+    "just": {
+      "matches": 255,
+      "episodes": 139
+    },
+    "yet": {
+      "matches": 35,
+      "episodes": 27
+    },
+    "never": {
+      "matches": 65,
+      "episodes": 43
+    },
+    "ever": {
+      "matches": 53,
+      "episodes": 40
+    }
+  },
+  "cautions": [
+    "perfect_candidates включает разные перфектные сочетания и пропускает часть сокращений; это не точное число Present Perfect Simple.",
+    "continuous_candidates даёт ложные совпадения, например is throwing как именная часть сказуемого.",
+    "if/when/just/like многозначны; частота слова не равна частоте одной грамматической функции.",
+    "Повторы в разных репликах не удаляются. Нет утверждения о покрытии 80% речи."
+  ]
+}

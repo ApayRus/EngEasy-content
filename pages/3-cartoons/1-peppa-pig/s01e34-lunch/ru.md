@@ -1,5 +1,5 @@
 ---
-title: "Обед. (s01e34)"
+title: "Обед."
 description: "Во время поездки к бабушке Свинке и дедушке Свину Джордж не хочет есть овощи и привередничает."
 mediaLink: "https://archive.org/download/peppa-pig-all-episodes/s01e34-lunch.mp4"
 ---

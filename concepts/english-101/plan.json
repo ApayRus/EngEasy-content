@@ -1,0 +1,7662 @@
+{
+  "schemaVersion": 1,
+  "title": "English 101: сто и один день английского",
+  "status": "concept-draft",
+  "expectedLessons": 101,
+  "targetWordsPerLesson": 10,
+  "maxExplanationSeconds": 120,
+  "principles": [
+    "Один компактный грамматический фокус. Две минуты - максимум будущего объяснения, а не целевая длительность; объяснение может вообще не понадобиться.",
+    "Правило по возможности видно из примеров без теории. План пока не содержит упражнений.",
+    "Частотность, разговорная полезность и сочетаемость важнее тематической полноты.",
+    "Упражнения будущего урока используют только слова, значения, формы и правила, открытые к этому уроку включительно.",
+    "Повторять знакомые слова в практике необходимо; повторно объявлять их новыми нельзя.",
+    "Десять единиц - ориентир, не причина добавлять неестественные примеры. Изменение количества допускается с объяснением wordCountReason.",
+    "Нынешний курс, его номера, слои и словарь не изменяются."
+  ],
+  "countingPolicy": {
+    "unit": "Учебная единица: слово в основной форме, явно вводимое сокращение или устойчивое сочетание.",
+    "inflection": "Has/had и books не новые слова. Mine/myself и другие формы прежних местоимений открываются через morphology. Притяжательные my/your и объектные me/him явно перечислены как новые учебные единицы при первом знакомстве с этой функцией.",
+    "exceptions": "Сокращения, these/those, more/most учитываются отдельно как учебные единицы. Это не подсчёт лексем или уникальных корней по корпусной методике.",
+    "phrases": "A lot of, used to и фразовые глаголы считаются одним целым; наличие части внутри сочетания не открывает все самостоятельные значения этой части.",
+    "variants": "Британский вариант основной; указанные американские варианты не являются новыми словами.",
+    "validation": "Проверяются записи headword и явные variants, а не все возможные английские словоформы. Это не автоматический лемматизатор."
+  },
+  "sources": [
+    {
+      "title": "Oxford 3000: частотность и полезность",
+      "url": "https://www.oxfordlearnersdictionaries.com/about/oxford3000",
+      "use": "Методологический ориентир, не источник точного рейтинга этого плана."
+    },
+    {
+      "title": "English Vocabulary Profile",
+      "url": "https://englishprofile.org/?menu=english-vocabulary-profile",
+      "use": "Различать слово и его значения. Не трактовать уровни CEFR как рейтинг частоты."
+    }
+  ],
+  "reviewCaveats": [
+    "Это авторская последовательность, не корпусно оптимизированный рейтинг и не обещание уровня CEFR за 101 день.",
+    "Конец курса расширяет стартовую базу до простых придаточных, пассива и пересказа. Третий условный, Past Perfect и редкие длительные времена не включены ради количества.",
+    "Продолжительность будущего объяснения и естественность упражнений требуют ручной проверки; скрипт их не доказывает.",
+    "Имена будущих правил вне нынешнего курса предварительные: план не создаёт автоматически grammar-labels и lexemes.",
+    "Перед созданием каждого урока потребуется разметить допустимые значения и словоформы, проверить реальные упражнения и утвердить основной слой."
+  ],
+  "lessons": [
+    {
+      "number": 1,
+      "id": "be-statements",
+      "title": "Кто какой: I am, you are, he is",
+      "description": "Утверждения с to be и простыми признаками. Без существительных, вопросов и отрицаний.",
+      "knowledge": {
+        "added": {
+          "grammar": [
+            "verbBe.present.statement"
+          ],
+          "morphology": [
+            "verbBe.base",
+            "verbBe.present.singular.first",
+            "verbBe.present.singular.second",
+            "verbBe.present.singular.third",
+            "verbBe.present.plural",
+            "pronoun.subject",
+            "adjective.base"
+          ]
+        },
+        "requires": {
+          "grammar": [],
+          "morphology": []
+        }
+      },
+      "words": [
+        {
+          "headword": "I",
+          "partOfSpeech": "pronoun"
+        },
+        {
+          "headword": "you",
+          "partOfSpeech": "pronoun"
+        },
+        {
+          "headword": "he",
+          "partOfSpeech": "pronoun"
+        },
+        {
+          "headword": "she",
+          "partOfSpeech": "pronoun"
+        },
+        {
+          "headword": "it",
+          "partOfSpeech": "pronoun"
+        },
+        {
+          "headword": "we",
+          "partOfSpeech": "pronoun"
+        },
+        {
+          "headword": "they",
+          "partOfSpeech": "pronoun"
+        },
+        {
+          "headword": "be",
+          "partOfSpeech": "verbBe"
+        },
+        {
+          "headword": "big",
+          "partOfSpeech": "adjective"
+        },
+        {
+          "headword": "small",
+          "partOfSpeech": "adjective"
+        }
+      ],
+      "reviewWords": []
+    },
+    {
+      "number": 2,
+      "id": "be-contractions",
+      "title": "I'm, you're, she's: короткая форма той же мысли",
+      "description": "Сопоставить полные и сокращённые формы; не вводить новое время.",
+      "knowledge": {
+        "added": {
+          "grammar": [
+            "verbBe.present.contracted"
+          ],
+          "morphology": [
+            "contraction.short",
+            "contraction.full"
+          ]
+        },
+        "requires": {
+          "grammar": [
+            "verbBe.present.statement"
+          ],
+          "morphology": [
+            "verbBe.base",
+            "verbBe.present.singular.first",
+            "verbBe.present.singular.second",
+            "verbBe.present.singular.third",
+            "verbBe.present.plural",
+            "pronoun.subject",
+            "adjective.base"
+          ]
+        }
+      },
+      "words": [
+        {
+          "headword": "I'm",
+          "partOfSpeech": "contraction"
+        },
+        {
+          "headword": "you're",
+          "partOfSpeech": "contraction"
+        },
+        {
+          "headword": "he's",
+          "partOfSpeech": "contraction"
+        },
+        {
+          "headword": "she's",
+          "partOfSpeech": "contraction"
+        },
+        {
+          "headword": "it's",
+          "partOfSpeech": "contraction"
+        },
+        {
+          "headword": "we're",
+          "partOfSpeech": "contraction"
+        },
+        {
+          "headword": "they're",
+          "partOfSpeech": "contraction"
+        },
+        {
+          "headword": "good",
+          "partOfSpeech": "adjective"
+        },
+        {
+          "headword": "bad",
+          "partOfSpeech": "adjective"
+        },
+        {
+          "headword": "new",
+          "partOfSpeech": "adjective"
+        }
+      ],
+      "reviewWords": [
+        "I",
+        "you",
+        "be"
+      ],
+      "notes": "Сокращения считаются новыми учебными единицами, хотя состоят из знакомых слов."
+    },
+    {
+      "number": 3,
+      "id": "be-questions",
+      "title": "Are you ready? Вопрос меняет порядок слов",
+      "description": "Общие вопросы с to be и ответы yes/no с полным знакомым утверждением.",
+      "knowledge": {
+        "added": {
+          "grammar": [
+            "verbBe.present.question"
+          ],
+          "morphology": [
+            "interjection.base"
+          ]
+        },
+        "requires": {
+          "grammar": [
+            "verbBe.present.statement",
+            "verbBe.present.contracted"
+          ],
+          "morphology": [
+            "verbBe.base",
+            "verbBe.present.singular.first",
+            "verbBe.present.singular.second",
+            "verbBe.present.singular.third",
+            "verbBe.present.plural",
+            "pronoun.subject",
+            "adjective.base",
+            "contraction.short",
+            "contraction.full"
+          ]
+        }
+      },
+      "words": [
+        {
+          "headword": "yes",
+          "partOfSpeech": "interjection"
+        },
+        {
+          "headword": "no",
+          "partOfSpeech": "interjection"
+        },
+        {
+          "headword": "busy",
+          "partOfSpeech": "adjective"
+        },
+        {
+          "headword": "free",
+          "partOfSpeech": "adjective"
+        },
+        {
+          "headword": "happy",
+          "partOfSpeech": "adjective"
+        },
+        {
+          "headword": "sad",
+          "partOfSpeech": "adjective"
+        },
+        {
+          "headword": "tired",
+          "partOfSpeech": "adjective"
+        },
+        {
+          "headword": "hungry",
+          "partOfSpeech": "adjective"
+        },
+        {
+          "headword": "ready",
+          "partOfSpeech": "adjective"
+        },
+        {
+          "headword": "okay",
+          "partOfSpeech": "adjective"
+        }
+      ],
+      "reviewWords": [
+        "you",
+        "he",
+        "good",
+        "small"
+      ]
+    },
+    {
+      "number": 4,
+      "id": "be-negatives",
+      "title": "I'm not: отрицаем признак",
+      "description": "Not после to be; isn't/aren't и I'm not. Не вводить отрицательные вопросы.",
+      "knowledge": {
+        "added": {
+          "grammar": [
+            "verbBe.present.negative"
+          ],
+          "morphology": [
+            "particle.base"
+          ]
+        },
+        "requires": {
+          "grammar": [
+            "verbBe.present.statement",
+            "verbBe.present.contracted",
+            "verbBe.present.question"
+          ],
+          "morphology": [
+            "verbBe.base",
+            "verbBe.present.singular.first",
+            "verbBe.present.singular.second",
+            "verbBe.present.singular.third",
+            "verbBe.present.plural",
+            "pronoun.subject",
+            "adjective.base",
+            "contraction.short",
+            "contraction.full",
+            "interjection.base"
+          ]
+        }
+      },
+      "words": [
+        {
+          "headword": "not",
+          "partOfSpeech": "particle"
+        },
+        {
+          "headword": "isn't",
+          "partOfSpeech": "contraction"
+        },
+        {
+          "headword": "aren't",
+          "partOfSpeech": "contraction"
+        },
+        {
+          "headword": "old",
+          "partOfSpeech": "adjective"
+        },
+        {
+          "headword": "young",
+          "partOfSpeech": "adjective"
+        },
+        {
+          "headword": "kind",
+          "partOfSpeech": "adjective"
+        },
+        {
+          "headword": "angry",
+          "partOfSpeech": "adjective"
+        },
+        {
+          "headword": "nice",
+          "partOfSpeech": "adjective"
+        },
+        {
+          "headword": "strong",
+          "partOfSpeech": "adjective"
+        },
+        {
+          "headword": "weak",
+          "partOfSpeech": "adjective"
+        }
+      ],
+      "reviewWords": [
+        "ready",
+        "hungry",
+        "happy",
+        "busy"
+      ]
+    },
+    {
+      "number": 5,
+      "id": "a-an",
+      "title": "A/an: называем человека",
+      "description": "A/an перед одним исчисляемым предметом; знакомое прилагательное ставится перед существительным. Без всех правил употребления артиклей.",
+      "knowledge": {
+        "added": {
+          "grammar": [
+            "article.indefinite",
+            "adjective.beforeNoun"
+          ],
+          "morphology": [
+            "article.indefinite",
+            "noun.singular"
+          ]
+        },
+        "requires": {
+          "grammar": [
+            "verbBe.present.statement"
+          ],
+          "morphology": [
+            "verbBe.base",
+            "verbBe.present.singular.first",
+            "verbBe.present.singular.second",
+            "verbBe.present.singular.third",
+            "verbBe.present.plural",
+            "pronoun.subject",
+            "adjective.base"
+          ]
+        }
+      },
+      "words": [
+        {
+          "headword": "a",
+          "partOfSpeech": "article"
+        },
+        {
+          "headword": "an",
+          "partOfSpeech": "article"
+        },
+        {
+          "headword": "friend",
+          "partOfSpeech": "noun"
+        },
+        {
+          "headword": "student",
+          "partOfSpeech": "noun"
+        },
+        {
+          "headword": "teacher",
+          "partOfSpeech": "noun"
+        },
+        {
+          "headword": "doctor",
+          "partOfSpeech": "noun"
+        },
+        {
+          "headword": "brother",
+          "partOfSpeech": "noun"
+        },
+        {
+          "headword": "girl",
+          "partOfSpeech": "noun"
+        },
+        {
+          "headword": "boy",
+          "partOfSpeech": "noun"
+        },
+        {
+          "headword": "person",
+          "partOfSpeech": "noun"
+        }
+      ],
+      "reviewWords": [
+        "good",
+        "new",
+        "old",
+        "young"
+      ]
+    },
+    {
+      "number": 6,
+      "id": "possessives",
+      "title": "My, your, her: чья вещь, чей родственник",
+      "description": "Притяжательное слово перед существительным вместо артикля. Без mine и притяжательного апострофа.",
+      "knowledge": {
+        "added": {
+          "grammar": [
+            "pronoun.possessiveAdjective"
+          ],
+          "morphology": [
+            "pronoun.possessiveAdjective"
+          ]
+        },
+        "requires": {
+          "grammar": [
+            "verbBe.present.statement",
+            "article.indefinite",
+            "adjective.beforeNoun"
+          ],
+          "morphology": [
+            "verbBe.base",
+            "verbBe.present.singular.first",
+            "verbBe.present.singular.second",
+            "verbBe.present.singular.third",
+            "verbBe.present.plural",
+            "pronoun.subject",
+            "adjective.base",
+            "article.indefinite",
+            "noun.singular"
+          ]
+        }
+      },
+      "words": [
+        {
+          "headword": "my",
+          "partOfSpeech": "pronoun"
+        },
+        {
+          "headword": "your",
+          "partOfSpeech": "pronoun"
+        },
+        {
+          "headword": "his",
+          "partOfSpeech": "pronoun"
+        },
+        {
+          "headword": "her",
+          "partOfSpeech": "pronoun"
+        },
+        {
+          "headword": "its",
+          "partOfSpeech": "pronoun"
+        },
+        {
+          "headword": "our",
+          "partOfSpeech": "pronoun"
+        },
+        {
+          "headword": "their",
+          "partOfSpeech": "pronoun"
+        },
+        {
+          "headword": "mother",
+          "partOfSpeech": "noun"
+        },
+        {
+          "headword": "father",
+          "partOfSpeech": "noun"
+        },
+        {
+          "headword": "sister",
+          "partOfSpeech": "noun"
+        }
+      ],
+      "reviewWords": [
+        "brother",
+        "friend",
+        "teacher",
+        "doctor"
+      ],
+      "notes": "Притяжательные формы входят в десять явно вводимых единиц. В действующем словаре они связаны с исходными местоимениями, а не являются новыми корнями."
+    },
+    {
+      "number": 7,
+      "id": "have",
+      "title": "Have / has: у кого что есть",
+      "description": "Только утверждения о принадлежности, родственниках и частях предмета. Без do/does, have got и сокращения I've.",
+      "knowledge": {
+        "added": {
+          "grammar": [
+            "verb.have.possession"
+          ],
+          "morphology": [
+            "verb.base",
+            "verb.present.singular.third"
+          ]
+        },
+        "requires": {
+          "grammar": [
+            "verbBe.present.statement",
+            "article.indefinite",
+            "adjective.beforeNoun",
+            "pronoun.possessiveAdjective"
+          ],
+          "morphology": [
+            "verbBe.base",
+            "verbBe.present.singular.first",
+            "verbBe.present.singular.second",
+            "verbBe.present.singular.third",
+            "verbBe.present.plural",
+            "pronoun.subject",
+            "adjective.base",
+            "article.indefinite",
+            "noun.singular",
+            "pronoun.possessiveAdjective"
+          ]
+        }
+      },
+      "words": [
+        {
+          "headword": "have",
+          "partOfSpeech": "verb"
+        },
+        {
+          "headword": "book",
+          "partOfSpeech": "noun"
+        },
+        {
+          "headword": "bag",
+          "partOfSpeech": "noun"
+        },
+        {
+          "headword": "phone",
+          "partOfSpeech": "noun"
+        },
+        {
+          "headword": "key",
+          "partOfSpeech": "noun"
+        },
+        {
+          "headword": "ball",
+          "partOfSpeech": "noun"
+        },
+        {
+          "headword": "toy",
+          "partOfSpeech": "noun"
+        },
+        {
+          "headword": "bike",
+          "partOfSpeech": "noun"
+        },
+        {
+          "headword": "dog",
+          "partOfSpeech": "noun"
+        },
+        {
+          "headword": "cat",
+          "partOfSpeech": "noun"
+        }
+      ],
+      "reviewWords": [
+        "my",
+        "your",
+        "mother",
+        "father"
+      ]
+    },
+    {
+      "number": 8,
+      "id": "demonstratives-plural",
+      "title": "This book / these books: один и несколько",
+      "description": "This/that для одного, these/those для нескольких; -s/-es и частые изменения y, f. Только регулярные модели и связь с is/are; особые children/people вводить вместе с соответствующими словами.",
+      "knowledge": {
+        "added": {
+          "grammar": [
+            "demonstrative.number",
+            "noun.plural"
+          ],
+          "morphology": [
+            "noun.plural",
+            "demonstrative.singular",
+            "demonstrative.plural"
+          ]
+        },
+        "requires": {
+          "grammar": [
+            "verbBe.present.statement",
+            "article.indefinite",
+            "adjective.beforeNoun"
+          ],
+          "morphology": [
+            "verbBe.base",
+            "verbBe.present.singular.first",
+            "verbBe.present.singular.second",
+            "verbBe.present.singular.third",
+            "verbBe.present.plural",
+            "pronoun.subject",
+            "adjective.base",
+            "article.indefinite",
+            "noun.singular"
+          ]
+        }
+      },
+      "words": [
+        {
+          "headword": "this",
+          "partOfSpeech": "demonstrative"
+        },
+        {
+          "headword": "that",
+          "partOfSpeech": "demonstrative"
+        },
+        {
+          "headword": "these",
+          "partOfSpeech": "demonstrative"
+        },
+        {
+          "headword": "those",
+          "partOfSpeech": "demonstrative"
+        },
+        {
+          "headword": "box",
+          "partOfSpeech": "noun"
+        },
+        {
+          "headword": "watch",
+          "partOfSpeech": "noun"
+        },
+        {
+          "headword": "battery",
+          "partOfSpeech": "noun"
+        },
+        {
+          "headword": "shelf",
+          "partOfSpeech": "noun"
+        },
+        {
+          "headword": "table",
+          "partOfSpeech": "noun"
+        },
+        {
+          "headword": "chair",
+          "partOfSpeech": "noun"
+        }
+      ],
+      "reviewWords": [
+        "book",
+        "bag",
+        "key",
+        "toy"
+      ],
+      "notes": "These/those здесь отдельные учебные единицы. Множественные формы существительных не добавляются повторно в words."
+    },
+    {
+      "number": 9,
+      "id": "simple-connections",
+      "title": "And / but / or: соединяем знакомые мысли",
+      "description": "Соединение слов и коротких утверждений; very/really/so усиливают уже известный признак. Без придаточных и новых времён.",
+      "knowledge": {
+        "added": {
+          "grammar": [
+            "conjunction.coordination"
+          ],
+          "morphology": [
+            "conjunction.base",
+            "adverb.base"
+          ]
+        },
+        "requires": {
+          "grammar": [
+            "verbBe.present.statement",
+            "verbBe.present.question",
+            "verbBe.present.negative",
+            "article.indefinite",
+            "adjective.beforeNoun",
+            "demonstrative.number",
+            "noun.plural"
+          ],
+          "morphology": [
+            "verbBe.base",
+            "verbBe.present.singular.first",
+            "verbBe.present.singular.second",
+            "verbBe.present.singular.third",
+            "verbBe.present.plural",
+            "pronoun.subject",
+            "adjective.base",
+            "interjection.base",
+            "particle.base",
+            "article.indefinite",
+            "noun.singular",
+            "noun.plural",
+            "demonstrative.singular",
+            "demonstrative.plural"
+          ]
+        }
+      },
+      "words": [
+        {
+          "headword": "and",
+          "partOfSpeech": "conjunction"
+        },
+        {
+          "headword": "but",
+          "partOfSpeech": "conjunction"
+        },
+        {
+          "headword": "or",
+          "partOfSpeech": "conjunction"
+        },
+        {
+          "headword": "also",
+          "partOfSpeech": "adverb"
+        },
+        {
+          "headword": "too",
+          "partOfSpeech": "adverb"
+        },
+        {
+          "headword": "very",
+          "partOfSpeech": "adverb"
+        },
+        {
+          "headword": "really",
+          "partOfSpeech": "adverb"
+        },
+        {
+          "headword": "so",
+          "partOfSpeech": "adverb"
+        },
+        {
+          "headword": "only",
+          "partOfSpeech": "adverb"
+        },
+        {
+          "headword": "even",
+          "partOfSpeech": "adverb"
+        }
+      ],
+      "reviewWords": [
+        "I",
+        "you",
+        "good",
+        "bad"
+      ]
+    },
+    {
+      "number": 10,
+      "id": "numbers",
+      "title": "One–ten: называем количество",
+      "description": "Число перед существительным, один предмет и несколько. Без возраста, дат и порядковых чисел.",
+      "knowledge": {
+        "added": {
+          "grammar": [
+            "numeral.cardinal"
+          ],
+          "morphology": [
+            "numeral.cardinal"
+          ]
+        },
+        "requires": {
+          "grammar": [
+            "verb.have.possession",
+            "demonstrative.number",
+            "noun.plural"
+          ],
+          "morphology": [
+            "verb.base",
+            "verb.present.singular.third",
+            "noun.plural",
+            "demonstrative.singular",
+            "demonstrative.plural"
+          ]
+        }
+      },
+      "words": [
+        {
+          "headword": "one",
+          "partOfSpeech": "numeral"
+        },
+        {
+          "headword": "two",
+          "partOfSpeech": "numeral"
+        },
+        {
+          "headword": "three",
+          "partOfSpeech": "numeral"
+        },
+        {
+          "headword": "four",
+          "partOfSpeech": "numeral"
+        },
+        {
+          "headword": "five",
+          "partOfSpeech": "numeral"
+        },
+        {
+          "headword": "six",
+          "partOfSpeech": "numeral"
+        },
+        {
+          "headword": "seven",
+          "partOfSpeech": "numeral"
+        },
+        {
+          "headword": "eight",
+          "partOfSpeech": "numeral"
+        },
+        {
+          "headword": "nine",
+          "partOfSpeech": "numeral"
+        },
+        {
+          "headword": "ten",
+          "partOfSpeech": "numeral"
+        }
+      ],
+      "reviewWords": [
+        "book",
+        "key",
+        "toy",
+        "chair"
+      ]
+    },
+    {
+      "number": 11,
+      "id": "the",
+      "title": "A book → the book: предмет уже определён",
+      "description": "Повторное упоминание и понятный собеседникам предмет; единственное и множественное число. Не весь набор употреблений артикля.",
+      "knowledge": {
+        "added": {
+          "grammar": [
+            "article.definite"
+          ],
+          "morphology": [
+            "article.definite"
+          ]
+        },
+        "requires": {
+          "grammar": [
+            "article.indefinite",
+            "adjective.beforeNoun",
+            "demonstrative.number",
+            "noun.plural"
+          ],
+          "morphology": [
+            "article.indefinite",
+            "noun.singular",
+            "noun.plural",
+            "demonstrative.singular",
+            "demonstrative.plural"
+          ]
+        }
+      },
+      "words": [
+        {
+          "headword": "the",
+          "partOfSpeech": "article"
+        },
+        {
+          "headword": "room",
+          "partOfSpeech": "noun"
+        },
+        {
+          "headword": "house",
+          "partOfSpeech": "noun"
+        },
+        {
+          "headword": "kitchen",
+          "partOfSpeech": "noun"
+        },
+        {
+          "headword": "bedroom",
+          "partOfSpeech": "noun"
+        },
+        {
+          "headword": "bed",
+          "partOfSpeech": "noun"
+        },
+        {
+          "headword": "sofa",
+          "partOfSpeech": "noun"
+        },
+        {
+          "headword": "lamp",
+          "partOfSpeech": "noun"
+        },
+        {
+          "headword": "floor",
+          "partOfSpeech": "noun"
+        },
+        {
+          "headword": "wall",
+          "partOfSpeech": "noun"
+        }
+      ],
+      "reviewWords": [
+        "book",
+        "key",
+        "shelf",
+        "brother"
+      ]
+    },
+    {
+      "number": 12,
+      "id": "where-location",
+      "title": "Where: где находится человек или вещь",
+      "description": "Where + to be; короткие ответы с предлогами места, at home/school/work. Без направлений движения.",
+      "knowledge": {
+        "added": {
+          "grammar": [
+            "questionWord.where",
+            "verbBe.present.location",
+            "preposition.location"
+          ],
+          "morphology": [
+            "questionWord.base",
+            "preposition.base"
+          ]
+        },
+        "requires": {
+          "grammar": [
+            "verbBe.present.question",
+            "article.definite"
+          ],
+          "morphology": [
+            "interjection.base",
+            "article.definite"
+          ]
+        }
+      },
+      "words": [
+        {
+          "headword": "where",
+          "partOfSpeech": "questionWord"
+        },
+        {
+          "headword": "in",
+          "partOfSpeech": "preposition"
+        },
+        {
+          "headword": "on",
+          "partOfSpeech": "preposition"
+        },
+        {
+          "headword": "under",
+          "partOfSpeech": "preposition"
+        },
+        {
+          "headword": "near",
+          "partOfSpeech": "preposition"
+        },
+        {
+          "headword": "behind",
+          "partOfSpeech": "preposition"
+        },
+        {
+          "headword": "at",
+          "partOfSpeech": "preposition"
+        },
+        {
+          "headword": "home",
+          "partOfSpeech": "noun"
+        },
+        {
+          "headword": "school",
+          "partOfSpeech": "noun"
+        },
+        {
+          "headword": "work",
+          "partOfSpeech": "noun"
+        }
+      ],
+      "reviewWords": [
+        "book",
+        "chair",
+        "key",
+        "bag"
+      ]
+    },
+    {
+      "number": 13,
+      "id": "there-is",
+      "title": "There is / are: что есть в каком месте",
+      "description": "Утверждение, вопрос и отрицание по уже знакомой схеме to be; отличить от have и указания местоположения известного предмета.",
+      "knowledge": {
+        "added": {
+          "grammar": [
+            "existential.thereIs"
+          ],
+          "morphology": [
+            "fixedAdverb.base"
+          ]
+        },
+        "requires": {
+          "grammar": [
+            "verbBe.present.question",
+            "verbBe.present.negative",
+            "verb.have.possession",
+            "demonstrative.number",
+            "noun.plural",
+            "questionWord.where",
+            "verbBe.present.location",
+            "preposition.location"
+          ],
+          "morphology": [
+            "interjection.base",
+            "particle.base",
+            "verb.base",
+            "verb.present.singular.third",
+            "noun.plural",
+            "demonstrative.singular",
+            "demonstrative.plural",
+            "questionWord.base",
+            "preposition.base"
+          ]
+        }
+      },
+      "words": [
+        {
+          "headword": "there",
+          "partOfSpeech": "fixedAdverb"
+        },
+        {
+          "headword": "here",
+          "partOfSpeech": "fixedAdverb"
+        },
+        {
+          "headword": "window",
+          "partOfSpeech": "noun"
+        },
+        {
+          "headword": "door",
+          "partOfSpeech": "noun"
+        },
+        {
+          "headword": "bathroom",
+          "partOfSpeech": "noun"
+        },
+        {
+          "headword": "garden",
+          "partOfSpeech": "noun"
+        },
+        {
+          "headword": "park",
+          "partOfSpeech": "noun"
+        },
+        {
+          "headword": "office",
+          "partOfSpeech": "noun"
+        },
+        {
+          "headword": "street",
+          "partOfSpeech": "noun"
+        },
+        {
+          "headword": "city",
+          "partOfSpeech": "noun"
+        }
+      ],
+      "reviewWords": [
+        "book",
+        "key",
+        "table",
+        "room"
+      ],
+      "notes": "There вводится и как указание 'там', и как формальная часть there is; это одна запись с двумя явно различёнными функциями."
+    },
+    {
+      "number": 14,
+      "id": "present-basic",
+      "title": "I read / we play: обычное действие",
+      "description": "Present Simple с I/you/we/they. Не ставить am/are перед смысловым глаголом. Без -s, вопросов и отрицаний.",
+      "knowledge": {
+        "added": {
+          "grammar": [
+            "verb.present.statement.base"
+          ],
+          "morphology": []
+        },
+        "requires": {
+          "grammar": [
+            "verbBe.present.statement",
+            "verb.have.possession"
+          ],
+          "morphology": [
+            "verbBe.base",
+            "verbBe.present.singular.first",
+            "verbBe.present.singular.second",
+            "verbBe.present.singular.third",
+            "verbBe.present.plural",
+            "pronoun.subject",
+            "adjective.base",
+            "verb.base",
+            "verb.present.singular.third"
+          ]
+        }
+      },
+      "words": [
+        {
+          "headword": "live",
+          "partOfSpeech": "verb"
+        },
+        {
+          "headword": "like",
+          "partOfSpeech": "verb"
+        },
+        {
+          "headword": "want",
+          "partOfSpeech": "verb"
+        },
+        {
+          "headword": "need",
+          "partOfSpeech": "verb"
+        },
+        {
+          "headword": "eat",
+          "partOfSpeech": "verb"
+        },
+        {
+          "headword": "drink",
+          "partOfSpeech": "verb"
+        },
+        {
+          "headword": "read",
+          "partOfSpeech": "verb"
+        },
+        {
+          "headword": "think",
+          "partOfSpeech": "verb"
+        },
+        {
+          "headword": "play",
+          "partOfSpeech": "verb"
+        },
+        {
+          "headword": "love",
+          "partOfSpeech": "verb"
+        }
+      ],
+      "reviewWords": [
+        "in",
+        "on",
+        "under",
+        "room"
+      ]
+    },
+    {
+      "number": 15,
+      "id": "present-third",
+      "title": "She reads: действие одного человека",
+      "description": "Окончание -s/-es у обычных глаголов; have/has уже знакомо. Еда и напитки в общем значении без a/an; вопросы/отрицания позже.",
+      "knowledge": {
+        "added": {
+          "grammar": [
+            "verb.present.statement.third",
+            "noun.genericReference"
+          ],
+          "morphology": []
+        },
+        "requires": {
+          "grammar": [
+            "verb.present.statement.base"
+          ],
+          "morphology": []
+        }
+      },
+      "words": [
+        {
+          "headword": "water",
+          "partOfSpeech": "noun"
+        },
+        {
+          "headword": "milk",
+          "partOfSpeech": "noun"
+        },
+        {
+          "headword": "tea",
+          "partOfSpeech": "noun"
+        },
+        {
+          "headword": "coffee",
+          "partOfSpeech": "noun"
+        },
+        {
+          "headword": "bread",
+          "partOfSpeech": "noun"
+        },
+        {
+          "headword": "rice",
+          "partOfSpeech": "noun"
+        },
+        {
+          "headword": "egg",
+          "partOfSpeech": "noun"
+        },
+        {
+          "headword": "apple",
+          "partOfSpeech": "noun"
+        },
+        {
+          "headword": "soup",
+          "partOfSpeech": "noun"
+        },
+        {
+          "headword": "food",
+          "partOfSpeech": "noun"
+        }
+      ],
+      "reviewWords": [
+        "I",
+        "we",
+        "have",
+        "book"
+      ],
+      "notes": "Не употреблять a/an перед water/milk/bread в значении вещества. Специальные значения 'порция' пока не нужны."
+    },
+    {
+      "number": 16,
+      "id": "present-questions",
+      "title": "Do / does: спрашиваем об обычном действии",
+      "description": "Do/does перед подлежащим, основной глагол без -s. Короткие ответы с do/does.",
+      "knowledge": {
+        "added": {
+          "grammar": [
+            "verb.present.question"
+          ],
+          "morphology": []
+        },
+        "requires": {
+          "grammar": [
+            "verbBe.present.question",
+            "verb.present.statement.base",
+            "verb.present.statement.third",
+            "noun.genericReference"
+          ],
+          "morphology": [
+            "interjection.base"
+          ]
+        }
+      },
+      "words": [
+        {
+          "headword": "do",
+          "partOfSpeech": "verb"
+        },
+        {
+          "headword": "breakfast",
+          "partOfSpeech": "noun"
+        },
+        {
+          "headword": "lunch",
+          "partOfSpeech": "noun"
+        },
+        {
+          "headword": "dinner",
+          "partOfSpeech": "noun"
+        },
+        {
+          "headword": "morning",
+          "partOfSpeech": "noun"
+        },
+        {
+          "headword": "evening",
+          "partOfSpeech": "noun"
+        },
+        {
+          "headword": "day",
+          "partOfSpeech": "noun"
+        },
+        {
+          "headword": "week",
+          "partOfSpeech": "noun"
+        },
+        {
+          "headword": "weekend",
+          "partOfSpeech": "noun"
+        },
+        {
+          "headword": "night",
+          "partOfSpeech": "noun"
+        }
+      ],
+      "reviewWords": [
+        "he",
+        "she",
+        "eat",
+        "drink"
+      ]
+    },
+    {
+      "number": 17,
+      "id": "present-negatives",
+      "title": "Don't / doesn't: отрицаем действие",
+      "description": "После don't/doesn't используется базовая форма. Сопоставить с отрицанием to be.",
+      "knowledge": {
+        "added": {
+          "grammar": [
+            "verb.present.negative"
+          ],
+          "morphology": []
+        },
+        "requires": {
+          "grammar": [
+            "verbBe.present.negative",
+            "verb.present.question"
+          ],
+          "morphology": [
+            "particle.base"
+          ]
+        }
+      },
+      "words": [
+        {
+          "headword": "don't",
+          "partOfSpeech": "contraction"
+        },
+        {
+          "headword": "doesn't",
+          "partOfSpeech": "contraction"
+        },
+        {
+          "headword": "football",
+          "partOfSpeech": "noun"
+        },
+        {
+          "headword": "tennis",
+          "partOfSpeech": "noun"
+        },
+        {
+          "headword": "music",
+          "partOfSpeech": "noun"
+        },
+        {
+          "headword": "film",
+          "partOfSpeech": "noun"
+        },
+        {
+          "headword": "picture",
+          "partOfSpeech": "noun"
+        },
+        {
+          "headword": "song",
+          "partOfSpeech": "noun"
+        },
+        {
+          "headword": "game",
+          "partOfSpeech": "noun"
+        },
+        {
+          "headword": "story",
+          "partOfSpeech": "noun"
+        }
+      ],
+      "reviewWords": [
+        "you",
+        "have",
+        "like",
+        "want"
+      ]
+    },
+    {
+      "number": 18,
+      "id": "what-color",
+      "title": "What: называем предмет и его цвет",
+      "description": "What is this? и What colour is...? Это вопрос о виде/характеристике, не выбор из ограниченного набора.",
+      "knowledge": {
+        "added": {
+          "grammar": [
+            "questionWord.what"
+          ],
+          "morphology": []
+        },
+        "requires": {
+          "grammar": [
+            "verbBe.present.question",
+            "demonstrative.number",
+            "noun.plural"
+          ],
+          "morphology": [
+            "interjection.base",
+            "noun.plural",
+            "demonstrative.singular",
+            "demonstrative.plural"
+          ]
+        }
+      },
+      "words": [
+        {
+          "headword": "what",
+          "partOfSpeech": "questionWord"
+        },
+        {
+          "headword": "colour",
+          "partOfSpeech": "noun",
+          "variants": [
+            "color"
+          ]
+        },
+        {
+          "headword": "red",
+          "partOfSpeech": "adjective"
+        },
+        {
+          "headword": "blue",
+          "partOfSpeech": "adjective"
+        },
+        {
+          "headword": "green",
+          "partOfSpeech": "adjective"
+        },
+        {
+          "headword": "black",
+          "partOfSpeech": "adjective"
+        },
+        {
+          "headword": "white",
+          "partOfSpeech": "adjective"
+        },
+        {
+          "headword": "yellow",
+          "partOfSpeech": "adjective"
+        },
+        {
+          "headword": "brown",
+          "partOfSpeech": "adjective"
+        },
+        {
+          "headword": "grey",
+          "partOfSpeech": "adjective",
+          "variants": [
+            "gray"
+          ]
+        }
+      ],
+      "reviewWords": [
+        "this",
+        "that",
+        "table",
+        "chair"
+      ]
+    },
+    {
+      "number": 19,
+      "id": "who",
+      "title": "Who: кто этот человек",
+      "description": "Who + to be для знакомства и родства. Не вопросы к подлежащему смыслового глагола.",
+      "knowledge": {
+        "added": {
+          "grammar": [
+            "questionWord.who"
+          ],
+          "morphology": []
+        },
+        "requires": {
+          "grammar": [
+            "verbBe.present.question",
+            "pronoun.possessiveAdjective"
+          ],
+          "morphology": [
+            "interjection.base",
+            "pronoun.possessiveAdjective"
+          ]
+        }
+      },
+      "words": [
+        {
+          "headword": "who",
+          "partOfSpeech": "questionWord"
+        },
+        {
+          "headword": "husband",
+          "partOfSpeech": "noun"
+        },
+        {
+          "headword": "wife",
+          "partOfSpeech": "noun"
+        },
+        {
+          "headword": "son",
+          "partOfSpeech": "noun"
+        },
+        {
+          "headword": "daughter",
+          "partOfSpeech": "noun"
+        },
+        {
+          "headword": "parent",
+          "partOfSpeech": "noun"
+        },
+        {
+          "headword": "child",
+          "partOfSpeech": "noun"
+        },
+        {
+          "headword": "man",
+          "partOfSpeech": "noun"
+        },
+        {
+          "headword": "woman",
+          "partOfSpeech": "noun"
+        },
+        {
+          "headword": "baby",
+          "partOfSpeech": "noun"
+        }
+      ],
+      "reviewWords": [
+        "my",
+        "your",
+        "teacher",
+        "friend"
+      ],
+      "notes": "Children/men/women/people раскрываются как формы знакомых здесь или ранее существительных, без новых записей words."
+    },
+    {
+      "number": 20,
+      "id": "wh-questions",
+      "title": "Why / when / how: уточняем вопрос",
+      "description": "Общее место вопросительного слова перед знакомым вопросом. Why + because, when и how; which/whose только с существительным. Без вопросов к подлежащему и всей системы значений.",
+      "knowledge": {
+        "added": {
+          "grammar": [
+            "questionWord.extended"
+          ],
+          "morphology": []
+        },
+        "requires": {
+          "grammar": [
+            "verbBe.present.question",
+            "verb.present.question",
+            "questionWord.what",
+            "questionWord.who"
+          ],
+          "morphology": [
+            "interjection.base"
+          ]
+        }
+      },
+      "words": [
+        {
+          "headword": "why",
+          "partOfSpeech": "questionWord"
+        },
+        {
+          "headword": "when",
+          "partOfSpeech": "questionWord"
+        },
+        {
+          "headword": "how",
+          "partOfSpeech": "questionWord"
+        },
+        {
+          "headword": "which",
+          "partOfSpeech": "questionWord"
+        },
+        {
+          "headword": "whose",
+          "partOfSpeech": "questionWord"
+        },
+        {
+          "headword": "because",
+          "partOfSpeech": "conjunction"
+        },
+        {
+          "headword": "reason",
+          "partOfSpeech": "noun"
+        },
+        {
+          "headword": "way",
+          "partOfSpeech": "noun"
+        },
+        {
+          "headword": "name",
+          "partOfSpeech": "noun"
+        },
+        {
+          "headword": "age",
+          "partOfSpeech": "noun"
+        }
+      ],
+      "reviewWords": [
+        "where",
+        "what",
+        "who",
+        "school"
+      ]
+    },
+    {
+      "number": 21,
+      "id": "object-pronouns",
+      "title": "I know her: местоимение после глагола",
+      "description": "Me/you/him/her/it/us/them как объект. You/her/it уже были: новые функции, не новые словарные единицы.",
+      "knowledge": {
+        "added": {
+          "grammar": [
+            "pronoun.object"
+          ],
+          "morphology": [
+            "pronoun.object"
+          ]
+        },
+        "requires": {
+          "grammar": [
+            "pronoun.possessiveAdjective",
+            "verb.present.statement.base",
+            "verb.present.statement.third",
+            "noun.genericReference"
+          ],
+          "morphology": [
+            "pronoun.possessiveAdjective"
+          ]
+        }
+      },
+      "words": [
+        {
+          "headword": "me",
+          "partOfSpeech": "pronoun"
+        },
+        {
+          "headword": "him",
+          "partOfSpeech": "pronoun"
+        },
+        {
+          "headword": "us",
+          "partOfSpeech": "pronoun"
+        },
+        {
+          "headword": "them",
+          "partOfSpeech": "pronoun"
+        },
+        {
+          "headword": "see",
+          "partOfSpeech": "verb"
+        },
+        {
+          "headword": "help",
+          "partOfSpeech": "verb"
+        },
+        {
+          "headword": "know",
+          "partOfSpeech": "verb"
+        },
+        {
+          "headword": "meet",
+          "partOfSpeech": "verb"
+        },
+        {
+          "headword": "call",
+          "partOfSpeech": "verb"
+        },
+        {
+          "headword": "hear",
+          "partOfSpeech": "verb"
+        }
+      ],
+      "reviewWords": [
+        "where",
+        "what",
+        "who",
+        "school"
+      ],
+      "notes": "Which использовать для выбора из понятного набора, what не подменять им автоматически. Whose только перед знакомым существительным."
+    },
+    {
+      "number": 22,
+      "id": "can",
+      "title": "Can: умение и возможность",
+      "description": "Can + базовый глагол для всех лиц, без to и -s. Только утверждения.",
+      "knowledge": {
+        "added": {
+          "grammar": [
+            "modal.can.statement"
+          ],
+          "morphology": [
+            "modalVerb.modal"
+          ]
+        },
+        "requires": {
+          "grammar": [
+            "verb.present.statement.base",
+            "verb.present.statement.third",
+            "noun.genericReference"
+          ],
+          "morphology": []
+        }
+      },
+      "words": [
+        {
+          "headword": "can",
+          "partOfSpeech": "modalVerb"
+        },
+        {
+          "headword": "swim",
+          "partOfSpeech": "verb"
+        },
+        {
+          "headword": "run",
+          "partOfSpeech": "verb"
+        },
+        {
+          "headword": "walk",
+          "partOfSpeech": "verb"
+        },
+        {
+          "headword": "cook",
+          "partOfSpeech": "verb"
+        },
+        {
+          "headword": "drive",
+          "partOfSpeech": "verb"
+        },
+        {
+          "headword": "ride",
+          "partOfSpeech": "verb"
+        },
+        {
+          "headword": "sing",
+          "partOfSpeech": "verb"
+        },
+        {
+          "headword": "dance",
+          "partOfSpeech": "verb"
+        },
+        {
+          "headword": "draw",
+          "partOfSpeech": "verb"
+        }
+      ],
+      "reviewWords": [
+        "I",
+        "you",
+        "he",
+        "she"
+      ],
+      "notes": "You/it уже известны; her вводилось как притяжательное. Здесь открывается их объектная функция, повторять их в words не нужно."
+    },
+    {
+      "number": 23,
+      "id": "can-questions",
+      "title": "Can you? / can't: вопросы и отрицания",
+      "description": "Перенести знакомый принцип перестановки и отрицания на can. Не добавлять do.",
+      "knowledge": {
+        "added": {
+          "grammar": [
+            "modal.can.questionNegative"
+          ],
+          "morphology": []
+        },
+        "requires": {
+          "grammar": [
+            "verbBe.present.question",
+            "verbBe.present.negative",
+            "modal.can.statement"
+          ],
+          "morphology": [
+            "interjection.base",
+            "particle.base",
+            "modalVerb.modal"
+          ]
+        }
+      },
+      "words": [
+        {
+          "headword": "can't",
+          "partOfSpeech": "contraction"
+        },
+        {
+          "headword": "question",
+          "partOfSpeech": "noun"
+        },
+        {
+          "headword": "answer",
+          "partOfSpeech": "noun"
+        },
+        {
+          "headword": "problem",
+          "partOfSpeech": "noun"
+        },
+        {
+          "headword": "difficult",
+          "partOfSpeech": "adjective"
+        },
+        {
+          "headword": "easy",
+          "partOfSpeech": "adjective"
+        },
+        {
+          "headword": "fast",
+          "partOfSpeech": "adjective"
+        },
+        {
+          "headword": "slow",
+          "partOfSpeech": "adjective"
+        },
+        {
+          "headword": "careful",
+          "partOfSpeech": "adjective"
+        },
+        {
+          "headword": "well",
+          "partOfSpeech": "adverb"
+        }
+      ],
+      "reviewWords": [
+        "I",
+        "you",
+        "book",
+        "ball"
+      ]
+    },
+    {
+      "number": 24,
+      "id": "want-to",
+      "title": "Want to / need to: действие после глагола",
+      "description": "Want/need + to + базовый глагол. Не смешивать с want someone to и герундием.",
+      "knowledge": {
+        "added": {
+          "grammar": [
+            "verb.infinitive.wantNeed"
+          ],
+          "morphology": [
+            "infinitiveMarker.base"
+          ]
+        },
+        "requires": {
+          "grammar": [
+            "verb.present.statement.base",
+            "verb.present.question",
+            "verb.present.negative"
+          ],
+          "morphology": []
+        }
+      },
+      "words": [
+        {
+          "headword": "to",
+          "partOfSpeech": "infinitiveMarker"
+        },
+        {
+          "headword": "go",
+          "partOfSpeech": "verb"
+        },
+        {
+          "headword": "come",
+          "partOfSpeech": "verb"
+        },
+        {
+          "headword": "get",
+          "partOfSpeech": "verb"
+        },
+        {
+          "headword": "give",
+          "partOfSpeech": "verb"
+        },
+        {
+          "headword": "take",
+          "partOfSpeech": "verb"
+        },
+        {
+          "headword": "make",
+          "partOfSpeech": "verb"
+        },
+        {
+          "headword": "buy",
+          "partOfSpeech": "verb"
+        },
+        {
+          "headword": "open",
+          "partOfSpeech": "verb"
+        },
+        {
+          "headword": "close",
+          "partOfSpeech": "verb"
+        }
+      ],
+      "reviewWords": [
+        "can",
+        "swim",
+        "play",
+        "ball"
+      ],
+      "notes": "To пока только показатель инфинитива. Пространственное to вводится отдельным расширением позже."
+    },
+    {
+      "number": 25,
+      "id": "imperative",
+      "title": "Open it: просьба или инструкция",
+      "description": "Базовый глагол без подлежащего, don't для запрета, please для просьбы, be + признак.",
+      "knowledge": {
+        "added": {
+          "grammar": [
+            "verb.imperative"
+          ],
+          "morphology": []
+        },
+        "requires": {
+          "grammar": [
+            "verb.present.negative",
+            "pronoun.object",
+            "verb.infinitive.wantNeed"
+          ],
+          "morphology": [
+            "pronoun.object",
+            "infinitiveMarker.base"
+          ]
+        }
+      },
+      "words": [
+        {
+          "headword": "please",
+          "partOfSpeech": "interjection"
+        },
+        {
+          "headword": "stop",
+          "partOfSpeech": "verb"
+        },
+        {
+          "headword": "turn",
+          "partOfSpeech": "verb"
+        },
+        {
+          "headword": "follow",
+          "partOfSpeech": "verb"
+        },
+        {
+          "headword": "check",
+          "partOfSpeech": "verb"
+        },
+        {
+          "headword": "press",
+          "partOfSpeech": "verb"
+        },
+        {
+          "headword": "push",
+          "partOfSpeech": "verb"
+        },
+        {
+          "headword": "pull",
+          "partOfSpeech": "verb"
+        },
+        {
+          "headword": "hold",
+          "partOfSpeech": "verb"
+        },
+        {
+          "headword": "touch",
+          "partOfSpeech": "verb"
+        }
+      ],
+      "reviewWords": [
+        "want",
+        "need",
+        "have",
+        "book"
+      ]
+    },
+    {
+      "number": 26,
+      "id": "continuous",
+      "title": "I'm reading: действие сейчас",
+      "description": "Am/is/are + -ing. Частые изменения написания -ing показать вместе; вопросы пока не вводить.",
+      "knowledge": {
+        "added": {
+          "grammar": [
+            "verb.continuous.present.statement"
+          ],
+          "morphology": [
+            "verb.participle.present"
+          ]
+        },
+        "requires": {
+          "grammar": [
+            "verbBe.present.statement",
+            "verb.present.statement.base"
+          ],
+          "morphology": [
+            "verbBe.base",
+            "verbBe.present.singular.first",
+            "verbBe.present.singular.second",
+            "verbBe.present.singular.third",
+            "verbBe.present.plural",
+            "pronoun.subject",
+            "adjective.base"
+          ]
+        }
+      },
+      "words": [
+        {
+          "headword": "now",
+          "partOfSpeech": "fixedAdverb"
+        },
+        {
+          "headword": "sit",
+          "partOfSpeech": "verb"
+        },
+        {
+          "headword": "stand",
+          "partOfSpeech": "verb"
+        },
+        {
+          "headword": "sleep",
+          "partOfSpeech": "verb"
+        },
+        {
+          "headword": "talk",
+          "partOfSpeech": "verb"
+        },
+        {
+          "headword": "wait",
+          "partOfSpeech": "verb"
+        },
+        {
+          "headword": "learn",
+          "partOfSpeech": "verb"
+        },
+        {
+          "headword": "rain",
+          "partOfSpeech": "verb"
+        },
+        {
+          "headword": "smile",
+          "partOfSpeech": "verb"
+        },
+        {
+          "headword": "cry",
+          "partOfSpeech": "verb"
+        }
+      ],
+      "reviewWords": [
+        "open",
+        "close",
+        "book",
+        "door"
+      ]
+    },
+    {
+      "number": 27,
+      "id": "continuous-questions",
+      "title": "Are you reading? / isn't reading",
+      "description": "Вопросы и отрицания Present Continuous по знакомой схеме to be. Короткие ответы.",
+      "knowledge": {
+        "added": {
+          "grammar": [
+            "verb.continuous.present.questionNegative"
+          ],
+          "morphology": []
+        },
+        "requires": {
+          "grammar": [
+            "verbBe.present.question",
+            "verbBe.present.negative",
+            "verb.continuous.present.statement"
+          ],
+          "morphology": [
+            "interjection.base",
+            "particle.base",
+            "verb.participle.present"
+          ]
+        }
+      },
+      "words": [
+        {
+          "headword": "look",
+          "partOfSpeech": "verb"
+        },
+        {
+          "headword": "listen",
+          "partOfSpeech": "verb"
+        },
+        {
+          "headword": "wear",
+          "partOfSpeech": "verb"
+        },
+        {
+          "headword": "carry",
+          "partOfSpeech": "verb"
+        },
+        {
+          "headword": "wash",
+          "partOfSpeech": "verb"
+        },
+        {
+          "headword": "clean",
+          "partOfSpeech": "verb"
+        },
+        {
+          "headword": "cut",
+          "partOfSpeech": "verb"
+        },
+        {
+          "headword": "build",
+          "partOfSpeech": "verb"
+        },
+        {
+          "headword": "paint",
+          "partOfSpeech": "verb"
+        },
+        {
+          "headword": "repair",
+          "partOfSpeech": "verb"
+        }
+      ],
+      "reviewWords": [
+        "I",
+        "read",
+        "play",
+        "eat"
+      ]
+    },
+    {
+      "number": 28,
+      "id": "frequency",
+      "title": "Often / never: как часто",
+      "description": "Место наречий частотности перед смысловым глаголом и после to be; every + период.",
+      "knowledge": {
+        "added": {
+          "grammar": [
+            "adverb.frequency"
+          ],
+          "morphology": [
+            "determiner.base"
+          ]
+        },
+        "requires": {
+          "grammar": [
+            "verb.present.statement.base",
+            "verb.present.statement.third",
+            "noun.genericReference",
+            "verb.present.negative"
+          ],
+          "morphology": []
+        }
+      },
+      "words": [
+        {
+          "headword": "always",
+          "partOfSpeech": "adverb"
+        },
+        {
+          "headword": "usually",
+          "partOfSpeech": "adverb"
+        },
+        {
+          "headword": "often",
+          "partOfSpeech": "adverb"
+        },
+        {
+          "headword": "sometimes",
+          "partOfSpeech": "adverb"
+        },
+        {
+          "headword": "never",
+          "partOfSpeech": "adverb"
+        },
+        {
+          "headword": "every",
+          "partOfSpeech": "determiner"
+        },
+        {
+          "headword": "time",
+          "partOfSpeech": "noun"
+        },
+        {
+          "headword": "hour",
+          "partOfSpeech": "noun"
+        },
+        {
+          "headword": "minute",
+          "partOfSpeech": "noun"
+        },
+        {
+          "headword": "month",
+          "partOfSpeech": "noun"
+        }
+      ],
+      "reviewWords": [
+        "do",
+        "have",
+        "like",
+        "play"
+      ]
+    },
+    {
+      "number": 29,
+      "id": "habit-or-now",
+      "title": "Каждый день или прямо сейчас",
+      "description": "Контраст Present Simple и Present Continuous на уже известных действиях. Состояния like/want/know не превращать механически в -ing.",
+      "knowledge": {
+        "added": {
+          "grammar": [
+            "verb.present.habitVsProcess"
+          ],
+          "morphology": []
+        },
+        "requires": {
+          "grammar": [
+            "verb.present.statement.base",
+            "verb.present.statement.third",
+            "noun.genericReference",
+            "adverb.frequency",
+            "verb.continuous.present.statement",
+            "verb.continuous.present.questionNegative"
+          ],
+          "morphology": [
+            "determiner.base",
+            "verb.participle.present"
+          ]
+        }
+      },
+      "words": [
+        {
+          "headword": "stove",
+          "partOfSpeech": "noun"
+        },
+        {
+          "headword": "fridge",
+          "partOfSpeech": "noun"
+        },
+        {
+          "headword": "pot",
+          "partOfSpeech": "noun"
+        },
+        {
+          "headword": "kettle",
+          "partOfSpeech": "noun"
+        },
+        {
+          "headword": "bowl",
+          "partOfSpeech": "noun"
+        },
+        {
+          "headword": "oven",
+          "partOfSpeech": "noun"
+        },
+        {
+          "headword": "sink",
+          "partOfSpeech": "noun"
+        },
+        {
+          "headword": "desk",
+          "partOfSpeech": "noun"
+        },
+        {
+          "headword": "carpet",
+          "partOfSpeech": "noun"
+        },
+        {
+          "headword": "curtain",
+          "partOfSpeech": "noun"
+        }
+      ],
+      "reviewWords": [
+        "cook",
+        "eat",
+        "wash",
+        "clean"
+      ]
+    },
+    {
+      "number": 30,
+      "id": "past-be",
+      "title": "Was / were: это было",
+      "description": "Прошедшее время to be в утверждениях. Разговор о вчерашнем состоянии и месте.",
+      "knowledge": {
+        "added": {
+          "grammar": [
+            "verbBe.past.statement"
+          ],
+          "morphology": [
+            "verbBe.past.singular.firstThird",
+            "verbBe.past.plural",
+            "verbBe.past.singular.second"
+          ]
+        },
+        "requires": {
+          "grammar": [
+            "verbBe.present.statement",
+            "questionWord.where",
+            "verbBe.present.location",
+            "preposition.location",
+            "existential.thereIs"
+          ],
+          "morphology": [
+            "verbBe.base",
+            "verbBe.present.singular.first",
+            "verbBe.present.singular.second",
+            "verbBe.present.singular.third",
+            "verbBe.present.plural",
+            "pronoun.subject",
+            "adjective.base",
+            "questionWord.base",
+            "preposition.base",
+            "fixedAdverb.base"
+          ]
+        }
+      },
+      "words": [
+        {
+          "headword": "yesterday",
+          "partOfSpeech": "fixedAdverb"
+        },
+        {
+          "headword": "ago",
+          "partOfSpeech": "fixedAdverb"
+        },
+        {
+          "headword": "last",
+          "partOfSpeech": "adjective"
+        },
+        {
+          "headword": "holiday",
+          "partOfSpeech": "noun"
+        },
+        {
+          "headword": "trip",
+          "partOfSpeech": "noun"
+        },
+        {
+          "headword": "hotel",
+          "partOfSpeech": "noun"
+        },
+        {
+          "headword": "beach",
+          "partOfSpeech": "noun"
+        },
+        {
+          "headword": "village",
+          "partOfSpeech": "noun"
+        },
+        {
+          "headword": "island",
+          "partOfSpeech": "noun"
+        },
+        {
+          "headword": "mountain",
+          "partOfSpeech": "noun"
+        }
+      ],
+      "reviewWords": [
+        "be",
+        "home",
+        "school",
+        "happy"
+      ]
+    },
+    {
+      "number": 31,
+      "id": "past-be-questions",
+      "title": "Was it good? Wasn't: вопросы и отрицания в прошлом",
+      "description": "Перенос уже известного порядка слов и not на was/were; there was/were по знакомому шаблону.",
+      "knowledge": {
+        "added": {
+          "grammar": [
+            "verbBe.past.questionNegative"
+          ],
+          "morphology": []
+        },
+        "requires": {
+          "grammar": [
+            "verbBe.present.question",
+            "verbBe.present.negative",
+            "existential.thereIs",
+            "verbBe.past.statement"
+          ],
+          "morphology": [
+            "interjection.base",
+            "particle.base",
+            "fixedAdverb.base",
+            "verbBe.past.singular.firstThird",
+            "verbBe.past.plural",
+            "verbBe.past.singular.second"
+          ]
+        }
+      },
+      "words": [
+        {
+          "headword": "weather",
+          "partOfSpeech": "noun"
+        },
+        {
+          "headword": "sky",
+          "partOfSpeech": "noun"
+        },
+        {
+          "headword": "sun",
+          "partOfSpeech": "noun"
+        },
+        {
+          "headword": "wind",
+          "partOfSpeech": "noun"
+        },
+        {
+          "headword": "cloud",
+          "partOfSpeech": "noun"
+        },
+        {
+          "headword": "sea",
+          "partOfSpeech": "noun"
+        },
+        {
+          "headword": "river",
+          "partOfSpeech": "noun"
+        },
+        {
+          "headword": "lake",
+          "partOfSpeech": "noun"
+        },
+        {
+          "headword": "forest",
+          "partOfSpeech": "noun"
+        },
+        {
+          "headword": "field",
+          "partOfSpeech": "noun"
+        }
+      ],
+      "reviewWords": [
+        "be",
+        "there",
+        "good",
+        "happy"
+      ]
+    },
+    {
+      "number": 32,
+      "id": "past-regular",
+      "title": "-ed: законченное действие",
+      "description": "Утверждения в Past Simple с правильными глаголами; основные изменения написания, без списка вариантов произношения как отдельных правил.",
+      "knowledge": {
+        "added": {
+          "grammar": [
+            "verb.past.regular"
+          ],
+          "morphology": [
+            "verb.past"
+          ]
+        },
+        "requires": {
+          "grammar": [
+            "verb.present.statement.base",
+            "verbBe.past.statement"
+          ],
+          "morphology": [
+            "verbBe.past.singular.firstThird",
+            "verbBe.past.plural",
+            "verbBe.past.singular.second"
+          ]
+        }
+      },
+      "words": [
+        {
+          "headword": "start",
+          "partOfSpeech": "verb"
+        },
+        {
+          "headword": "finish",
+          "partOfSpeech": "verb"
+        },
+        {
+          "headword": "visit",
+          "partOfSpeech": "verb"
+        },
+        {
+          "headword": "use",
+          "partOfSpeech": "verb"
+        },
+        {
+          "headword": "change",
+          "partOfSpeech": "verb"
+        },
+        {
+          "headword": "try",
+          "partOfSpeech": "verb"
+        },
+        {
+          "headword": "ask",
+          "partOfSpeech": "verb"
+        },
+        {
+          "headword": "remember",
+          "partOfSpeech": "verb"
+        },
+        {
+          "headword": "enjoy",
+          "partOfSpeech": "verb"
+        },
+        {
+          "headword": "stay",
+          "partOfSpeech": "verb"
+        }
+      ],
+      "reviewWords": [
+        "I",
+        "we",
+        "they",
+        "yesterday"
+      ],
+      "notes": "Новые глаголы позволяют показать -ed, но не вводить одновременно все варианты произношения и исключения."
+    },
+    {
+      "number": 33,
+      "id": "past-irregular",
+      "title": "Went / saw / had: частые особые формы",
+      "description": "Тот же Past Simple, но форма берётся из словаря. Повторить формы уже известных go/see/have, не объявляя их новыми словами.",
+      "knowledge": {
+        "added": {
+          "grammar": [
+            "verb.past.irregular"
+          ],
+          "morphology": []
+        },
+        "requires": {
+          "grammar": [
+            "verb.have.possession",
+            "pronoun.object",
+            "verb.infinitive.wantNeed",
+            "verb.past.regular"
+          ],
+          "morphology": [
+            "verb.base",
+            "verb.present.singular.third",
+            "pronoun.object",
+            "infinitiveMarker.base",
+            "verb.past"
+          ]
+        }
+      },
+      "words": [
+        {
+          "headword": "become",
+          "partOfSpeech": "verb"
+        },
+        {
+          "headword": "begin",
+          "partOfSpeech": "verb"
+        },
+        {
+          "headword": "break",
+          "partOfSpeech": "verb"
+        },
+        {
+          "headword": "choose",
+          "partOfSpeech": "verb"
+        },
+        {
+          "headword": "find",
+          "partOfSpeech": "verb"
+        },
+        {
+          "headword": "forget",
+          "partOfSpeech": "verb"
+        },
+        {
+          "headword": "keep",
+          "partOfSpeech": "verb"
+        },
+        {
+          "headword": "leave",
+          "partOfSpeech": "verb"
+        },
+        {
+          "headword": "lose",
+          "partOfSpeech": "verb"
+        },
+        {
+          "headword": "bring",
+          "partOfSpeech": "verb"
+        }
+      ],
+      "reviewWords": [
+        "have",
+        "get",
+        "go",
+        "see"
+      ]
+    },
+    {
+      "number": 34,
+      "id": "past-questions",
+      "title": "Did / didn't: основа глагола возвращается",
+      "description": "Вопросы и отрицания Past Simple; did для всех лиц, после него исходная форма. Без нового вспомогательного глагола в списке слов.",
+      "knowledge": {
+        "added": {
+          "grammar": [
+            "verb.past.questionNegative"
+          ],
+          "morphology": []
+        },
+        "requires": {
+          "grammar": [
+            "verb.present.question",
+            "verb.present.negative",
+            "verb.past.regular",
+            "verb.past.irregular"
+          ],
+          "morphology": [
+            "verb.past"
+          ]
+        }
+      },
+      "words": [
+        {
+          "headword": "event",
+          "partOfSpeech": "noun"
+        },
+        {
+          "headword": "concert",
+          "partOfSpeech": "noun"
+        },
+        {
+          "headword": "museum",
+          "partOfSpeech": "noun"
+        },
+        {
+          "headword": "cinema",
+          "partOfSpeech": "noun"
+        },
+        {
+          "headword": "theatre",
+          "partOfSpeech": "noun",
+          "variants": [
+            "theater"
+          ]
+        },
+        {
+          "headword": "station",
+          "partOfSpeech": "noun"
+        },
+        {
+          "headword": "airport",
+          "partOfSpeech": "noun"
+        },
+        {
+          "headword": "train",
+          "partOfSpeech": "noun"
+        },
+        {
+          "headword": "bus",
+          "partOfSpeech": "noun"
+        },
+        {
+          "headword": "ticket",
+          "partOfSpeech": "noun"
+        }
+      ],
+      "reviewWords": [
+        "do",
+        "go",
+        "visit",
+        "yesterday"
+      ]
+    },
+    {
+      "number": 35,
+      "id": "subject-questions",
+      "title": "Who called? Вопрос к подлежащему",
+      "description": "Who само является подлежащим: обычный порядок слов без do/did. Сравнить с вопросом о другом участнике; только Present/Past Simple.",
+      "knowledge": {
+        "added": {
+          "grammar": [
+            "question.subject"
+          ],
+          "morphology": []
+        },
+        "requires": {
+          "grammar": [
+            "questionWord.who",
+            "verb.present.statement.third",
+            "noun.genericReference",
+            "verb.past.irregular",
+            "verb.past.questionNegative"
+          ],
+          "morphology": []
+        }
+      },
+      "words": [
+        {
+          "headword": "say",
+          "partOfSpeech": "verb"
+        },
+        {
+          "headword": "tell",
+          "partOfSpeech": "verb"
+        },
+        {
+          "headword": "write",
+          "partOfSpeech": "verb"
+        },
+        {
+          "headword": "understand",
+          "partOfSpeech": "verb"
+        },
+        {
+          "headword": "feel",
+          "partOfSpeech": "verb"
+        },
+        {
+          "headword": "send",
+          "partOfSpeech": "verb"
+        },
+        {
+          "headword": "spend",
+          "partOfSpeech": "verb"
+        },
+        {
+          "headword": "pay",
+          "partOfSpeech": "verb"
+        },
+        {
+          "headword": "put",
+          "partOfSpeech": "verb"
+        },
+        {
+          "headword": "let",
+          "partOfSpeech": "verb"
+        }
+      ],
+      "reviewWords": [
+        "read",
+        "think",
+        "know",
+        "yesterday"
+      ],
+      "notes": "Новые глаголы используются в утверждениях и вопросах к подлежащему. Say/tell здесь не открывают автоматически косвенную речь."
+    },
+    {
+      "number": 36,
+      "id": "going-to",
+      "title": "Going to: намерение",
+      "description": "Am/is/are going to + исходная форма; вопрос и отрицание по знакомому to be. Не противопоставлять сразу всем будущим формам.",
+      "knowledge": {
+        "added": {
+          "grammar": [
+            "future.goingTo"
+          ],
+          "morphology": []
+        },
+        "requires": {
+          "grammar": [
+            "verbBe.present.question",
+            "verbBe.present.negative",
+            "verb.infinitive.wantNeed",
+            "verb.continuous.present.statement"
+          ],
+          "morphology": [
+            "interjection.base",
+            "particle.base",
+            "infinitiveMarker.base",
+            "verb.participle.present"
+          ]
+        }
+      },
+      "words": [
+        {
+          "headword": "tomorrow",
+          "partOfSpeech": "fixedAdverb"
+        },
+        {
+          "headword": "plan",
+          "partOfSpeech": "noun"
+        },
+        {
+          "headword": "passport",
+          "partOfSpeech": "noun"
+        },
+        {
+          "headword": "suitcase",
+          "partOfSpeech": "noun"
+        },
+        {
+          "headword": "country",
+          "partOfSpeech": "noun"
+        },
+        {
+          "headword": "world",
+          "partOfSpeech": "noun"
+        },
+        {
+          "headword": "map",
+          "partOfSpeech": "noun"
+        },
+        {
+          "headword": "travel",
+          "partOfSpeech": "verb"
+        },
+        {
+          "headword": "return",
+          "partOfSpeech": "verb"
+        },
+        {
+          "headword": "arrive",
+          "partOfSpeech": "verb"
+        }
+      ],
+      "reviewWords": [
+        "want",
+        "go",
+        "visit",
+        "day"
+      ],
+      "notes": "Go home без to; для go to school и подобных сочетаний открыть направительное to."
+    },
+    {
+      "number": 37,
+      "id": "will",
+      "title": "Will: решение сейчас и обещание",
+      "description": "Will + исходная форма для всех лиц; короткая форма 'll. Одна понятная функция будущего, без всех оттенков will.",
+      "knowledge": {
+        "added": {
+          "grammar": [
+            "future.will.statement"
+          ],
+          "morphology": [
+            "modalVerb.contracted"
+          ]
+        },
+        "requires": {
+          "grammar": [
+            "modal.can.statement",
+            "verb.infinitive.wantNeed",
+            "future.goingTo"
+          ],
+          "morphology": [
+            "modalVerb.modal",
+            "infinitiveMarker.base"
+          ]
+        }
+      },
+      "words": [
+        {
+          "headword": "will",
+          "partOfSpeech": "modalVerb"
+        },
+        {
+          "headword": "hope",
+          "partOfSpeech": "verb"
+        },
+        {
+          "headword": "promise",
+          "partOfSpeech": "verb"
+        },
+        {
+          "headword": "future",
+          "partOfSpeech": "noun"
+        },
+        {
+          "headword": "spring",
+          "partOfSpeech": "noun"
+        },
+        {
+          "headword": "summer",
+          "partOfSpeech": "noun"
+        },
+        {
+          "headword": "autumn",
+          "partOfSpeech": "noun"
+        },
+        {
+          "headword": "winter",
+          "partOfSpeech": "noun"
+        },
+        {
+          "headword": "season",
+          "partOfSpeech": "noun"
+        },
+        {
+          "headword": "year",
+          "partOfSpeech": "noun"
+        }
+      ],
+      "reviewWords": [
+        "go",
+        "come",
+        "help",
+        "tomorrow"
+      ]
+    },
+    {
+      "number": 38,
+      "id": "will-questions",
+      "title": "Will you? I won't: вопрос и отказ",
+      "description": "Вопросы и отрицания с will; знакомые предложения с maybe/probably. Не учить отдельное будущее время для каждого наречия.",
+      "knowledge": {
+        "added": {
+          "grammar": [
+            "future.will.questionNegative"
+          ],
+          "morphology": []
+        },
+        "requires": {
+          "grammar": [
+            "future.will.statement"
+          ],
+          "morphology": [
+            "modalVerb.contracted"
+          ]
+        }
+      },
+      "words": [
+        {
+          "headword": "won't",
+          "partOfSpeech": "contraction"
+        },
+        {
+          "headword": "maybe",
+          "partOfSpeech": "adverb"
+        },
+        {
+          "headword": "probably",
+          "partOfSpeech": "adverb"
+        },
+        {
+          "headword": "perhaps",
+          "partOfSpeech": "adverb"
+        },
+        {
+          "headword": "sure",
+          "partOfSpeech": "adjective"
+        },
+        {
+          "headword": "certain",
+          "partOfSpeech": "adjective"
+        },
+        {
+          "headword": "possible",
+          "partOfSpeech": "adjective"
+        },
+        {
+          "headword": "impossible",
+          "partOfSpeech": "adjective"
+        },
+        {
+          "headword": "chance",
+          "partOfSpeech": "noun"
+        },
+        {
+          "headword": "result",
+          "partOfSpeech": "noun"
+        }
+      ],
+      "reviewWords": [
+        "will",
+        "help",
+        "come",
+        "tomorrow"
+      ]
+    },
+    {
+      "number": 39,
+      "id": "some",
+      "title": "Some: неопределённое количество",
+      "description": "Some в утверждениях; множественное число и неисчисляемые существительные без a/an. Без any и исчерпывающих списков неисчисляемых.",
+      "knowledge": {
+        "added": {
+          "grammar": [
+            "quantifier.some"
+          ],
+          "morphology": [
+            "quantifier.base"
+          ]
+        },
+        "requires": {
+          "grammar": [
+            "demonstrative.number",
+            "noun.plural",
+            "existential.thereIs",
+            "verb.present.statement.base"
+          ],
+          "morphology": [
+            "noun.plural",
+            "demonstrative.singular",
+            "demonstrative.plural",
+            "fixedAdverb.base"
+          ]
+        }
+      },
+      "words": [
+        {
+          "headword": "some",
+          "partOfSpeech": "quantifier"
+        },
+        {
+          "headword": "fruit",
+          "partOfSpeech": "noun"
+        },
+        {
+          "headword": "vegetable",
+          "partOfSpeech": "noun"
+        },
+        {
+          "headword": "meat",
+          "partOfSpeech": "noun"
+        },
+        {
+          "headword": "fish",
+          "partOfSpeech": "noun"
+        },
+        {
+          "headword": "cheese",
+          "partOfSpeech": "noun"
+        },
+        {
+          "headword": "butter",
+          "partOfSpeech": "noun"
+        },
+        {
+          "headword": "sugar",
+          "partOfSpeech": "noun"
+        },
+        {
+          "headword": "salt",
+          "partOfSpeech": "noun"
+        },
+        {
+          "headword": "oil",
+          "partOfSpeech": "noun"
+        }
+      ],
+      "reviewWords": [
+        "read",
+        "play",
+        "eat",
+        "now"
+      ],
+      "notes": "Для listen нужна связка listen to; to здесь впервые имеет роль предлога. Clean вводится как глагол, не как уже освоенный признак."
+    },
+    {
+      "number": 40,
+      "id": "any",
+      "title": "Any: есть ли что-нибудь, нет ничего",
+      "description": "Any в нейтральных вопросах и отрицаниях; some в утверждении. Не значение any = любой.",
+      "knowledge": {
+        "added": {
+          "grammar": [
+            "quantifier.any"
+          ],
+          "morphology": []
+        },
+        "requires": {
+          "grammar": [
+            "verb.present.question",
+            "verb.present.negative",
+            "quantifier.some"
+          ],
+          "morphology": [
+            "quantifier.base"
+          ]
+        }
+      },
+      "words": [
+        {
+          "headword": "any",
+          "partOfSpeech": "quantifier"
+        },
+        {
+          "headword": "juice",
+          "partOfSpeech": "noun"
+        },
+        {
+          "headword": "orange",
+          "partOfSpeech": "noun"
+        },
+        {
+          "headword": "banana",
+          "partOfSpeech": "noun"
+        },
+        {
+          "headword": "potato",
+          "partOfSpeech": "noun"
+        },
+        {
+          "headword": "tomato",
+          "partOfSpeech": "noun"
+        },
+        {
+          "headword": "onion",
+          "partOfSpeech": "noun"
+        },
+        {
+          "headword": "carrot",
+          "partOfSpeech": "noun"
+        },
+        {
+          "headword": "chicken",
+          "partOfSpeech": "noun"
+        },
+        {
+          "headword": "biscuit",
+          "partOfSpeech": "noun"
+        }
+      ],
+      "reviewWords": [
+        "read",
+        "play",
+        "drink",
+        "morning"
+      ]
+    },
+    {
+      "number": 41,
+      "id": "amount",
+      "title": "Many / much: предметы и количество вещества",
+      "description": "Many с исчисляемыми, much с неисчисляемыми; a lot of как общая альтернатива. Без few/little/enough и тонкостей стилистики.",
+      "knowledge": {
+        "added": {
+          "grammar": [
+            "quantifier.amount"
+          ],
+          "morphology": []
+        },
+        "requires": {
+          "grammar": [
+            "demonstrative.number",
+            "noun.plural",
+            "quantifier.some",
+            "quantifier.any"
+          ],
+          "morphology": [
+            "noun.plural",
+            "demonstrative.singular",
+            "demonstrative.plural",
+            "quantifier.base"
+          ]
+        }
+      },
+      "words": [
+        {
+          "headword": "many",
+          "partOfSpeech": "quantifier"
+        },
+        {
+          "headword": "much",
+          "partOfSpeech": "quantifier"
+        },
+        {
+          "headword": "a lot of",
+          "partOfSpeech": "quantifier"
+        },
+        {
+          "headword": "bottle",
+          "partOfSpeech": "noun"
+        },
+        {
+          "headword": "cup",
+          "partOfSpeech": "noun"
+        },
+        {
+          "headword": "glass",
+          "partOfSpeech": "noun"
+        },
+        {
+          "headword": "plate",
+          "partOfSpeech": "noun"
+        },
+        {
+          "headword": "spoon",
+          "partOfSpeech": "noun"
+        },
+        {
+          "headword": "fork",
+          "partOfSpeech": "noun"
+        },
+        {
+          "headword": "knife",
+          "partOfSpeech": "noun"
+        }
+      ],
+      "reviewWords": [
+        "book",
+        "apple",
+        "water",
+        "bread"
+      ],
+      "notes": "A lot of учитывается как одна целая конструкция. Это не разрешает отдельно применять of во всех значениях."
+    },
+    {
+      "number": 42,
+      "id": "small-amount",
+      "title": "A few / a little: немного",
+      "description": "A few с исчисляемыми, a little с неисчисляемыми. Few/little без a означают недостаток; только ясный контраст, без степеней сравнения.",
+      "knowledge": {
+        "added": {
+          "grammar": [
+            "quantifier.smallAmount"
+          ],
+          "morphology": []
+        },
+        "requires": {
+          "grammar": [
+            "demonstrative.number",
+            "noun.plural",
+            "quantifier.some",
+            "quantifier.any",
+            "quantifier.amount"
+          ],
+          "morphology": [
+            "noun.plural",
+            "demonstrative.singular",
+            "demonstrative.plural",
+            "quantifier.base"
+          ]
+        }
+      },
+      "words": [
+        {
+          "headword": "few",
+          "partOfSpeech": "quantifier"
+        },
+        {
+          "headword": "little",
+          "partOfSpeech": "quantifier"
+        },
+        {
+          "headword": "wide",
+          "partOfSpeech": "adjective"
+        },
+        {
+          "headword": "narrow",
+          "partOfSpeech": "adjective"
+        },
+        {
+          "headword": "high",
+          "partOfSpeech": "adjective"
+        },
+        {
+          "headword": "low",
+          "partOfSpeech": "adjective"
+        },
+        {
+          "headword": "loud",
+          "partOfSpeech": "adjective"
+        },
+        {
+          "headword": "quiet",
+          "partOfSpeech": "adjective"
+        },
+        {
+          "headword": "dirty",
+          "partOfSpeech": "adjective"
+        },
+        {
+          "headword": "funny",
+          "partOfSpeech": "adjective"
+        }
+      ],
+      "reviewWords": [
+        "some",
+        "any",
+        "many",
+        "much"
+      ],
+      "notes": "Few/little - новые единицы в значении количества. A few/a little составляются из знакомого a и новых слов, не записываются как отдельные новые слова."
+    },
+    {
+      "number": 43,
+      "id": "numbers-teens",
+      "title": "От 11 до 20: сколько предметов",
+      "description": "Новые числительные в знакомых утверждениях и вопросах how many. Отработка окончания -teen, без дат.",
+      "knowledge": {
+        "added": {
+          "grammar": [
+            "numeral.teens"
+          ],
+          "morphology": []
+        },
+        "requires": {
+          "grammar": [
+            "numeral.cardinal",
+            "quantifier.amount",
+            "questionWord.extended"
+          ],
+          "morphology": [
+            "numeral.cardinal"
+          ]
+        }
+      },
+      "words": [
+        {
+          "headword": "eleven",
+          "partOfSpeech": "numeral"
+        },
+        {
+          "headword": "twelve",
+          "partOfSpeech": "numeral"
+        },
+        {
+          "headword": "thirteen",
+          "partOfSpeech": "numeral"
+        },
+        {
+          "headword": "fourteen",
+          "partOfSpeech": "numeral"
+        },
+        {
+          "headword": "fifteen",
+          "partOfSpeech": "numeral"
+        },
+        {
+          "headword": "sixteen",
+          "partOfSpeech": "numeral"
+        },
+        {
+          "headword": "seventeen",
+          "partOfSpeech": "numeral"
+        },
+        {
+          "headword": "eighteen",
+          "partOfSpeech": "numeral"
+        },
+        {
+          "headword": "nineteen",
+          "partOfSpeech": "numeral"
+        },
+        {
+          "headword": "twenty",
+          "partOfSpeech": "numeral"
+        }
+      ],
+      "reviewWords": [
+        "how",
+        "many",
+        "book",
+        "child"
+      ]
+    },
+    {
+      "number": 44,
+      "id": "numbers-large",
+      "title": "Десятки и сотни",
+      "description": "Составляем числа из уже известных частей; не перечисляем каждый вариант как отдельное слово.",
+      "knowledge": {
+        "added": {
+          "grammar": [
+            "numeral.compound"
+          ],
+          "morphology": []
+        },
+        "requires": {
+          "grammar": [
+            "numeral.teens"
+          ],
+          "morphology": []
+        }
+      },
+      "words": [
+        {
+          "headword": "thirty",
+          "partOfSpeech": "numeral"
+        },
+        {
+          "headword": "forty",
+          "partOfSpeech": "numeral"
+        },
+        {
+          "headword": "fifty",
+          "partOfSpeech": "numeral"
+        },
+        {
+          "headword": "sixty",
+          "partOfSpeech": "numeral"
+        },
+        {
+          "headword": "seventy",
+          "partOfSpeech": "numeral"
+        },
+        {
+          "headword": "eighty",
+          "partOfSpeech": "numeral"
+        },
+        {
+          "headword": "ninety",
+          "partOfSpeech": "numeral"
+        },
+        {
+          "headword": "hundred",
+          "partOfSpeech": "numeral"
+        },
+        {
+          "headword": "thousand",
+          "partOfSpeech": "numeral"
+        },
+        {
+          "headword": "million",
+          "partOfSpeech": "numeral"
+        }
+      ],
+      "reviewWords": [
+        "ten",
+        "twenty",
+        "book",
+        "year"
+      ]
+    },
+    {
+      "number": 45,
+      "id": "noun-links",
+      "title": "Чья вещь и что за вещь: 's, s', noun + noun",
+      "description": "Владелец в единственном и множественном числе; отличие от названия типа предмета. Без of и исключений с именами на -s.",
+      "knowledge": {
+        "added": {
+          "grammar": [
+            "noun.possessionAndModifier"
+          ],
+          "morphology": [
+            "noun.possessive.singular",
+            "noun.possessive.plural"
+          ]
+        },
+        "requires": {
+          "grammar": [
+            "pronoun.possessiveAdjective",
+            "demonstrative.number",
+            "noun.plural",
+            "article.definite"
+          ],
+          "morphology": [
+            "pronoun.possessiveAdjective",
+            "noun.plural",
+            "demonstrative.singular",
+            "demonstrative.plural",
+            "article.definite"
+          ]
+        }
+      },
+      "words": [
+        {
+          "headword": "jacket",
+          "partOfSpeech": "noun"
+        },
+        {
+          "headword": "shirt",
+          "partOfSpeech": "noun"
+        },
+        {
+          "headword": "shoe",
+          "partOfSpeech": "noun"
+        },
+        {
+          "headword": "pocket",
+          "partOfSpeech": "noun"
+        },
+        {
+          "headword": "coat",
+          "partOfSpeech": "noun"
+        },
+        {
+          "headword": "hat",
+          "partOfSpeech": "noun"
+        },
+        {
+          "headword": "computer",
+          "partOfSpeech": "noun"
+        },
+        {
+          "headword": "photo",
+          "partOfSpeech": "noun"
+        },
+        {
+          "headword": "car",
+          "partOfSpeech": "noun"
+        },
+        {
+          "headword": "dress",
+          "partOfSpeech": "noun"
+        }
+      ],
+      "reviewWords": [
+        "my",
+        "his",
+        "her",
+        "their"
+      ]
+    },
+    {
+      "number": 46,
+      "id": "independent-possessives",
+      "title": "Mine / yours: владелец без повторения предмета",
+      "description": "Самостоятельные притяжательные формы знакомых местоимений: mine/yours/his/hers/ours/theirs. Its не тренируем как обычную самостоятельную форму.",
+      "knowledge": {
+        "added": {
+          "grammar": [
+            "pronoun.possessiveIndependent"
+          ],
+          "morphology": [
+            "pronoun.possessivePronoun"
+          ]
+        },
+        "requires": {
+          "grammar": [
+            "pronoun.possessiveAdjective",
+            "noun.possessionAndModifier"
+          ],
+          "morphology": [
+            "pronoun.possessiveAdjective",
+            "noun.possessive.singular",
+            "noun.possessive.plural"
+          ]
+        }
+      },
+      "words": [
+        {
+          "headword": "towel",
+          "partOfSpeech": "noun"
+        },
+        {
+          "headword": "brush",
+          "partOfSpeech": "noun"
+        },
+        {
+          "headword": "comb",
+          "partOfSpeech": "noun"
+        },
+        {
+          "headword": "soap",
+          "partOfSpeech": "noun"
+        },
+        {
+          "headword": "toothbrush",
+          "partOfSpeech": "noun"
+        },
+        {
+          "headword": "toothpaste",
+          "partOfSpeech": "noun"
+        },
+        {
+          "headword": "shampoo",
+          "partOfSpeech": "noun"
+        },
+        {
+          "headword": "tissue",
+          "partOfSpeech": "noun"
+        },
+        {
+          "headword": "blanket",
+          "partOfSpeech": "noun"
+        },
+        {
+          "headword": "pillow",
+          "partOfSpeech": "noun"
+        }
+      ],
+      "reviewWords": [
+        "my",
+        "your",
+        "her",
+        "their"
+      ],
+      "notes": "Mine/yours/hers/ours/theirs являются новыми формами прежних местоимений, не десятью новыми лексемами. Их показывать отдельно от десяти новых существительных."
+    },
+    {
+      "number": 47,
+      "id": "negative-questions",
+      "title": "Isn't it? Don't you? Вопрос с отрицанием",
+      "description": "Удивление или ожидание подтверждения. Ответ yes подтверждает положительный факт, no отрицательный; только be/do.",
+      "knowledge": {
+        "added": {
+          "grammar": [
+            "question.negative"
+          ],
+          "morphology": []
+        },
+        "requires": {
+          "grammar": [
+            "verbBe.present.question",
+            "verbBe.present.negative",
+            "verb.present.question",
+            "verb.present.negative"
+          ],
+          "morphology": [
+            "interjection.base",
+            "particle.base"
+          ]
+        }
+      },
+      "words": [
+        {
+          "headword": "afraid",
+          "partOfSpeech": "adjective"
+        },
+        {
+          "headword": "brave",
+          "partOfSpeech": "adjective"
+        },
+        {
+          "headword": "calm",
+          "partOfSpeech": "adjective"
+        },
+        {
+          "headword": "nervous",
+          "partOfSpeech": "adjective"
+        },
+        {
+          "headword": "worried",
+          "partOfSpeech": "adjective"
+        },
+        {
+          "headword": "excited",
+          "partOfSpeech": "adjective"
+        },
+        {
+          "headword": "bored",
+          "partOfSpeech": "adjective"
+        },
+        {
+          "headword": "surprised",
+          "partOfSpeech": "adjective"
+        },
+        {
+          "headword": "upset",
+          "partOfSpeech": "adjective"
+        },
+        {
+          "headword": "proud",
+          "partOfSpeech": "adjective"
+        }
+      ],
+      "reviewWords": [
+        "be",
+        "do",
+        "ready",
+        "hungry"
+      ]
+    },
+    {
+      "number": 48,
+      "id": "question-tags",
+      "title": "It's good, isn't it? Короткое подтверждение",
+      "description": "Утверждение плюс знакомый обратный хвостик с be/do. Без всех исключений, модальных глаголов и повелительных хвостиков.",
+      "knowledge": {
+        "added": {
+          "grammar": [
+            "question.tag.beDo"
+          ],
+          "morphology": []
+        },
+        "requires": {
+          "grammar": [
+            "question.negative"
+          ],
+          "morphology": []
+        }
+      },
+      "words": [
+        {
+          "headword": "agree",
+          "partOfSpeech": "verb"
+        },
+        {
+          "headword": "disagree",
+          "partOfSpeech": "verb"
+        },
+        {
+          "headword": "refuse",
+          "partOfSpeech": "verb"
+        },
+        {
+          "headword": "accept",
+          "partOfSpeech": "verb"
+        },
+        {
+          "headword": "offer",
+          "partOfSpeech": "verb"
+        },
+        {
+          "headword": "suggest",
+          "partOfSpeech": "verb"
+        },
+        {
+          "headword": "advice",
+          "partOfSpeech": "noun"
+        },
+        {
+          "headword": "opinion",
+          "partOfSpeech": "noun"
+        },
+        {
+          "headword": "truth",
+          "partOfSpeech": "noun"
+        },
+        {
+          "headword": "lie",
+          "partOfSpeech": "noun"
+        }
+      ],
+      "reviewWords": [
+        "be",
+        "do",
+        "like",
+        "ready"
+      ]
+    },
+    {
+      "number": 49,
+      "id": "indefinite-pronouns",
+      "title": "Someone / anything: кто-то и что-то",
+      "description": "Some-/any-/no-/every- в понятных знакомых утверждениях и вопросах. Единственное число сказуемого; не добавлять двойное отрицание.",
+      "knowledge": {
+        "added": {
+          "grammar": [
+            "pronoun.indefinite"
+          ],
+          "morphology": []
+        },
+        "requires": {
+          "grammar": [
+            "verb.present.statement.third",
+            "noun.genericReference",
+            "quantifier.some",
+            "quantifier.any"
+          ],
+          "morphology": [
+            "quantifier.base"
+          ]
+        }
+      },
+      "words": [
+        {
+          "headword": "someone",
+          "partOfSpeech": "pronoun"
+        },
+        {
+          "headword": "anyone",
+          "partOfSpeech": "pronoun"
+        },
+        {
+          "headword": "everyone",
+          "partOfSpeech": "pronoun"
+        },
+        {
+          "headword": "nobody",
+          "partOfSpeech": "pronoun"
+        },
+        {
+          "headword": "something",
+          "partOfSpeech": "pronoun"
+        },
+        {
+          "headword": "anything",
+          "partOfSpeech": "pronoun"
+        },
+        {
+          "headword": "everything",
+          "partOfSpeech": "pronoun"
+        },
+        {
+          "headword": "nothing",
+          "partOfSpeech": "pronoun"
+        },
+        {
+          "headword": "other",
+          "partOfSpeech": "determiner"
+        },
+        {
+          "headword": "another",
+          "partOfSpeech": "determiner"
+        }
+      ],
+      "reviewWords": [
+        "some",
+        "any",
+        "not",
+        "who"
+      ]
+    },
+    {
+      "number": 50,
+      "id": "both-either",
+      "title": "Both / either / neither: двое и выбор",
+      "description": "Для двух: оба, любой из двух, ни один. Each/all/whole/several в словаре через знакомые именные группы, без all of them.",
+      "knowledge": {
+        "added": {
+          "grammar": [
+            "quantifier.groups"
+          ],
+          "morphology": []
+        },
+        "requires": {
+          "grammar": [
+            "demonstrative.number",
+            "noun.plural",
+            "verb.present.negative",
+            "pronoun.indefinite"
+          ],
+          "morphology": [
+            "noun.plural",
+            "demonstrative.singular",
+            "demonstrative.plural"
+          ]
+        }
+      },
+      "words": [
+        {
+          "headword": "both",
+          "partOfSpeech": "quantifier"
+        },
+        {
+          "headword": "either",
+          "partOfSpeech": "quantifier"
+        },
+        {
+          "headword": "neither",
+          "partOfSpeech": "quantifier"
+        },
+        {
+          "headword": "each",
+          "partOfSpeech": "quantifier"
+        },
+        {
+          "headword": "all",
+          "partOfSpeech": "quantifier"
+        },
+        {
+          "headword": "whole",
+          "partOfSpeech": "quantifier"
+        },
+        {
+          "headword": "several",
+          "partOfSpeech": "quantifier"
+        },
+        {
+          "headword": "such",
+          "partOfSpeech": "determiner"
+        },
+        {
+          "headword": "own",
+          "partOfSpeech": "determiner"
+        },
+        {
+          "headword": "else",
+          "partOfSpeech": "adverb"
+        }
+      ],
+      "reviewWords": [
+        "this",
+        "that",
+        "these",
+        "those"
+      ],
+      "notes": "Главное правило о двух: both/either/neither. Остальные определители идут в простых именных группах; не учить весь синтаксис all/every/each за один раз."
+    },
+    {
+      "number": 51,
+      "id": "phrasal-basics",
+      "title": "Глагол с частицей: up / back / off",
+      "description": "Частые сочетания целиком; не объяснять все типы фразовых глаголов. Простые команды и утверждения, без правила переноса объекта.",
+      "knowledge": {
+        "added": {
+          "grammar": [
+            "verb.phrasal.lexical"
+          ],
+          "morphology": []
+        },
+        "requires": {
+          "grammar": [
+            "verb.present.statement.base",
+            "verb.imperative"
+          ],
+          "morphology": []
+        }
+      },
+      "words": [
+        {
+          "headword": "wake up",
+          "partOfSpeech": "phrase"
+        },
+        {
+          "headword": "get up",
+          "partOfSpeech": "phrase"
+        },
+        {
+          "headword": "get dressed",
+          "partOfSpeech": "phrase"
+        },
+        {
+          "headword": "go out",
+          "partOfSpeech": "phrase"
+        },
+        {
+          "headword": "come back",
+          "partOfSpeech": "phrase"
+        },
+        {
+          "headword": "sit down",
+          "partOfSpeech": "phrase"
+        },
+        {
+          "headword": "stand up",
+          "partOfSpeech": "phrase"
+        },
+        {
+          "headword": "turn on",
+          "partOfSpeech": "phrase"
+        },
+        {
+          "headword": "turn off",
+          "partOfSpeech": "phrase"
+        },
+        {
+          "headword": "pick up",
+          "partOfSpeech": "phrase"
+        }
+      ],
+      "reviewWords": [
+        "go",
+        "come",
+        "sit",
+        "stand"
+      ],
+      "notes": "Фразовые глаголы считаются целыми учебными единицами, не десятью новыми корнями. Знакомые части повторяются намеренно; значение целого вводится впервые."
+    },
+    {
+      "number": 52,
+      "id": "purpose",
+      "title": "To: зачем делаем",
+      "description": "To + исходная форма как цель действия, в отличие от want to. Без for doing и сложных инфинитивных оборотов.",
+      "knowledge": {
+        "added": {
+          "grammar": [
+            "verb.infinitive.purpose"
+          ],
+          "morphology": []
+        },
+        "requires": {
+          "grammar": [
+            "verb.infinitive.wantNeed"
+          ],
+          "morphology": [
+            "infinitiveMarker.base"
+          ]
+        }
+      },
+      "words": [
+        {
+          "headword": "study",
+          "partOfSpeech": "verb"
+        },
+        {
+          "headword": "teach",
+          "partOfSpeech": "verb"
+        },
+        {
+          "headword": "explain",
+          "partOfSpeech": "verb"
+        },
+        {
+          "headword": "show",
+          "partOfSpeech": "verb"
+        },
+        {
+          "headword": "describe",
+          "partOfSpeech": "verb"
+        },
+        {
+          "headword": "introduce",
+          "partOfSpeech": "verb"
+        },
+        {
+          "headword": "discuss",
+          "partOfSpeech": "verb"
+        },
+        {
+          "headword": "compare",
+          "partOfSpeech": "verb"
+        },
+        {
+          "headword": "repeat",
+          "partOfSpeech": "verb"
+        },
+        {
+          "headword": "translate",
+          "partOfSpeech": "verb"
+        }
+      ],
+      "reviewWords": [
+        "go",
+        "come",
+        "buy",
+        "book"
+      ]
+    },
+    {
+      "number": 53,
+      "id": "comparatives",
+      "title": "Больше, легче, лучше: сравниваем два",
+      "description": "Сравнительная степень коротких прилагательных, основные изменения написания и знакомые good/bad. Than; без превосходной степени.",
+      "knowledge": {
+        "added": {
+          "grammar": [
+            "adjective.comparison.short"
+          ],
+          "morphology": [
+            "adjective.comparative"
+          ]
+        },
+        "requires": {
+          "grammar": [
+            "verbBe.present.statement",
+            "demonstrative.number",
+            "noun.plural",
+            "article.definite"
+          ],
+          "morphology": [
+            "verbBe.base",
+            "verbBe.present.singular.first",
+            "verbBe.present.singular.second",
+            "verbBe.present.singular.third",
+            "verbBe.present.plural",
+            "pronoun.subject",
+            "adjective.base",
+            "noun.plural",
+            "demonstrative.singular",
+            "demonstrative.plural",
+            "article.definite"
+          ]
+        }
+      },
+      "words": [
+        {
+          "headword": "than",
+          "partOfSpeech": "conjunction"
+        },
+        {
+          "headword": "long",
+          "partOfSpeech": "adjective"
+        },
+        {
+          "headword": "short",
+          "partOfSpeech": "adjective"
+        },
+        {
+          "headword": "tall",
+          "partOfSpeech": "adjective"
+        },
+        {
+          "headword": "heavy",
+          "partOfSpeech": "adjective"
+        },
+        {
+          "headword": "light",
+          "partOfSpeech": "adjective"
+        },
+        {
+          "headword": "hot",
+          "partOfSpeech": "adjective"
+        },
+        {
+          "headword": "cold",
+          "partOfSpeech": "adjective"
+        },
+        {
+          "headword": "warm",
+          "partOfSpeech": "adjective"
+        },
+        {
+          "headword": "cool",
+          "partOfSpeech": "adjective"
+        }
+      ],
+      "reviewWords": [
+        "big",
+        "small",
+        "good",
+        "bad"
+      ],
+      "notes": "Better/worse являются формами уже известных good/bad и не добавляются как новые слова."
+    },
+    {
+      "number": 54,
+      "id": "superlatives",
+      "title": "Самый и более: more / most, -est",
+      "description": "More для длинных прилагательных; превосходная степень -est/most и best/worst. Только выбор из понятной группы, без усилителей сравнения.",
+      "knowledge": {
+        "added": {
+          "grammar": [
+            "adjective.comparison.longAndSuperlative"
+          ],
+          "morphology": [
+            "adjective.superlative"
+          ]
+        },
+        "requires": {
+          "grammar": [
+            "adjective.comparison.short"
+          ],
+          "morphology": [
+            "adjective.comparative"
+          ]
+        }
+      },
+      "words": [
+        {
+          "headword": "more",
+          "partOfSpeech": "degreeWord"
+        },
+        {
+          "headword": "most",
+          "partOfSpeech": "degreeWord"
+        },
+        {
+          "headword": "beautiful",
+          "partOfSpeech": "adjective"
+        },
+        {
+          "headword": "interesting",
+          "partOfSpeech": "adjective"
+        },
+        {
+          "headword": "expensive",
+          "partOfSpeech": "adjective"
+        },
+        {
+          "headword": "cheap",
+          "partOfSpeech": "adjective"
+        },
+        {
+          "headword": "important",
+          "partOfSpeech": "adjective"
+        },
+        {
+          "headword": "useful",
+          "partOfSpeech": "adjective"
+        },
+        {
+          "headword": "comfortable",
+          "partOfSpeech": "adjective"
+        },
+        {
+          "headword": "popular",
+          "partOfSpeech": "adjective"
+        }
+      ],
+      "reviewWords": [
+        "long",
+        "heavy",
+        "good",
+        "bad"
+      ],
+      "notes": "More/most считаются отдельными учебными единицами этого плана; best/worst являются формами good/bad."
+    },
+    {
+      "number": 55,
+      "id": "one-substitute",
+      "title": "The red one: не повторяем название предмета",
+      "description": "One/ones заменяет известное исчисляемое существительное; не путать с числом one. Повторение определителей, признаков и сравнений.",
+      "knowledge": {
+        "added": {
+          "grammar": [
+            "noun.substituteOne"
+          ],
+          "morphology": [
+            "nounSubstitute.singular",
+            "nounSubstitute.plural"
+          ]
+        },
+        "requires": {
+          "grammar": [
+            "demonstrative.number",
+            "noun.plural",
+            "article.definite",
+            "questionWord.what",
+            "adjective.comparison.short",
+            "adjective.comparison.longAndSuperlative"
+          ],
+          "morphology": [
+            "noun.plural",
+            "demonstrative.singular",
+            "demonstrative.plural",
+            "article.definite",
+            "adjective.comparative",
+            "adjective.superlative"
+          ]
+        }
+      },
+      "words": [
+        {
+          "headword": "tree",
+          "partOfSpeech": "noun"
+        },
+        {
+          "headword": "flower",
+          "partOfSpeech": "noun"
+        },
+        {
+          "headword": "leaf",
+          "partOfSpeech": "noun"
+        },
+        {
+          "headword": "plant",
+          "partOfSpeech": "noun"
+        },
+        {
+          "headword": "bench",
+          "partOfSpeech": "noun"
+        },
+        {
+          "headword": "gate",
+          "partOfSpeech": "noun"
+        },
+        {
+          "headword": "pen",
+          "partOfSpeech": "noun"
+        },
+        {
+          "headword": "pencil",
+          "partOfSpeech": "noun"
+        },
+        {
+          "headword": "notebook",
+          "partOfSpeech": "noun"
+        },
+        {
+          "headword": "mirror",
+          "partOfSpeech": "noun"
+        }
+      ],
+      "reviewWords": [
+        "one",
+        "book",
+        "red",
+        "big"
+      ]
+    },
+    {
+      "number": 56,
+      "id": "too-enough",
+      "title": "Too / enough: слишком или достаточно",
+      "description": "Too + признак; признак + enough. Существительные с enough оставить на повторение количества, без too ... to.",
+      "knowledge": {
+        "added": {
+          "grammar": [
+            "adjective.degreeLimits"
+          ],
+          "morphology": []
+        },
+        "requires": {
+          "grammar": [
+            "quantifier.amount",
+            "conjunction.coordination"
+          ],
+          "morphology": [
+            "conjunction.base",
+            "adverb.base"
+          ]
+        }
+      },
+      "words": [
+        {
+          "headword": "enough",
+          "partOfSpeech": "quantifier"
+        },
+        {
+          "headword": "full",
+          "partOfSpeech": "adjective"
+        },
+        {
+          "headword": "empty",
+          "partOfSpeech": "adjective"
+        },
+        {
+          "headword": "soft",
+          "partOfSpeech": "adjective"
+        },
+        {
+          "headword": "hard",
+          "partOfSpeech": "adjective"
+        },
+        {
+          "headword": "dry",
+          "partOfSpeech": "adjective"
+        },
+        {
+          "headword": "wet",
+          "partOfSpeech": "adjective"
+        },
+        {
+          "headword": "deep",
+          "partOfSpeech": "adjective"
+        },
+        {
+          "headword": "thick",
+          "partOfSpeech": "adjective"
+        },
+        {
+          "headword": "thin",
+          "partOfSpeech": "adjective"
+        }
+      ],
+      "reviewWords": [
+        "too",
+        "very",
+        "big",
+        "small"
+      ]
+    },
+    {
+      "number": 57,
+      "id": "event-order",
+      "title": "Then / later: цепочка событий",
+      "description": "Несколько самостоятельных фраз в понятной последовательности. Временные слова занимают начало или конец; не вводить Past Perfect.",
+      "knowledge": {
+        "added": {
+          "grammar": [
+            "adverb.eventSequence"
+          ],
+          "morphology": []
+        },
+        "requires": {
+          "grammar": [
+            "conjunction.coordination",
+            "verb.past.regular",
+            "verb.past.irregular"
+          ],
+          "morphology": [
+            "conjunction.base",
+            "adverb.base",
+            "verb.past"
+          ]
+        }
+      },
+      "words": [
+        {
+          "headword": "then",
+          "partOfSpeech": "adverb"
+        },
+        {
+          "headword": "next",
+          "partOfSpeech": "adverb"
+        },
+        {
+          "headword": "later",
+          "partOfSpeech": "adverb"
+        },
+        {
+          "headword": "early",
+          "partOfSpeech": "adverb"
+        },
+        {
+          "headword": "late",
+          "partOfSpeech": "adverb"
+        },
+        {
+          "headword": "soon",
+          "partOfSpeech": "adverb"
+        },
+        {
+          "headword": "once",
+          "partOfSpeech": "adverb"
+        },
+        {
+          "headword": "twice",
+          "partOfSpeech": "adverb"
+        },
+        {
+          "headword": "recently",
+          "partOfSpeech": "adverb"
+        },
+        {
+          "headword": "already",
+          "partOfSpeech": "adverb"
+        }
+      ],
+      "reviewWords": [
+        "go",
+        "come",
+        "arrive",
+        "yesterday"
+      ]
+    },
+    {
+      "number": 58,
+      "id": "should",
+      "title": "Should: простой совет",
+      "description": "Should / shouldn't + исходная форма. Повторяем знакомые вопросы и местоимения, без should have.",
+      "knowledge": {
+        "added": {
+          "grammar": [
+            "modal.should"
+          ],
+          "morphology": []
+        },
+        "requires": {
+          "grammar": [
+            "modal.can.statement",
+            "modal.can.questionNegative"
+          ],
+          "morphology": [
+            "modalVerb.modal"
+          ]
+        }
+      },
+      "words": [
+        {
+          "headword": "should",
+          "partOfSpeech": "modalVerb"
+        },
+        {
+          "headword": "rest",
+          "partOfSpeech": "verb"
+        },
+        {
+          "headword": "exercise",
+          "partOfSpeech": "noun"
+        },
+        {
+          "headword": "pain",
+          "partOfSpeech": "noun"
+        },
+        {
+          "headword": "headache",
+          "partOfSpeech": "noun"
+        },
+        {
+          "headword": "tooth",
+          "partOfSpeech": "noun"
+        },
+        {
+          "headword": "stomach",
+          "partOfSpeech": "noun"
+        },
+        {
+          "headword": "back",
+          "partOfSpeech": "noun"
+        },
+        {
+          "headword": "medicine",
+          "partOfSpeech": "noun"
+        },
+        {
+          "headword": "hospital",
+          "partOfSpeech": "noun"
+        }
+      ],
+      "reviewWords": [
+        "tired",
+        "hungry",
+        "eat",
+        "drink"
+      ]
+    },
+    {
+      "number": 59,
+      "id": "must-have-to",
+      "title": "Must / have to: нужно сделать",
+      "description": "Обязанность и необходимость, have/has to в настоящем. Разницу отрицаний пока не вводим.",
+      "knowledge": {
+        "added": {
+          "grammar": [
+            "modal.obligation"
+          ],
+          "morphology": []
+        },
+        "requires": {
+          "grammar": [
+            "verb.have.possession",
+            "verb.present.statement.third",
+            "noun.genericReference",
+            "modal.can.statement"
+          ],
+          "morphology": [
+            "verb.base",
+            "verb.present.singular.third",
+            "modalVerb.modal"
+          ]
+        }
+      },
+      "words": [
+        {
+          "headword": "must",
+          "partOfSpeech": "modalVerb"
+        },
+        {
+          "headword": "rule",
+          "partOfSpeech": "noun"
+        },
+        {
+          "headword": "job",
+          "partOfSpeech": "noun"
+        },
+        {
+          "headword": "boss",
+          "partOfSpeech": "noun"
+        },
+        {
+          "headword": "uniform",
+          "partOfSpeech": "noun"
+        },
+        {
+          "headword": "helmet",
+          "partOfSpeech": "noun"
+        },
+        {
+          "headword": "road",
+          "partOfSpeech": "noun"
+        },
+        {
+          "headword": "traffic",
+          "partOfSpeech": "noun"
+        },
+        {
+          "headword": "safe",
+          "partOfSpeech": "adjective"
+        },
+        {
+          "headword": "dangerous",
+          "partOfSpeech": "adjective"
+        }
+      ],
+      "reviewWords": [
+        "have",
+        "go",
+        "school",
+        "work"
+      ]
+    },
+    {
+      "number": 60,
+      "id": "prohibition",
+      "title": "Нельзя и необязательно: mustn't / don't have to",
+      "description": "Только контраст запрета и отсутствия необходимости; без юридических и стилистических оттенков.",
+      "knowledge": {
+        "added": {
+          "grammar": [
+            "modal.prohibitionVsOptional"
+          ],
+          "morphology": []
+        },
+        "requires": {
+          "grammar": [
+            "verb.present.negative",
+            "modal.obligation"
+          ],
+          "morphology": []
+        }
+      },
+      "words": [
+        {
+          "headword": "mustn't",
+          "partOfSpeech": "contraction"
+        },
+        {
+          "headword": "permission",
+          "partOfSpeech": "noun"
+        },
+        {
+          "headword": "obligation",
+          "partOfSpeech": "noun"
+        },
+        {
+          "headword": "requirement",
+          "partOfSpeech": "noun"
+        },
+        {
+          "headword": "limit",
+          "partOfSpeech": "noun"
+        },
+        {
+          "headword": "choice",
+          "partOfSpeech": "noun"
+        },
+        {
+          "headword": "decision",
+          "partOfSpeech": "noun"
+        },
+        {
+          "headword": "duty",
+          "partOfSpeech": "noun"
+        },
+        {
+          "headword": "responsibility",
+          "partOfSpeech": "noun"
+        },
+        {
+          "headword": "optional",
+          "partOfSpeech": "adjective"
+        }
+      ],
+      "reviewWords": [
+        "must",
+        "do",
+        "have",
+        "go"
+      ]
+    },
+    {
+      "number": 61,
+      "id": "could",
+      "title": "Could: умение в прошлом",
+      "description": "Could / couldn't и вопросы; общее прошлое умение, а не единичный удачный результат.",
+      "knowledge": {
+        "added": {
+          "grammar": [
+            "modal.couldAbility"
+          ],
+          "morphology": []
+        },
+        "requires": {
+          "grammar": [
+            "modal.can.statement",
+            "modal.can.questionNegative",
+            "verbBe.past.statement"
+          ],
+          "morphology": [
+            "modalVerb.modal",
+            "verbBe.past.singular.firstThird",
+            "verbBe.past.plural",
+            "verbBe.past.singular.second"
+          ]
+        }
+      },
+      "words": [
+        {
+          "headword": "could",
+          "partOfSpeech": "modalVerb"
+        },
+        {
+          "headword": "speak",
+          "partOfSpeech": "verb"
+        },
+        {
+          "headword": "skill",
+          "partOfSpeech": "noun"
+        },
+        {
+          "headword": "lesson",
+          "partOfSpeech": "noun"
+        },
+        {
+          "headword": "language",
+          "partOfSpeech": "noun"
+        },
+        {
+          "headword": "English",
+          "partOfSpeech": "noun"
+        },
+        {
+          "headword": "word",
+          "partOfSpeech": "noun"
+        },
+        {
+          "headword": "sentence",
+          "partOfSpeech": "noun"
+        },
+        {
+          "headword": "letter",
+          "partOfSpeech": "noun"
+        },
+        {
+          "headword": "sound",
+          "partOfSpeech": "noun"
+        }
+      ],
+      "reviewWords": [
+        "can",
+        "swim",
+        "read",
+        "young"
+      ]
+    },
+    {
+      "number": 62,
+      "id": "polite-requests",
+      "title": "Could you / would you: вежливая просьба",
+      "description": "Просьба с исходной формой глагола и I'd like. Без would like someone to, условных и would you mind.",
+      "knowledge": {
+        "added": {
+          "grammar": [
+            "modal.politeRequest"
+          ],
+          "morphology": []
+        },
+        "requires": {
+          "grammar": [
+            "verb.infinitive.wantNeed",
+            "modal.couldAbility"
+          ],
+          "morphology": [
+            "infinitiveMarker.base"
+          ]
+        }
+      },
+      "words": [
+        {
+          "headword": "would",
+          "partOfSpeech": "modalVerb"
+        },
+        {
+          "headword": "excuse",
+          "partOfSpeech": "verb"
+        },
+        {
+          "headword": "thank",
+          "partOfSpeech": "verb"
+        },
+        {
+          "headword": "prefer",
+          "partOfSpeech": "verb"
+        },
+        {
+          "headword": "borrow",
+          "partOfSpeech": "verb"
+        },
+        {
+          "headword": "lend",
+          "partOfSpeech": "verb"
+        },
+        {
+          "headword": "sorry",
+          "partOfSpeech": "interjection"
+        },
+        {
+          "headword": "welcome",
+          "partOfSpeech": "interjection"
+        },
+        {
+          "headword": "favour",
+          "partOfSpeech": "noun",
+          "variants": [
+            "favor"
+          ]
+        },
+        {
+          "headword": "polite",
+          "partOfSpeech": "adjective"
+        }
+      ],
+      "reviewWords": [
+        "can",
+        "help",
+        "give",
+        "take"
+      ]
+    },
+    {
+      "number": 63,
+      "id": "ordinals",
+      "title": "Первый, второй: порядок и даты",
+      "description": "Порядковые формы знакомых числительных, first/second/third как исключения. Простые даты без альтернативных форматов.",
+      "knowledge": {
+        "added": {
+          "grammar": [
+            "numeral.ordinal"
+          ],
+          "morphology": [
+            "numeral.ordinal"
+          ]
+        },
+        "requires": {
+          "grammar": [
+            "numeral.cardinal",
+            "article.definite",
+            "numeral.teens",
+            "numeral.compound"
+          ],
+          "morphology": [
+            "numeral.cardinal",
+            "article.definite"
+          ]
+        }
+      },
+      "words": [
+        {
+          "headword": "Monday",
+          "partOfSpeech": "noun"
+        },
+        {
+          "headword": "Tuesday",
+          "partOfSpeech": "noun"
+        },
+        {
+          "headword": "Wednesday",
+          "partOfSpeech": "noun"
+        },
+        {
+          "headword": "Thursday",
+          "partOfSpeech": "noun"
+        },
+        {
+          "headword": "Friday",
+          "partOfSpeech": "noun"
+        },
+        {
+          "headword": "Saturday",
+          "partOfSpeech": "noun"
+        },
+        {
+          "headword": "Sunday",
+          "partOfSpeech": "noun"
+        },
+        {
+          "headword": "date",
+          "partOfSpeech": "noun"
+        },
+        {
+          "headword": "birthday",
+          "partOfSpeech": "noun"
+        },
+        {
+          "headword": "calendar",
+          "partOfSpeech": "noun"
+        }
+      ],
+      "reviewWords": [
+        "one",
+        "two",
+        "three",
+        "day"
+      ],
+      "notes": "First/second/third и остальные порядковые формы выводятся из прежних числительных; в words только десять новых единиц."
+    },
+    {
+      "number": 64,
+      "id": "time-positions",
+      "title": "Когда: at / on / in и до / после",
+      "description": "At с временем, on с днём, in с периодом; before/after/until как границы, during + название периода. Один временной ориентир на предложение, без всех исключений.",
+      "knowledge": {
+        "added": {
+          "grammar": [
+            "preposition.time"
+          ],
+          "morphology": []
+        },
+        "requires": {
+          "grammar": [
+            "questionWord.where",
+            "verbBe.present.location",
+            "preposition.location",
+            "questionWord.extended",
+            "numeral.ordinal"
+          ],
+          "morphology": [
+            "questionWord.base",
+            "preposition.base",
+            "numeral.ordinal"
+          ]
+        }
+      },
+      "words": [
+        {
+          "headword": "before",
+          "partOfSpeech": "preposition"
+        },
+        {
+          "headword": "after",
+          "partOfSpeech": "preposition"
+        },
+        {
+          "headword": "clock",
+          "partOfSpeech": "noun"
+        },
+        {
+          "headword": "noon",
+          "partOfSpeech": "noun"
+        },
+        {
+          "headword": "midnight",
+          "partOfSpeech": "noun"
+        },
+        {
+          "headword": "half",
+          "partOfSpeech": "noun"
+        },
+        {
+          "headword": "quarter",
+          "partOfSpeech": "noun"
+        },
+        {
+          "headword": "o'clock",
+          "partOfSpeech": "fixedAdverb"
+        },
+        {
+          "headword": "until",
+          "partOfSpeech": "preposition"
+        },
+        {
+          "headword": "during",
+          "partOfSpeech": "preposition"
+        }
+      ],
+      "reviewWords": [
+        "day",
+        "week",
+        "morning",
+        "evening"
+      ],
+      "notes": "Здесь только временные значения: after/before/until как предлоги. Придаточные с ними открываются позже."
+    },
+    {
+      "number": 65,
+      "id": "of",
+      "title": "Of: часть целого",
+      "description": "Part of, the top of и подобные сочетания; не заменять механически каждое 's на of.",
+      "knowledge": {
+        "added": {
+          "grammar": [
+            "preposition.ofPartWhole"
+          ],
+          "morphology": []
+        },
+        "requires": {
+          "grammar": [
+            "article.definite",
+            "noun.possessionAndModifier"
+          ],
+          "morphology": [
+            "article.definite",
+            "noun.possessive.singular",
+            "noun.possessive.plural"
+          ]
+        }
+      },
+      "words": [
+        {
+          "headword": "of",
+          "partOfSpeech": "preposition"
+        },
+        {
+          "headword": "part",
+          "partOfSpeech": "noun"
+        },
+        {
+          "headword": "side",
+          "partOfSpeech": "noun"
+        },
+        {
+          "headword": "middle",
+          "partOfSpeech": "noun"
+        },
+        {
+          "headword": "end",
+          "partOfSpeech": "noun"
+        },
+        {
+          "headword": "top",
+          "partOfSpeech": "noun"
+        },
+        {
+          "headword": "bottom",
+          "partOfSpeech": "noun"
+        },
+        {
+          "headword": "front",
+          "partOfSpeech": "noun"
+        },
+        {
+          "headword": "edge",
+          "partOfSpeech": "noun"
+        },
+        {
+          "headword": "centre",
+          "partOfSpeech": "noun",
+          "variants": [
+            "center"
+          ]
+        }
+      ],
+      "reviewWords": [
+        "room",
+        "house",
+        "table",
+        "door"
+      ]
+    },
+    {
+      "number": 66,
+      "id": "place-relations",
+      "title": "Between / above: уточняем место",
+      "description": "Расширяем знакомые ответы where; новые предлоги и left/right. Без движения и переносных значений.",
+      "knowledge": {
+        "added": {
+          "grammar": [
+            "preposition.location.extended"
+          ],
+          "morphology": []
+        },
+        "requires": {
+          "grammar": [
+            "questionWord.where",
+            "verbBe.present.location",
+            "preposition.location",
+            "existential.thereIs"
+          ],
+          "morphology": [
+            "questionWord.base",
+            "preposition.base",
+            "fixedAdverb.base"
+          ]
+        }
+      },
+      "words": [
+        {
+          "headword": "next to",
+          "partOfSpeech": "preposition"
+        },
+        {
+          "headword": "between",
+          "partOfSpeech": "preposition"
+        },
+        {
+          "headword": "opposite",
+          "partOfSpeech": "preposition"
+        },
+        {
+          "headword": "in front of",
+          "partOfSpeech": "preposition"
+        },
+        {
+          "headword": "above",
+          "partOfSpeech": "preposition"
+        },
+        {
+          "headword": "below",
+          "partOfSpeech": "preposition"
+        },
+        {
+          "headword": "inside",
+          "partOfSpeech": "fixedAdverb"
+        },
+        {
+          "headword": "outside",
+          "partOfSpeech": "fixedAdverb"
+        },
+        {
+          "headword": "left",
+          "partOfSpeech": "noun"
+        },
+        {
+          "headword": "right",
+          "partOfSpeech": "noun"
+        }
+      ],
+      "reviewWords": [
+        "where",
+        "room",
+        "table",
+        "school"
+      ],
+      "notes": "Next to / in front of вводятся целиком; front отдельно появляется в уроке о части целого."
+    },
+    {
+      "number": 67,
+      "id": "movement",
+      "title": "Куда: through / across / into",
+      "description": "Отличие положения от направления на знакомых движениях. Новые предлоги ограничены буквальным пространственным значением.",
+      "knowledge": {
+        "added": {
+          "grammar": [
+            "preposition.movement"
+          ],
+          "morphology": []
+        },
+        "requires": {
+          "grammar": [
+            "verb.infinitive.wantNeed",
+            "preposition.location.extended"
+          ],
+          "morphology": [
+            "infinitiveMarker.base"
+          ]
+        }
+      },
+      "words": [
+        {
+          "headword": "through",
+          "partOfSpeech": "preposition"
+        },
+        {
+          "headword": "across",
+          "partOfSpeech": "preposition"
+        },
+        {
+          "headword": "along",
+          "partOfSpeech": "preposition"
+        },
+        {
+          "headword": "around",
+          "partOfSpeech": "preposition"
+        },
+        {
+          "headword": "towards",
+          "partOfSpeech": "preposition",
+          "variants": [
+            "toward"
+          ]
+        },
+        {
+          "headword": "past",
+          "partOfSpeech": "preposition"
+        },
+        {
+          "headword": "into",
+          "partOfSpeech": "preposition"
+        },
+        {
+          "headword": "out of",
+          "partOfSpeech": "preposition"
+        },
+        {
+          "headword": "off",
+          "partOfSpeech": "preposition"
+        },
+        {
+          "headword": "away",
+          "partOfSpeech": "adverb"
+        }
+      ],
+      "reviewWords": [
+        "go",
+        "come",
+        "walk",
+        "park"
+      ]
+    },
+    {
+      "number": 68,
+      "id": "zero-conditional",
+      "title": "If: когда так бывает всегда",
+      "description": "If + настоящее, настоящее в результате. Простая повторяющаяся связь, без названий всех условных типов.",
+      "knowledge": {
+        "added": {
+          "grammar": [
+            "conditional.general"
+          ],
+          "morphology": []
+        },
+        "requires": {
+          "grammar": [
+            "verb.present.statement.base",
+            "verb.present.statement.third",
+            "noun.genericReference",
+            "conjunction.coordination"
+          ],
+          "morphology": [
+            "conjunction.base",
+            "adverb.base"
+          ]
+        }
+      },
+      "words": [
+        {
+          "headword": "if",
+          "partOfSpeech": "conjunction"
+        },
+        {
+          "headword": "happen",
+          "partOfSpeech": "verb"
+        },
+        {
+          "headword": "heat",
+          "partOfSpeech": "verb"
+        },
+        {
+          "headword": "boil",
+          "partOfSpeech": "verb"
+        },
+        {
+          "headword": "melt",
+          "partOfSpeech": "verb"
+        },
+        {
+          "headword": "freeze",
+          "partOfSpeech": "verb"
+        },
+        {
+          "headword": "burn",
+          "partOfSpeech": "verb"
+        },
+        {
+          "headword": "grow",
+          "partOfSpeech": "verb"
+        },
+        {
+          "headword": "die",
+          "partOfSpeech": "verb"
+        },
+        {
+          "headword": "flow",
+          "partOfSpeech": "verb"
+        }
+      ],
+      "reviewWords": [
+        "water",
+        "cold",
+        "hot",
+        "eat"
+      ]
+    },
+    {
+      "number": 69,
+      "id": "first-conditional",
+      "title": "If + настоящее, will: реальное условие",
+      "description": "Реальная возможность в будущем; после if не ставим will в базовом шаблоне.",
+      "knowledge": {
+        "added": {
+          "grammar": [
+            "conditional.future"
+          ],
+          "morphology": []
+        },
+        "requires": {
+          "grammar": [
+            "future.will.statement",
+            "conditional.general"
+          ],
+          "morphology": [
+            "modalVerb.contracted"
+          ]
+        }
+      },
+      "words": [
+        {
+          "headword": "save",
+          "partOfSpeech": "verb"
+        },
+        {
+          "headword": "cost",
+          "partOfSpeech": "verb"
+        },
+        {
+          "headword": "miss",
+          "partOfSpeech": "verb"
+        },
+        {
+          "headword": "catch",
+          "partOfSpeech": "verb"
+        },
+        {
+          "headword": "reach",
+          "partOfSpeech": "verb"
+        },
+        {
+          "headword": "win",
+          "partOfSpeech": "verb"
+        },
+        {
+          "headword": "fail",
+          "partOfSpeech": "verb"
+        },
+        {
+          "headword": "pass",
+          "partOfSpeech": "verb"
+        },
+        {
+          "headword": "succeed",
+          "partOfSpeech": "verb"
+        },
+        {
+          "headword": "compete",
+          "partOfSpeech": "verb"
+        }
+      ],
+      "reviewWords": [
+        "if",
+        "will",
+        "go",
+        "have"
+      ]
+    },
+    {
+      "number": 70,
+      "id": "present-perfect",
+      "title": "Have + третья форма: опыт к настоящему",
+      "description": "Present Perfect для жизненного опыта без законченного времени; ever/never. Сначала только эта функция, не все употребления времени.",
+      "knowledge": {
+        "added": {
+          "grammar": [
+            "verb.perfect.experience"
+          ],
+          "morphology": [
+            "verb.participle.past",
+            "verbBe.participle.past"
+          ]
+        },
+        "requires": {
+          "grammar": [
+            "verb.have.possession",
+            "verb.present.negative",
+            "verb.past.irregular"
+          ],
+          "morphology": [
+            "verb.base",
+            "verb.present.singular.third"
+          ]
+        }
+      },
+      "words": [
+        {
+          "headword": "ever",
+          "partOfSpeech": "adverb"
+        },
+        {
+          "headword": "yet",
+          "partOfSpeech": "adverb"
+        },
+        {
+          "headword": "abroad",
+          "partOfSpeech": "adverb"
+        },
+        {
+          "headword": "experience",
+          "partOfSpeech": "noun"
+        },
+        {
+          "headword": "journey",
+          "partOfSpeech": "noun"
+        },
+        {
+          "headword": "adventure",
+          "partOfSpeech": "noun"
+        },
+        {
+          "headword": "accident",
+          "partOfSpeech": "noun"
+        },
+        {
+          "headword": "mistake",
+          "partOfSpeech": "noun"
+        },
+        {
+          "headword": "success",
+          "partOfSpeech": "noun"
+        },
+        {
+          "headword": "failure",
+          "partOfSpeech": "noun"
+        }
+      ],
+      "reviewWords": [
+        "have",
+        "be",
+        "go",
+        "see"
+      ],
+      "notes": "Третья форма выводится из глагольного словаря, а не объявляется новым словом. Ever раскрыть здесь; yet полноценно использовать в следующем уроке."
+    },
+    {
+      "number": 71,
+      "id": "perfect-result",
+      "title": "Just / already / yet: результат сейчас",
+      "description": "Только недавний результат, already/just в утверждении и yet в вопросе/отрицании; не новое время.",
+      "knowledge": {
+        "added": {
+          "grammar": [
+            "verb.perfect.result"
+          ],
+          "morphology": []
+        },
+        "requires": {
+          "grammar": [
+            "adverb.eventSequence",
+            "verb.perfect.experience"
+          ],
+          "morphology": [
+            "verb.participle.past",
+            "verbBe.participle.past"
+          ]
+        }
+      },
+      "words": [
+        {
+          "headword": "just",
+          "partOfSpeech": "adverb"
+        },
+        {
+          "headword": "pack",
+          "partOfSpeech": "verb"
+        },
+        {
+          "headword": "lock",
+          "partOfSpeech": "verb"
+        },
+        {
+          "headword": "unlock",
+          "partOfSpeech": "verb"
+        },
+        {
+          "headword": "charge",
+          "partOfSpeech": "verb"
+        },
+        {
+          "headword": "connect",
+          "partOfSpeech": "verb"
+        },
+        {
+          "headword": "download",
+          "partOfSpeech": "verb"
+        },
+        {
+          "headword": "upload",
+          "partOfSpeech": "verb"
+        },
+        {
+          "headword": "delete",
+          "partOfSpeech": "verb"
+        },
+        {
+          "headword": "update",
+          "partOfSpeech": "verb"
+        }
+      ],
+      "reviewWords": [
+        "already",
+        "have",
+        "find",
+        "lose"
+      ]
+    },
+    {
+      "number": 72,
+      "id": "perfect-duration",
+      "title": "For / since: до сих пор",
+      "description": "Состояния, начавшиеся раньше и продолжающиеся сейчас. Present Perfect с be/have/know; не Present Perfect Continuous.",
+      "knowledge": {
+        "added": {
+          "grammar": [
+            "verb.perfect.duration"
+          ],
+          "morphology": []
+        },
+        "requires": {
+          "grammar": [
+            "adverb.frequency",
+            "preposition.time",
+            "verb.perfect.experience"
+          ],
+          "morphology": [
+            "determiner.base",
+            "verb.participle.past",
+            "verbBe.participle.past"
+          ]
+        }
+      },
+      "words": [
+        {
+          "headword": "for",
+          "partOfSpeech": "preposition"
+        },
+        {
+          "headword": "since",
+          "partOfSpeech": "preposition"
+        },
+        {
+          "headword": "lately",
+          "partOfSpeech": "adverb"
+        },
+        {
+          "headword": "moment",
+          "partOfSpeech": "noun"
+        },
+        {
+          "headword": "life",
+          "partOfSpeech": "noun"
+        },
+        {
+          "headword": "adult",
+          "partOfSpeech": "noun"
+        },
+        {
+          "headword": "teenager",
+          "partOfSpeech": "noun"
+        },
+        {
+          "headword": "childhood",
+          "partOfSpeech": "noun"
+        },
+        {
+          "headword": "period",
+          "partOfSpeech": "noun"
+        },
+        {
+          "headword": "lifetime",
+          "partOfSpeech": "noun"
+        }
+      ],
+      "reviewWords": [
+        "be",
+        "have",
+        "know",
+        "live"
+      ]
+    },
+    {
+      "number": 73,
+      "id": "perfect-or-past",
+      "title": "Опыт или конкретное прошлое",
+      "description": "Present Perfect без законченного момента и Past Simple с yesterday/last. Один ясный контраст, без претензии на все случаи.",
+      "knowledge": {
+        "added": {
+          "grammar": [
+            "verb.perfectVsPast"
+          ],
+          "morphology": []
+        },
+        "requires": {
+          "grammar": [
+            "verb.past.questionNegative",
+            "verb.perfect.experience",
+            "verb.perfect.result"
+          ],
+          "morphology": [
+            "verb.participle.past",
+            "verbBe.participle.past"
+          ]
+        }
+      },
+      "words": [
+        {
+          "headword": "history",
+          "partOfSpeech": "noun"
+        },
+        {
+          "headword": "memory",
+          "partOfSpeech": "noun"
+        },
+        {
+          "headword": "diary",
+          "partOfSpeech": "noun"
+        },
+        {
+          "headword": "interview",
+          "partOfSpeech": "noun"
+        },
+        {
+          "headword": "article",
+          "partOfSpeech": "noun"
+        },
+        {
+          "headword": "newspaper",
+          "partOfSpeech": "noun"
+        },
+        {
+          "headword": "magazine",
+          "partOfSpeech": "noun"
+        },
+        {
+          "headword": "page",
+          "partOfSpeech": "noun"
+        },
+        {
+          "headword": "chapter",
+          "partOfSpeech": "noun"
+        },
+        {
+          "headword": "author",
+          "partOfSpeech": "noun"
+        }
+      ],
+      "reviewWords": [
+        "yesterday",
+        "last",
+        "have",
+        "ever"
+      ]
+    },
+    {
+      "number": 74,
+      "id": "past-continuous",
+      "title": "Was doing: процесс в прошлом",
+      "description": "Was/were + -ing; один момент в прошлом, утверждение/вопрос/отрицание по знакомому to be.",
+      "knowledge": {
+        "added": {
+          "grammar": [
+            "verb.continuous.past"
+          ],
+          "morphology": []
+        },
+        "requires": {
+          "grammar": [
+            "verb.continuous.present.statement",
+            "verb.continuous.present.questionNegative",
+            "verbBe.past.statement",
+            "verbBe.past.questionNegative"
+          ],
+          "morphology": [
+            "verb.participle.present",
+            "verbBe.past.singular.firstThird",
+            "verbBe.past.plural",
+            "verbBe.past.singular.second"
+          ]
+        }
+      },
+      "words": [
+        {
+          "headword": "suddenly",
+          "partOfSpeech": "adverb"
+        },
+        {
+          "headword": "quietly",
+          "partOfSpeech": "adverb"
+        },
+        {
+          "headword": "loudly",
+          "partOfSpeech": "adverb"
+        },
+        {
+          "headword": "quickly",
+          "partOfSpeech": "adverb"
+        },
+        {
+          "headword": "slowly",
+          "partOfSpeech": "adverb"
+        },
+        {
+          "headword": "carefully",
+          "partOfSpeech": "adverb"
+        },
+        {
+          "headword": "safely",
+          "partOfSpeech": "adverb"
+        },
+        {
+          "headword": "easily",
+          "partOfSpeech": "adverb"
+        },
+        {
+          "headword": "badly",
+          "partOfSpeech": "adverb"
+        },
+        {
+          "headword": "happily",
+          "partOfSpeech": "adverb"
+        }
+      ],
+      "reviewWords": [
+        "be",
+        "read",
+        "play",
+        "yesterday"
+      ],
+      "notes": "Десять наречий даны как словарные единицы; -ly не объявлять универсальным способом образования любого наречия."
+    },
+    {
+      "number": 75,
+      "id": "past-interruption",
+      "title": "Процесс и событие: was doing / happened",
+      "description": "Одно короткое действие на фоне процесса. When и while; без сложных цепочек времён.",
+      "knowledge": {
+        "added": {
+          "grammar": [
+            "verb.past.background"
+          ],
+          "morphology": []
+        },
+        "requires": {
+          "grammar": [
+            "questionWord.extended",
+            "verb.past.questionNegative",
+            "verb.continuous.past"
+          ],
+          "morphology": []
+        }
+      },
+      "words": [
+        {
+          "headword": "while",
+          "partOfSpeech": "conjunction"
+        },
+        {
+          "headword": "fall",
+          "partOfSpeech": "verb"
+        },
+        {
+          "headword": "drop",
+          "partOfSpeech": "verb"
+        },
+        {
+          "headword": "hit",
+          "partOfSpeech": "verb"
+        },
+        {
+          "headword": "hurt",
+          "partOfSpeech": "verb"
+        },
+        {
+          "headword": "crash",
+          "partOfSpeech": "verb"
+        },
+        {
+          "headword": "knock",
+          "partOfSpeech": "verb"
+        },
+        {
+          "headword": "enter",
+          "partOfSpeech": "verb"
+        },
+        {
+          "headword": "jump",
+          "partOfSpeech": "verb"
+        },
+        {
+          "headword": "climb",
+          "partOfSpeech": "verb"
+        }
+      ],
+      "reviewWords": [
+        "read",
+        "play",
+        "go",
+        "yesterday"
+      ]
+    },
+    {
+      "number": 76,
+      "id": "future-arrangements",
+      "title": "I'm meeting: договорились о будущем",
+      "description": "Знакомая форма Present Continuous с конкретным будущим временем для личной договорённости. Не расписания организаций.",
+      "knowledge": {
+        "added": {
+          "grammar": [
+            "future.arrangement"
+          ],
+          "morphology": []
+        },
+        "requires": {
+          "grammar": [
+            "verb.continuous.present.statement",
+            "verb.continuous.present.questionNegative",
+            "preposition.time",
+            "future.goingTo"
+          ],
+          "morphology": [
+            "verb.participle.present"
+          ]
+        }
+      },
+      "words": [
+        {
+          "headword": "appointment",
+          "partOfSpeech": "noun"
+        },
+        {
+          "headword": "meeting",
+          "partOfSpeech": "noun"
+        },
+        {
+          "headword": "party",
+          "partOfSpeech": "noun"
+        },
+        {
+          "headword": "wedding",
+          "partOfSpeech": "noun"
+        },
+        {
+          "headword": "festival",
+          "partOfSpeech": "noun"
+        },
+        {
+          "headword": "invitation",
+          "partOfSpeech": "noun"
+        },
+        {
+          "headword": "guest",
+          "partOfSpeech": "noun"
+        },
+        {
+          "headword": "host",
+          "partOfSpeech": "noun"
+        },
+        {
+          "headword": "neighbour",
+          "partOfSpeech": "noun",
+          "variants": [
+            "neighbor"
+          ]
+        },
+        {
+          "headword": "colleague",
+          "partOfSpeech": "noun"
+        }
+      ],
+      "reviewWords": [
+        "go",
+        "meet",
+        "tomorrow",
+        "friend"
+      ]
+    },
+    {
+      "number": 77,
+      "id": "timetables",
+      "title": "Leaves at five: расписание",
+      "description": "Present Simple о будущем по расписанию; сравнить с личной договорённостью. Нового времени нет.",
+      "knowledge": {
+        "added": {
+          "grammar": [
+            "future.timetable"
+          ],
+          "morphology": []
+        },
+        "requires": {
+          "grammar": [
+            "verb.present.statement.third",
+            "noun.genericReference",
+            "preposition.time",
+            "future.arrangement"
+          ],
+          "morphology": []
+        }
+      },
+      "words": [
+        {
+          "headword": "schedule",
+          "partOfSpeech": "noun"
+        },
+        {
+          "headword": "timetable",
+          "partOfSpeech": "noun"
+        },
+        {
+          "headword": "flight",
+          "partOfSpeech": "noun"
+        },
+        {
+          "headword": "platform",
+          "partOfSpeech": "noun"
+        },
+        {
+          "headword": "route",
+          "partOfSpeech": "noun"
+        },
+        {
+          "headword": "service",
+          "partOfSpeech": "noun"
+        },
+        {
+          "headword": "delay",
+          "partOfSpeech": "noun"
+        },
+        {
+          "headword": "connection",
+          "partOfSpeech": "noun"
+        },
+        {
+          "headword": "entrance",
+          "partOfSpeech": "noun"
+        },
+        {
+          "headword": "exit",
+          "partOfSpeech": "noun"
+        }
+      ],
+      "reviewWords": [
+        "go",
+        "come",
+        "tomorrow",
+        "time"
+      ]
+    },
+    {
+      "number": 78,
+      "id": "future-time-clauses",
+      "title": "When / after + настоящее о будущем",
+      "description": "После when/before/after/until в придаточном времени используем настоящее; знакомое will в главной части.",
+      "knowledge": {
+        "added": {
+          "grammar": [
+            "future.timeClause"
+          ],
+          "morphology": []
+        },
+        "requires": {
+          "grammar": [
+            "preposition.time",
+            "future.will.statement",
+            "conditional.future"
+          ],
+          "morphology": [
+            "modalVerb.contracted"
+          ]
+        }
+      },
+      "words": [
+        {
+          "headword": "prepare",
+          "partOfSpeech": "verb"
+        },
+        {
+          "headword": "arrange",
+          "partOfSpeech": "verb"
+        },
+        {
+          "headword": "organise",
+          "partOfSpeech": "verb",
+          "variants": [
+            "organize"
+          ]
+        },
+        {
+          "headword": "reserve",
+          "partOfSpeech": "verb"
+        },
+        {
+          "headword": "cancel",
+          "partOfSpeech": "verb"
+        },
+        {
+          "headword": "confirm",
+          "partOfSpeech": "verb"
+        },
+        {
+          "headword": "attend",
+          "partOfSpeech": "verb"
+        },
+        {
+          "headword": "join",
+          "partOfSpeech": "verb"
+        },
+        {
+          "headword": "invite",
+          "partOfSpeech": "verb"
+        },
+        {
+          "headword": "expect",
+          "partOfSpeech": "verb"
+        }
+      ],
+      "reviewWords": [
+        "when",
+        "before",
+        "after",
+        "will"
+      ]
+    },
+    {
+      "number": 79,
+      "id": "like-doing",
+      "title": "Like / enjoy + -ing",
+      "description": "Название занятия после like/enjoy; отличие от происходящего сейчас -ing. Не утверждать, что like to неверно.",
+      "knowledge": {
+        "added": {
+          "grammar": [
+            "verb.gerund.preference"
+          ],
+          "morphology": []
+        },
+        "requires": {
+          "grammar": [
+            "verb.present.statement.base",
+            "verb.continuous.present.statement",
+            "verb.past.regular"
+          ],
+          "morphology": [
+            "verb.participle.present",
+            "verb.past"
+          ]
+        }
+      },
+      "words": [
+        {
+          "headword": "hobby",
+          "partOfSpeech": "noun"
+        },
+        {
+          "headword": "interest",
+          "partOfSpeech": "noun"
+        },
+        {
+          "headword": "sport",
+          "partOfSpeech": "noun"
+        },
+        {
+          "headword": "art",
+          "partOfSpeech": "noun"
+        },
+        {
+          "headword": "science",
+          "partOfSpeech": "noun"
+        },
+        {
+          "headword": "nature",
+          "partOfSpeech": "noun"
+        },
+        {
+          "headword": "culture",
+          "partOfSpeech": "noun"
+        },
+        {
+          "headword": "technology",
+          "partOfSpeech": "noun"
+        },
+        {
+          "headword": "photography",
+          "partOfSpeech": "noun"
+        },
+        {
+          "headword": "chess",
+          "partOfSpeech": "noun"
+        }
+      ],
+      "reviewWords": [
+        "like",
+        "read",
+        "play",
+        "swim"
+      ]
+    },
+    {
+      "number": 80,
+      "id": "preposition-ing",
+      "title": "После предлога: -ing",
+      "description": "Знакомые before/after и глагол в -ing. Не перечислять все глаголы с управлением и все предлоги.",
+      "knowledge": {
+        "added": {
+          "grammar": [
+            "verb.gerund.afterPreposition"
+          ],
+          "morphology": []
+        },
+        "requires": {
+          "grammar": [
+            "verb.continuous.present.statement",
+            "preposition.time",
+            "verb.gerund.preference"
+          ],
+          "morphology": [
+            "verb.participle.present"
+          ]
+        }
+      },
+      "words": [
+        {
+          "headword": "geography",
+          "partOfSpeech": "noun"
+        },
+        {
+          "headword": "mathematics",
+          "partOfSpeech": "noun"
+        },
+        {
+          "headword": "literature",
+          "partOfSpeech": "noun"
+        },
+        {
+          "headword": "biology",
+          "partOfSpeech": "noun"
+        },
+        {
+          "headword": "physics",
+          "partOfSpeech": "noun"
+        },
+        {
+          "headword": "subject",
+          "partOfSpeech": "noun"
+        },
+        {
+          "headword": "course",
+          "partOfSpeech": "noun"
+        },
+        {
+          "headword": "test",
+          "partOfSpeech": "noun"
+        },
+        {
+          "headword": "exam",
+          "partOfSpeech": "noun"
+        },
+        {
+          "headword": "project",
+          "partOfSpeech": "noun"
+        }
+      ],
+      "reviewWords": [
+        "before",
+        "after",
+        "eat",
+        "drink"
+      ],
+      "notes": "Знакомый after/before + -ing; слово without подключать только после его введения."
+    },
+    {
+      "number": 81,
+      "id": "relative-people-things",
+      "title": "Который: who / that / which",
+      "description": "Одна короткая определяющая часть о человеке или предмете. Относительное слово является подлежащим; без опущения и запятых.",
+      "knowledge": {
+        "added": {
+          "grammar": [
+            "clause.relative.subject"
+          ],
+          "morphology": []
+        },
+        "requires": {
+          "grammar": [
+            "questionWord.what",
+            "questionWord.who",
+            "questionWord.extended",
+            "conjunction.coordination"
+          ],
+          "morphology": [
+            "conjunction.base",
+            "adverb.base"
+          ]
+        }
+      },
+      "words": [
+        {
+          "headword": "library",
+          "partOfSpeech": "noun"
+        },
+        {
+          "headword": "bank",
+          "partOfSpeech": "noun"
+        },
+        {
+          "headword": "market",
+          "partOfSpeech": "noun"
+        },
+        {
+          "headword": "restaurant",
+          "partOfSpeech": "noun"
+        },
+        {
+          "headword": "cafe",
+          "partOfSpeech": "noun"
+        },
+        {
+          "headword": "shop",
+          "partOfSpeech": "noun"
+        },
+        {
+          "headword": "store",
+          "partOfSpeech": "noun"
+        },
+        {
+          "headword": "factory",
+          "partOfSpeech": "noun"
+        },
+        {
+          "headword": "farm",
+          "partOfSpeech": "noun"
+        },
+        {
+          "headword": "university",
+          "partOfSpeech": "noun"
+        }
+      ],
+      "reviewWords": [
+        "who",
+        "which",
+        "that",
+        "school"
+      ]
+    },
+    {
+      "number": 82,
+      "id": "relative-object",
+      "title": "The book I like: можно без which",
+      "description": "Относительное слово можно опустить, если внутри есть своё подлежащее. Сравнить с правилом who/which как подлежащего; без сложных вложений.",
+      "knowledge": {
+        "added": {
+          "grammar": [
+            "clause.relative.object"
+          ],
+          "morphology": []
+        },
+        "requires": {
+          "grammar": [
+            "pronoun.object",
+            "clause.relative.subject"
+          ],
+          "morphology": [
+            "pronoun.object"
+          ]
+        }
+      },
+      "words": [
+        {
+          "headword": "step",
+          "partOfSpeech": "noun"
+        },
+        {
+          "headword": "stage",
+          "partOfSpeech": "noun"
+        },
+        {
+          "headword": "scene",
+          "partOfSpeech": "noun"
+        },
+        {
+          "headword": "character",
+          "partOfSpeech": "noun"
+        },
+        {
+          "headword": "hero",
+          "partOfSpeech": "noun"
+        },
+        {
+          "headword": "enemy",
+          "partOfSpeech": "noun"
+        },
+        {
+          "headword": "audience",
+          "partOfSpeech": "noun"
+        },
+        {
+          "headword": "voice",
+          "partOfSpeech": "noun"
+        },
+        {
+          "headword": "conversation",
+          "partOfSpeech": "noun"
+        },
+        {
+          "headword": "discussion",
+          "partOfSpeech": "noun"
+        }
+      ],
+      "reviewWords": [
+        "which",
+        "who",
+        "book",
+        "like"
+      ]
+    },
+    {
+      "number": 83,
+      "id": "reflexives",
+      "title": "Myself / yourself: действие на самого себя",
+      "description": "Возвратные формы известных местоимений; отличаем объект me от myself. Без всех устойчивых сочетаний.",
+      "knowledge": {
+        "added": {
+          "grammar": [
+            "pronoun.reflexive"
+          ],
+          "morphology": [
+            "pronoun.reflexive"
+          ]
+        },
+        "requires": {
+          "grammar": [
+            "pronoun.object",
+            "pronoun.possessiveIndependent"
+          ],
+          "morphology": [
+            "pronoun.object",
+            "pronoun.possessivePronoun"
+          ]
+        }
+      },
+      "words": [
+        {
+          "headword": "face",
+          "partOfSpeech": "noun"
+        },
+        {
+          "headword": "head",
+          "partOfSpeech": "noun"
+        },
+        {
+          "headword": "hand",
+          "partOfSpeech": "noun"
+        },
+        {
+          "headword": "foot",
+          "partOfSpeech": "noun"
+        },
+        {
+          "headword": "arm",
+          "partOfSpeech": "noun"
+        },
+        {
+          "headword": "leg",
+          "partOfSpeech": "noun"
+        },
+        {
+          "headword": "eye",
+          "partOfSpeech": "noun"
+        },
+        {
+          "headword": "ear",
+          "partOfSpeech": "noun"
+        },
+        {
+          "headword": "hair",
+          "partOfSpeech": "noun"
+        },
+        {
+          "headword": "body",
+          "partOfSpeech": "noun"
+        }
+      ],
+      "reviewWords": [
+        "me",
+        "him",
+        "her",
+        "wash"
+      ],
+      "notes": "Myself и другие возвратные формы показывать отдельно от десяти новых существительных. By myself пока не использовать без изученного by."
+    },
+    {
+      "number": 84,
+      "id": "linking-verbs",
+      "title": "Looks good: признак после глагола",
+      "description": "Look/feel/seem/smell/taste + прилагательное в значении состояния или впечатления. Не подменять его наречием.",
+      "knowledge": {
+        "added": {
+          "grammar": [
+            "verb.linkingAdjective"
+          ],
+          "morphology": []
+        },
+        "requires": {
+          "grammar": [
+            "verb.continuous.present.questionNegative",
+            "question.subject"
+          ],
+          "morphology": []
+        }
+      },
+      "words": [
+        {
+          "headword": "seem",
+          "partOfSpeech": "verb"
+        },
+        {
+          "headword": "appear",
+          "partOfSpeech": "verb"
+        },
+        {
+          "headword": "smell",
+          "partOfSpeech": "verb"
+        },
+        {
+          "headword": "taste",
+          "partOfSpeech": "verb"
+        },
+        {
+          "headword": "fresh",
+          "partOfSpeech": "adjective"
+        },
+        {
+          "headword": "sweet",
+          "partOfSpeech": "adjective"
+        },
+        {
+          "headword": "sour",
+          "partOfSpeech": "adjective"
+        },
+        {
+          "headword": "bitter",
+          "partOfSpeech": "adjective"
+        },
+        {
+          "headword": "salty",
+          "partOfSpeech": "adjective"
+        },
+        {
+          "headword": "delicious",
+          "partOfSpeech": "adjective"
+        }
+      ],
+      "reviewWords": [
+        "look",
+        "feel",
+        "good",
+        "bad"
+      ]
+    },
+    {
+      "number": 85,
+      "id": "get-adjective",
+      "title": "Get tired: становиться каким-то",
+      "description": "Get + известный признак как изменение состояния; не все значения get.",
+      "knowledge": {
+        "added": {
+          "grammar": [
+            "verb.getAdjective"
+          ],
+          "morphology": []
+        },
+        "requires": {
+          "grammar": [
+            "verb.infinitive.wantNeed",
+            "verb.linkingAdjective"
+          ],
+          "morphology": [
+            "infinitiveMarker.base"
+          ]
+        }
+      },
+      "words": [
+        {
+          "headword": "sick",
+          "partOfSpeech": "adjective"
+        },
+        {
+          "headword": "healthy",
+          "partOfSpeech": "adjective"
+        },
+        {
+          "headword": "sleepy",
+          "partOfSpeech": "adjective"
+        },
+        {
+          "headword": "thirsty",
+          "partOfSpeech": "adjective"
+        },
+        {
+          "headword": "married",
+          "partOfSpeech": "adjective"
+        },
+        {
+          "headword": "single",
+          "partOfSpeech": "adjective"
+        },
+        {
+          "headword": "divorced",
+          "partOfSpeech": "adjective"
+        },
+        {
+          "headword": "pregnant",
+          "partOfSpeech": "adjective"
+        },
+        {
+          "headword": "dark",
+          "partOfSpeech": "adjective"
+        },
+        {
+          "headword": "bright",
+          "partOfSpeech": "adjective"
+        }
+      ],
+      "reviewWords": [
+        "get",
+        "tired",
+        "hungry",
+        "old"
+      ]
+    },
+    {
+      "number": 86,
+      "id": "as-as",
+      "title": "As ... as: одинаковая степень",
+      "description": "Одинаковое качество и not as ... as; без удвоения сравнительной степени.",
+      "knowledge": {
+        "added": {
+          "grammar": [
+            "adjective.equalComparison"
+          ],
+          "morphology": []
+        },
+        "requires": {
+          "grammar": [
+            "adjective.comparison.short",
+            "adjective.comparison.longAndSuperlative"
+          ],
+          "morphology": [
+            "adjective.comparative",
+            "adjective.superlative"
+          ]
+        }
+      },
+      "words": [
+        {
+          "headword": "as",
+          "partOfSpeech": "conjunction"
+        },
+        {
+          "headword": "same",
+          "partOfSpeech": "adjective"
+        },
+        {
+          "headword": "different",
+          "partOfSpeech": "adjective"
+        },
+        {
+          "headword": "similar",
+          "partOfSpeech": "adjective"
+        },
+        {
+          "headword": "equal",
+          "partOfSpeech": "adjective"
+        },
+        {
+          "headword": "simple",
+          "partOfSpeech": "adjective"
+        },
+        {
+          "headword": "complex",
+          "partOfSpeech": "adjective"
+        },
+        {
+          "headword": "normal",
+          "partOfSpeech": "adjective"
+        },
+        {
+          "headword": "strange",
+          "partOfSpeech": "adjective"
+        },
+        {
+          "headword": "usual",
+          "partOfSpeech": "adjective"
+        }
+      ],
+      "reviewWords": [
+        "big",
+        "small",
+        "long",
+        "good"
+      ]
+    },
+    {
+      "number": 87,
+      "id": "indirect-questions",
+      "title": "Do you know where it is?",
+      "description": "После вводной части возвращается порядок утверждения. Только вопросы с вопросительным словом, без whether.",
+      "knowledge": {
+        "added": {
+          "grammar": [
+            "question.embedded.wh"
+          ],
+          "morphology": []
+        },
+        "requires": {
+          "grammar": [
+            "pronoun.object",
+            "questionWord.extended"
+          ],
+          "morphology": [
+            "pronoun.object"
+          ]
+        }
+      },
+      "words": [
+        {
+          "headword": "address",
+          "partOfSpeech": "noun"
+        },
+        {
+          "headword": "number",
+          "partOfSpeech": "noun"
+        },
+        {
+          "headword": "email",
+          "partOfSpeech": "noun"
+        },
+        {
+          "headword": "website",
+          "partOfSpeech": "noun"
+        },
+        {
+          "headword": "password",
+          "partOfSpeech": "noun"
+        },
+        {
+          "headword": "account",
+          "partOfSpeech": "noun"
+        },
+        {
+          "headword": "screen",
+          "partOfSpeech": "noun"
+        },
+        {
+          "headword": "keyboard",
+          "partOfSpeech": "noun"
+        },
+        {
+          "headword": "button",
+          "partOfSpeech": "noun"
+        },
+        {
+          "headword": "link",
+          "partOfSpeech": "noun"
+        }
+      ],
+      "reviewWords": [
+        "know",
+        "where",
+        "what",
+        "do"
+      ]
+    },
+    {
+      "number": 88,
+      "id": "present-passive",
+      "title": "Is made: важен предмет действия",
+      "description": "Am/is/are + третья форма; при необходимости by + исполнитель. Только настоящее, без всех пассивных времён.",
+      "knowledge": {
+        "added": {
+          "grammar": [
+            "verb.passive.present"
+          ],
+          "morphology": []
+        },
+        "requires": {
+          "grammar": [
+            "verbBe.present.statement",
+            "verb.perfect.experience"
+          ],
+          "morphology": [
+            "verbBe.base",
+            "verbBe.present.singular.first",
+            "verbBe.present.singular.second",
+            "verbBe.present.singular.third",
+            "verbBe.present.plural",
+            "pronoun.subject",
+            "adjective.base",
+            "verb.participle.past",
+            "verbBe.participle.past"
+          ]
+        }
+      },
+      "words": [
+        {
+          "headword": "by",
+          "partOfSpeech": "preposition"
+        },
+        {
+          "headword": "produce",
+          "partOfSpeech": "verb"
+        },
+        {
+          "headword": "sell",
+          "partOfSpeech": "verb"
+        },
+        {
+          "headword": "deliver",
+          "partOfSpeech": "verb"
+        },
+        {
+          "headword": "collect",
+          "partOfSpeech": "verb"
+        },
+        {
+          "headword": "recycle",
+          "partOfSpeech": "verb"
+        },
+        {
+          "headword": "print",
+          "partOfSpeech": "verb"
+        },
+        {
+          "headword": "design",
+          "partOfSpeech": "verb"
+        },
+        {
+          "headword": "provide",
+          "partOfSpeech": "verb"
+        },
+        {
+          "headword": "paper",
+          "partOfSpeech": "noun"
+        }
+      ],
+      "reviewWords": [
+        "make",
+        "give",
+        "book",
+        "letter"
+      ],
+      "notes": "Форма be + past participle не разрешает пока пассив всех времён; by вводится здесь с исполнителем."
+    },
+    {
+      "number": 89,
+      "id": "past-passive",
+      "title": "Was made: что случилось с предметом",
+      "description": "Was/were + третья форма. То же правило пассива в знакомом прошлом, без новых видов пассива.",
+      "knowledge": {
+        "added": {
+          "grammar": [
+            "verb.passive.past"
+          ],
+          "morphology": []
+        },
+        "requires": {
+          "grammar": [
+            "verbBe.past.statement",
+            "verb.passive.present"
+          ],
+          "morphology": [
+            "verbBe.past.singular.firstThird",
+            "verbBe.past.plural",
+            "verbBe.past.singular.second"
+          ]
+        }
+      },
+      "words": [
+        {
+          "headword": "steal",
+          "partOfSpeech": "verb"
+        },
+        {
+          "headword": "damage",
+          "partOfSpeech": "verb"
+        },
+        {
+          "headword": "destroy",
+          "partOfSpeech": "verb"
+        },
+        {
+          "headword": "invent",
+          "partOfSpeech": "verb"
+        },
+        {
+          "headword": "discover",
+          "partOfSpeech": "verb"
+        },
+        {
+          "headword": "create",
+          "partOfSpeech": "verb"
+        },
+        {
+          "headword": "develop",
+          "partOfSpeech": "verb"
+        },
+        {
+          "headword": "improve",
+          "partOfSpeech": "verb"
+        },
+        {
+          "headword": "protect",
+          "partOfSpeech": "verb"
+        },
+        {
+          "headword": "replace",
+          "partOfSpeech": "verb"
+        }
+      ],
+      "reviewWords": [
+        "be",
+        "build",
+        "make",
+        "yesterday"
+      ]
+    },
+    {
+      "number": 90,
+      "id": "used-to",
+      "title": "Used to: раньше было иначе",
+      "description": "Прежняя привычка или состояние, которых больше нет. Не смешивать с be used to.",
+      "knowledge": {
+        "added": {
+          "grammar": [
+            "verb.usedTo"
+          ],
+          "morphology": []
+        },
+        "requires": {
+          "grammar": [
+            "verb.present.statement.base",
+            "verbBe.past.statement",
+            "verb.past.questionNegative"
+          ],
+          "morphology": [
+            "verbBe.past.singular.firstThird",
+            "verbBe.past.plural",
+            "verbBe.past.singular.second"
+          ]
+        }
+      },
+      "words": [
+        {
+          "headword": "used to",
+          "partOfSpeech": "construction"
+        },
+        {
+          "headword": "habit",
+          "partOfSpeech": "noun"
+        },
+        {
+          "headword": "custom",
+          "partOfSpeech": "noun"
+        },
+        {
+          "headword": "tradition",
+          "partOfSpeech": "noun"
+        },
+        {
+          "headword": "hometown",
+          "partOfSpeech": "noun"
+        },
+        {
+          "headword": "neighbourhood",
+          "partOfSpeech": "noun",
+          "variants": [
+            "neighborhood"
+          ]
+        },
+        {
+          "headword": "countryside",
+          "partOfSpeech": "noun"
+        },
+        {
+          "headword": "apartment",
+          "partOfSpeech": "noun"
+        },
+        {
+          "headword": "flat",
+          "partOfSpeech": "noun"
+        },
+        {
+          "headword": "building",
+          "partOfSpeech": "noun"
+        }
+      ],
+      "reviewWords": [
+        "live",
+        "play",
+        "be",
+        "young"
+      ],
+      "notes": "Used to хранится как целая конструкция, не как повторное введение use. Не путать с used как прошедшей формой use."
+    },
+    {
+      "number": 91,
+      "id": "may-might",
+      "title": "May / might: возможно",
+      "description": "May/might + исходная форма для возможности; не переводить might автоматически прошедшим временем. Без perfect infinitive.",
+      "knowledge": {
+        "added": {
+          "grammar": [
+            "modal.possibility"
+          ],
+          "morphology": []
+        },
+        "requires": {
+          "grammar": [
+            "modal.can.statement",
+            "future.will.questionNegative"
+          ],
+          "morphology": [
+            "modalVerb.modal"
+          ]
+        }
+      },
+      "words": [
+        {
+          "headword": "may",
+          "partOfSpeech": "modalVerb"
+        },
+        {
+          "headword": "might",
+          "partOfSpeech": "modalVerb"
+        },
+        {
+          "headword": "possibly",
+          "partOfSpeech": "adverb"
+        },
+        {
+          "headword": "certainly",
+          "partOfSpeech": "adverb"
+        },
+        {
+          "headword": "exactly",
+          "partOfSpeech": "adverb"
+        },
+        {
+          "headword": "almost",
+          "partOfSpeech": "adverb"
+        },
+        {
+          "headword": "nearly",
+          "partOfSpeech": "adverb"
+        },
+        {
+          "headword": "about",
+          "partOfSpeech": "adverb"
+        },
+        {
+          "headword": "likely",
+          "partOfSpeech": "adjective"
+        },
+        {
+          "headword": "unlikely",
+          "partOfSpeech": "adjective"
+        }
+      ],
+      "reviewWords": [
+        "can",
+        "will",
+        "be",
+        "come"
+      ]
+    },
+    {
+      "number": 92,
+      "id": "second-conditional",
+      "title": "If ... would: воображаемая ситуация",
+      "description": "Одна простая нереальная ситуация сейчас. Past + would + основа, знакомое were; без смешанных и третьего условного.",
+      "knowledge": {
+        "added": {
+          "grammar": [
+            "conditional.imaginary"
+          ],
+          "morphology": []
+        },
+        "requires": {
+          "grammar": [
+            "verbBe.past.statement",
+            "verb.past.questionNegative",
+            "modal.politeRequest",
+            "conditional.future"
+          ],
+          "morphology": [
+            "verbBe.past.singular.firstThird",
+            "verbBe.past.plural",
+            "verbBe.past.singular.second"
+          ]
+        }
+      },
+      "words": [
+        {
+          "headword": "imagine",
+          "partOfSpeech": "verb"
+        },
+        {
+          "headword": "dream",
+          "partOfSpeech": "verb"
+        },
+        {
+          "headword": "wish",
+          "partOfSpeech": "noun"
+        },
+        {
+          "headword": "rich",
+          "partOfSpeech": "adjective"
+        },
+        {
+          "headword": "poor",
+          "partOfSpeech": "adjective"
+        },
+        {
+          "headword": "lucky",
+          "partOfSpeech": "adjective"
+        },
+        {
+          "headword": "unlucky",
+          "partOfSpeech": "adjective"
+        },
+        {
+          "headword": "famous",
+          "partOfSpeech": "adjective"
+        },
+        {
+          "headword": "powerful",
+          "partOfSpeech": "adjective"
+        },
+        {
+          "headword": "perfect",
+          "partOfSpeech": "adjective"
+        }
+      ],
+      "reviewWords": [
+        "if",
+        "would",
+        "have",
+        "be"
+      ]
+    },
+    {
+      "number": 93,
+      "id": "object-infinitive",
+      "title": "Want someone to: кто должен сделать",
+      "description": "После знакомых want/ask и новых allow/remind: человек + to + глагол. Не смешивать сразу все глаголы управления.",
+      "knowledge": {
+        "added": {
+          "grammar": [
+            "verb.infinitive.object"
+          ],
+          "morphology": []
+        },
+        "requires": {
+          "grammar": [
+            "pronoun.object",
+            "verb.infinitive.wantNeed",
+            "verb.past.regular"
+          ],
+          "morphology": [
+            "pronoun.object",
+            "infinitiveMarker.base",
+            "verb.past"
+          ]
+        }
+      },
+      "words": [
+        {
+          "headword": "allow",
+          "partOfSpeech": "verb"
+        },
+        {
+          "headword": "encourage",
+          "partOfSpeech": "verb"
+        },
+        {
+          "headword": "remind",
+          "partOfSpeech": "verb"
+        },
+        {
+          "headword": "warn",
+          "partOfSpeech": "verb"
+        },
+        {
+          "headword": "advise",
+          "partOfSpeech": "verb"
+        },
+        {
+          "headword": "persuade",
+          "partOfSpeech": "verb"
+        },
+        {
+          "headword": "force",
+          "partOfSpeech": "verb"
+        },
+        {
+          "headword": "order",
+          "partOfSpeech": "verb"
+        },
+        {
+          "headword": "enable",
+          "partOfSpeech": "verb"
+        },
+        {
+          "headword": "cause",
+          "partOfSpeech": "verb"
+        }
+      ],
+      "reviewWords": [
+        "want",
+        "ask",
+        "help",
+        "me"
+      ],
+      "notes": "У каждого нового глагола только модель object + to. Enable/force относятся к менее приоритетному расширению, не к стартовому ядру."
+    },
+    {
+      "number": 94,
+      "id": "make-let",
+      "title": "Make / let someone do: без to",
+      "description": "Контраст только с уже известным object + to; let разрешает, make заставляет. Без пассивного make.",
+      "knowledge": {
+        "added": {
+          "grammar": [
+            "verb.infinitive.bareObject"
+          ],
+          "morphology": []
+        },
+        "requires": {
+          "grammar": [
+            "verb.infinitive.wantNeed",
+            "question.subject",
+            "verb.infinitive.object"
+          ],
+          "morphology": [
+            "infinitiveMarker.base"
+          ]
+        }
+      },
+      "words": [
+        {
+          "headword": "laugh",
+          "partOfSpeech": "verb"
+        },
+        {
+          "headword": "shout",
+          "partOfSpeech": "verb"
+        },
+        {
+          "headword": "scream",
+          "partOfSpeech": "verb"
+        },
+        {
+          "headword": "whisper",
+          "partOfSpeech": "verb"
+        },
+        {
+          "headword": "argue",
+          "partOfSpeech": "verb"
+        },
+        {
+          "headword": "fight",
+          "partOfSpeech": "verb"
+        },
+        {
+          "headword": "share",
+          "partOfSpeech": "verb"
+        },
+        {
+          "headword": "trust",
+          "partOfSpeech": "verb"
+        },
+        {
+          "headword": "support",
+          "partOfSpeech": "verb"
+        },
+        {
+          "headword": "respect",
+          "partOfSpeech": "verb"
+        }
+      ],
+      "reviewWords": [
+        "make",
+        "let",
+        "him",
+        "her"
+      ]
+    },
+    {
+      "number": 95,
+      "id": "verb-preposition",
+      "title": "Глагол и его предлог как связка",
+      "description": "Depend on / belong to / care about: учим связку целиком, не переводя предлог отдельно. У каждого нового глагола зафиксировать одну частую модель.",
+      "knowledge": {
+        "added": {
+          "grammar": [
+            "verb.preposition"
+          ],
+          "morphology": []
+        },
+        "requires": {
+          "grammar": [
+            "pronoun.object",
+            "verb.infinitive.wantNeed",
+            "preposition.location.extended",
+            "verb.perfect.duration",
+            "modal.possibility"
+          ],
+          "morphology": [
+            "pronoun.object",
+            "infinitiveMarker.base"
+          ]
+        }
+      },
+      "words": [
+        {
+          "headword": "depend",
+          "partOfSpeech": "verb"
+        },
+        {
+          "headword": "belong",
+          "partOfSpeech": "verb"
+        },
+        {
+          "headword": "care",
+          "partOfSpeech": "verb"
+        },
+        {
+          "headword": "worry",
+          "partOfSpeech": "verb"
+        },
+        {
+          "headword": "apologise",
+          "partOfSpeech": "verb",
+          "variants": [
+            "apologize"
+          ]
+        },
+        {
+          "headword": "complain",
+          "partOfSpeech": "verb"
+        },
+        {
+          "headword": "search",
+          "partOfSpeech": "verb"
+        },
+        {
+          "headword": "apply",
+          "partOfSpeech": "verb"
+        },
+        {
+          "headword": "believe",
+          "partOfSpeech": "verb"
+        },
+        {
+          "headword": "concentrate",
+          "partOfSpeech": "verb"
+        }
+      ],
+      "reviewWords": [
+        "on",
+        "to",
+        "about",
+        "for"
+      ],
+      "notes": "Закрепить по одной связке: depend on, belong to, care about, worry about, apologise for, complain about, search for, apply for, believe in, concentrate on."
+    },
+    {
+      "number": 96,
+      "id": "double-object",
+      "title": "Give me the book: кому и что",
+      "description": "Два дополнения с give/send/show и перестановка через to. Не распространять правило на все английские глаголы.",
+      "knowledge": {
+        "added": {
+          "grammar": [
+            "verb.doubleObject"
+          ],
+          "morphology": []
+        },
+        "requires": {
+          "grammar": [
+            "pronoun.object",
+            "verb.infinitive.wantNeed",
+            "question.subject",
+            "verb.infinitive.purpose"
+          ],
+          "morphology": [
+            "pronoun.object",
+            "infinitiveMarker.base"
+          ]
+        }
+      },
+      "words": [
+        {
+          "headword": "receive",
+          "partOfSpeech": "verb"
+        },
+        {
+          "headword": "post",
+          "partOfSpeech": "verb"
+        },
+        {
+          "headword": "message",
+          "partOfSpeech": "noun"
+        },
+        {
+          "headword": "parcel",
+          "partOfSpeech": "noun"
+        },
+        {
+          "headword": "gift",
+          "partOfSpeech": "noun"
+        },
+        {
+          "headword": "present",
+          "partOfSpeech": "noun"
+        },
+        {
+          "headword": "payment",
+          "partOfSpeech": "noun"
+        },
+        {
+          "headword": "bill",
+          "partOfSpeech": "noun"
+        },
+        {
+          "headword": "receipt",
+          "partOfSpeech": "noun"
+        },
+        {
+          "headword": "cash",
+          "partOfSpeech": "noun"
+        }
+      ],
+      "reviewWords": [
+        "give",
+        "send",
+        "show",
+        "me"
+      ]
+    },
+    {
+      "number": 97,
+      "id": "contrast",
+      "title": "Although / however: контраст",
+      "description": "Хотя + предложение и however между самостоятельными мыслями. Остальные наречия только в своём простом значении; despite не включать.",
+      "knowledge": {
+        "added": {
+          "grammar": [
+            "conjunction.contrast"
+          ],
+          "morphology": []
+        },
+        "requires": {
+          "grammar": [
+            "conjunction.coordination"
+          ],
+          "morphology": [
+            "conjunction.base",
+            "adverb.base"
+          ]
+        }
+      },
+      "words": [
+        {
+          "headword": "although",
+          "partOfSpeech": "conjunction"
+        },
+        {
+          "headword": "however",
+          "partOfSpeech": "adverb"
+        },
+        {
+          "headword": "instead",
+          "partOfSpeech": "adverb"
+        },
+        {
+          "headword": "rather",
+          "partOfSpeech": "adverb"
+        },
+        {
+          "headword": "otherwise",
+          "partOfSpeech": "adverb"
+        },
+        {
+          "headword": "anyway",
+          "partOfSpeech": "adverb"
+        },
+        {
+          "headword": "especially",
+          "partOfSpeech": "adverb"
+        },
+        {
+          "headword": "still",
+          "partOfSpeech": "adverb"
+        },
+        {
+          "headword": "together",
+          "partOfSpeech": "adverb"
+        },
+        {
+          "headword": "without",
+          "partOfSpeech": "preposition"
+        }
+      ],
+      "reviewWords": [
+        "and",
+        "but",
+        "or",
+        "good"
+      ]
+    },
+    {
+      "number": 98,
+      "id": "reported-statements",
+      "title": "Said that: передаём чужую мысль",
+      "description": "Прошлая реплика о состоянии/обычном действии: am/is -> was, Present Simple -> Past Simple. Без таблицы всех сдвигов времён.",
+      "knowledge": {
+        "added": {
+          "grammar": [
+            "speech.reported.statement"
+          ],
+          "morphology": []
+        },
+        "requires": {
+          "grammar": [
+            "verbBe.past.statement",
+            "verb.past.regular",
+            "question.subject",
+            "conjunction.coordination"
+          ],
+          "morphology": [
+            "verbBe.past.singular.firstThird",
+            "verbBe.past.plural",
+            "verbBe.past.singular.second",
+            "verb.past",
+            "conjunction.base",
+            "adverb.base"
+          ]
+        }
+      },
+      "words": [
+        {
+          "headword": "report",
+          "partOfSpeech": "verb"
+        },
+        {
+          "headword": "announce",
+          "partOfSpeech": "verb"
+        },
+        {
+          "headword": "mention",
+          "partOfSpeech": "verb"
+        },
+        {
+          "headword": "admit",
+          "partOfSpeech": "verb"
+        },
+        {
+          "headword": "deny",
+          "partOfSpeech": "verb"
+        },
+        {
+          "headword": "claim",
+          "partOfSpeech": "verb"
+        },
+        {
+          "headword": "realise",
+          "partOfSpeech": "verb",
+          "variants": [
+            "realize"
+          ]
+        },
+        {
+          "headword": "notice",
+          "partOfSpeech": "verb"
+        },
+        {
+          "headword": "recognise",
+          "partOfSpeech": "verb",
+          "variants": [
+            "recognize"
+          ]
+        },
+        {
+          "headword": "suppose",
+          "partOfSpeech": "verb"
+        }
+      ],
+      "reviewWords": [
+        "say",
+        "tell",
+        "be",
+        "think"
+      ],
+      "notes": "Сдвиг времени показывать только в простой учебной ситуации пересказа из прошлого; не утверждать, что он обязателен всегда."
+    },
+    {
+      "number": 99,
+      "id": "reported-requests",
+      "title": "Told me to: пересказываем просьбу",
+      "description": "Told/asked + человек + to do / not to do. Без нового времени, через знакомый инфинитив.",
+      "knowledge": {
+        "added": {
+          "grammar": [
+            "speech.reported.request"
+          ],
+          "morphology": []
+        },
+        "requires": {
+          "grammar": [
+            "verb.imperative",
+            "question.subject",
+            "verb.infinitive.object"
+          ],
+          "morphology": []
+        }
+      },
+      "words": [
+        {
+          "headword": "instruction",
+          "partOfSpeech": "noun"
+        },
+        {
+          "headword": "request",
+          "partOfSpeech": "noun"
+        },
+        {
+          "headword": "warning",
+          "partOfSpeech": "noun"
+        },
+        {
+          "headword": "demand",
+          "partOfSpeech": "noun"
+        },
+        {
+          "headword": "obey",
+          "partOfSpeech": "verb"
+        },
+        {
+          "headword": "behave",
+          "partOfSpeech": "verb"
+        },
+        {
+          "headword": "control",
+          "partOfSpeech": "verb"
+        },
+        {
+          "headword": "manage",
+          "partOfSpeech": "verb"
+        },
+        {
+          "headword": "lead",
+          "partOfSpeech": "verb"
+        },
+        {
+          "headword": "guide",
+          "partOfSpeech": "verb"
+        }
+      ],
+      "reviewWords": [
+        "tell",
+        "ask",
+        "me",
+        "go"
+      ]
+    },
+    {
+      "number": 100,
+      "id": "cause-result",
+      "title": "Because of: причина в именной группе",
+      "description": "Because + предложение против because of + существительное; результат можно выразить знакомым so. Не давать все логические связки сразу.",
+      "knowledge": {
+        "added": {
+          "grammar": [
+            "preposition.becauseOf"
+          ],
+          "morphology": []
+        },
+        "requires": {
+          "grammar": [
+            "questionWord.extended",
+            "conjunction.coordination",
+            "preposition.ofPartWhole"
+          ],
+          "morphology": [
+            "conjunction.base",
+            "adverb.base"
+          ]
+        }
+      },
+      "words": [
+        {
+          "headword": "because of",
+          "partOfSpeech": "preposition"
+        },
+        {
+          "headword": "solution",
+          "partOfSpeech": "noun"
+        },
+        {
+          "headword": "method",
+          "partOfSpeech": "noun"
+        },
+        {
+          "headword": "action",
+          "partOfSpeech": "noun"
+        },
+        {
+          "headword": "consequence",
+          "partOfSpeech": "noun"
+        },
+        {
+          "headword": "goal",
+          "partOfSpeech": "noun"
+        },
+        {
+          "headword": "aim",
+          "partOfSpeech": "noun"
+        },
+        {
+          "headword": "effort",
+          "partOfSpeech": "noun"
+        },
+        {
+          "headword": "progress",
+          "partOfSpeech": "noun"
+        },
+        {
+          "headword": "therefore",
+          "partOfSpeech": "adverb"
+        }
+      ],
+      "reviewWords": [
+        "because",
+        "of",
+        "so",
+        "rain"
+      ],
+      "notes": "Because of - новая цельная конструкция из знакомых слов. Therefore второстепенно; знакомое so остаётся основным способом обозначать результат."
+    },
+    {
+      "number": 101,
+      "id": "short-agreement",
+      "title": "So do I / neither do I: я тоже",
+      "description": "Короткое согласие с положительным/отрицательным высказыванием; be/do/can, не все времена.",
+      "knowledge": {
+        "added": {
+          "grammar": [
+            "response.shortAgreement"
+          ],
+          "morphology": []
+        },
+        "requires": {
+          "grammar": [
+            "modal.can.statement",
+            "conjunction.coordination",
+            "quantifier.groups"
+          ],
+          "morphology": [
+            "modalVerb.modal",
+            "conjunction.base",
+            "adverb.base"
+          ]
+        }
+      },
+      "words": [
+        {
+          "headword": "indeed",
+          "partOfSpeech": "adverb"
+        },
+        {
+          "headword": "absolutely",
+          "partOfSpeech": "adverb"
+        },
+        {
+          "headword": "definitely",
+          "partOfSpeech": "adverb"
+        },
+        {
+          "headword": "completely",
+          "partOfSpeech": "adverb"
+        },
+        {
+          "headword": "totally",
+          "partOfSpeech": "adverb"
+        },
+        {
+          "headword": "partly",
+          "partOfSpeech": "adverb"
+        },
+        {
+          "headword": "mostly",
+          "partOfSpeech": "adverb"
+        },
+        {
+          "headword": "simply",
+          "partOfSpeech": "adverb"
+        },
+        {
+          "headword": "honestly",
+          "partOfSpeech": "adverb"
+        },
+        {
+          "headword": "normally",
+          "partOfSpeech": "adverb"
+        }
+      ],
+      "reviewWords": [
+        "be",
+        "do",
+        "can",
+        "like"
+      ],
+      "notes": "Не добирать редкие грамматические темы до 101; этот урок завершает курс короткими реакциями и повторением."
+    }
+  ]
+}

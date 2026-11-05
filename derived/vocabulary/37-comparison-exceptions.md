@@ -1,0 +1,459 @@
+# 1
+big | bigger | biggest
+small | smaller | smallest
+I | me | my
+you | you | your
+he | him | his
+she | her | her
+it | it | its
+we | us | our
+they | them | their
+be | am | are | is | are | was | were | were
+
+# 2
+good | better | best
+bad | worse | worst
+ready | readier | readiest
+happy | happier | happiest
+red | redder | reddest
+blue | bluer | bluest
+green | greener | greenest
+nice | nicer | nicest
+not
+yes
+no
+
+# 3
+tired | more tired | most tired
+busy | busier | busiest
+hungry | hungrier | hungriest
+angry | angrier | angriest
+kind | kinder | kindest
+sad | sadder | saddest
+I'm | I am
+you're | you are
+he's | he is / he has
+she's | she is / she has
+it's | it is / it has
+we're | we are
+they're | they are
+isn't | is not
+aren't | are not
+
+# 4
+yellow | yellower | yellowest
+a
+an
+the
+please
+book | books
+apple | apples
+friend | friends
+teacher | teachers
+child | children
+person | people
+room | rooms
+
+# 5
+old | older | oldest
+new | newer | newest
+brown | browner | brownest
+bag | bags
+key | keys
+box | boxes
+watch | watches
+bus | buses
+battery | batteries
+shelf | shelves
+knife | knives
+
+# 6
+pink | pinker | pinkest
+man | men
+woman | women
+mouse | mice
+fish | fish
+sheep | sheep
+clothes
+
+# 7
+hot | hotter | hottest
+cold | colder | coldest
+black | blacker | blackest
+white | whiter | whitest
+orange | more orange | most orange
+that's | that is
+this | these
+that | those
+bye
+hello
+
+# 8
+mother | mothers
+father | fathers
+brother | brothers
+sister | sisters
+window | windows
+
+# 9
+zero
+one
+two
+three
+four | fourteen
+five
+six | sixteen | sixty
+seven | seventeen | seventy
+eight
+nine | nineteen | ninety
+ten
+
+# 10
+very
+really
+also
+too
+and
+but
+or
+so
+today
+thanks
+okay
+
+# 11
+here
+there
+home | homes
+school | schools
+in
+on
+under
+near
+at
+from
+where
+
+# 12
+always
+sometimes
+home
+like | likes | liked | liking
+want | wants | wanted | wanting
+need | needs | needed | needing
+live | lives | lived | living
+work | works | worked | working
+play | plays | played | playing
+eat | eats | ate | eating
+drink | drinks | drank | drinking
+go | goes | went | going
+come | comes | came | coming
+
+# 13
+don't | do not
+doesn't | does not
+English
+word | words
+do | does | did | doing
+know | knows | knowing
+think | thinks | thinking
+see | sees | saw | seeing
+read | reads | read | reading
+write | writes | writing
+understand | understands | understanding
+
+# 14
+now
+bed | beds
+wash | washes | washed | washing
+clean | cleans | cleaned | cleaning
+cook | cooks | cooked | cooking
+run | runs | running
+walk | walks | walked | walking
+swim | swims | swimming
+sleep | sleeps | sleeping
+carry | carries | carried | carrying
+look | looks | looked | looking
+
+# 15
+because
+what's | what is
+where's | where is
+who's | who is
+name | names
+colour | colours
+what
+who
+when
+why
+how
+which
+whose
+
+# 16
+there's | there is
+water
+milk
+food
+table | tables
+chair | chairs
+cup | cups
+bread
+of
+some | someone | somebody | something | somewhere
+any | anyone | anybody | anything | anywhere
+there
+
+# 17
+own
+else
+thing | things
+body | bodies
+life | lives
+world | worlds
+no one
+every | everyone | everybody | everything | everywhere
+each
+both
+no | nobody | nothing | nowhere
+
+# 18
+with
+for
+help | helps | helped | helping
+
+# 19
+car | cars
+dog | dogs
+cat | cats
+phone | phones
+computer | computers
+jacket | jackets
+time | times
+money
+have | has | had | having
+get | gets | got | getting
+
+# 20
+I've | I have
+you've | you have
+we've | we have
+they've | they have
+haven't | have not
+hasn't | has not
+family | families
+idea | ideas
+tea
+bike | bikes
+picture | pictures
+toy | toys
+have got
+has got
+have I got
+have you got
+have we got
+have they got
+has he got
+has she got
+has it got
+have not got
+has not got
+
+# 21
+out
+up
+down
+let's | let us
+to
+open | opens | opened | opening
+close | closes | closed | closing
+wait | waits | waited | waiting
+give | gives | gave | giving
+put | puts | put | putting
+sit | sits | sitting
+let | lets | letting
+
+# 22
+again
+together
+message | messages
+question | questions
+answer | answers
+about
+ask | asks | asked | asking
+try | tries | tried | trying
+talk | talks | talked | talking
+listen | listens | listened | listening
+hope | hopes | hoped | hoping
+
+# 23
+fun
+film | films
+enjoy | enjoys | enjoyed | enjoying
+love | loves | loved | loving
+sing | sings | singing
+dance | dances | danced | dancing
+draw | draws | drawing
+drive | drives | driving
+paint | paints | painted | painting
+fix | fixes | fixed | fixing
+watch | watches | watched | watching
+
+# 24
+sorry
+fast | faster | fastest
+slow | slower | slowest
+well
+fast
+can't | cannot
+couldn't | could not
+can | cannot
+could
+music
+game | games
+speak | speaks | speaking
+learn | learns | learned | learning
+
+# 25
+next
+soon
+I'll | I will
+you'll | you will
+he'll | he will
+she'll | she will
+it'll | it will
+we'll | we will
+they'll | they will
+won't | will not
+I'd | I would
+tomorrow
+tonight
+will
+would
+day | days
+
+# 26
+safe | safer | safest
+dangerous | more dangerous | most dangerous
+important | more important | most important
+useful | more useful | most useful
+possible
+maybe
+shouldn't | should not
+mustn't | must not
+should
+must
+may
+might
+
+# 27
+healthy | healthier | healthiest
+sick | sicker | sickest
+job | jobs
+rule | rules
+problem | problems
+reason | reasons
+choice | choices
+hospital | hospitals
+check | checks | checked | checking
+stand | stands | standing
+
+# 28
+last
+yesterday
+morning | mornings
+evening | evenings
+night | nights
+start | starts | started | starting
+finish | finishes | finished | finishing
+use | uses | used | using
+stop | stops | stopped | stopping
+visit | visits | visited | visiting
+
+# 30
+didn't | did not
+wasn't | was not
+weren't | were not
+buy | buys | bought | buying
+bring | brings | brought | bringing
+take | takes | took | taking
+remember | remembers | remembered | remembering
+
+# 31
+early
+late
+when
+button | buttons
+behind
+between
+drop | drops | dropped | dropping
+push | pushes | pushed | pushing
+pull | pulls | pulled | pulling
+press | presses | pressed | pressing
+
+# 32
+back
+plan | plans
+party | parties
+trip | trips
+prepare | prepares | prepared | preparing
+invite | invites | invited | inviting
+fall | falls | falling
+send | sends | sending
+call | calls | called | calling
+travel | travels | travelled | travelling
+
+# 33
+warm | warmer | warmest
+wet | wetter | wettest
+then
+if
+until
+while
+snow
+weather
+rain | rains | rained | raining
+stay | stays | stayed | staying
+
+# 34
+ago
+year | years
+hour | hours
+minute | minutes
+eleven
+twelve
+thirteen | thirty
+fifteen | fifty
+eighteen | eighty
+twenty
+
+# 35
+week | weeks
+month | months
+dollar | dollars
+number | numbers
+pound | pounds
+forty
+hundred
+thousand
+million
+billion
+
+# 36
+easy | easier | easiest
+hard | harder | hardest
+heavy | heavier | heaviest
+long | longer | longest
+short | shorter | shortest
+interesting | more interesting | most interesting
+expensive | more expensive | most expensive
+young | younger | youngest
+more
+most
+than
+
+# 37
+cheap | cheaper | cheapest
+much | more | most
+many | more | most
+little | less | least

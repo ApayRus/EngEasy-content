@@ -1,5 +1,5 @@
 ---
-title: Ветреный осенний день (s02e08)
+title: Ветреный осенний день
 description: ''
 type: richVideo
 mediaLink: >-

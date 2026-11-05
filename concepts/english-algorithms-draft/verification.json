@@ -1,0 +1,1902 @@
+{
+  "revision": "2026-11-01",
+  "lessons": 55,
+  "newWords": 572,
+  "derivedWords": 37,
+  "derivedNumerals": 10,
+  "countingPolicy": {
+    "count": "memorised-bases-and-lexical-exceptions",
+    "derived": "Выводимые числительные, составные неопределённые формы и регулярные наречия доступны после алгоритма, но не считаются новыми основами.",
+    "irregularInflections": "Неправильные формы отмечаются отдельно от основ и открываются только в явно указанном уроке. При планировании видна дополнительная нагрузка запоминания.",
+    "explicitIrregularForms": true,
+    "load": {
+      "wordWeight": 1,
+      "contractionWeight": 0.5,
+      "target": 10,
+      "maximum": 12
+    },
+    "contractions": "Новая пара short / full входит в общий расчёт с весом 0,5, в том числе новая расшифровка знакомого сокращения. Точный повтор пары не вводится заново."
+  },
+  "contractionEntries": 42,
+  "newUses": 41,
+  "irregularFormEntries": 95,
+  "anchors": 199,
+  "reserve": 427,
+  "legacyTheoriesUnchanged": 60,
+  "scope": "Checks memorised entries, predictable word formation, explicitly introduced irregular forms, storage categories and contraction expansions in diagnostic anchors; does not parse arbitrary English syntax, validate all senses in prose, measure language coverage or validate legacy theories against the revised order.",
+  "lessonsDetail": [
+    {
+      "number": 1,
+      "id": "be-statements",
+      "newWords": 10,
+      "vocabularyLoad": 10,
+      "derivedWords": [],
+      "irregularForms": [],
+      "newIrregularSpellings": 0,
+      "newUses": 0,
+      "newContractions": 0,
+      "cumulativeWords": 10,
+      "cumulativeDerivedWords": 0,
+      "cumulativeKnowledge": 1,
+      "availableForms": 13,
+      "anchors": 3,
+      "summaryWords": 32
+    },
+    {
+      "number": 2,
+      "id": "be-transformations",
+      "newWords": 10,
+      "vocabularyLoad": 10,
+      "derivedWords": [],
+      "irregularForms": [],
+      "newIrregularSpellings": 0,
+      "newUses": 0,
+      "newContractions": 0,
+      "cumulativeWords": 20,
+      "cumulativeDerivedWords": 0,
+      "cumulativeKnowledge": 4,
+      "availableForms": 23,
+      "anchors": 3,
+      "summaryWords": 28
+    },
+    {
+      "number": 3,
+      "id": "be-contractions",
+      "newWords": 6,
+      "vocabularyLoad": 10.5,
+      "derivedWords": [],
+      "irregularForms": [],
+      "newIrregularSpellings": 0,
+      "newUses": 0,
+      "newContractions": 9,
+      "cumulativeWords": 26,
+      "cumulativeDerivedWords": 0,
+      "cumulativeKnowledge": 5,
+      "availableForms": 38,
+      "anchors": 3,
+      "summaryWords": 28
+    },
+    {
+      "number": 4,
+      "id": "indefinite-article",
+      "newWords": 12,
+      "vocabularyLoad": 12,
+      "derivedWords": [],
+      "irregularForms": [],
+      "newIrregularSpellings": 0,
+      "newUses": 0,
+      "newContractions": 0,
+      "cumulativeWords": 38,
+      "cumulativeDerivedWords": 0,
+      "cumulativeKnowledge": 8,
+      "availableForms": 50,
+      "anchors": 4,
+      "summaryWords": 26
+    },
+    {
+      "number": 5,
+      "id": "plural-regular",
+      "newWords": 12,
+      "vocabularyLoad": 12,
+      "derivedWords": [],
+      "irregularForms": [],
+      "newIrregularSpellings": 0,
+      "newUses": 0,
+      "newContractions": 0,
+      "cumulativeWords": 50,
+      "cumulativeDerivedWords": 0,
+      "cumulativeKnowledge": 9,
+      "availableForms": 80,
+      "anchors": 4,
+      "summaryWords": 34
+    },
+    {
+      "number": 6,
+      "id": "plural-irregular",
+      "newWords": 12,
+      "vocabularyLoad": 12,
+      "derivedWords": [],
+      "irregularForms": [],
+      "newIrregularSpellings": 0,
+      "newUses": 0,
+      "newContractions": 0,
+      "cumulativeWords": 62,
+      "cumulativeDerivedWords": 0,
+      "cumulativeKnowledge": 11,
+      "availableForms": 99,
+      "anchors": 3,
+      "summaryWords": 27
+    },
+    {
+      "number": 7,
+      "id": "demonstratives",
+      "newWords": 11,
+      "vocabularyLoad": 11.5,
+      "derivedWords": [],
+      "irregularForms": [],
+      "newIrregularSpellings": 0,
+      "newUses": 0,
+      "newContractions": 1,
+      "cumulativeWords": 73,
+      "cumulativeDerivedWords": 0,
+      "cumulativeKnowledge": 12,
+      "availableForms": 112,
+      "anchors": 3,
+      "summaryWords": 31
+    },
+    {
+      "number": 8,
+      "id": "definite-article",
+      "newWords": 12,
+      "vocabularyLoad": 12,
+      "derivedWords": [],
+      "irregularForms": [],
+      "newIrregularSpellings": 0,
+      "newUses": 0,
+      "newContractions": 0,
+      "cumulativeWords": 85,
+      "cumulativeDerivedWords": 0,
+      "cumulativeKnowledge": 13,
+      "availableForms": 134,
+      "anchors": 4,
+      "summaryWords": 28
+    },
+    {
+      "number": 9,
+      "id": "possessives",
+      "newWords": 11,
+      "vocabularyLoad": 11,
+      "derivedWords": [],
+      "irregularForms": [],
+      "newIrregularSpellings": 0,
+      "newUses": 0,
+      "newContractions": 0,
+      "cumulativeWords": 96,
+      "cumulativeDerivedWords": 0,
+      "cumulativeKnowledge": 14,
+      "availableForms": 149,
+      "anchors": 3,
+      "summaryWords": 27
+    },
+    {
+      "number": 10,
+      "id": "cardinal-numbers",
+      "newWords": 11,
+      "vocabularyLoad": 11,
+      "derivedWords": [],
+      "irregularForms": [],
+      "newIrregularSpellings": 0,
+      "newUses": 0,
+      "newContractions": 0,
+      "cumulativeWords": 107,
+      "cumulativeDerivedWords": 0,
+      "cumulativeKnowledge": 15,
+      "availableForms": 160,
+      "anchors": 3,
+      "summaryWords": 38
+    },
+    {
+      "number": 11,
+      "id": "cardinal-teens",
+      "newWords": 10,
+      "vocabularyLoad": 10,
+      "derivedWords": [
+        {
+          "headword": "fourteen",
+          "base": "four",
+          "rule": "numeral.cardinal.teens",
+          "partOfSpeech": "numeral"
+        },
+        {
+          "headword": "sixteen",
+          "base": "six",
+          "rule": "numeral.cardinal.teens",
+          "partOfSpeech": "numeral"
+        },
+        {
+          "headword": "seventeen",
+          "base": "seven",
+          "rule": "numeral.cardinal.teens",
+          "partOfSpeech": "numeral"
+        },
+        {
+          "headword": "nineteen",
+          "base": "nine",
+          "rule": "numeral.cardinal.teens",
+          "partOfSpeech": "numeral"
+        }
+      ],
+      "irregularForms": [],
+      "newIrregularSpellings": 0,
+      "newUses": 0,
+      "newContractions": 0,
+      "cumulativeWords": 117,
+      "cumulativeDerivedWords": 4,
+      "cumulativeKnowledge": 18,
+      "availableForms": 178,
+      "anchors": 4,
+      "summaryWords": 47
+    },
+    {
+      "number": 12,
+      "id": "cardinal-compounds",
+      "newWords": 10,
+      "vocabularyLoad": 10,
+      "derivedWords": [
+        {
+          "headword": "thirty",
+          "base": "thirteen",
+          "rule": "numeral.cardinal.tens",
+          "partOfSpeech": "numeral"
+        },
+        {
+          "headword": "fifty",
+          "base": "fifteen",
+          "rule": "numeral.cardinal.tens",
+          "partOfSpeech": "numeral"
+        },
+        {
+          "headword": "sixty",
+          "base": "sixteen",
+          "rule": "numeral.cardinal.tens",
+          "partOfSpeech": "numeral"
+        },
+        {
+          "headword": "seventy",
+          "base": "seventeen",
+          "rule": "numeral.cardinal.tens",
+          "partOfSpeech": "numeral"
+        },
+        {
+          "headword": "eighty",
+          "base": "eighteen",
+          "rule": "numeral.cardinal.tens",
+          "partOfSpeech": "numeral"
+        },
+        {
+          "headword": "ninety",
+          "base": "nineteen",
+          "rule": "numeral.cardinal.tens",
+          "partOfSpeech": "numeral"
+        }
+      ],
+      "irregularForms": [],
+      "newIrregularSpellings": 0,
+      "newUses": 0,
+      "newContractions": 0,
+      "cumulativeWords": 127,
+      "cumulativeDerivedWords": 10,
+      "cumulativeKnowledge": 22,
+      "availableForms": 198,
+      "anchors": 4,
+      "summaryWords": 52
+    },
+    {
+      "number": 13,
+      "id": "comparison-regular",
+      "newWords": 12,
+      "vocabularyLoad": 12,
+      "derivedWords": [],
+      "irregularForms": [],
+      "newIrregularSpellings": 0,
+      "newUses": 0,
+      "newContractions": 0,
+      "cumulativeWords": 139,
+      "cumulativeDerivedWords": 10,
+      "cumulativeKnowledge": 23,
+      "availableForms": 246,
+      "anchors": 4,
+      "summaryWords": 32
+    },
+    {
+      "number": 14,
+      "id": "comparison-irregular",
+      "newWords": 11,
+      "vocabularyLoad": 11,
+      "derivedWords": [],
+      "irregularForms": [],
+      "newIrregularSpellings": 0,
+      "newUses": 2,
+      "newContractions": 0,
+      "cumulativeWords": 150,
+      "cumulativeDerivedWords": 10,
+      "cumulativeKnowledge": 25,
+      "availableForms": 269,
+      "anchors": 4,
+      "summaryWords": 32
+    },
+    {
+      "number": 15,
+      "id": "connections",
+      "newWords": 12,
+      "vocabularyLoad": 12,
+      "derivedWords": [],
+      "irregularForms": [],
+      "newIrregularSpellings": 0,
+      "newUses": 0,
+      "newContractions": 0,
+      "cumulativeWords": 162,
+      "cumulativeDerivedWords": 10,
+      "cumulativeKnowledge": 28,
+      "availableForms": 282,
+      "anchors": 5,
+      "summaryWords": 27
+    },
+    {
+      "number": 16,
+      "id": "wh-questions",
+      "newWords": 9,
+      "vocabularyLoad": 10.5,
+      "derivedWords": [],
+      "irregularForms": [],
+      "newIrregularSpellings": 0,
+      "newUses": 1,
+      "newContractions": 3,
+      "cumulativeWords": 171,
+      "cumulativeDerivedWords": 10,
+      "cumulativeKnowledge": 30,
+      "availableForms": 294,
+      "anchors": 4,
+      "summaryWords": 48
+    },
+    {
+      "number": 17,
+      "id": "place",
+      "newWords": 12,
+      "vocabularyLoad": 12,
+      "derivedWords": [],
+      "irregularForms": [],
+      "newIrregularSpellings": 0,
+      "newUses": 1,
+      "newContractions": 0,
+      "cumulativeWords": 183,
+      "cumulativeDerivedWords": 10,
+      "cumulativeKnowledge": 33,
+      "availableForms": 310,
+      "anchors": 4,
+      "summaryWords": 30
+    },
+    {
+      "number": 18,
+      "id": "there",
+      "newWords": 11,
+      "vocabularyLoad": 11.5,
+      "derivedWords": [],
+      "irregularForms": [],
+      "newIrregularSpellings": 0,
+      "newUses": 1,
+      "newContractions": 1,
+      "cumulativeWords": 194,
+      "cumulativeDerivedWords": 10,
+      "cumulativeKnowledge": 38,
+      "availableForms": 326,
+      "anchors": 5,
+      "summaryWords": 46
+    },
+    {
+      "number": 19,
+      "id": "present-statements",
+      "newWords": 12,
+      "vocabularyLoad": 12,
+      "derivedWords": [],
+      "irregularForms": [],
+      "newIrregularSpellings": 0,
+      "newUses": 1,
+      "newContractions": 0,
+      "cumulativeWords": 206,
+      "cumulativeDerivedWords": 10,
+      "cumulativeKnowledge": 41,
+      "availableForms": 348,
+      "anchors": 4,
+      "summaryWords": 31
+    },
+    {
+      "number": 20,
+      "id": "present-do",
+      "newWords": 10,
+      "vocabularyLoad": 11,
+      "derivedWords": [],
+      "irregularForms": [],
+      "newIrregularSpellings": 0,
+      "newUses": 3,
+      "newContractions": 2,
+      "cumulativeWords": 216,
+      "cumulativeDerivedWords": 10,
+      "cumulativeKnowledge": 46,
+      "availableForms": 370,
+      "anchors": 3,
+      "summaryWords": 40
+    },
+    {
+      "number": 21,
+      "id": "continuous-present",
+      "newWords": 12,
+      "vocabularyLoad": 12,
+      "derivedWords": [],
+      "irregularForms": [],
+      "newIrregularSpellings": 0,
+      "newUses": 2,
+      "newContractions": 0,
+      "cumulativeWords": 228,
+      "cumulativeDerivedWords": 10,
+      "cumulativeKnowledge": 51,
+      "availableForms": 425,
+      "anchors": 3,
+      "summaryWords": 33
+    },
+    {
+      "number": 22,
+      "id": "adverb-manner",
+      "newWords": 11,
+      "vocabularyLoad": 11,
+      "derivedWords": [
+        {
+          "headword": "badly",
+          "base": "bad",
+          "rule": "adverb.manner",
+          "partOfSpeech": "adverb"
+        },
+        {
+          "headword": "happily",
+          "base": "happy",
+          "rule": "adverb.manner",
+          "partOfSpeech": "adverb"
+        },
+        {
+          "headword": "slowly",
+          "base": "slow",
+          "rule": "adverb.manner",
+          "partOfSpeech": "adverb"
+        },
+        {
+          "headword": "quickly",
+          "base": "quick",
+          "rule": "adverb.manner",
+          "partOfSpeech": "adverb"
+        },
+        {
+          "headword": "quietly",
+          "base": "quiet",
+          "rule": "adverb.manner",
+          "partOfSpeech": "adverb"
+        },
+        {
+          "headword": "carefully",
+          "base": "careful",
+          "rule": "adverb.manner",
+          "partOfSpeech": "adverb"
+        },
+        {
+          "headword": "politely",
+          "base": "polite",
+          "rule": "adverb.manner",
+          "partOfSpeech": "adverb"
+        },
+        {
+          "headword": "gently",
+          "base": "gentle",
+          "rule": "adverb.manner",
+          "partOfSpeech": "adverb"
+        }
+      ],
+      "irregularForms": [],
+      "newIrregularSpellings": 0,
+      "newUses": 2,
+      "newContractions": 0,
+      "cumulativeWords": 239,
+      "cumulativeDerivedWords": 18,
+      "cumulativeKnowledge": 52,
+      "availableForms": 450,
+      "anchors": 5,
+      "summaryWords": 35
+    },
+    {
+      "number": 23,
+      "id": "object-pronouns",
+      "newWords": 12,
+      "vocabularyLoad": 12,
+      "derivedWords": [],
+      "irregularForms": [],
+      "newIrregularSpellings": 0,
+      "newUses": 1,
+      "newContractions": 0,
+      "cumulativeWords": 251,
+      "cumulativeDerivedWords": 18,
+      "cumulativeKnowledge": 55,
+      "availableForms": 474,
+      "anchors": 4,
+      "summaryWords": 35
+    },
+    {
+      "number": 24,
+      "id": "have-statements",
+      "newWords": 12,
+      "vocabularyLoad": 12,
+      "derivedWords": [],
+      "irregularForms": [],
+      "newIrregularSpellings": 0,
+      "newUses": 0,
+      "newContractions": 0,
+      "cumulativeWords": 263,
+      "cumulativeDerivedWords": 18,
+      "cumulativeKnowledge": 58,
+      "availableForms": 497,
+      "anchors": 4,
+      "summaryWords": 30
+    },
+    {
+      "number": 25,
+      "id": "have-got",
+      "newWords": 6,
+      "vocabularyLoad": 10.5,
+      "derivedWords": [],
+      "irregularForms": [],
+      "newIrregularSpellings": 0,
+      "newUses": 0,
+      "newContractions": 9,
+      "cumulativeWords": 269,
+      "cumulativeDerivedWords": 18,
+      "cumulativeKnowledge": 59,
+      "availableForms": 515,
+      "anchors": 3,
+      "summaryWords": 32
+    },
+    {
+      "number": 26,
+      "id": "indefinite-pronouns",
+      "newWords": 11,
+      "vocabularyLoad": 11,
+      "derivedWords": [
+        {
+          "headword": "someone",
+          "base": "some + one",
+          "rule": "pronoun.indefinite.composition",
+          "partOfSpeech": "pronoun"
+        },
+        {
+          "headword": "somebody",
+          "base": "some + body",
+          "rule": "pronoun.indefinite.composition",
+          "partOfSpeech": "pronoun"
+        },
+        {
+          "headword": "something",
+          "base": "some + thing",
+          "rule": "pronoun.indefinite.composition",
+          "partOfSpeech": "pronoun"
+        },
+        {
+          "headword": "somewhere",
+          "base": "some + where",
+          "rule": "pronoun.indefinite.composition",
+          "partOfSpeech": "adverb"
+        },
+        {
+          "headword": "anyone",
+          "base": "any + one",
+          "rule": "pronoun.indefinite.composition",
+          "partOfSpeech": "pronoun"
+        },
+        {
+          "headword": "anybody",
+          "base": "any + body",
+          "rule": "pronoun.indefinite.composition",
+          "partOfSpeech": "pronoun"
+        },
+        {
+          "headword": "anything",
+          "base": "any + thing",
+          "rule": "pronoun.indefinite.composition",
+          "partOfSpeech": "pronoun"
+        },
+        {
+          "headword": "anywhere",
+          "base": "any + where",
+          "rule": "pronoun.indefinite.composition",
+          "partOfSpeech": "adverb"
+        },
+        {
+          "headword": "everyone",
+          "base": "every + one",
+          "rule": "pronoun.indefinite.composition",
+          "partOfSpeech": "pronoun"
+        },
+        {
+          "headword": "everybody",
+          "base": "every + body",
+          "rule": "pronoun.indefinite.composition",
+          "partOfSpeech": "pronoun"
+        },
+        {
+          "headword": "everything",
+          "base": "every + thing",
+          "rule": "pronoun.indefinite.composition",
+          "partOfSpeech": "pronoun"
+        },
+        {
+          "headword": "everywhere",
+          "base": "every + where",
+          "rule": "pronoun.indefinite.composition",
+          "partOfSpeech": "adverb"
+        },
+        {
+          "headword": "nobody",
+          "base": "no + body",
+          "rule": "pronoun.indefinite.composition",
+          "partOfSpeech": "pronoun"
+        },
+        {
+          "headword": "nothing",
+          "base": "no + thing",
+          "rule": "pronoun.indefinite.composition",
+          "partOfSpeech": "pronoun"
+        },
+        {
+          "headword": "nowhere",
+          "base": "no + where",
+          "rule": "pronoun.indefinite.composition",
+          "partOfSpeech": "adverb"
+        }
+      ],
+      "irregularForms": [],
+      "newIrregularSpellings": 0,
+      "newUses": 2,
+      "newContractions": 0,
+      "cumulativeWords": 280,
+      "cumulativeDerivedWords": 33,
+      "cumulativeKnowledge": 62,
+      "availableForms": 544,
+      "anchors": 4,
+      "summaryWords": 49
+    },
+    {
+      "number": 27,
+      "id": "past-regular",
+      "newWords": 12,
+      "vocabularyLoad": 12,
+      "derivedWords": [],
+      "irregularForms": [],
+      "newIrregularSpellings": 0,
+      "newUses": 2,
+      "newContractions": 0,
+      "cumulativeWords": 292,
+      "cumulativeDerivedWords": 33,
+      "cumulativeKnowledge": 65,
+      "availableForms": 592,
+      "anchors": 4,
+      "summaryWords": 32
+    },
+    {
+      "number": 28,
+      "id": "past-irregular",
+      "newWords": 10,
+      "vocabularyLoad": 10,
+      "derivedWords": [],
+      "irregularForms": [
+        {
+          "base": "be",
+          "kind": "past",
+          "form": "was were",
+          "newSpellings": [
+            "was",
+            "were"
+          ]
+        },
+        {
+          "base": "go",
+          "kind": "past",
+          "form": "went",
+          "newSpellings": [
+            "went"
+          ]
+        },
+        {
+          "base": "come",
+          "kind": "past",
+          "form": "came",
+          "newSpellings": [
+            "came"
+          ]
+        },
+        {
+          "base": "get",
+          "kind": "past",
+          "form": "got",
+          "newSpellings": []
+        },
+        {
+          "base": "put",
+          "kind": "past",
+          "form": "put",
+          "newSpellings": []
+        },
+        {
+          "base": "have",
+          "kind": "past",
+          "form": "had",
+          "newSpellings": [
+            "had"
+          ]
+        },
+        {
+          "base": "do",
+          "kind": "past",
+          "form": "did",
+          "newSpellings": [
+            "did"
+          ]
+        },
+        {
+          "base": "buy",
+          "kind": "past",
+          "form": "bought",
+          "newSpellings": [
+            "bought"
+          ]
+        },
+        {
+          "base": "bring",
+          "kind": "past",
+          "form": "brought",
+          "newSpellings": [
+            "brought"
+          ]
+        },
+        {
+          "base": "leave",
+          "kind": "past",
+          "form": "left",
+          "newSpellings": [
+            "left"
+          ]
+        },
+        {
+          "base": "lose",
+          "kind": "past",
+          "form": "lost",
+          "newSpellings": [
+            "lost"
+          ]
+        },
+        {
+          "base": "make",
+          "kind": "past",
+          "form": "made",
+          "newSpellings": [
+            "made"
+          ]
+        }
+      ],
+      "newIrregularSpellings": 11,
+      "newUses": 1,
+      "newContractions": 0,
+      "cumulativeWords": 302,
+      "cumulativeDerivedWords": 33,
+      "cumulativeKnowledge": 67,
+      "availableForms": 628,
+      "anchors": 4,
+      "summaryWords": 38
+    },
+    {
+      "number": 29,
+      "id": "past-do",
+      "newWords": 9,
+      "vocabularyLoad": 10.5,
+      "derivedWords": [],
+      "irregularForms": [
+        {
+          "base": "eat",
+          "kind": "past",
+          "form": "ate",
+          "newSpellings": [
+            "ate"
+          ]
+        },
+        {
+          "base": "drink",
+          "kind": "past",
+          "form": "drank",
+          "newSpellings": [
+            "drank"
+          ]
+        },
+        {
+          "base": "sleep",
+          "kind": "past",
+          "form": "slept",
+          "newSpellings": [
+            "slept"
+          ]
+        },
+        {
+          "base": "read",
+          "kind": "past",
+          "form": "read",
+          "newSpellings": []
+        },
+        {
+          "base": "meet",
+          "kind": "past",
+          "form": "met",
+          "newSpellings": [
+            "met"
+          ]
+        },
+        {
+          "base": "forget",
+          "kind": "past",
+          "form": "forgot",
+          "newSpellings": [
+            "forgot"
+          ]
+        }
+      ],
+      "newIrregularSpellings": 5,
+      "newUses": 2,
+      "newContractions": 3,
+      "cumulativeWords": 311,
+      "cumulativeDerivedWords": 33,
+      "cumulativeKnowledge": 72,
+      "availableForms": 656,
+      "anchors": 4,
+      "summaryWords": 33
+    },
+    {
+      "number": 30,
+      "id": "past-continuous",
+      "newWords": 11,
+      "vocabularyLoad": 11,
+      "derivedWords": [],
+      "irregularForms": [
+        {
+          "base": "see",
+          "kind": "past",
+          "form": "saw",
+          "newSpellings": [
+            "saw"
+          ]
+        },
+        {
+          "base": "hear",
+          "kind": "past",
+          "form": "heard",
+          "newSpellings": [
+            "heard"
+          ]
+        },
+        {
+          "base": "run",
+          "kind": "past",
+          "form": "ran",
+          "newSpellings": [
+            "ran"
+          ]
+        },
+        {
+          "base": "swim",
+          "kind": "past",
+          "form": "swam",
+          "newSpellings": [
+            "swam"
+          ]
+        },
+        {
+          "base": "wear",
+          "kind": "past",
+          "form": "wore",
+          "newSpellings": [
+            "wore"
+          ]
+        },
+        {
+          "base": "fall",
+          "kind": "past",
+          "form": "fell",
+          "newSpellings": [
+            "fell"
+          ]
+        },
+        {
+          "base": "break",
+          "kind": "past",
+          "form": "broke",
+          "newSpellings": [
+            "broke"
+          ]
+        },
+        {
+          "base": "hurt",
+          "kind": "past",
+          "form": "hurt",
+          "newSpellings": []
+        }
+      ],
+      "newIrregularSpellings": 7,
+      "newUses": 1,
+      "newContractions": 0,
+      "cumulativeWords": 322,
+      "cumulativeDerivedWords": 33,
+      "cumulativeKnowledge": 76,
+      "availableForms": 695,
+      "anchors": 3,
+      "summaryWords": 30
+    },
+    {
+      "number": 31,
+      "id": "negative-questions",
+      "newWords": 11,
+      "vocabularyLoad": 11,
+      "derivedWords": [
+        {
+          "headword": "wrongly",
+          "base": "wrong",
+          "rule": "adverb.manner",
+          "partOfSpeech": "adverb"
+        }
+      ],
+      "irregularForms": [
+        {
+          "base": "know",
+          "kind": "past",
+          "form": "knew",
+          "newSpellings": [
+            "knew"
+          ]
+        },
+        {
+          "base": "think",
+          "kind": "past",
+          "form": "thought",
+          "newSpellings": [
+            "thought"
+          ]
+        },
+        {
+          "base": "understand",
+          "kind": "past",
+          "form": "understood",
+          "newSpellings": [
+            "understood"
+          ]
+        },
+        {
+          "base": "write",
+          "kind": "past",
+          "form": "wrote",
+          "newSpellings": [
+            "wrote"
+          ]
+        },
+        {
+          "base": "say",
+          "kind": "past",
+          "form": "said",
+          "newSpellings": [
+            "said"
+          ]
+        },
+        {
+          "base": "tell",
+          "kind": "past",
+          "form": "told",
+          "newSpellings": [
+            "told"
+          ]
+        },
+        {
+          "base": "find",
+          "kind": "past",
+          "form": "found",
+          "newSpellings": [
+            "found"
+          ]
+        },
+        {
+          "base": "mean",
+          "kind": "past",
+          "form": "meant",
+          "newSpellings": [
+            "meant"
+          ]
+        }
+      ],
+      "newIrregularSpellings": 8,
+      "newUses": 1,
+      "newContractions": 0,
+      "cumulativeWords": 333,
+      "cumulativeDerivedWords": 34,
+      "cumulativeKnowledge": 79,
+      "availableForms": 721,
+      "anchors": 4,
+      "summaryWords": 40
+    },
+    {
+      "number": 32,
+      "id": "imperative",
+      "newWords": 10,
+      "vocabularyLoad": 10.5,
+      "derivedWords": [],
+      "irregularForms": [
+        {
+          "base": "take",
+          "kind": "past",
+          "form": "took",
+          "newSpellings": [
+            "took"
+          ]
+        },
+        {
+          "base": "give",
+          "kind": "past",
+          "form": "gave",
+          "newSpellings": [
+            "gave"
+          ]
+        },
+        {
+          "base": "sit",
+          "kind": "past",
+          "form": "sat",
+          "newSpellings": [
+            "sat"
+          ]
+        },
+        {
+          "base": "stand",
+          "kind": "past",
+          "form": "stood",
+          "newSpellings": [
+            "stood"
+          ]
+        },
+        {
+          "base": "let",
+          "kind": "past",
+          "form": "let",
+          "newSpellings": []
+        }
+      ],
+      "newIrregularSpellings": 4,
+      "newUses": 2,
+      "newContractions": 1,
+      "cumulativeWords": 343,
+      "cumulativeDerivedWords": 34,
+      "cumulativeKnowledge": 83,
+      "availableForms": 750,
+      "anchors": 4,
+      "summaryWords": 35
+    },
+    {
+      "number": 33,
+      "id": "to-infinitive",
+      "newWords": 12,
+      "vocabularyLoad": 12,
+      "derivedWords": [],
+      "irregularForms": [],
+      "newIrregularSpellings": 0,
+      "newUses": 1,
+      "newContractions": 0,
+      "cumulativeWords": 355,
+      "cumulativeDerivedWords": 34,
+      "cumulativeKnowledge": 87,
+      "availableForms": 783,
+      "anchors": 5,
+      "summaryWords": 44
+    },
+    {
+      "number": 34,
+      "id": "ing-activities",
+      "newWords": 10,
+      "vocabularyLoad": 10,
+      "derivedWords": [],
+      "irregularForms": [
+        {
+          "base": "sing",
+          "kind": "past",
+          "form": "sang",
+          "newSpellings": [
+            "sang"
+          ]
+        },
+        {
+          "base": "draw",
+          "kind": "past",
+          "form": "drew",
+          "newSpellings": [
+            "drew"
+          ]
+        },
+        {
+          "base": "drive",
+          "kind": "past",
+          "form": "drove",
+          "newSpellings": [
+            "drove"
+          ]
+        }
+      ],
+      "newIrregularSpellings": 3,
+      "newUses": 1,
+      "newContractions": 0,
+      "cumulativeWords": 365,
+      "cumulativeDerivedWords": 34,
+      "cumulativeKnowledge": 89,
+      "availableForms": 820,
+      "anchors": 3,
+      "summaryWords": 36
+    },
+    {
+      "number": 35,
+      "id": "can",
+      "newWords": 10,
+      "vocabularyLoad": 11,
+      "derivedWords": [],
+      "irregularForms": [
+        {
+          "base": "speak",
+          "kind": "past",
+          "form": "spoke",
+          "newSpellings": [
+            "spoke"
+          ]
+        },
+        {
+          "base": "hold",
+          "kind": "past",
+          "form": "held",
+          "newSpellings": [
+            "held"
+          ]
+        }
+      ],
+      "newIrregularSpellings": 2,
+      "newUses": 0,
+      "newContractions": 2,
+      "cumulativeWords": 375,
+      "cumulativeDerivedWords": 34,
+      "cumulativeKnowledge": 95,
+      "availableForms": 847,
+      "anchors": 4,
+      "summaryWords": 34
+    },
+    {
+      "number": 36,
+      "id": "will",
+      "newWords": 6,
+      "vocabularyLoad": 10.5,
+      "derivedWords": [],
+      "irregularForms": [],
+      "newIrregularSpellings": 0,
+      "newUses": 1,
+      "newContractions": 9,
+      "cumulativeWords": 381,
+      "cumulativeDerivedWords": 34,
+      "cumulativeKnowledge": 100,
+      "availableForms": 862,
+      "anchors": 4,
+      "summaryWords": 37
+    },
+    {
+      "number": 37,
+      "id": "modal-family",
+      "newWords": 11,
+      "vocabularyLoad": 12,
+      "derivedWords": [],
+      "irregularForms": [],
+      "newIrregularSpellings": 0,
+      "newUses": 0,
+      "newContractions": 2,
+      "cumulativeWords": 392,
+      "cumulativeDerivedWords": 34,
+      "cumulativeKnowledge": 101,
+      "availableForms": 878,
+      "anchors": 4,
+      "summaryWords": 32
+    },
+    {
+      "number": 38,
+      "id": "have-to",
+      "newWords": 10,
+      "vocabularyLoad": 10,
+      "derivedWords": [],
+      "irregularForms": [],
+      "newIrregularSpellings": 0,
+      "newUses": 0,
+      "newContractions": 0,
+      "cumulativeWords": 402,
+      "cumulativeDerivedWords": 34,
+      "cumulativeKnowledge": 102,
+      "availableForms": 898,
+      "anchors": 3,
+      "summaryWords": 32
+    },
+    {
+      "number": 39,
+      "id": "past-participle",
+      "newWords": 10,
+      "vocabularyLoad": 10,
+      "derivedWords": [],
+      "irregularForms": [
+        {
+          "base": "build",
+          "kind": "past",
+          "form": "built",
+          "newSpellings": [
+            "built"
+          ]
+        },
+        {
+          "base": "build",
+          "kind": "participle",
+          "form": "built",
+          "newSpellings": []
+        },
+        {
+          "base": "sell",
+          "kind": "past",
+          "form": "sold",
+          "newSpellings": [
+            "sold"
+          ]
+        },
+        {
+          "base": "sell",
+          "kind": "participle",
+          "form": "sold",
+          "newSpellings": []
+        },
+        {
+          "base": "make",
+          "kind": "participle",
+          "form": "made",
+          "newSpellings": []
+        },
+        {
+          "base": "write",
+          "kind": "participle",
+          "form": "written",
+          "newSpellings": [
+            "written"
+          ]
+        },
+        {
+          "base": "see",
+          "kind": "participle",
+          "form": "seen",
+          "newSpellings": [
+            "seen"
+          ]
+        },
+        {
+          "base": "take",
+          "kind": "participle",
+          "form": "taken",
+          "newSpellings": [
+            "taken"
+          ]
+        },
+        {
+          "base": "give",
+          "kind": "participle",
+          "form": "given",
+          "newSpellings": [
+            "given"
+          ]
+        },
+        {
+          "base": "show",
+          "kind": "participle",
+          "form": "shown",
+          "newSpellings": [
+            "shown"
+          ]
+        },
+        {
+          "base": "do",
+          "kind": "participle",
+          "form": "done",
+          "newSpellings": [
+            "done"
+          ]
+        }
+      ],
+      "newIrregularSpellings": 8,
+      "newUses": 0,
+      "newContractions": 0,
+      "cumulativeWords": 412,
+      "cumulativeDerivedWords": 34,
+      "cumulativeKnowledge": 106,
+      "availableForms": 924,
+      "anchors": 4,
+      "summaryWords": 44
+    },
+    {
+      "number": 40,
+      "id": "perfect",
+      "newWords": 10,
+      "vocabularyLoad": 10,
+      "derivedWords": [],
+      "irregularForms": [
+        {
+          "base": "be",
+          "kind": "participle",
+          "form": "been",
+          "newSpellings": [
+            "been"
+          ]
+        },
+        {
+          "base": "have",
+          "kind": "participle",
+          "form": "had",
+          "newSpellings": []
+        },
+        {
+          "base": "go",
+          "kind": "participle",
+          "form": "gone",
+          "newSpellings": [
+            "gone"
+          ]
+        },
+        {
+          "base": "come",
+          "kind": "participle",
+          "form": "come",
+          "newSpellings": []
+        },
+        {
+          "base": "get",
+          "kind": "participle",
+          "form": "got",
+          "newSpellings": []
+        },
+        {
+          "base": "put",
+          "kind": "participle",
+          "form": "put",
+          "newSpellings": []
+        },
+        {
+          "base": "lose",
+          "kind": "participle",
+          "form": "lost",
+          "newSpellings": []
+        },
+        {
+          "base": "find",
+          "kind": "participle",
+          "form": "found",
+          "newSpellings": []
+        },
+        {
+          "base": "buy",
+          "kind": "participle",
+          "form": "bought",
+          "newSpellings": []
+        },
+        {
+          "base": "bring",
+          "kind": "participle",
+          "form": "brought",
+          "newSpellings": []
+        },
+        {
+          "base": "leave",
+          "kind": "participle",
+          "form": "left",
+          "newSpellings": []
+        },
+        {
+          "base": "know",
+          "kind": "participle",
+          "form": "known",
+          "newSpellings": [
+            "known"
+          ]
+        },
+        {
+          "base": "read",
+          "kind": "participle",
+          "form": "read",
+          "newSpellings": []
+        },
+        {
+          "base": "eat",
+          "kind": "participle",
+          "form": "eaten",
+          "newSpellings": [
+            "eaten"
+          ]
+        },
+        {
+          "base": "drink",
+          "kind": "participle",
+          "form": "drunk",
+          "newSpellings": [
+            "drunk"
+          ]
+        }
+      ],
+      "newIrregularSpellings": 5,
+      "newUses": 0,
+      "newContractions": 0,
+      "cumulativeWords": 422,
+      "cumulativeDerivedWords": 34,
+      "cumulativeKnowledge": 110,
+      "availableForms": 948,
+      "anchors": 4,
+      "summaryWords": 38
+    },
+    {
+      "number": 41,
+      "id": "duration",
+      "newWords": 10,
+      "vocabularyLoad": 10,
+      "derivedWords": [],
+      "irregularForms": [
+        {
+          "base": "keep",
+          "kind": "past",
+          "form": "kept",
+          "newSpellings": [
+            "kept"
+          ]
+        },
+        {
+          "base": "keep",
+          "kind": "participle",
+          "form": "kept",
+          "newSpellings": []
+        },
+        {
+          "base": "think",
+          "kind": "participle",
+          "form": "thought",
+          "newSpellings": []
+        },
+        {
+          "base": "say",
+          "kind": "participle",
+          "form": "said",
+          "newSpellings": []
+        },
+        {
+          "base": "tell",
+          "kind": "participle",
+          "form": "told",
+          "newSpellings": []
+        },
+        {
+          "base": "hear",
+          "kind": "participle",
+          "form": "heard",
+          "newSpellings": []
+        },
+        {
+          "base": "understand",
+          "kind": "participle",
+          "form": "understood",
+          "newSpellings": []
+        },
+        {
+          "base": "sleep",
+          "kind": "participle",
+          "form": "slept",
+          "newSpellings": []
+        }
+      ],
+      "newIrregularSpellings": 1,
+      "newUses": 2,
+      "newContractions": 0,
+      "cumulativeWords": 432,
+      "cumulativeDerivedWords": 34,
+      "cumulativeKnowledge": 111,
+      "availableForms": 971,
+      "anchors": 4,
+      "summaryWords": 39
+    },
+    {
+      "number": 42,
+      "id": "going-to",
+      "newWords": 10,
+      "vocabularyLoad": 10,
+      "derivedWords": [],
+      "irregularForms": [
+        {
+          "base": "send",
+          "kind": "past",
+          "form": "sent",
+          "newSpellings": [
+            "sent"
+          ]
+        },
+        {
+          "base": "send",
+          "kind": "participle",
+          "form": "sent",
+          "newSpellings": []
+        },
+        {
+          "base": "run",
+          "kind": "participle",
+          "form": "run",
+          "newSpellings": []
+        },
+        {
+          "base": "sit",
+          "kind": "participle",
+          "form": "sat",
+          "newSpellings": []
+        },
+        {
+          "base": "stand",
+          "kind": "participle",
+          "form": "stood",
+          "newSpellings": []
+        },
+        {
+          "base": "let",
+          "kind": "participle",
+          "form": "let",
+          "newSpellings": []
+        }
+      ],
+      "newIrregularSpellings": 1,
+      "newUses": 0,
+      "newContractions": 0,
+      "cumulativeWords": 442,
+      "cumulativeDerivedWords": 34,
+      "cumulativeKnowledge": 114,
+      "availableForms": 1005,
+      "anchors": 3,
+      "summaryWords": 37
+    },
+    {
+      "number": 43,
+      "id": "real-conditions",
+      "newWords": 10,
+      "vocabularyLoad": 10,
+      "derivedWords": [],
+      "irregularForms": [
+        {
+          "base": "swim",
+          "kind": "participle",
+          "form": "swum",
+          "newSpellings": [
+            "swum"
+          ]
+        },
+        {
+          "base": "wear",
+          "kind": "participle",
+          "form": "worn",
+          "newSpellings": [
+            "worn"
+          ]
+        },
+        {
+          "base": "sing",
+          "kind": "participle",
+          "form": "sung",
+          "newSpellings": [
+            "sung"
+          ]
+        },
+        {
+          "base": "draw",
+          "kind": "participle",
+          "form": "drawn",
+          "newSpellings": [
+            "drawn"
+          ]
+        },
+        {
+          "base": "drive",
+          "kind": "participle",
+          "form": "driven",
+          "newSpellings": [
+            "driven"
+          ]
+        },
+        {
+          "base": "speak",
+          "kind": "participle",
+          "form": "spoken",
+          "newSpellings": [
+            "spoken"
+          ]
+        },
+        {
+          "base": "hold",
+          "kind": "participle",
+          "form": "held",
+          "newSpellings": []
+        },
+        {
+          "base": "hurt",
+          "kind": "participle",
+          "form": "hurt",
+          "newSpellings": []
+        }
+      ],
+      "newIrregularSpellings": 6,
+      "newUses": 1,
+      "newContractions": 0,
+      "cumulativeWords": 452,
+      "cumulativeDerivedWords": 34,
+      "cumulativeKnowledge": 116,
+      "availableForms": 1033,
+      "anchors": 4,
+      "summaryWords": 34
+    },
+    {
+      "number": 44,
+      "id": "ordinal-numbers",
+      "newWords": 10,
+      "vocabularyLoad": 10,
+      "derivedWords": [],
+      "irregularForms": [],
+      "newIrregularSpellings": 0,
+      "newUses": 0,
+      "newContractions": 0,
+      "cumulativeWords": 462,
+      "cumulativeDerivedWords": 34,
+      "cumulativeKnowledge": 118,
+      "availableForms": 1071,
+      "anchors": 3,
+      "summaryWords": 39
+    },
+    {
+      "number": 45,
+      "id": "time-prepositions",
+      "newWords": 10,
+      "vocabularyLoad": 10,
+      "derivedWords": [],
+      "irregularForms": [],
+      "newIrregularSpellings": 0,
+      "newUses": 0,
+      "newContractions": 0,
+      "cumulativeWords": 472,
+      "cumulativeDerivedWords": 34,
+      "cumulativeKnowledge": 119,
+      "availableForms": 1089,
+      "anchors": 4,
+      "summaryWords": 32
+    },
+    {
+      "number": 46,
+      "id": "quantity",
+      "newWords": 10,
+      "vocabularyLoad": 10,
+      "derivedWords": [],
+      "irregularForms": [],
+      "newIrregularSpellings": 0,
+      "newUses": 0,
+      "newContractions": 0,
+      "cumulativeWords": 482,
+      "cumulativeDerivedWords": 34,
+      "cumulativeKnowledge": 122,
+      "availableForms": 1103,
+      "anchors": 3,
+      "summaryWords": 39
+    },
+    {
+      "number": 47,
+      "id": "degree-limits",
+      "newWords": 10,
+      "vocabularyLoad": 10,
+      "derivedWords": [],
+      "irregularForms": [],
+      "newIrregularSpellings": 0,
+      "newUses": 3,
+      "newContractions": 0,
+      "cumulativeWords": 492,
+      "cumulativeDerivedWords": 34,
+      "cumulativeKnowledge": 123,
+      "availableForms": 1133,
+      "anchors": 3,
+      "summaryWords": 33
+    },
+    {
+      "number": 48,
+      "id": "likeness",
+      "newWords": 10,
+      "vocabularyLoad": 10,
+      "derivedWords": [
+        {
+          "headword": "normally",
+          "base": "normal",
+          "rule": "adverb.manner",
+          "partOfSpeech": "adverb"
+        }
+      ],
+      "irregularForms": [],
+      "newIrregularSpellings": 0,
+      "newUses": 2,
+      "newContractions": 0,
+      "cumulativeWords": 502,
+      "cumulativeDerivedWords": 35,
+      "cumulativeKnowledge": 126,
+      "availableForms": 1153,
+      "anchors": 3,
+      "summaryWords": 34
+    },
+    {
+      "number": 49,
+      "id": "noun-compounds",
+      "newWords": 10,
+      "vocabularyLoad": 10,
+      "derivedWords": [],
+      "irregularForms": [],
+      "newIrregularSpellings": 0,
+      "newUses": 0,
+      "newContractions": 0,
+      "cumulativeWords": 512,
+      "cumulativeDerivedWords": 35,
+      "cumulativeKnowledge": 128,
+      "availableForms": 1173,
+      "anchors": 3,
+      "summaryWords": 39
+    },
+    {
+      "number": 50,
+      "id": "possessive-s",
+      "newWords": 10,
+      "vocabularyLoad": 10,
+      "derivedWords": [],
+      "irregularForms": [],
+      "newIrregularSpellings": 0,
+      "newUses": 0,
+      "newContractions": 0,
+      "cumulativeWords": 522,
+      "cumulativeDerivedWords": 35,
+      "cumulativeKnowledge": 130,
+      "availableForms": 1499,
+      "anchors": 3,
+      "summaryWords": 30
+    },
+    {
+      "number": 51,
+      "id": "thought-clauses",
+      "newWords": 10,
+      "vocabularyLoad": 10,
+      "derivedWords": [
+        {
+          "headword": "honestly",
+          "base": "honest",
+          "rule": "adverb.manner",
+          "partOfSpeech": "adverb"
+        }
+      ],
+      "irregularForms": [
+        {
+          "base": "mean",
+          "kind": "participle",
+          "form": "meant",
+          "newSpellings": []
+        },
+        {
+          "base": "feel",
+          "kind": "participle",
+          "form": "felt",
+          "newSpellings": [
+            "felt"
+          ]
+        },
+        {
+          "base": "feel",
+          "kind": "past",
+          "form": "felt",
+          "newSpellings": []
+        }
+      ],
+      "newIrregularSpellings": 1,
+      "newUses": 1,
+      "newContractions": 0,
+      "cumulativeWords": 532,
+      "cumulativeDerivedWords": 36,
+      "cumulativeKnowledge": 131,
+      "availableForms": 1531,
+      "anchors": 3,
+      "summaryWords": 39
+    },
+    {
+      "number": 52,
+      "id": "relative-clauses",
+      "newWords": 10,
+      "vocabularyLoad": 10,
+      "derivedWords": [],
+      "irregularForms": [],
+      "newIrregularSpellings": 0,
+      "newUses": 1,
+      "newContractions": 0,
+      "cumulativeWords": 542,
+      "cumulativeDerivedWords": 36,
+      "cumulativeKnowledge": 132,
+      "availableForms": 1571,
+      "anchors": 3,
+      "summaryWords": 36
+    },
+    {
+      "number": 53,
+      "id": "possessive-independent",
+      "newWords": 10,
+      "vocabularyLoad": 10,
+      "derivedWords": [
+        {
+          "headword": "nicely",
+          "base": "nice",
+          "rule": "adverb.manner",
+          "partOfSpeech": "adverb"
+        }
+      ],
+      "irregularForms": [],
+      "newIrregularSpellings": 0,
+      "newUses": 1,
+      "newContractions": 0,
+      "cumulativeWords": 552,
+      "cumulativeDerivedWords": 37,
+      "cumulativeKnowledge": 133,
+      "availableForms": 1615,
+      "anchors": 3,
+      "summaryWords": 31
+    },
+    {
+      "number": 54,
+      "id": "one-substitute",
+      "newWords": 10,
+      "vocabularyLoad": 10,
+      "derivedWords": [],
+      "irregularForms": [],
+      "newIrregularSpellings": 0,
+      "newUses": 1,
+      "newContractions": 0,
+      "cumulativeWords": 562,
+      "cumulativeDerivedWords": 37,
+      "cumulativeKnowledge": 134,
+      "availableForms": 1640,
+      "anchors": 3,
+      "summaryWords": 28
+    },
+    {
+      "number": 55,
+      "id": "reflexives",
+      "newWords": 10,
+      "vocabularyLoad": 10,
+      "derivedWords": [],
+      "irregularForms": [],
+      "newIrregularSpellings": 0,
+      "newUses": 1,
+      "newContractions": 0,
+      "cumulativeWords": 572,
+      "cumulativeDerivedWords": 37,
+      "cumulativeKnowledge": 135,
+      "availableForms": 1688,
+      "anchors": 3,
+      "summaryWords": 31
+    }
+  ],
+  "totalVocabularyLoad": 593,
+  "maximumLessonLoad": 12
+}

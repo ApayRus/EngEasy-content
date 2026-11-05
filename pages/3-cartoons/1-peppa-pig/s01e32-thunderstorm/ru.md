@@ -1,5 +1,5 @@
 ---
-title: "Гроза. (s01e32)"
+title: "Гроза."
 description: "Пеппа и Джордж узнают о грозах.\n"
 mediaLink: "https://archive.org/download/peppa-pig-all-episodes/s01e32-thunderstorm.mp4"
 ---

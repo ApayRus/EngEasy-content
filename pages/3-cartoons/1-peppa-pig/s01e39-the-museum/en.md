@@ -1,5 +1,5 @@
 ---
-title: "The Museum (s01e39)"
+title: "1.39. The Museum"
 description: "The family go to the museum."
 mediaLink: "https://archive.org/download/peppa-pig-all-episodes/s01e39-the-museum.mp4"
 peaksLink: "https://archive.org/download/peppa-pig-all-episodes/s01e39-the-museum.json"

@@ -1,0 +1,76 @@
+{
+  "sourceFile": "plan.json",
+  "sha256": "a98c2932c04c7e97df86ea13223c4e334a358939cbaaea1dbb7908b8b6544ff7",
+  "dictionarySha256": "d58050459170038aabe6f4b1eb9c5d67d7899dfca74a0821ef30e72d9f420b56",
+  "lesson": 12,
+  "id": "present",
+  "title": "I work. She works: обычные действия",
+  "knowledge": {
+    "before": {
+      "grammar": [
+        "be",
+        "be-questions",
+        "articles",
+        "demonstratives",
+        "connections",
+        "place"
+      ],
+      "morphology": [
+        "be-contractions",
+        "plural-regular",
+        "noun.plural",
+        "plural-irregular",
+        "possessives",
+        "numbers"
+      ]
+    },
+    "added": {
+      "grammar": [
+        "present"
+      ],
+      "morphology": [
+        "verb.present.singular.third"
+      ]
+    },
+    "cumulative": {
+      "grammar": [
+        "be",
+        "be-questions",
+        "articles",
+        "demonstratives",
+        "connections",
+        "place",
+        "present"
+      ],
+      "morphology": [
+        "be-contractions",
+        "plural-regular",
+        "noun.plural",
+        "plural-irregular",
+        "possessives",
+        "numbers",
+        "verb.present.singular.third"
+      ]
+    }
+  },
+  "introductions": {
+    "grammar": {
+      "be": 1,
+      "be-questions": 2,
+      "articles": 4,
+      "demonstratives": 7,
+      "connections": 10,
+      "place": 11,
+      "present": 12
+    },
+    "morphology": {
+      "be-contractions": 3,
+      "plural-regular": 5,
+      "noun.plural": 5,
+      "plural-irregular": 6,
+      "possessives": 8,
+      "numbers": 9,
+      "verb.present.singular.third": 12
+    }
+  }
+}

@@ -7,11 +7,8 @@ forms:
     name: definite article
 ---
 
-# 6
+# 4
 
 a |
 an |
-
-# 9
-
- | the
+| the

@@ -1,6 +1,6 @@
 ---
 type: richVideo
-title: The Playgroup (s01e06)
+title: 1.6. The Playgroup
 description: >-
   Today is George's first day at playgroup, although Peppa is hesitant at first
   because of his age. He soon gets introduced to everybody and shows his

@@ -1,5 +1,5 @@
 ---
-title: Mr. Scarecrow (s02e07)
+title: 2.7. Mr. Scarecrow
 description: ''
 type: richVideo
 mediaLink: 'https://archive.org/download/peppa-pig-all-episodes/s02e07-mr-scarecrow.mp4'

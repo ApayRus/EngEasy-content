@@ -1,6 +1,6 @@
 ---
 type: richVideo
-title: Mr Dinosaur Is Lost (s01e02)
+title: 1.2. Mr Dinosaur Is Lost
 description: >-
   George is distraught as he has lost his favourite toy, Mr. Dinosaur. The rest
   of the family look for it.

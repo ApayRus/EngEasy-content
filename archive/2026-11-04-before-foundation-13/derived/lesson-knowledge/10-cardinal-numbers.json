@@ -1,0 +1,78 @@
+{
+  "generatedAt": "2026-11-02T10:19:34.021Z",
+  "lesson": 10,
+  "slug": "10-cardinal-numbers",
+  "path": [
+    "course",
+    "cardinal-numbers"
+  ],
+  "sourceFile": "content/pages/1-course/10-cardinal-numbers/en.md",
+  "grammarIntroductions": {
+    "be.present.statement": 1,
+    "be.present.question": 2,
+    "be.present.negative": 2,
+    "answer.be": 2,
+    "be.present.contraction": 3,
+    "article.indefinite": 4,
+    "noun.singular": 4,
+    "adjective.beforeNoun": 4,
+    "noun.plural.regular": 5,
+    "noun.plural.irregular": 6,
+    "noun.pluralOnly": 6,
+    "demonstrative.number": 7,
+    "article.definite": 8,
+    "pronoun.possessiveAdjective": 9,
+    "numeral.cardinal": 10
+  },
+  "sentenceCount": 81,
+  "knowledge": {
+    "added": {
+      "grammar": [
+        "numeral.cardinal"
+      ],
+      "morphology": [
+        "numeral.cardinal"
+      ]
+    },
+    "cumulative": {
+      "grammar": [
+        "be.present.statement",
+        "be.present.question",
+        "be.present.negative",
+        "answer.be",
+        "be.present.contraction",
+        "article.indefinite",
+        "noun.singular",
+        "adjective.beforeNoun",
+        "noun.plural.regular",
+        "noun.plural.irregular",
+        "noun.pluralOnly",
+        "demonstrative.number",
+        "article.definite",
+        "pronoun.possessiveAdjective",
+        "numeral.cardinal"
+      ],
+      "morphology": [
+        "verbBe.base",
+        "verbBe.present.singular.first",
+        "verbBe.present.singular.second",
+        "verbBe.present.singular.third",
+        "verbBe.present.plural",
+        "pronoun.subject",
+        "adjective.base",
+        "interjection.base",
+        "adverb.base",
+        "contraction.short",
+        "contraction.full",
+        "article.indefinite",
+        "noun.singular",
+        "noun.plural",
+        "demonstrative.singular",
+        "demonstrative.plural",
+        "article.definite",
+        "pronoun.possessiveAdjective",
+        "numeral.cardinal"
+      ]
+    }
+  }
+}

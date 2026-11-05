@@ -1,0 +1,89 @@
+{
+  "oldLessons": [
+    "1-be-statements",
+    "2-be-transformations",
+    "3-be-contractions",
+    "4-indefinite-article",
+    "5-plural-regular",
+    "6-plural-irregular",
+    "7-demonstratives",
+    "8-definite-article",
+    "9-possessives",
+    "10-cardinal-numbers",
+    "11-cardinal-teens",
+    "12-cardinal-compounds",
+    "13-comparison-regular",
+    "14-comparison-irregular",
+    "15-connections",
+    "16-wh-questions",
+    "17-place",
+    "18-there",
+    "19-present-statements",
+    "20-present-do",
+    "21-continuous-present",
+    "22-adverb-manner",
+    "23-object-pronouns",
+    "24-have-statements",
+    "25-have-got",
+    "26-indefinite-pronouns",
+    "27-past-regular",
+    "28-past-irregular",
+    "29-past-do",
+    "30-past-continuous"
+  ],
+  "newLessons": [
+    {
+      "slug": "1-be",
+      "sha256": "4eb985ea487448c20b6e0d64da99fe938375f549516c65da3e482cbb7a331f62"
+    },
+    {
+      "slug": "2-be-questions",
+      "sha256": "035e4b12ffabd1aa2eed7176f432d8c32c7866e2ff419b77dc7fac5664407319"
+    },
+    {
+      "slug": "3-be-contractions",
+      "sha256": "634e5eca13613700d0a384e86779dfa3980f459b7c58e829adafab29bd604e1c"
+    },
+    {
+      "slug": "4-articles",
+      "sha256": "c1f0d0f4d1e82bb0909ab92945172d02554c379519a01f636fd653fe871866d7"
+    },
+    {
+      "slug": "5-plural-regular",
+      "sha256": "09ad5deacfee79ae223a43ddd4a36e6809f5f9e05bd97acc35a6c4ddafc588bb"
+    },
+    {
+      "slug": "6-plural-irregular",
+      "sha256": "f63df75c384dc6342e8d60db11e268038342c85c85e682b1026aecd162952db5"
+    },
+    {
+      "slug": "7-demonstratives",
+      "sha256": "22d8cecf8c8553661f92b934c65b9c8f2f2d5feeb395a8c3513614824e0a56a7"
+    },
+    {
+      "slug": "8-possessives",
+      "sha256": "5f07fde3512b62420e96a70b30821d3b4e91082771a1de1e8bd1667f065dbf5a"
+    },
+    {
+      "slug": "9-numbers",
+      "sha256": "01b3a6dd5b67399913c35aeeb928615c8447163de04be29dc5ed4ffbfaedd948"
+    },
+    {
+      "slug": "10-connections",
+      "sha256": "1f82f4f0f828550a2ea322a9101cbf078043912e905630c60c55eba315fb5027"
+    },
+    {
+      "slug": "11-place",
+      "sha256": "eb5a31fb6c974743929cd19ce1fdaf60120e07147a47f75cf6f2f0c19cfd59f8"
+    },
+    {
+      "slug": "12-present",
+      "sha256": "f7771edf1deb46657ab4bca8a67d0a92c63ac3ca80aa9969b9f79b1bcf09cb48"
+    },
+    {
+      "slug": "13-present-do",
+      "sha256": "4bad8767df84c1ef9e299b77662a2289b28db4d1235db9f7c7fe3555dcddf32c"
+    }
+  ],
+  "source": "content/concepts/english-foundation-2026-11-04/pilot/content"
+}

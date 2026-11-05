@@ -1,0 +1,573 @@
+{
+  "date": "2026-11-01",
+  "verdict": "targeted-revision-before-bulk-generation",
+  "scope": "Редакторская оценка сочетания правила и слов. План и рабочие уроки не изменяются; пробные фразы не являются готовыми упражнениями.",
+  "lessons": [
+    {
+      "number": 1,
+      "status": "keep",
+      "note": "Хороший минимальный старт. Разнообразие здесь ограничено намеренно; не добирать сотню строк механическим перебором.",
+      "probes": [
+        "We are small. They are big.",
+        "He is big. She is small."
+      ]
+    },
+    {
+      "number": 2,
+      "status": "keep",
+      "note": "Слова поддерживают вопросы, отрицания и короткие ответы; цвета дают наглядные ситуации.",
+      "probes": [
+        "Are you happy? Yes, I am.",
+        "Is it green? No, it is red."
+      ]
+    },
+    {
+      "number": 3,
+      "status": "keep",
+      "note": "Состояния и эмоции хорошо сочетаются с сокращениями. В дальнейшем полезно добавить hungry, не вытесняя весь набор.",
+      "probes": [
+        "You're tired. I'm ready.",
+        "He isn't angry. He's sad."
+      ]
+    },
+    {
+      "number": 4,
+      "status": "keep",
+      "note": "Люди и конкретные предметы раскрывают a / an без сложных контекстов.",
+      "probes": [
+        "She is a doctor. He is a teacher.",
+        "It is an egg. It is a small egg."
+      ]
+    },
+    {
+      "number": 5,
+      "status": "keep",
+      "note": "Низкий ранг shelf / knife оправдан разными моделями числа. Сохранять исключения, не заменять все слова по частоте.",
+      "probes": [
+        "It is a box. They are boxes.",
+        "It is a battery. They are batteries."
+      ]
+    },
+    {
+      "number": 6,
+      "status": "keep",
+      "note": "Слова действительно раскрывают особые формы и затем многократно возвращаются. Не требуется одинаково много упражнений на sheep и people.",
+      "probes": [
+        "She is a woman. They are women.",
+        "It is a mouse. They are mice."
+      ]
+    },
+    {
+      "number": 7,
+      "status": "keep",
+      "note": "Указатели и пары признаков пригодны для множества сочетаний с предыдущими существительными.",
+      "probes": [
+        "This is a new watch. Those watches are old.",
+        "That bag is big. These bags are small."
+      ]
+    },
+    {
+      "number": 8,
+      "status": "keep",
+      "note": "Обстановка дома даёт постоянную опору для the, места и последующих действий.",
+      "probes": [
+        "It is a kitchen. The kitchen is small.",
+        "It is a house. The windows are big."
+      ]
+    },
+    {
+      "number": 9,
+      "status": "keep",
+      "note": "Семья и принадлежность удачно поддерживают и правило, и последующую практику.",
+      "probes": [
+        "This is our house. Our kitchen is small.",
+        "Her father is a doctor. His brother is a student."
+      ]
+    },
+    {
+      "number": 10,
+      "status": "keep",
+      "note": "Согласованный числовой старт. Zero — отдельная основа, а не предсказуемая форма.",
+      "probes": [
+        "My two sisters are happy.",
+        "These two bags are big. Those three boxes are small."
+      ]
+    },
+    {
+      "number": 11,
+      "status": "keep",
+      "note": "Утверждённый набор исключений и единиц времени подходит; производные не добавляются в новые слова.",
+      "probes": [
+        "My sister is eighteen years old.",
+        "Sixteen hours. Nineteen minutes."
+      ]
+    },
+    {
+      "number": 12,
+      "status": "keep",
+      "note": "Набор раскрывает единый алгоритм и даёт полезные слова времени и количества. Миллиард не нужно часто повторять в упражнениях.",
+      "probes": [
+        "Thirteen, thirty. Fifteen, fifty.",
+        "The number is five thousand sixty-two."
+      ]
+    },
+    {
+      "number": 13,
+      "status": "tune",
+      "note": "Сильный набор для разных способов сравнения. Рассмотреть young: он даст естественное сравнение родственников, а не только предметов.",
+      "probes": [
+        "This bag is cheaper than that bag.",
+        "This is the most interesting book."
+      ]
+    },
+    {
+      "number": 14,
+      "status": "keep",
+      "note": "Исключения и дополнительные определители дают достаточно сочетаний. Enough / other можно раскрывать и в повторении, не требуя полного обзора сейчас.",
+      "probes": [
+        "This bag is worse than that bag.",
+        "These rooms are different. This is my favourite room."
+      ]
+    },
+    {
+      "number": 15,
+      "status": "keep",
+      "note": "Связки и усилители повышают связность всех следующих фраз. Не считать too здесь автоматически изученным в значении «слишком».",
+      "probes": [
+        "The room is small, but the windows are big.",
+        "My sister is ready, so she is happy."
+      ]
+    },
+    {
+      "number": 16,
+      "status": "tune",
+      "note": "Большинство вопросов обеспечено ответами; для where и when пока мало средств ответа. Рассмотреть ранние here / today и более раннее name.",
+      "probes": [
+        "Who is that woman? She is my mother.",
+        "What is this? It is a watch."
+      ]
+    },
+    {
+      "number": 17,
+      "status": "revise",
+      "note": "Сами предлоги подходят. Но from отсутствует во всём плане, а park / shop / street / city / office недоступны; расширить опору для последующего go / live / work.",
+      "probes": [
+        "Where is my key? It is under the book.",
+        "My brother is at school. My mother is at home."
+      ]
+    },
+    {
+      "number": 18,
+      "status": "tune",
+      "note": "Предметы подходят there is / are. Рассмотреть более раннюю часть пищевой лексики и of в a cup of water, не откладывая весь ресурс до 38–45.",
+      "probes": [
+        "There is a sofa near the window.",
+        "There are two cups on the table."
+      ]
+    },
+    {
+      "number": 19,
+      "status": "tune",
+      "note": "Глаголы отобраны удачно, но eat / drink долго опираются на небольшой набор apple / egg / fish / water. Полезен перенос части еды и напитков в близкие уроки, а не замена этих глаголов.",
+      "probes": [
+        "My sister likes apples. My brother likes eggs.",
+        "We sometimes drink water at school."
+      ]
+    },
+    {
+      "number": 20,
+      "status": "tune",
+      "note": "Полезные частые глаголы. Для learn / read / write добавить доступные опоры English / word / message; сейчас их нет в плане.",
+      "probes": [
+        "Does your brother work here? No, he doesn't.",
+        "I don't understand. Does she know?"
+      ]
+    },
+    {
+      "number": 21,
+      "status": "revise",
+      "note": "Действия подходят Continuous. Cook уже сочетается с eggs / fish, но более ранняя еда разнообразит кухню. Возможный перенос today к вопросительным словам даст один слот.",
+      "probes": [
+        "My father is cooking eggs.",
+        "Is she carrying the bag? No, she is washing the cups."
+      ]
+    },
+    {
+      "number": 22,
+      "status": "tune",
+      "note": "Объектные местоимения отлично работают с уже известными know / see / help. Put было бы полезной новой опорой; give с двумя дополнениями полностью раскрывается только в 31-м.",
+      "probes": [
+        "He makes a table. We help him.",
+        "We know them. They help us."
+      ]
+    },
+    {
+      "number": 23,
+      "status": "keep",
+      "note": "Посессивные предложения с семьёй, питомцами и личными вещами естественны и разнообразны.",
+      "probes": [
+        "My brother has a dog. I have a cat.",
+        "Does your sister have a computer?"
+      ]
+    },
+    {
+      "number": 24,
+      "status": "tune",
+      "note": "Объекты хорошо подходят have got. Name полезнее раньше; have got — конструкция, а не обычная словарная лексема для прямого экспорта в {new|construction}.",
+      "probes": [
+        "I've got a new phone. Have you got a phone?",
+        "She's got a bike. Her brother hasn't got a bike."
+      ]
+    },
+    {
+      "number": 25,
+      "status": "revise",
+      "note": "Согласовать с новой политикой: если вводим алгоритм some / any / every / no + компоненты, часть форм должна быть производной. Somewhere сейчас в резерве, thing как самостоятельного слова вообще нет. Явно определить корни, исключения и допустимые производные.",
+      "probes": [
+        "Someone is at the door.",
+        "I don't know anything. Does anyone know?"
+      ]
+    },
+    {
+      "number": 26,
+      "status": "keep",
+      "note": "Правильные глаголы применимы к знакомым людям и вещам. Hope / try не обязательно исчерпывать в этом уроке: дополнения с to будут в 32-м.",
+      "probes": [
+        "My sister visited her friend yesterday.",
+        "I used the computer. She cleaned the kitchen."
+      ]
+    },
+    {
+      "number": 27,
+      "status": "tune",
+      "note": "Сильные частые глаголы. Добавить put; раньше явно разрешить направление с to и наречное go home, чтобы не запирать движение до 41-го.",
+      "probes": [
+        "He bought a book. He forgot it at school.",
+        "My sister came here yesterday."
+      ]
+    },
+    {
+      "number": 28,
+      "status": "keep",
+      "note": "Маркеры и remember / meet помогают строить короткие рассказы и реальные вопросы о прошлом.",
+      "probes": [
+        "Did you meet her yesterday? No, I didn't.",
+        "Were you at home? Yes, I was."
+      ]
+    },
+    {
+      "number": 29,
+      "status": "tune",
+      "note": "Push / pull / drop уже продуктивны. Для hurt доступны foot / tooth из 6-го: не считать его заблокированным. Более ранние head / hand расширят выбор. Для press перенести button из 48-го либо явно раскрыть key как клавишу. Не уходить в насилие ради hit.",
+      "probes": [
+        "I was carrying a box when I dropped it on my foot.",
+        "He was shaking because he was afraid."
+      ]
+    },
+    {
+      "number": 30,
+      "status": "tune",
+      "note": "Слова подходят реакциям и коротким вопросам. Either / neither в этих фразах не просто quantifier; уточнить функцию. Не увеличивать объём за счёт таблицы всех вспомогательных.",
+      "probes": [
+        "Isn't this your bag? Yes, it is.",
+        "I don't like this book. Neither do I."
+      ]
+    },
+    {
+      "number": 31,
+      "status": "tune",
+      "note": "Слова команд продуктивны. To впервые используется как предлог перед получателем, а в данных помечено infinitiveMarker. Сюда естественно встроить up / down / back / out после согласованного переноса других слов.",
+      "probes": [
+        "Show me your picture.",
+        "Don't close the window. Let's wait."
+      ]
+    },
+    {
+      "number": 32,
+      "status": "tune",
+      "note": "Набор поддерживает несколько моделей инфинитива. About даст talk about / ask about; English позволит speak English без неестественного запрета. Не выводить общее правило для любого первого глагола.",
+      "probes": [
+        "I want to talk to you.",
+        "She asked him to wait."
+      ]
+    },
+    {
+      "number": 33,
+      "status": "tune",
+      "note": "Действия хорошо сочетаются с -ing. Для watch полезно TV или film, которых в плане нет. Не добавлять новые значения watch молча.",
+      "probes": [
+        "I enjoy drawing. My sister enjoys painting.",
+        "She cleans the table before cooking."
+      ]
+    },
+    {
+      "number": 34,
+      "status": "tune",
+      "note": "Music / song / game связаны со знакомыми sing / dance / play. Для пары fast / slow уточнить доступность slowly: обычное -ly пока только в 52-м.",
+      "probes": [
+        "Can you sing? I can sing, but I can't dance.",
+        "Could you help me with this game, please?"
+      ]
+    },
+    {
+      "number": 35,
+      "status": "tune",
+      "note": "Временные маркеры и promise подходят. Проверить later относительно late и сравнительного алгоритма; next week требует правильной функции next, не только ярлыка adverb.",
+      "probes": [
+        "I'll help you tomorrow. I promise.",
+        "Would you like to play this game?"
+      ]
+    },
+    {
+      "number": 36,
+      "status": "keep",
+      "note": "Советы, безопасность и возможность дают естественное применение прилагательным и rest.",
+      "probes": [
+        "You should rest because you are tired.",
+        "You mustn't play with that knife."
+      ]
+    },
+    {
+      "number": 37,
+      "status": "keep",
+      "note": "Набор применим к работе, здоровью и задачам. Родственные функции for / to не должны неявно появляться из русского перевода.",
+      "probes": [
+        "I have to check the computer.",
+        "I have to be at the hospital."
+      ]
+    },
+    {
+      "number": 38,
+      "status": "tune",
+      "note": "Материалы и переходные глаголы удачно раскрывают пассив. Но of слишком полезен для первого появления только здесь; made of может стать новым употреблением уже знакомого слова.",
+      "probes": [
+        "The door is made of wood.",
+        "The car was sold yesterday."
+      ]
+    },
+    {
+      "number": 39,
+      "status": "keep",
+      "note": "Сильное сочетание времени и маркеров. Живые ситуации есть на прежних словах; не требовать Perfect только по наличию маркера.",
+      "probes": [
+        "Have you ever lost your keys?",
+        "I have lost my key. I can't open the door."
+      ]
+    },
+    {
+      "number": 40,
+      "status": "tune",
+      "note": "Keep / stay / problem дают хорошие длительные ситуации. For нужен раньше как минимум для This is for you; здесь оставить новым временное употребление. Adult / age менее продуктивны для самой длительности, их можно обменять на более нужные слова.",
+      "probes": [
+        "We have had this problem for two weeks.",
+        "I have kept this picture for five years."
+      ]
+    },
+    {
+      "number": 41,
+      "status": "keep",
+      "note": "Глаголы планирования и события удачно сочетаются с будущим и прежними объектами. To направления не стоит держать запертым до этого урока.",
+      "probes": [
+        "I'm going to pack the bag.",
+        "Are you going to call your father?"
+      ]
+    },
+    {
+      "number": 42,
+      "status": "keep",
+      "note": "Погода и состояния подходят if / when / until / while. Предыдущих действий хватает, чтобы не делать весь урок о физических процессах.",
+      "probes": [
+        "If it rains, we will stay at home.",
+        "I'll wait here until you come."
+      ]
+    },
+    {
+      "number": 43,
+      "status": "tune",
+      "note": "Слова подходят порядку и датам. Но morning / night / birthday пригодятся раньше; при переносе учитывать и допустимые выражения времени, а не только отдельные слова.",
+      "probes": [
+        "It is his thirty-second birthday.",
+        "This is my first free weekend."
+      ]
+    },
+    {
+      "number": 44,
+      "status": "keep",
+      "note": "Дни недели и часы подходят теме. Не считать знание in / on / at в пространстве автоматическим знанием всех временных сочетаний.",
+      "probes": [
+        "I work on Monday. I don't work on Sunday.",
+        "She came at five o'clock."
+      ]
+    },
+    {
+      "number": 45,
+      "status": "tune",
+      "note": "Соответствие количеству хорошее. Однако food / bread / milk должны поддерживать ранние eat / drink / cook; сюда можно дать другие продукты и повторить перенесённые.",
+      "probes": [
+        "There is a little milk in the cup.",
+        "We have a lot of food, but we don't have much water."
+      ]
+    },
+    {
+      "number": 46,
+      "status": "tune",
+      "note": "Большая часть признаков подходит степени. Round / flat / straight слабее раскрывают бытовые too / enough, чем full / empty / light / dark / soft. Не делать равное число примеров на каждый признак.",
+      "probes": [
+        "The water is too deep. I can't swim here.",
+        "This jacket is too thin. I am cold."
+      ]
+    },
+    {
+      "number": 47,
+      "status": "tune",
+      "note": "Сенсорные глаголы и признаки связаны по смыслу. Coffee / tea дадут естественное bitter / delicious, а не выдуманные вкусы случайных предметов.",
+      "probes": [
+        "The milk smells sour.",
+        "This room is as cold as that room."
+      ]
+    },
+    {
+      "number": 48,
+      "status": "tune",
+      "note": "Набор отлично даёт составные названия и части предметов. Button нужен раньше для press, open / clean как признаки тоже полезно явно разрешить раньше.",
+      "probes": [
+        "The car wheel is small.",
+        "The computer screen is big."
+      ]
+    },
+    {
+      "number": 49,
+      "status": "tune",
+      "note": "Профессии дают владельцев, но десять новых профессий для этого не обязательны: уже знакомы семья и другие люди. Несколько слотов можно отдать более частым недостающим словам; оставшиеся роли хорошо работают.",
+      "probes": [
+        "The driver's keys are on the desk.",
+        "The workers' car is near the house."
+      ]
+    },
+    {
+      "number": 50,
+      "status": "keep",
+      "note": "Встроенный вопрос продуктивен с mean / feel, а believe / agree работают с известной моделью содержания. Seem использовать как связку с признаком, не автоматически seem that.",
+      "probes": [
+        "Do you know what she means?",
+        "I don't know how he feels."
+      ]
+    },
+    {
+      "number": 51,
+      "status": "tune",
+      "note": "Люди и места подходят уточнениям. Нельзя держать все общественные места до 51-го: несколько нужны раньше для go / work / live.",
+      "probes": [
+        "The woman who works here is our neighbour.",
+        "The bank where my mother works is near the school."
+      ]
+    },
+    {
+      "number": 52,
+      "status": "keep",
+      "note": "Набор раскрывает разные способы образования. Hardly — отдельное значение, не «усердно». Honestly / normally уже образуются по известному правилу, но остаются в резерве: исправить учёт, а не менять весь набор урока.",
+      "probes": [
+        "Please speak quietly.",
+        "He works hard, but she works slowly."
+      ]
+    },
+    {
+      "number": 53,
+      "status": "tune",
+      "note": "Смысл принадлежности с вещами естественен. Но десять бытовых предметов не являются предпосылкой mine / yours: это резерв слотов для более важных слов или обмена приоритетами. Не выбирать shampoo вместо базового слова только ради темы.",
+      "probes": [
+        "Is this comb yours? No, it's hers.",
+        "The soap is ours. The shampoo is theirs."
+      ]
+    },
+    {
+      "number": 54,
+      "status": "tune",
+      "note": "Цвета и признаки хорошо раскрывают one / ones. Black / white / colour полезнее в первой половине курса; сюда можно подставить другие различимые признаки, сохранив алгоритм.",
+      "probes": [
+        "I like the black one. My sister likes the white one.",
+        "These blue ones are smaller."
+      ]
+    },
+    {
+      "number": 55,
+      "status": "tune",
+      "note": "Набор подходит возвратности, но head / hand нужны раньше для действий и боли. В оставшихся слотах возможны другие части тела. Показывать естественное my face, не навязывать возвратность каждому действию с телом.",
+      "probes": [
+        "She can see herself in the mirror.",
+        "I washed my face myself."
+      ]
+    }
+  ],
+  "priorities": [
+    {
+      "title": "Базовые связки и управление раньше",
+      "words": [
+        "from",
+        "about",
+        "of",
+        "for",
+        "put",
+        "up",
+        "down",
+        "out",
+        "back",
+        "thing"
+      ],
+      "action": "Добавить отсутствующие слова и перенести ранние полезные функции of / for / to в подходящие уроки. Предпочесть несколько точечных переносов, не новый курс."
+    },
+    {
+      "title": "Еда и напитки поддерживают действия",
+      "words": [
+        "food",
+        "bread",
+        "milk",
+        "tea",
+        "coffee"
+      ],
+      "action": "Часть еды и напитков должна быть доступна рядом с eat / drink / cook. Не переносить весь новый тематический блок в один урок."
+    },
+    {
+      "title": "Места и направления поддерживают движение",
+      "words": [
+        "park",
+        "shop",
+        "street",
+        "city",
+        "office"
+      ],
+      "action": "Несколько обычных мест нужны до поздних относительных придаточных; from и направление to не должны быть скрыты за будущими правилами."
+    },
+    {
+      "title": "Опоры для конкретных действий",
+      "words": [
+        "button",
+        "head",
+        "hand"
+      ],
+      "action": "Перенести существующие опоры к press / hurt. Не конструировать странные действия с неподходящими предметами."
+    },
+    {
+      "title": "Единый учёт производных и значений",
+      "words": [
+        "someone",
+        "anything",
+        "somewhere",
+        "honestly",
+        "normally"
+      ],
+      "action": "Зафиксировать, что именно выводит алгоритм неопределённых местоимений, и не считать такие результаты новыми. Убрать реальные совпадения производных из резерва; новые значения омографов не удалять автоматически."
+    },
+    {
+      "title": "Явное преобразование в рабочие категории",
+      "words": [
+        "to",
+        "next",
+        "either",
+        "neither",
+        "have got"
+      ],
+      "action": "Уточнить первую функцию и часть речи; категории черновика сопоставить с реальными папками лексем до автоматического создания слоёв."
+    }
+  ]
+}

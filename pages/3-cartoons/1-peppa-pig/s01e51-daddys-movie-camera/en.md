@@ -1,6 +1,6 @@
 ---
 type: richVideo
-title: Daddy's Movie Camera (s01e51)
+title: 1.51. Daddy's Movie Camera
 description: ''
 mediaLink: >-
   https://archive.org/download/peppa-pig-all-episodes/s01e51-daddys-movie-camera.mp4

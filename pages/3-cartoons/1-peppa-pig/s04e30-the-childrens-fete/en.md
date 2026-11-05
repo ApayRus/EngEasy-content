@@ -1,6 +1,6 @@
 ---
 type: richVideo
-title: The Children's Fete (s04e30)
+title: 4.30. The Children's Fete
 mediaLink: >-
   https://archive.org/download/peppa-pig-all-episodes/s04e30-the-childrens-fete.mp4
 peaksLink: >-

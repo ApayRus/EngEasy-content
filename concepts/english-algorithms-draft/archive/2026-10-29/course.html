@@ -1,0 +1,2455 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="color-scheme" content="light">
+  <title>EngEasy — содержание курса</title>
+  <style>
+    :root { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Arial, sans-serif; color: #242929; background: #fff; font-synthesis: none; line-height: 1.55; }
+    * { box-sizing: border-box; }
+    html { scrollbar-gutter: stable; }
+    body { margin: 0; }
+    button, input { font: inherit; }
+    button { cursor: pointer; }
+    button:disabled { cursor: default; }
+    button, a, input { -webkit-tap-highlight-color: transparent; }
+    :focus-visible { outline: 3px solid #27877c; outline-offset: 4px; }
+    [hidden] { display: none !important; }
+    .sr-only { position: absolute; width: 1px; height: 1px; padding: 0; margin: -1px; overflow: hidden; clip-path: inset(50%); white-space: nowrap; border: 0; }
+    .page { max-width: 1032px; margin: 0 auto; padding: 0 36px 64px; }
+    .masthead { padding: 40px 0 24px; }
+    .brand { margin: 0 0 14px; font-size: 14px; font-weight: 650; }
+    .brand span { color: #777d7c; font-weight: 400; margin-left: 10px; }
+    h1 { margin: 0 0 8px; font-size: 32px; line-height: 1.25; font-weight: 650; overflow-wrap: anywhere; }
+    .summary { color: #6c7271; margin: 0; font-size: 15px; }
+    .summary span + span::before { content: "·"; margin: 0 10px; color: #a1a6a4; }
+    .search-bar { position: sticky; top: 0; z-index: 2; background: #fff; padding: 12px 0; border-bottom: 1px solid #dce3e0; display: flex; gap: 16px; align-items: center; }
+    .search-field { position: relative; flex: 1; min-width: 0; max-width: 530px; }
+    input { width: 100%; height: 44px; padding: 0 44px 0 14px; border: 1px solid #cfd8d4; border-radius: 6px; background: #fafcfb; color: #242929; }
+    input::placeholder { color: #757e79; opacity: 1; }
+    .icon-button { display: inline-grid; place-items: center; width: 40px; height: 40px; padding: 0; border: 0; border-radius: 5px; background: transparent; color: #49564f; font-size: 25px; line-height: 1; flex-shrink: 0; }
+    .icon-button:hover:not(:disabled) { background: #edf2ef; }
+    .clear-search { position: absolute; right: 2px; top: 2px; }
+    .results { margin-left: auto; font-size: 13px; color: #737c77; font-variant-numeric: tabular-nums; white-space: nowrap; }
+    .lessons { list-style: none; padding: 0; margin: 0; }
+    .lesson { display: grid; grid-template-columns: 34px minmax(0, 1fr) 99px; gap: 22px; align-items: start; padding: 25px 0; border-bottom: 1px solid #e6eae7; scroll-margin-top: 90px; }
+    .lesson-number { color: #858c88; font-size: 14px; padding-top: 1px; font-variant-numeric: tabular-nums; }
+    .lesson-meta { display: flex; gap: 14px; color: #858b88; font-size: 12px; margin-bottom: 6px; }
+    .lesson-kind.syntax { color: #36786c; }
+    .lesson-kind.morphology { color: #95615f; }
+    .lesson-kind.lexicon { color: #766a43; }
+    .lesson h2 { font-size: 18px; font-weight: 600; margin: 0 0 8px; line-height: 1.45; overflow-wrap: anywhere; }
+    .words { margin: 0; color: #5f6862; font-size: 16px; overflow-wrap: anywhere; }
+    .senses { color: #727b76; font-size: 13px; margin: 8px 0 0; overflow-wrap: anywhere; }
+    .theory-button { display: flex; align-items: center; justify-content: space-between; gap: 12px; min-height: 44px; margin-top: 20px; padding: 8px 4px 8px 8px; border: 0; background: transparent; color: #226c5f; border-radius: 4px; font-size: 14px; font-weight: 600; }
+    .theory-button:hover { background: #f0f6f2; }
+    .theory-button span { font-size: 20px; }
+    .empty { margin: 60px 0; color: #767d79; text-align: center; }
+    dialog { width: min(800px, calc(100% - 48px)); max-height: calc(100dvh - 64px); padding: 0; margin: auto; border: 1px solid #dce2de; border-radius: 8px; background: white; color: #242929; box-shadow: 0 20px 70px #15231b33; overflow: hidden; }
+    dialog[open] { display: flex; flex-direction: column; }
+    dialog::backdrop { background: #17221cc4; }
+    .modal-toolbar { display: flex; align-items: center; justify-content: space-between; flex-shrink: 0; min-height: 62px; padding: 10px 18px 10px 32px; border-bottom: 1px solid #e3e9e5; }
+    .counter { color: #707a73; font-size: 13px; font-variant-numeric: tabular-nums; }
+    .theory-scroll { overflow-y: auto; overscroll-behavior: contain; min-height: 0; padding: 26px 40px 34px; scrollbar-gutter: stable; }
+    .theory-scroll h2 { font-size: 25px; line-height: 1.35; font-weight: 650; margin: 0 0 20px; overflow-wrap: anywhere; }
+    .theory-scroll h3 { font-size: 18px; line-height: 1.4; font-weight: 650; margin: 27px 0 12px; }
+    .theory-scroll p { margin: 12px 0; overflow-wrap: anywhere; }
+    .theory-scroll ul, .theory-scroll ol { padding-left: 24px; margin: 12px 0; }
+    .theory-scroll li { margin: 7px 0; overflow-wrap: anywhere; }
+    .theory-scroll strong { font-weight: 650; }
+    .theory-scroll blockquote { margin: 14px 0 0; border-left: 3px solid #509d7c; padding: 3px 0 3px 18px; color: #354f41; }
+    .theory-scroll blockquote p { margin: 8px 0; }
+    .theory-scroll code { background: #f0f3f1; border-radius: 3px; padding: 2px 4px; font-size: 14px; }
+    .theory-scroll pre { overflow-x: auto; white-space: pre-wrap; overflow-wrap: anywhere; }
+    .theory-scroll a { color: #226c5f; }
+    .modal-footer { min-height: 58px; flex-shrink: 0; border-top: 1px solid #e3e9e5; padding: 8px 20px; display: flex; align-items: center; justify-content: space-between; }
+    .modal-footer button { min-height: 40px; padding: 8px 12px; color: #476052; background: transparent; border: 0; border-radius: 4px; font-size: 14px; }
+    .modal-footer button:hover:not(:disabled) { background: #edf2ef; }
+    .modal-footer button:disabled { opacity: .35; }
+    @media (max-width: 600px) {
+      .page { padding: 0 18px 36px; }
+      .masthead { padding-top: 24px; }
+      h1 { font-size: 27px; }
+      .search-bar { gap: 8px; }
+      .results { font-size: 12px; }
+      .lesson { grid-template-columns: 26px minmax(0, 1fr); gap: 4px 12px; padding: 22px 0 16px; }
+      .lesson h2 { font-size: 17px; }
+      .theory-button { grid-column: 2; margin-top: 4px; width: 100px; }
+      dialog { width: calc(100% - 16px); max-height: calc(100dvh - 24px); }
+      .modal-toolbar { min-height: 56px; padding: 8px 10px 8px 20px; }
+      .theory-scroll { padding: 20px 20px 28px; }
+      .theory-scroll h2 { font-size: 22px; }
+      .theory-scroll h3 { font-size: 17px; }
+      .modal-footer { padding: 8px; }
+    }
+    @media print {
+      .search-bar, .theory-button, dialog { display: none !important; }
+      .lesson { break-inside: avoid; }
+    }
+  </style>
+</head>
+<body>
+  <main class="page">
+    <header class="masthead">
+      <p class="brand">EngEasy <span>Черновик курса</span></p>
+      <h1>Темы и слова</h1>
+      <p class="summary"><span>60 уроков</span><span>604 новых слова</span></p>
+    </header>
+    <div class="search-bar" role="search">
+      <div class="search-field">
+        <label class="sr-only" for="search">Поиск по темам, словам и номеру урока</label>
+        <input id="search" type="text" placeholder="Найти тему или слово" autocomplete="off" spellcheck="false" aria-controls="lessons">
+        <button id="clear-search" class="icon-button clear-search" type="button" aria-label="Очистить поиск" title="Очистить поиск" hidden>×</button>
+      </div>
+      <span class="results" id="results" role="status" aria-live="polite">60 / 60</span>
+    </div>
+    <noscript><p>Для открытия теории в модальном окне включите JavaScript.</p></noscript>
+    <ol class="lessons" id="lessons"><li class="lesson" id="lesson-1" data-index="0" data-search="1 Am / is / are: называем признак I you he she it we they be big small ">
+      <span class="lesson-number" aria-hidden="true">01</span>
+      <div class="lesson-details">
+        <div class="lesson-meta"><span class="lesson-kind syntax">Конструкция</span><span>10 слов</span></div>
+        <h2><span class="sr-only">Урок 1. </span>Am / is / are: называем признак</h2>
+        <p class="words" lang="en">I, you, he, she, it, we, they, be, big, small</p>
+        
+      </div>
+      <button class="theory-button" type="button" data-open="0" aria-haspopup="dialog" aria-controls="theory-dialog" aria-label="Теория урока 1">Теория <span aria-hidden="true">→</span></button>
+    </li>
+<li class="lesson" id="lesson-2" data-index="1" data-search="2 Are you ready? I am not ready: вопрос и отрицание с be yes no not good bad ready red blue green happy ">
+      <span class="lesson-number" aria-hidden="true">02</span>
+      <div class="lesson-details">
+        <div class="lesson-meta"><span class="lesson-kind syntax">Конструкция</span><span>10 слов</span></div>
+        <h2><span class="sr-only">Урок 2. </span>Are you ready? I am not ready: вопрос и отрицание с be</h2>
+        <p class="words" lang="en">yes, no, not, good, bad, ready, red, blue, green, happy</p>
+        
+      </div>
+      <button class="theory-button" type="button" data-open="1" aria-haspopup="dialog" aria-controls="theory-dialog" aria-label="Теория урока 2">Теория <span aria-hidden="true">→</span></button>
+    </li>
+<li class="lesson" id="lesson-3" data-index="2" data-search="3 I&#39;m / you&#39;re / isn&#39;t / aren&#39;t: сокращения be tired busy free angry afraid kind strong weak funny sad ">
+      <span class="lesson-number" aria-hidden="true">03</span>
+      <div class="lesson-details">
+        <div class="lesson-meta"><span class="lesson-kind morphology">Морфология</span><span>10 слов</span></div>
+        <h2><span class="sr-only">Урок 3. </span>I&#39;m / you&#39;re / isn&#39;t / aren&#39;t: сокращения be</h2>
+        <p class="words" lang="en">tired, busy, free, angry, afraid, kind, strong, weak, funny, sad</p>
+        
+      </div>
+      <button class="theory-button" type="button" data-open="2" aria-haspopup="dialog" aria-controls="theory-dialog" aria-label="Теория урока 3">Теория <span aria-hidden="true">→</span></button>
+    </li>
+<li class="lesson" id="lesson-4" data-index="3" data-search="4 A teacher, an apple: называем один предмет a an friend student teacher doctor boy girl apple egg ">
+      <span class="lesson-number" aria-hidden="true">04</span>
+      <div class="lesson-details">
+        <div class="lesson-meta"><span class="lesson-kind syntax">Конструкция</span><span>10 слов</span></div>
+        <h2><span class="sr-only">Урок 4. </span>A teacher, an apple: называем один предмет</h2>
+        <p class="words" lang="en">a, an, friend, student, teacher, doctor, boy, girl, apple, egg</p>
+        
+      </div>
+      <button class="theory-button" type="button" data-open="3" aria-haspopup="dialog" aria-controls="theory-dialog" aria-label="Теория урока 4">Теория <span aria-hidden="true">→</span></button>
+    </li>
+<li class="lesson" id="lesson-5" data-index="4" data-search="5 Books, boxes, batteries: основные модели множественного числа book bag key box watch bus battery shelf knife class ">
+      <span class="lesson-number" aria-hidden="true">05</span>
+      <div class="lesson-details">
+        <div class="lesson-meta"><span class="lesson-kind morphology">Морфология</span><span>10 слов</span></div>
+        <h2><span class="sr-only">Урок 5. </span>Books, boxes, batteries: основные модели множественного числа</h2>
+        <p class="words" lang="en">book, bag, key, box, watch, bus, battery, shelf, knife, class</p>
+        
+      </div>
+      <button class="theory-button" type="button" data-open="4" aria-haspopup="dialog" aria-controls="theory-dialog" aria-label="Теория урока 5">Теория <span aria-hidden="true">→</span></button>
+    </li>
+<li class="lesson" id="lesson-6" data-index="5" data-search="6 Children, people, feet: особые формы множественного числа child person man woman foot tooth mouse fish sheep clothes ">
+      <span class="lesson-number" aria-hidden="true">06</span>
+      <div class="lesson-details">
+        <div class="lesson-meta"><span class="lesson-kind morphology">Морфология</span><span>10 слов</span></div>
+        <h2><span class="sr-only">Урок 6. </span>Children, people, feet: особые формы множественного числа</h2>
+        <p class="words" lang="en">child, person, man, woman, foot, tooth, mouse, fish, sheep, clothes</p>
+        
+      </div>
+      <button class="theory-button" type="button" data-open="5" aria-haspopup="dialog" aria-controls="theory-dialog" aria-label="Теория урока 6">Теория <span aria-hidden="true">→</span></button>
+    </li>
+<li class="lesson" id="lesson-7" data-index="6" data-search="7 This и these: указываем на один и несколько предметов this that these those old new long short hot cold ">
+      <span class="lesson-number" aria-hidden="true">07</span>
+      <div class="lesson-details">
+        <div class="lesson-meta"><span class="lesson-kind syntax">Конструкция</span><span>10 слов</span></div>
+        <h2><span class="sr-only">Урок 7. </span>This и these: указываем на один и несколько предметов</h2>
+        <p class="words" lang="en">this, that, these, those, old, new, long, short, hot, cold</p>
+        
+      </div>
+      <button class="theory-button" type="button" data-open="6" aria-haspopup="dialog" aria-controls="theory-dialog" aria-label="Теория урока 7">Теория <span aria-hidden="true">→</span></button>
+    </li>
+<li class="lesson" id="lesson-8" data-index="7" data-search="8 The book: предмет уже понятен the room house kitchen bedroom door window floor wall garden ">
+      <span class="lesson-number" aria-hidden="true">08</span>
+      <div class="lesson-details">
+        <div class="lesson-meta"><span class="lesson-kind syntax">Конструкция</span><span>10 слов</span></div>
+        <h2><span class="sr-only">Урок 8. </span>The book: предмет уже понятен</h2>
+        <p class="words" lang="en">the, room, house, kitchen, bedroom, door, window, floor, wall, garden</p>
+        
+      </div>
+      <button class="theory-button" type="button" data-open="7" aria-haspopup="dialog" aria-controls="theory-dialog" aria-label="Теория урока 8">Теория <span aria-hidden="true">→</span></button>
+    </li>
+<li class="lesson" id="lesson-9" data-index="8" data-search="9 My, your, their: чей предмет my your his her its our their mother father brother sister ">
+      <span class="lesson-number" aria-hidden="true">09</span>
+      <div class="lesson-details">
+        <div class="lesson-meta"><span class="lesson-kind morphology">Морфология</span><span>11 слов</span></div>
+        <h2><span class="sr-only">Урок 9. </span>My, your, their: чей предмет</h2>
+        <p class="words" lang="en">my, your, his, her, its, our, their, mother, father, brother, sister</p>
+        
+      </div>
+      <button class="theory-button" type="button" data-open="8" aria-haspopup="dialog" aria-controls="theory-dialog" aria-label="Теория урока 9">Теория <span aria-hidden="true">→</span></button>
+    </li>
+<li class="lesson" id="lesson-10" data-index="9" data-search="10 And, but, or: соединяем слова и мысли and but or so very really also too only even ">
+      <span class="lesson-number" aria-hidden="true">10</span>
+      <div class="lesson-details">
+        <div class="lesson-meta"><span class="lesson-kind syntax">Конструкция</span><span>10 слов</span></div>
+        <h2><span class="sr-only">Урок 10. </span>And, but, or: соединяем слова и мысли</h2>
+        <p class="words" lang="en">and, but, or, so, very, really, also, too, only, even</p>
+        
+      </div>
+      <button class="theory-button" type="button" data-open="9" aria-haspopup="dialog" aria-controls="theory-dialog" aria-label="Теория урока 10">Теория <span aria-hidden="true">→</span></button>
+    </li>
+<li class="lesson" id="lesson-11" data-index="10" data-search="11 What, who, where: уточняем вопрос what who where when why how which whose because ">
+      <span class="lesson-number" aria-hidden="true">11</span>
+      <div class="lesson-details">
+        <div class="lesson-meta"><span class="lesson-kind syntax">Конструкция</span><span>9 слов</span></div>
+        <h2><span class="sr-only">Урок 11. </span>What, who, where: уточняем вопрос</h2>
+        <p class="words" lang="en">what, who, where, when, why, how, which, whose, because</p>
+        
+      </div>
+      <button class="theory-button" type="button" data-open="10" aria-haspopup="dialog" aria-controls="theory-dialog" aria-label="Теория урока 11">Теория <span aria-hidden="true">→</span></button>
+    </li>
+<li class="lesson" id="lesson-12" data-index="11" data-search="12 Где находится предмет: предлоги, here и there in on under near behind at with here there home school ">
+      <span class="lesson-number" aria-hidden="true">12</span>
+      <div class="lesson-details">
+        <div class="lesson-meta"><span class="lesson-kind syntax">Конструкция</span><span>11 слов</span></div>
+        <h2><span class="sr-only">Урок 12. </span>Где находится предмет: предлоги, here и there</h2>
+        <p class="words" lang="en">in, on, under, near, behind, at, with, here, there, home, school</p>
+        
+      </div>
+      <button class="theory-button" type="button" data-open="11" aria-haspopup="dialog" aria-controls="theory-dialog" aria-label="Теория урока 12">Теория <span aria-hidden="true">→</span></button>
+    </li>
+<li class="lesson" id="lesson-13" data-index="12" data-search="13 Present Simple: обычное действие, I play / she plays like love want need live work play eat drink sleep often usually ">
+      <span class="lesson-number" aria-hidden="true">13</span>
+      <div class="lesson-details">
+        <div class="lesson-meta"><span class="lesson-kind syntax">Конструкция</span><span>12 слов</span></div>
+        <h2><span class="sr-only">Урок 13. </span>Present Simple: обычное действие, I play / she plays</h2>
+        <p class="words" lang="en">like, love, want, need, live, work, play, eat, drink, sleep, often, usually</p>
+        
+      </div>
+      <button class="theory-button" type="button" data-open="12" aria-haspopup="dialog" aria-controls="theory-dialog" aria-label="Теория урока 13">Теория <span aria-hidden="true">→</span></button>
+    </li>
+<li class="lesson" id="lesson-14" data-index="13" data-search="14 Present Simple: вопросы и отрицания с do / does do know think see help read write understand hear learn ">
+      <span class="lesson-number" aria-hidden="true">14</span>
+      <div class="lesson-details">
+        <div class="lesson-meta"><span class="lesson-kind syntax">Конструкция</span><span>10 слов</span></div>
+        <h2><span class="sr-only">Урок 14. </span>Present Simple: вопросы и отрицания с do / does</h2>
+        <p class="words" lang="en">do, know, think, see, help, read, write, understand, hear, learn</p>
+        
+      </div>
+      <button class="theory-button" type="button" data-open="13" aria-haspopup="dialog" aria-controls="theory-dialog" aria-label="Теория урока 14">Теория <span aria-hidden="true">→</span></button>
+    </li>
+<li class="lesson" id="lesson-15" data-index="14" data-search="15 Present Continuous: am / is / are + -ing now today wash clean cook run walk swim wear carry ">
+      <span class="lesson-number" aria-hidden="true">15</span>
+      <div class="lesson-details">
+        <div class="lesson-meta"><span class="lesson-kind syntax">Конструкция</span><span>10 слов</span></div>
+        <h2><span class="sr-only">Урок 15. </span>Present Continuous: am / is / are + -ing</h2>
+        <p class="words" lang="en">now, today, wash, clean, cook, run, walk, swim, wear, carry</p>
+        
+      </div>
+      <button class="theory-button" type="button" data-open="14" aria-haspopup="dialog" aria-controls="theory-dialog" aria-label="Теория урока 15">Теория <span aria-hidden="true">→</span></button>
+    </li>
+<li class="lesson" id="lesson-16" data-index="15" data-search="16 I have, she has: у кого что есть have car dog cat coat shoe pocket bottle picture computer ">
+      <span class="lesson-number" aria-hidden="true">16</span>
+      <div class="lesson-details">
+        <div class="lesson-meta"><span class="lesson-kind syntax">Конструкция</span><span>10 слов</span></div>
+        <h2><span class="sr-only">Урок 16. </span>I have, she has: у кого что есть</h2>
+        <p class="words" lang="en">have, car, dog, cat, coat, shoe, pocket, bottle, picture, computer</p>
+        
+      </div>
+      <button class="theory-button" type="button" data-open="15" aria-haspopup="dialog" aria-controls="theory-dialog" aria-label="Теория урока 16">Теория <span aria-hidden="true">→</span></button>
+    </li>
+<li class="lesson" id="lesson-17" data-index="16" data-search="17 Past Simple: правильные формы на -ed start finish use visit hope try stop travel change yesterday ">
+      <span class="lesson-number" aria-hidden="true">17</span>
+      <div class="lesson-details">
+        <div class="lesson-meta"><span class="lesson-kind morphology">Морфология</span><span>10 слов</span></div>
+        <h2><span class="sr-only">Урок 17. </span>Past Simple: правильные формы на -ed</h2>
+        <p class="words" lang="en">start, finish, use, visit, hope, try, stop, travel, change, yesterday</p>
+        
+      </div>
+      <button class="theory-button" type="button" data-open="16" aria-haspopup="dialog" aria-controls="theory-dialog" aria-label="Теория урока 17">Теория <span aria-hidden="true">→</span></button>
+    </li>
+<li class="lesson" id="lesson-18" data-index="17" data-search="18 Past Simple: was / were и частые неправильные формы go come get buy bring leave lose forget break fall ">
+      <span class="lesson-number" aria-hidden="true">18</span>
+      <div class="lesson-details">
+        <div class="lesson-meta"><span class="lesson-kind morphology">Морфология</span><span>10 слов</span></div>
+        <h2><span class="sr-only">Урок 18. </span>Past Simple: was / were и частые неправильные формы</h2>
+        <p class="words" lang="en">go, come, get, buy, bring, leave, lose, forget, break, fall</p>
+        
+      </div>
+      <button class="theory-button" type="button" data-open="17" aria-haspopup="dialog" aria-controls="theory-dialog" aria-label="Теория урока 18">Теория <span aria-hidden="true">→</span></button>
+    </li>
+<li class="lesson" id="lesson-19" data-index="18" data-search="19 Past Simple: вопросы и отрицания с did last ago before after early late soon later once twice ">
+      <span class="lesson-number" aria-hidden="true">19</span>
+      <div class="lesson-details">
+        <div class="lesson-meta"><span class="lesson-kind syntax">Конструкция</span><span>10 слов</span></div>
+        <h2><span class="sr-only">Урок 19. </span>Past Simple: вопросы и отрицания с did</h2>
+        <p class="words" lang="en">last, ago, before, after, early, late, soon, later, once, twice</p>
+        
+      </div>
+      <button class="theory-button" type="button" data-open="18" aria-haspopup="dialog" aria-controls="theory-dialog" aria-label="Теория урока 19">Теория <span aria-hidden="true">→</span></button>
+    </li>
+<li class="lesson" id="lesson-20" data-index="19" data-search="20 Past Continuous: was / were + -ing drop hit push pull touch press knock hurt shake reach ">
+      <span class="lesson-number" aria-hidden="true">20</span>
+      <div class="lesson-details">
+        <div class="lesson-meta"><span class="lesson-kind syntax">Конструкция</span><span>10 слов</span></div>
+        <h2><span class="sr-only">Урок 20. </span>Past Continuous: was / were + -ing</h2>
+        <p class="words" lang="en">drop, hit, push, pull, touch, press, knock, hurt, shake, reach</p>
+        
+      </div>
+      <button class="theory-button" type="button" data-open="19" aria-haspopup="dialog" aria-controls="theory-dialog" aria-label="Теория урока 20">Теория <span aria-hidden="true">→</span></button>
+    </li>
+<li class="lesson" id="lesson-21" data-index="20" data-search="21 One book, two books: количество one two three four five six seven eight nine ten ">
+      <span class="lesson-number" aria-hidden="true">21</span>
+      <div class="lesson-details">
+        <div class="lesson-meta"><span class="lesson-kind morphology">Морфология</span><span>10 слов</span></div>
+        <h2><span class="sr-only">Урок 21. </span>One book, two books: количество</h2>
+        <p class="words" lang="en">one, two, three, four, five, six, seven, eight, nine, ten</p>
+        
+      </div>
+      <button class="theory-button" type="button" data-open="20" aria-haspopup="dialog" aria-controls="theory-dialog" aria-label="Теория урока 21">Теория <span aria-hidden="true">→</span></button>
+    </li>
+<li class="lesson" id="lesson-22" data-index="21" data-search="22 First, second, third: порядок date calendar weekend morning evening night week month year hour ">
+      <span class="lesson-number" aria-hidden="true">22</span>
+      <div class="lesson-details">
+        <div class="lesson-meta"><span class="lesson-kind morphology">Морфология</span><span>10 слов</span></div>
+        <h2><span class="sr-only">Урок 22. </span>First, second, third: порядок</h2>
+        <p class="words" lang="en">date, calendar, weekend, morning, evening, night, week, month, year, hour</p>
+        
+      </div>
+      <button class="theory-button" type="button" data-open="21" aria-haspopup="dialog" aria-controls="theory-dialog" aria-label="Теория урока 22">Теория <span aria-hidden="true">→</span></button>
+    </li>
+<li class="lesson" id="lesson-23" data-index="22" data-search="23 I see her: местоимение после действия me him us them find say tell give take make ">
+      <span class="lesson-number" aria-hidden="true">23</span>
+      <div class="lesson-details">
+        <div class="lesson-meta"><span class="lesson-kind morphology">Морфология</span><span>10 слов</span></div>
+        <h2><span class="sr-only">Урок 23. </span>I see her: местоимение после действия</h2>
+        <p class="words" lang="en">me, him, us, them, find, say, tell, give, take, make</p>
+        
+      </div>
+      <button class="theory-button" type="button" data-open="22" aria-haspopup="dialog" aria-controls="theory-dialog" aria-label="Теория урока 23">Теория <span aria-hidden="true">→</span></button>
+    </li>
+<li class="lesson" id="lesson-24" data-index="23" data-search="24 Open it: команда, просьба и let&#39;s let open close sit stand wait look jump throw catch ">
+      <span class="lesson-number" aria-hidden="true">24</span>
+      <div class="lesson-details">
+        <div class="lesson-meta"><span class="lesson-kind syntax">Конструкция</span><span>10 слов</span></div>
+        <h2><span class="sr-only">Урок 24. </span>Open it: команда, просьба и let&#39;s</h2>
+        <p class="words" lang="en">let, open, close, sit, stand, wait, look, jump, throw, catch</p>
+        
+      </div>
+      <button class="theory-button" type="button" data-open="23" aria-haspopup="dialog" aria-controls="theory-dialog" aria-label="Теория урока 24">Теория <span aria-hidden="true">→</span></button>
+    </li>
+<li class="lesson" id="lesson-25" data-index="24" data-search="25 Can, can&#39;t, can you: умение, просьба и разрешение can please well fast slow music song film game sorry ">
+      <span class="lesson-number" aria-hidden="true">25</span>
+      <div class="lesson-details">
+        <div class="lesson-meta"><span class="lesson-kind syntax">Конструкция</span><span>10 слов</span></div>
+        <h2><span class="sr-only">Урок 25. </span>Can, can&#39;t, can you: умение, просьба и разрешение</h2>
+        <p class="words" lang="en">can, please, well, fast, slow, music, song, film, game, sorry</p>
+        
+      </div>
+      <button class="theory-button" type="button" data-open="24" aria-haspopup="dialog" aria-controls="theory-dialog" aria-label="Теория урока 25">Теория <span aria-hidden="true">→</span></button>
+    </li>
+<li class="lesson" id="lesson-26" data-index="25" data-search="26 To + глагол: хочу сделать и делаю, чтобы to sing dance draw talk speak listen again together fun ">
+      <span class="lesson-number" aria-hidden="true">26</span>
+      <div class="lesson-details">
+        <div class="lesson-meta"><span class="lesson-kind syntax">Конструкция</span><span>10 слов</span></div>
+        <h2><span class="sr-only">Урок 26. </span>To + глагол: хочу сделать и делаю, чтобы</h2>
+        <p class="words" lang="en">to, sing, dance, draw, talk, speak, listen, again, together, fun</p>
+        
+      </div>
+      <button class="theory-button" type="button" data-open="25" aria-haspopup="dialog" aria-controls="theory-dialog" aria-label="Теория урока 26">Теория <span aria-hidden="true">→</span></button>
+    </li>
+<li class="lesson" id="lesson-27" data-index="26" data-search="27 There is / are: наличие, вопрос и отрицание some any tree bench sofa carpet cup table fridge water ">
+      <span class="lesson-number" aria-hidden="true">27</span>
+      <div class="lesson-details">
+        <div class="lesson-meta"><span class="lesson-kind syntax">Конструкция</span><span>10 слов</span></div>
+        <h2><span class="sr-only">Урок 27. </span>There is / are: наличие, вопрос и отрицание</h2>
+        <p class="words" lang="en">some, any, tree, bench, sofa, carpet, cup, table, fridge, water</p>
+        
+      </div>
+      <button class="theory-button" type="button" data-open="26" aria-haspopup="dialog" aria-controls="theory-dialog" aria-label="Теория урока 27">Теория <span aria-hidden="true">→</span></button>
+    </li>
+<li class="lesson" id="lesson-28" data-index="27" data-search="28 I&#39;ve got: ещё один способ сказать «есть» have got idea name phone bike toy ball bed pen pencil ">
+      <span class="lesson-number" aria-hidden="true">28</span>
+      <div class="lesson-details">
+        <div class="lesson-meta"><span class="lesson-kind syntax">Конструкция</span><span>10 слов</span></div>
+        <h2><span class="sr-only">Урок 28. </span>I&#39;ve got: ещё один способ сказать «есть»</h2>
+        <p class="words" lang="en">have got, idea, name, phone, bike, toy, ball, bed, pen, pencil</p>
+        
+      </div>
+      <button class="theory-button" type="button" data-open="27" aria-haspopup="dialog" aria-controls="theory-dialog" aria-label="Теория урока 28">Теория <span aria-hidden="true">→</span></button>
+    </li>
+<li class="lesson" id="lesson-29" data-index="28" data-search="29 At, on, in: временной ориентир Monday Tuesday Wednesday Thursday Friday Saturday Sunday clock during o&#39;clock ">
+      <span class="lesson-number" aria-hidden="true">29</span>
+      <div class="lesson-details">
+        <div class="lesson-meta"><span class="lesson-kind syntax">Конструкция</span><span>10 слов</span></div>
+        <h2><span class="sr-only">Урок 29. </span>At, on, in: временной ориентир</h2>
+        <p class="words" lang="en">Monday, Tuesday, Wednesday, Thursday, Friday, Saturday, Sunday, clock, during, o&#39;clock</p>
+        
+      </div>
+      <button class="theory-button" type="button" data-open="28" aria-haspopup="dialog" aria-controls="theory-dialog" aria-label="Теория урока 29">Теория <span aria-hidden="true">→</span></button>
+    </li>
+<li class="lesson" id="lesson-30" data-index="29" data-search="30 Done, seen, written: третья форма news information advice homework luggage furniture equipment traffic health experience ">
+      <span class="lesson-number" aria-hidden="true">30</span>
+      <div class="lesson-details">
+        <div class="lesson-meta"><span class="lesson-kind morphology">Морфология</span><span>10 слов</span></div>
+        <h2><span class="sr-only">Урок 30. </span>Done, seen, written: третья форма</h2>
+        <p class="words" lang="en">news, information, advice, homework, luggage, furniture, equipment, traffic, health, experience</p>
+        
+      </div>
+      <button class="theory-button" type="button" data-open="29" aria-haspopup="dialog" aria-controls="theory-dialog" aria-label="Теория урока 30">Теория <span aria-hidden="true">→</span></button>
+    </li>
+<li class="lesson" id="lesson-31" data-index="30" data-search="31 Present Perfect: have / has + третья форма already just ever never yet still recently arrive return happen closed: закрытый; знакомая форма close используется как признак">
+      <span class="lesson-number" aria-hidden="true">31</span>
+      <div class="lesson-details">
+        <div class="lesson-meta"><span class="lesson-kind syntax">Конструкция</span><span>10 слов</span></div>
+        <h2><span class="sr-only">Урок 31. </span>Present Perfect: have / has + третья форма</h2>
+        <p class="words" lang="en">already, just, ever, never, yet, still, recently, arrive, return, happen</p>
+        <p class="senses">Новое значение: closed: закрытый; знакомая форма close используется как признак</p>
+      </div>
+      <button class="theory-button" type="button" data-open="30" aria-haspopup="dialog" aria-controls="theory-dialog" aria-label="Теория урока 31">Теория <span aria-hidden="true">→</span></button>
+    </li>
+<li class="lesson" id="lesson-32" data-index="31" data-search="32 For и since: сколько времени до сих пор for since minute moment age life adult teenager childhood lifetime ">
+      <span class="lesson-number" aria-hidden="true">32</span>
+      <div class="lesson-details">
+        <div class="lesson-meta"><span class="lesson-kind syntax">Конструкция</span><span>10 слов</span></div>
+        <h2><span class="sr-only">Урок 32. </span>For и since: сколько времени до сих пор</h2>
+        <p class="words" lang="en">for, since, minute, moment, age, life, adult, teenager, childhood, lifetime</p>
+        
+      </div>
+      <button class="theory-button" type="button" data-open="31" aria-haspopup="dialog" aria-controls="theory-dialog" aria-label="Теория урока 32">Теория <span aria-hidden="true">→</span></button>
+    </li>
+<li class="lesson" id="lesson-33" data-index="32" data-search="33 Going to: планы, вопросы и отрицания tomorrow plan prepare invite pack stay tonight picnic next call ">
+      <span class="lesson-number" aria-hidden="true">33</span>
+      <div class="lesson-details">
+        <div class="lesson-meta"><span class="lesson-kind syntax">Конструкция</span><span>10 слов</span></div>
+        <h2><span class="sr-only">Урок 33. </span>Going to: планы, вопросы и отрицания</h2>
+        <p class="words" lang="en">tomorrow, plan, prepare, invite, pack, stay, tonight, picnic, next, call</p>
+        
+      </div>
+      <button class="theory-button" type="button" data-open="32" aria-haspopup="dialog" aria-controls="theory-dialog" aria-label="Теория урока 33">Теория <span aria-hidden="true">→</span></button>
+    </li>
+<li class="lesson" id="lesson-34" data-index="33" data-search="34 Future Simple: will / won&#39;t, решение и прогноз will future probably perhaps reason problem answer weather chance certainly ">
+      <span class="lesson-number" aria-hidden="true">34</span>
+      <div class="lesson-details">
+        <div class="lesson-meta"><span class="lesson-kind syntax">Конструкция</span><span>10 слов</span></div>
+        <h2><span class="sr-only">Урок 34. </span>Future Simple: will / won&#39;t, решение и прогноз</h2>
+        <p class="words" lang="en">will, future, probably, perhaps, reason, problem, answer, weather, chance, certainly</p>
+        
+      </div>
+      <button class="theory-button" type="button" data-open="33" aria-haspopup="dialog" aria-controls="theory-dialog" aria-label="Теория урока 34">Теория <span aria-hidden="true">→</span></button>
+    </li>
+<li class="lesson" id="lesson-35" data-index="34" data-search="35 If и when: условие и момент действия if until while then else rain melt freeze burn rule ">
+      <span class="lesson-number" aria-hidden="true">35</span>
+      <div class="lesson-details">
+        <div class="lesson-meta"><span class="lesson-kind syntax">Конструкция</span><span>10 слов</span></div>
+        <h2><span class="sr-only">Урок 35. </span>If и when: условие и момент действия</h2>
+        <p class="words" lang="en">if, until, while, then, else, rain, melt, freeze, burn, rule</p>
+        
+      </div>
+      <button class="theory-button" type="button" data-open="34" aria-haspopup="dialog" aria-controls="theory-dialog" aria-label="Теория урока 35">Теория <span aria-hidden="true">→</span></button>
+    </li>
+<li class="lesson" id="lesson-36" data-index="35" data-search="36 Bigger, the biggest: обычные степени сравнения than more most easy hard heavy beautiful interesting expensive cheap nice ">
+      <span class="lesson-number" aria-hidden="true">36</span>
+      <div class="lesson-details">
+        <div class="lesson-meta"><span class="lesson-kind morphology">Морфология</span><span>11 слов</span></div>
+        <h2><span class="sr-only">Урок 36. </span>Bigger, the biggest: обычные степени сравнения</h2>
+        <p class="words" lang="en">than, more, most, easy, hard, heavy, beautiful, interesting, expensive, cheap, nice</p>
+        
+      </div>
+      <button class="theory-button" type="button" data-open="35" aria-haspopup="dialog" aria-controls="theory-dialog" aria-label="Теория урока 36">Теория <span aria-hidden="true">→</span></button>
+    </li>
+<li class="lesson" id="lesson-37" data-index="36" data-search="37 Good, better, the best: особые степени far favourite much many little enough other another same different ">
+      <span class="lesson-number" aria-hidden="true">37</span>
+      <div class="lesson-details">
+        <div class="lesson-meta"><span class="lesson-kind morphology">Морфология</span><span>10 слов</span></div>
+        <h2><span class="sr-only">Урок 37. </span>Good, better, the best: особые степени</h2>
+        <p class="words" lang="en">far, favourite, much, many, little, enough, other, another, same, different</p>
+        
+      </div>
+      <button class="theory-button" type="button" data-open="36" aria-haspopup="dialog" aria-controls="theory-dialog" aria-label="Теория урока 37">Теория <span aria-hidden="true">→</span></button>
+    </li>
+<li class="lesson" id="lesson-38" data-index="37" data-search="38 Many/much, a few/a little: считаем и измеряем few all every lot bit piece pair bread milk food of ">
+      <span class="lesson-number" aria-hidden="true">38</span>
+      <div class="lesson-details">
+        <div class="lesson-meta"><span class="lesson-kind syntax">Конструкция</span><span>11 слов</span></div>
+        <h2><span class="sr-only">Урок 38. </span>Many/much, a few/a little: считаем и измеряем</h2>
+        <p class="words" lang="en">few, all, every, lot, bit, piece, pair, bread, milk, food, of</p>
+        
+      </div>
+      <button class="theory-button" type="button" data-open="37" aria-haspopup="dialog" aria-controls="theory-dialog" aria-label="Теория урока 38">Теория <span aria-hidden="true">→</span></button>
+    </li>
+<li class="lesson" id="lesson-39" data-index="38" data-search="39 Too big, big enough: слишком и достаточно deep shallow thick thin narrow high low round straight flat ">
+      <span class="lesson-number" aria-hidden="true">39</span>
+      <div class="lesson-details">
+        <div class="lesson-meta"><span class="lesson-kind syntax">Конструкция</span><span>10 слов</span></div>
+        <h2><span class="sr-only">Урок 39. </span>Too big, big enough: слишком и достаточно</h2>
+        <p class="words" lang="en">deep, shallow, thick, thin, narrow, high, low, round, straight, flat</p>
+        
+      </div>
+      <button class="theory-button" type="button" data-open="38" aria-haspopup="dialog" aria-controls="theory-dialog" aria-label="Теория урока 39">Теория <span aria-hidden="true">→</span></button>
+    </li>
+<li class="lesson" id="lesson-40" data-index="39" data-search="40 As big as и looks like: равенство и сходство as smell taste sound sour bitter salty delicious normal strange ">
+      <span class="lesson-number" aria-hidden="true">40</span>
+      <div class="lesson-details">
+        <div class="lesson-meta"><span class="lesson-kind syntax">Конструкция</span><span>10 слов</span></div>
+        <h2><span class="sr-only">Урок 40. </span>As big as и looks like: равенство и сходство</h2>
+        <p class="words" lang="en">as, smell, taste, sound, sour, bitter, salty, delicious, normal, strange</p>
+        
+      </div>
+      <button class="theory-button" type="button" data-open="39" aria-haspopup="dialog" aria-controls="theory-dialog" aria-label="Теория урока 40">Теория <span aria-hidden="true">→</span></button>
+    </li>
+<li class="lesson" id="lesson-41" data-index="40" data-search="41 A car door: два существительных рядом case wheel desk seat screen button handle engine gate fence ">
+      <span class="lesson-number" aria-hidden="true">41</span>
+      <div class="lesson-details">
+        <div class="lesson-meta"><span class="lesson-kind syntax">Конструкция</span><span>10 слов</span></div>
+        <h2><span class="sr-only">Урок 41. </span>A car door: два существительных рядом</h2>
+        <p class="words" lang="en">case, wheel, desk, seat, screen, button, handle, engine, gate, fence</p>
+        
+      </div>
+      <button class="theory-button" type="button" data-open="40" aria-haspopup="dialog" aria-controls="theory-dialog" aria-label="Теория урока 41">Теория <span aria-hidden="true">→</span></button>
+    </li>
+<li class="lesson" id="lesson-42" data-index="41" data-search="42 The teacher&#39;s book: принадлежность и число владельцев visitor worker customer seller manager artist driver nurse officer engineer ">
+      <span class="lesson-number" aria-hidden="true">42</span>
+      <div class="lesson-details">
+        <div class="lesson-meta"><span class="lesson-kind morphology">Морфология</span><span>10 слов</span></div>
+        <h2><span class="sr-only">Урок 42. </span>The teacher&#39;s book: принадлежность и число владельцев</h2>
+        <p class="words" lang="en">visitor, worker, customer, seller, manager, artist, driver, nurse, officer, engineer</p>
+        
+      </div>
+      <button class="theory-button" type="button" data-open="41" aria-haspopup="dialog" aria-controls="theory-dialog" aria-label="Теория урока 42">Теория <span aria-hidden="true">→</span></button>
+    </li>
+<li class="lesson" id="lesson-43" data-index="42" data-search="43 Часть чего и предмет с чем: группы с предлогом without part top bottom side middle front end edge ">
+      <span class="lesson-number" aria-hidden="true">43</span>
+      <div class="lesson-details">
+        <div class="lesson-meta"><span class="lesson-kind syntax">Конструкция</span><span>9 слов</span></div>
+        <h2><span class="sr-only">Урок 43. </span>Часть чего и предмет с чем: группы с предлогом</h2>
+        <p class="words" lang="en">without, part, top, bottom, side, middle, front, end, edge</p>
+        
+      </div>
+      <button class="theory-button" type="button" data-open="42" aria-haspopup="dialog" aria-controls="theory-dialog" aria-label="Теория урока 43">Теория <span aria-hidden="true">→</span></button>
+    </li>
+<li class="lesson" id="lesson-44" data-index="43" data-search="44 Was invented: действие над предметом, вопрос и отрицание by invent build paper wood plastic material China grow sell ">
+      <span class="lesson-number" aria-hidden="true">44</span>
+      <div class="lesson-details">
+        <div class="lesson-meta"><span class="lesson-kind syntax">Конструкция</span><span>10 слов</span></div>
+        <h2><span class="sr-only">Урок 44. </span>Was invented: действие над предметом, вопрос и отрицание</h2>
+        <p class="words" lang="en">by, invent, build, paper, wood, plastic, material, China, grow, sell</p>
+        
+      </div>
+      <button class="theory-button" type="button" data-open="43" aria-haspopup="dialog" aria-controls="theory-dialog" aria-label="Теория урока 44">Теория <span aria-hidden="true">→</span></button>
+    </li>
+<li class="lesson" id="lesson-45" data-index="44" data-search="45 Could you…? Would you like…? could would thanks excuse borrow lend prefer favour offer welcome ">
+      <span class="lesson-number" aria-hidden="true">45</span>
+      <div class="lesson-details">
+        <div class="lesson-meta"><span class="lesson-kind syntax">Конструкция</span><span>10 слов</span></div>
+        <h2><span class="sr-only">Урок 45. </span>Could you…? Would you like…?</h2>
+        <p class="words" lang="en">could, would, thanks, excuse, borrow, lend, prefer, favour, offer, welcome</p>
+        
+      </div>
+      <button class="theory-button" type="button" data-open="44" aria-haspopup="dialog" aria-controls="theory-dialog" aria-label="Теория урока 45">Теория <span aria-hidden="true">→</span></button>
+    </li>
+<li class="lesson" id="lesson-46" data-index="45" data-search="46 Should / must / may / might: совет, необходимость, возможность should must may might likely unlikely certain rest duty permission ">
+      <span class="lesson-number" aria-hidden="true">46</span>
+      <div class="lesson-details">
+        <div class="lesson-meta"><span class="lesson-kind syntax">Конструкция</span><span>10 слов</span></div>
+        <h2><span class="sr-only">Урок 46. </span>Should / must / may / might: совет, необходимость, возможность</h2>
+        <p class="words" lang="en">should, must, may, might, likely, unlikely, certain, rest, duty, permission</p>
+        
+      </div>
+      <button class="theory-button" type="button" data-open="45" aria-haspopup="dialog" aria-controls="theory-dialog" aria-label="Теория урока 46">Теория <span aria-hidden="true">→</span></button>
+    </li>
+<li class="lesson" id="lesson-47" data-index="46" data-search="47 Have to и don&#39;t have to: необходимость и её отсутствие job choice habit responsibility obligation healthy sick ill check have to ">
+      <span class="lesson-number" aria-hidden="true">47</span>
+      <div class="lesson-details">
+        <div class="lesson-meta"><span class="lesson-kind syntax">Конструкция</span><span>10 слов</span></div>
+        <h2><span class="sr-only">Урок 47. </span>Have to и don&#39;t have to: необходимость и её отсутствие</h2>
+        <p class="words" lang="en">job, choice, habit, responsibility, obligation, healthy, sick, ill, check, have to</p>
+        
+      </div>
+      <button class="theory-button" type="button" data-open="46" aria-haspopup="dialog" aria-controls="theory-dialog" aria-label="Теория урока 47">Теория <span aria-hidden="true">→</span></button>
+    </li>
+<li class="lesson" id="lesson-48" data-index="47" data-search="48 Целая мысль внутри фразы: I think that… / I know where… believe mean guess seem feel notice agree disagree true false ">
+      <span class="lesson-number" aria-hidden="true">48</span>
+      <div class="lesson-details">
+        <div class="lesson-meta"><span class="lesson-kind syntax">Конструкция</span><span>10 слов</span></div>
+        <h2><span class="sr-only">Урок 48. </span>Целая мысль внутри фразы: I think that… / I know where…</h2>
+        <p class="words" lang="en">believe, mean, guess, seem, feel, notice, agree, disagree, true, false</p>
+        
+      </div>
+      <button class="theory-button" type="button" data-open="47" aria-haspopup="dialog" aria-controls="theory-dialog" aria-label="Теория урока 48">Теория <span aria-hidden="true">→</span></button>
+    </li>
+<li class="lesson" id="lesson-49" data-index="48" data-search="49 Действие как занятие: like doing / after doing enjoy smile cry hand drive climb move hold paint fix watch: смотреть; ранее watch вводилось как существительное «наручные часы»">
+      <span class="lesson-number" aria-hidden="true">49</span>
+      <div class="lesson-details">
+        <div class="lesson-meta"><span class="lesson-kind morphology">Морфология</span><span>10 слов</span></div>
+        <h2><span class="sr-only">Урок 49. </span>Действие как занятие: like doing / after doing</h2>
+        <p class="words" lang="en">enjoy, smile, cry, hand, drive, climb, move, hold, paint, fix</p>
+        <p class="senses">Новое значение: watch: смотреть; ранее watch вводилось как существительное «наручные часы»</p>
+      </div>
+      <button class="theory-button" type="button" data-open="48" aria-haspopup="dialog" aria-controls="theory-dialog" aria-label="Теория урока 49">Теория <span aria-hidden="true">→</span></button>
+    </li>
+<li class="lesson" id="lesson-50" data-index="49" data-search="50 Give me the book: кому и что show send keep pay cost gift message letter money bill ">
+      <span class="lesson-number" aria-hidden="true">50</span>
+      <div class="lesson-details">
+        <div class="lesson-meta"><span class="lesson-kind syntax">Конструкция</span><span>10 слов</span></div>
+        <h2><span class="sr-only">Урок 50. </span>Give me the book: кому и что</h2>
+        <p class="words" lang="en">show, send, keep, pay, cost, gift, message, letter, money, bill</p>
+        
+      </div>
+      <button class="theory-button" type="button" data-open="49" aria-haspopup="dialog" aria-controls="theory-dialog" aria-label="Теория урока 50">Теория <span aria-hidden="true">→</span></button>
+    </li>
+<li class="lesson" id="lesson-51" data-index="50" data-search="51 Isn&#39;t it…? Don&#39;t you…? Вопрос с ожиданием right wrong rich poor clever silly worry luck truth lie ">
+      <span class="lesson-number" aria-hidden="true">51</span>
+      <div class="lesson-details">
+        <div class="lesson-meta"><span class="lesson-kind syntax">Конструкция</span><span>10 слов</span></div>
+        <h2><span class="sr-only">Урок 51. </span>Isn&#39;t it…? Don&#39;t you…? Вопрос с ожиданием</h2>
+        <p class="words" lang="en">right, wrong, rich, poor, clever, silly, worry, luck, truth, lie</p>
+        
+      </div>
+      <button class="theory-button" type="button" data-open="50" aria-haspopup="dialog" aria-controls="theory-dialog" aria-label="Теория урока 51">Теория <span aria-hidden="true">→</span></button>
+    </li>
+<li class="lesson" id="lesson-52" data-index="51" data-search="52 Isn&#39;t it? So do I: короткая реакция с помощником neither either definitely completely mostly partly simply honestly normally usual ">
+      <span class="lesson-number" aria-hidden="true">52</span>
+      <div class="lesson-details">
+        <div class="lesson-meta"><span class="lesson-kind syntax">Конструкция</span><span>10 слов</span></div>
+        <h2><span class="sr-only">Урок 52. </span>Isn&#39;t it? So do I: короткая реакция с помощником</h2>
+        <p class="words" lang="en">neither, either, definitely, completely, mostly, partly, simply, honestly, normally, usual</p>
+        
+      </div>
+      <button class="theory-button" type="button" data-open="51" aria-haspopup="dialog" aria-controls="theory-dialog" aria-label="Теория урока 52">Теория <span aria-hidden="true">→</span></button>
+    </li>
+<li class="lesson" id="lesson-53" data-index="52" data-search="53 Slowly, gently: как выполняют действие quick sudden polite gentle serious honest quite almost rather quiet ">
+      <span class="lesson-number" aria-hidden="true">53</span>
+      <div class="lesson-details">
+        <div class="lesson-meta"><span class="lesson-kind morphology">Морфология</span><span>10 слов</span></div>
+        <h2><span class="sr-only">Урок 53. </span>Slowly, gently: как выполняют действие</h2>
+        <p class="words" lang="en">quick, sudden, polite, gentle, serious, honest, quite, almost, rather, quiet</p>
+        
+      </div>
+      <button class="theory-button" type="button" data-open="52" aria-haspopup="dialog" aria-controls="theory-dialog" aria-label="Теория урока 53">Теория <span aria-hidden="true">→</span></button>
+    </li>
+<li class="lesson" id="lesson-54" data-index="53" data-search="54 Mine, yours: предмет можно не повторять brush comb soap shampoo pillow sheet cupboard drawer ceiling roof ">
+      <span class="lesson-number" aria-hidden="true">54</span>
+      <div class="lesson-details">
+        <div class="lesson-meta"><span class="lesson-kind morphology">Морфология</span><span>10 слов</span></div>
+        <h2><span class="sr-only">Урок 54. </span>Mine, yours: предмет можно не повторять</h2>
+        <p class="words" lang="en">brush, comb, soap, shampoo, pillow, sheet, cupboard, drawer, ceiling, roof</p>
+        
+      </div>
+      <button class="theory-button" type="button" data-open="53" aria-haspopup="dialog" aria-controls="theory-dialog" aria-label="Теория урока 54">Теория <span aria-hidden="true">→</span></button>
+    </li>
+<li class="lesson" id="lesson-55" data-index="54" data-search="55 The red one: заменяем название предмета black white yellow brown pink orange colour shape size length ">
+      <span class="lesson-number" aria-hidden="true">55</span>
+      <div class="lesson-details">
+        <div class="lesson-meta"><span class="lesson-kind morphology">Морфология</span><span>10 слов</span></div>
+        <h2><span class="sr-only">Урок 55. </span>The red one: заменяем название предмета</h2>
+        <p class="words" lang="en">black, white, yellow, brown, pink, orange, colour, shape, size, length</p>
+        
+      </div>
+      <button class="theory-button" type="button" data-open="54" aria-haspopup="dialog" aria-controls="theory-dialog" aria-label="Теория урока 55">Теория <span aria-hidden="true">→</span></button>
+    </li>
+<li class="lesson" id="lesson-56" data-index="55" data-search="56 Возвратные местоимения: myself, yourself и остальные face head hair eye ear mouth arm leg body mirror ">
+      <span class="lesson-number" aria-hidden="true">56</span>
+      <div class="lesson-details">
+        <div class="lesson-meta"><span class="lesson-kind morphology">Морфология</span><span>10 слов</span></div>
+        <h2><span class="sr-only">Урок 56. </span>Возвратные местоимения: myself, yourself и остальные</h2>
+        <p class="words" lang="en">face, head, hair, eye, ear, mouth, arm, leg, body, mirror</p>
+        
+      </div>
+      <button class="theory-button" type="button" data-open="55" aria-haspopup="dialog" aria-controls="theory-dialog" aria-label="Теория урока 56">Теория <span aria-hidden="true">→</span></button>
+    </li>
+<li class="lesson" id="lesson-57" data-index="56" data-search="57 Someone, anything: кто-то и что-нибудь someone anyone everyone nobody something anything everything nothing anywhere everywhere ">
+      <span class="lesson-number" aria-hidden="true">57</span>
+      <div class="lesson-details">
+        <div class="lesson-meta"><span class="lesson-kind morphology">Морфология</span><span>10 слов</span></div>
+        <h2><span class="sr-only">Урок 57. </span>Someone, anything: кто-то и что-нибудь</h2>
+        <p class="words" lang="en">someone, anyone, everyone, nobody, something, anything, everything, nothing, anywhere, everywhere</p>
+        
+      </div>
+      <button class="theory-button" type="button" data-open="56" aria-haspopup="dialog" aria-controls="theory-dialog" aria-label="Теория урока 57">Теория <span aria-hidden="true">→</span></button>
+    </li>
+<li class="lesson" id="lesson-58" data-index="57" data-search="58 The child who…: уточняем существительное neighbour colleague guest host village factory farm library restaurant bank ">
+      <span class="lesson-number" aria-hidden="true">58</span>
+      <div class="lesson-details">
+        <div class="lesson-meta"><span class="lesson-kind syntax">Конструкция</span><span>10 слов</span></div>
+        <h2><span class="sr-only">Урок 58. </span>The child who…: уточняем существительное</h2>
+        <p class="words" lang="en">neighbour, colleague, guest, host, village, factory, farm, library, restaurant, bank</p>
+        
+      </div>
+      <button class="theory-button" type="button" data-open="57" aria-haspopup="dialog" aria-controls="theory-dialog" aria-label="Теория урока 58">Теория <span aria-hidden="true">→</span></button>
+    </li>
+<li class="lesson" id="lesson-59" data-index="58" data-search="59 Want him to come: кто выполнит второе действие allow encourage remind warn advise force order cause ask expect ">
+      <span class="lesson-number" aria-hidden="true">59</span>
+      <div class="lesson-details">
+        <div class="lesson-meta"><span class="lesson-kind syntax">Конструкция</span><span>10 слов</span></div>
+        <h2><span class="sr-only">Урок 59. </span>Want him to come: кто выполнит второе действие</h2>
+        <p class="words" lang="en">allow, encourage, remind, warn, advise, force, order, cause, ask, expect</p>
+        
+      </div>
+      <button class="theory-button" type="button" data-open="58" aria-haspopup="dialog" aria-controls="theory-dialog" aria-label="Теория урока 59">Теория <span aria-hidden="true">→</span></button>
+    </li>
+<li class="lesson" id="lesson-60" data-index="59" data-search="60 Present Perfect Continuous: have / has been + -ing lately practise exercise study search train practice effort progress skill ">
+      <span class="lesson-number" aria-hidden="true">60</span>
+      <div class="lesson-details">
+        <div class="lesson-meta"><span class="lesson-kind syntax">Конструкция</span><span>10 слов</span></div>
+        <h2><span class="sr-only">Урок 60. </span>Present Perfect Continuous: have / has been + -ing</h2>
+        <p class="words" lang="en">lately, practise, exercise, study, search, train, practice, effort, progress, skill</p>
+        
+      </div>
+      <button class="theory-button" type="button" data-open="59" aria-haspopup="dialog" aria-controls="theory-dialog" aria-label="Теория урока 60">Теория <span aria-hidden="true">→</span></button>
+    </li></ol>
+    <p class="empty" id="empty" hidden>Ничего не найдено.</p>
+  </main>
+  <dialog id="theory-dialog" aria-labelledby="theory-title">
+    <div class="modal-toolbar">
+      <span class="counter" id="theory-counter"></span>
+      <button id="close-theory" class="icon-button" type="button" title="Закрыть" aria-label="Закрыть теорию" autofocus>×</button>
+    </div>
+    <article class="theory-scroll" id="theory-content"></article>
+    <nav class="modal-footer" aria-label="Переключение теорий">
+      <button id="previous" type="button"><span aria-hidden="true">←</span> Предыдущая</button>
+      <button id="next" type="button">Следующая <span aria-hidden="true">→</span></button>
+    </nav>
+  </dialog>
+  <template id="theory-0"><h2>Am / is / are: называем признак</h2>
+<p>Чтобы сказать «я большой» или «она маленькая», в английском нужна связка <strong>am, is</strong> или <strong>are</strong>. По-русски отдельного слова на её месте обычно нет.</p>
+<h3>1. Как выбрать форму</h3>
+<ul>
+<li>I <strong>am</strong> big. — Я большой.</li>
+<li>He / She / It <strong>is</strong> small. — Он / она / оно маленькое.</li>
+<li>You / We / They <strong>are</strong> big. — Ты / вы / мы / они большие.</li>
+</ul>
+<p><strong>I</strong> означает «я», <strong>you</strong> — «ты» или «вы», <strong>he</strong> — «он», <strong>she</strong> — «она», <strong>it</strong> — «оно», <strong>we</strong> — «мы», <strong>they</strong> — «они».</p>
+<h3>2. Порядок слов</h3>
+<p>Формула: <strong>Подлежащее + am / is / are + признак</strong></p>
+<p>Подлежащее называет того, о ком мы говорим. Признак сообщает, какой он.</p>
+<ul>
+<li>She <strong>is small</strong>. — Она маленькая.</li>
+<li>They <strong>are big</strong>. — Они большие.</li>
+</ul>
+<h3>Главное правило</h3>
+<blockquote>
+<p>В английской фразе с признаком связку не пропускаем: <strong>I am</strong>, <strong>he / she / it is</strong>, <strong>you / we / they are</strong>.</p>
+</blockquote>
+</template>
+<template id="theory-1"><h2>Am / is / are: вопрос и отрицание</h2>
+<p>Чтобы спросить «ты готов?» или сказать «она не готова», используем формы <strong>am, is, are</strong>.</p>
+<p><strong>Am</strong> ставим с I, <strong>is</strong> — с he / she / it, <strong>are</strong> — с you / we / they.</p>
+<h3>1. Отрицание</h3>
+<p>Формула: <strong>Подлежащее + am / is / are + not + признак</strong></p>
+<ul>
+<li>I <strong>am not</strong> ready. — Я не готов.</li>
+<li>She <strong>is not</strong> happy. — Она не счастлива.</li>
+</ul>
+<h3>2. Вопрос</h3>
+<p>Формула: <strong>Am / Is / Are + подлежащее + признак?</strong></p>
+<ul>
+<li>You are ready. → <strong>Are you</strong> ready? — Ты готов?</li>
+<li><strong>Is it</strong> red? — Оно красное?</li>
+</ul>
+<h3>3. Короткий ответ</h3>
+<p>После <strong>yes</strong> или <strong>no</strong> достаточно местоимения и нужной формы связки. В отрицательном ответе добавляем <strong>not</strong>.</p>
+<ul>
+<li>Are you ready? — <strong>Yes, I am.</strong> — Да, готов.</li>
+<li>Is it red? — <strong>No, it is not.</strong> — Нет, не красное.</li>
+</ul>
+<h3>Главное правило</h3>
+<blockquote>
+<p>Вопрос: <strong>am / is / are перед подлежащим</strong>. Отрицание: <strong>not после am / is / are</strong>.</p>
+</blockquote>
+</template>
+<template id="theory-2"><h2>I&#39;m / you&#39;re / isn&#39;t / aren&#39;t: сокращения be</h2>
+<p>В разговорной речи <strong>I am</strong> часто сокращается до <strong>I&#39;m</strong>. Смысл не меняется. Апостроф показывает место пропущенных букв.</p>
+<h3>1. Утверждение</h3>
+<ul>
+<li>I am → <strong>I&#39;m</strong></li>
+<li>You are → <strong>you&#39;re</strong></li>
+<li>He is / She is / It is → <strong>he&#39;s / she&#39;s / it&#39;s</strong></li>
+<li>We are / They are → <strong>we&#39;re / they&#39;re</strong></li>
+</ul>
+<p>Пример:</p>
+<ul>
+<li><strong>I&#39;m tired.</strong> — Я устал.</li>
+<li><strong>They&#39;re busy.</strong> — Они заняты.</li>
+</ul>
+<h3>2. Отрицание</h3>
+<ul>
+<li>Is not → <strong>isn&#39;t</strong></li>
+<li>Are not → <strong>aren&#39;t</strong></li>
+<li>I am not → <strong>I&#39;m not</strong></li>
+</ul>
+<p>Возможны два варианта:</p>
+<ul>
+<li><strong>She&#39;s not angry.</strong> / <strong>She isn&#39;t angry.</strong> — Она не сердится.</li>
+</ul>
+<h3>3. Короткий ответ</h3>
+<p>Утвердительный ответ заканчивается полной формой связки. В отрицательном сокращение допустимо.</p>
+<ul>
+<li>Are you ready? — <strong>Yes, I am.</strong> — Да, готов.</li>
+<li>Is she sad? — <strong>No, she isn&#39;t.</strong> — Нет, ей не грустно.</li>
+</ul>
+<h3>Главное правило</h3>
+<blockquote>
+<p>Сокращения меняют написание и звучание, но не смысл. После <strong>yes</strong> в конце короткого ответа нужна полная форма: <strong>Yes, I am</strong>.</p>
+</blockquote>
+</template>
+<template id="theory-3"><h2>A / an: называем один предмет</h2>
+<p>Перед названием одного человека или предмета часто ставится артикль <strong>a</strong> или <strong>an</strong>. Так мы называем, что это за предмет или кто этот человек.</p>
+<h3>1. A или an?</h3>
+<p>Выбираем по первому <strong>звуку следующего слова</strong>:</p>
+<ul>
+<li><strong>A</strong> teacher. — Учитель. Начало — согласный звук.</li>
+<li><strong>An</strong> apple. — Яблоко. Начало — гласный звук.</li>
+</ul>
+<h3>2. Если есть признак</h3>
+<p>Формула: <strong>a / an + признак + существительное</strong></p>
+<p>Признак стоит перед названием предмета. Именно его первый звук определяет артикль.</p>
+<ul>
+<li><strong>An</strong> apple. → <strong>A red</strong> apple. — Яблоко. Красное яблоко.</li>
+<li>She is <strong>a good teacher</strong>. — Она хорошая учительница.</li>
+</ul>
+<h3>3. Кому подходит a / an</h3>
+<p>Только исчисляемому существительному в единственном числе: тому, что можно посчитать по отдельности.</p>
+<ul>
+<li>I am <strong>a student</strong>. — Я студент.</li>
+<li>It is <strong>an egg</strong>. — Это яйцо.</li>
+</ul>
+<h3>Главное правило</h3>
+<blockquote>
+<p><strong>A / an</strong> относится к одному считаемому предмету. Выбор зависит от следующего <strong>звука</strong>, а не просто от буквы.</p>
+</blockquote>
+</template>
+<template id="theory-4"><h2>Books, boxes, batteries: множественное число</h2>
+<p>Чтобы назвать несколько предметов, существительное обычно меняет окончание.</p>
+<h3>1. Обычное окончание: -s</h3>
+<ul>
+<li>book → <strong>books</strong> — книга → книги</li>
+<li>bag → <strong>bags</strong> — сумка → сумки</li>
+</ul>
+<h3>2. После -s, -x, -ch, -sh: -es</h3>
+<ul>
+<li>bus → <strong>buses</strong> — автобус → автобусы</li>
+<li>box → <strong>boxes</strong> — коробка → коробки</li>
+<li>watch → <strong>watches</strong> — часы → несколько наручных часов</li>
+</ul>
+<h3>3. Конечная -y</h3>
+<p>После согласной меняем <strong>y на ies</strong>. После гласной оставляем y и добавляем s.</p>
+<ul>
+<li>battery → <strong>batteries</strong> — батарейка → батарейки</li>
+<li>key → <strong>keys</strong> — ключ → ключи</li>
+</ul>
+<h3>4. У некоторых слов на -f / -fe: -ves</h3>
+<ul>
+<li>shelf → <strong>shelves</strong> — полка → полки</li>
+<li>knife → <strong>knives</strong> — нож → ножи</li>
+</ul>
+<p>Это не общее правило для всех слов на f: такие пары нужно запоминать.</p>
+<h3>Главное правило</h3>
+<blockquote>
+<p>Основное окончание — <strong>-s</strong>. Написание иногда меняется на <strong>-es, -ies, -ves</strong>. Перед множественным числом <strong>a / an</strong> не ставим.</p>
+</blockquote>
+</template>
+<template id="theory-5"><h2>Children, people, feet: особое множественное число</h2>
+<p>У некоторых частых существительных множественное число образуется не через обычное окончание. Такие формы запоминают парами.</p>
+<h3>1. Слово меняется</h3>
+<ul>
+<li>child → <strong>children</strong> — ребёнок → дети</li>
+<li>person → <strong>people</strong> — человек → люди</li>
+<li>man → <strong>men</strong> — мужчина → мужчины</li>
+<li>woman → <strong>women</strong> — женщина → женщины</li>
+<li>foot → <strong>feet</strong> — ступня → ступни</li>
+<li>tooth → <strong>teeth</strong> — зуб → зубы</li>
+<li>mouse → <strong>mice</strong> — мышь → мыши</li>
+<li>They&#39;re kind <strong>people</strong>. — Они добрые люди.</li>
+</ul>
+<h3>2. Форма не меняется</h3>
+<ul>
+<li>sheep → <strong>sheep</strong> — овца → овцы</li>
+<li>fish → <strong>fish</strong> — рыба → рыбы</li>
+</ul>
+<p>В этих значениях одно и то же написание подходит и для одного животного, и для нескольких.</p>
+<h3>3. Clothes: только множественное число</h3>
+<p><strong>Clothes</strong> означает «одежда», но согласуется с <strong>are</strong>, а не is.</p>
+<h3>Главное правило</h3>
+<blockquote>
+<p>Особые формы запоминаем парами: <strong>child → children</strong>, <strong>person → people</strong>. Обычное <strong>-s</strong> к ним не добавляем.</p>
+</blockquote>
+</template>
+<template id="theory-6"><h2>This / that / these / those: этот и тот</h2>
+<p>Эти слова помогают указать на предмет и показать, один он или их несколько.</p>
+<h3>1. Предмет рядом</h3>
+<ul>
+<li><strong>This</strong> is a book. — Это книга.</li>
+<li><strong>These</strong> are books. — Это книги.</li>
+</ul>
+<p><strong>This</strong> — «этот / это», <strong>these</strong> — «эти».</p>
+<h3>2. Предмет подальше</h3>
+<ul>
+<li><strong>That</strong> is a bag. — То сумка.</li>
+<li><strong>Those</strong> are bags. — То сумки.</li>
+</ul>
+<p><strong>That</strong> — «тот / то», <strong>those</strong> — «те». Сочетание <strong>that is</strong> можно сократить до <strong>that&#39;s</strong>.</p>
+<h3>3. Перед названием предмета</h3>
+<p>Формула: <strong>this / that / these / those + существительное</strong></p>
+<ul>
+<li><strong>That bag</strong> is old. — Та сумка старая.</li>
+<li><strong>Those batteries</strong> are new. — Те батарейки новые.</li>
+</ul>
+<p>Перед таким существительным <strong>a / an</strong> не добавляем.</p>
+<h3>Главное правило</h3>
+<blockquote>
+<p><strong>This / that</strong> — один предмет, связка <strong>is</strong>. <strong>These / those</strong> — несколько, связка <strong>are</strong>.</p>
+</blockquote>
+</template>
+<template id="theory-7"><h2>The: понятно, о каком предмете речь</h2>
+<p>Артикль <strong>the</strong> показывает: собеседник может понять, о каком именно человеке или предмете мы говорим.</p>
+<h3>1. Предмет назван в разговоре</h3>
+<p>Сначала называем предмет через <strong>a / an</strong>, а затем говорим о нём через <strong>the</strong>.</p>
+<ul>
+<li>This is <strong>a book</strong>. <strong>The book</strong> is new. — Это книга. Эта книга новая.</li>
+</ul>
+<h3>2. Предмет понятен из ситуации</h3>
+<p>Необязательно сначала упоминать предмет. Можно находиться в спальне и говорить о её окне.</p>
+<ul>
+<li><strong>The window</strong> is small. — Окно маленькое.</li>
+</ul>
+<h3>3. Один или несколько</h3>
+<p>Форма <strong>the</strong> не меняется.</p>
+<ul>
+<li><strong>The book</strong> is old. — Книга старая.</li>
+<li><strong>The books</strong> are old. — Книги старые.</li>
+</ul>
+<p>Перед существительным с <strong>this, that, these, those</strong> артикль the не нужен.</p>
+<h3>Главное правило</h3>
+<blockquote>
+<p><strong>A / an</strong> называет один предмет; <strong>the</strong> помогает выделить определённый предмет или группу, понятные собеседнику.</p>
+</blockquote>
+</template>
+<template id="theory-8"><h2>My / your / his / her / its / our / their: чей предмет</h2>
+<p>Чтобы сказать «моя книга» или «их дом», перед существительным ставим слово, которое указывает на владельца.</p>
+<h3>1. Какую форму выбрать</h3>
+<ul>
+<li><strong>My</strong> book — моя книга.</li>
+<li><strong>Your</strong> book — твоя / ваша книга.</li>
+<li><strong>His</strong> book — его книга.</li>
+<li><strong>Her</strong> book — её книга.</li>
+<li><strong>Its</strong> door — его / её дверь: у предмета или животного.</li>
+<li><strong>Our</strong> house — наш дом.</li>
+<li><strong>Their</strong> house — их дом.</li>
+</ul>
+<h3>2. Порядок слов</h3>
+<p>Формула: <strong>Притяжательное слово + существительное</strong></p>
+<p>Перед признаком оно тоже остаётся первым.</p>
+<ul>
+<li><strong>My mother</strong> is a teacher. — Моя мама учительница.</li>
+<li><strong>Their new books</strong> are red. — Их новые книги красные.</li>
+</ul>
+<p>Форма не зависит от числа вещей: <strong>my book</strong>, <strong>my books</strong>. Артикли a / an / the к этому сочетанию не добавляем.</p>
+<h3>Главное правило</h3>
+<blockquote>
+<p>Форму выбираем по <strong>владельцу</strong>, а не по вещи. <strong>Its</strong> означает принадлежность, а <strong>it&#39;s</strong> — сокращение <strong>it is</strong>.</p>
+</blockquote>
+</template>
+<template id="theory-9"><h2>And / but / or / so: связываем мысли</h2>
+<p>Чтобы соединить слова или предложения, выбираем связку по смыслу.</p>
+<h3>1. Добавление, противопоставление, выбор</h3>
+<ul>
+<li>The book is big <strong>and</strong> new. — Книга большая <strong>и</strong> новая.</li>
+<li>I&#39;m tired, <strong>but</strong> I&#39;m ready. — Я устал, <strong>но</strong> я готов.</li>
+<li>Is your bag red <strong>or</strong> blue? — Твоя сумка красная <strong>или</strong> синяя?</li>
+</ul>
+<h3>2. Результат: so</h3>
+<p>Формула: <strong>Причина + so + результат</strong></p>
+<ul>
+<li>He&#39;s tired, <strong>so</strong> he isn&#39;t ready. — Он устал, <strong>поэтому</strong> он не готов.</li>
+</ul>
+<h3>3. Усиление и добавление</h3>
+<p><strong>Very</strong> — «очень», <strong>really</strong> — «действительно / очень». Перед признаком они усиливают его.</p>
+<ul>
+<li>She&#39;s <strong>very happy</strong>. — Она очень счастлива.</li>
+</ul>
+<p><strong>Too</strong> в конце фразы может означать «тоже». <strong>Also</strong> тоже добавляет информацию; со связкой обычно стоит после неё.</p>
+<ul>
+<li>I&#39;m happy <strong>too</strong>. — Я тоже счастлив.</li>
+<li>She&#39;s <strong>also</strong> a teacher. — Она тоже учительница.</li>
+</ul>
+<h3>Главное правило</h3>
+<blockquote>
+<p><strong>And</strong> добавляет, <strong>but</strong> противопоставляет, <strong>or</strong> предлагает выбор, <strong>so</strong> показывает результат.</p>
+</blockquote>
+</template>
+<template id="theory-10"><h2>What / who / where: вопросительные слова</h2>
+<p>Чтобы узнать не просто «да» или «нет», а конкретную информацию, используем вопросительное слово.</p>
+<h3>1. Что хотим узнать?</h3>
+<p><strong>What</strong> — что / какой, <strong>who</strong> — кто, <strong>where</strong> — где, <strong>when</strong> — когда, <strong>why</strong> — почему, <strong>how</strong> — как, <strong>whose</strong> — чей. <strong>Which</strong> — какой / который при выборе из понятного набора.</p>
+<h3>2. Вопрос со связкой</h3>
+<p>Формула: <strong>Вопросительное слово + am / is / are + подлежащее?</strong></p>
+<ul>
+<li><strong>What is</strong> this? — Что это?</li>
+<li><strong>Why is</strong> he tired? — Почему он устал?</li>
+<li><strong>Whose book is</strong> this? — Чья это книга?</li>
+</ul>
+<p>Если <strong>who</strong> само называет того, о ком спрашиваем:</p>
+<ul>
+<li><strong>Who is</strong> ready? — Кто готов?</li>
+</ul>
+<h3>3. Ответ и сокращение</h3>
+<p>На <strong>why</strong> можно ответить через <strong>because</strong> — «потому что».</p>
+<ul>
+<li>Why is he tired? — <strong>Because he is busy.</strong> — Потому что он занят.</li>
+</ul>
+<p><strong>What is, where is, who is</strong> сокращаются до <strong>what&#39;s, where&#39;s, who&#39;s</strong>.</p>
+<h3>Главное правило</h3>
+<blockquote>
+<p>Вопросительное слово показывает, <strong>какую информацию</strong> нужно назвать в ответе: человека, место, причину или что-то другое.</p>
+</blockquote>
+</template>
+<template id="theory-11"><h2>Где находится предмет: предлоги, here и there</h2>
+<p>Чтобы сказать, где находится человек или предмет, используем связку <strong>am / is / are</strong> и называем место.</p>
+<h3>1. Предлог + место</h3>
+<p>Формула: <strong>Подлежащее + am / is / are + предлог + место</strong></p>
+<p><strong>In</strong> — внутри, <strong>on</strong> — на поверхности, <strong>under</strong> — под, <strong>near</strong> — рядом, <strong>behind</strong> — позади.</p>
+<ul>
+<li>The key is <strong>in the bag</strong>. — Ключ в сумке.</li>
+<li>The books are <strong>on the shelf</strong>. — Книги на полке.</li>
+</ul>
+<h3>2. At и with</h3>
+<p><strong>At</strong> часто указывает на место пребывания. <strong>With</strong> показывает, с кем человек находится.</p>
+<ul>
+<li>My brother is <strong>at school</strong>. — Мой брат в школе.</li>
+<li>She&#39;s <strong>at home with our father</strong>. — Она дома с нашим папой.</li>
+</ul>
+<p>В сочетаниях <strong>at home, at school</strong> артикля обычно нет.</p>
+<h3>3. Здесь и там</h3>
+<p><strong>Here</strong> — здесь, <strong>there</strong> — там. Предлог перед ними не нужен.</p>
+<ul>
+<li>Where is your sister? — She&#39;s <strong>here</strong>. — Где твоя сестра? Она здесь.</li>
+<li>Your bag is <strong>there</strong>. — Твоя сумка там.</li>
+</ul>
+<h3>Главное правило</h3>
+<blockquote>
+<p>Связку не пропускаем: <strong>предмет + is / are + место</strong>. Перед <strong>here / there</strong> не добавляем at.</p>
+</blockquote>
+</template>
+<template id="theory-12"><h2>Present Simple: I play / she plays</h2>
+<p>Present Simple помогает говорить о привычках, постоянных ситуациях и о том, что человеку нравится или нужно.</p>
+<h3>1. С I / you / we / they</h3>
+<p>Формула: <strong>Подлежащее + обычная форма глагола</strong></p>
+<ul>
+<li>I <strong>like</strong> books. — Мне нравятся книги.</li>
+<li>They <strong>work</strong> here. — Они работают здесь.</li>
+</ul>
+<h3>2. С he / she / it</h3>
+<p>Формула: <strong>Подлежащее + глагол с -s / -es</strong></p>
+<ul>
+<li>She <strong>likes</strong> books. — Ей нравятся книги.</li>
+<li>My brother <strong>plays</strong>. — Мой брат играет.</li>
+</ul>
+<p>Окончание нужно и с названием одного человека. После шипящих и свистящих обычно пишется <strong>-es</strong>. После согласной конечная y меняется на <strong>-ies</strong>.</p>
+<h3>3. Частота действия</h3>
+<p><strong>Often</strong> — «часто», <strong>usually</strong> — «обычно». С обычным глаголом их ставим перед действием.</p>
+<ul>
+<li>He <strong>often plays</strong> here. — Он часто играет здесь.</li>
+<li>We <strong>usually eat</strong> at home. — Мы обычно едим дома.</li>
+</ul>
+<h3>Главное правило</h3>
+<blockquote>
+<p>С <strong>he / she / it</strong> глагол получает <strong>-s / -es</strong>. Перед обычным действием отдельные <strong>am / is / are</strong> не нужны.</p>
+</blockquote>
+</template>
+<template id="theory-13"><h2>Present Simple: вопросы и отрицания с do / does</h2>
+<p>Чтобы задать вопрос или сделать отрицание в Present Simple с обычным глаголом, нужен вспомогательный глагол <strong>do</strong> или <strong>does</strong>.</p>
+<p><strong>Do</strong> используем с I / you / we / they, <strong>does</strong> — с he / she / it.</p>
+<h3>1. Отрицание: не делаю</h3>
+<p>Формула: <strong>Подлежащее + don&#39;t / doesn&#39;t + глагол</strong></p>
+<ul>
+<li>I / You / We / They <strong>don&#39;t play</strong>. — Я / ты / вы / мы / они не играют.</li>
+<li>He / She / It <strong>doesn&#39;t play</strong>. — Он / она / оно не играет.</li>
+</ul>
+<p>Полные формы: <strong>do not / does not</strong>.</p>
+<h3>2. Вопрос: делаешь?</h3>
+<p>Формула: <strong>Do / Does + подлежащее + глагол?</strong></p>
+<ul>
+<li><strong>Do</strong> you play? — Ты играешь?</li>
+<li><strong>Does</strong> he play? — Он играет?</li>
+</ul>
+<h3>3. Короткий ответ</h3>
+<ul>
+<li>Do you know this man? — <strong>Yes, I do.</strong> — Ты знаешь этого мужчину? Да.</li>
+<li>Does he read? — <strong>No, he doesn&#39;t.</strong> — Он читает? Нет.</li>
+</ul>
+<p>Если <strong>who</strong> само спрашивает, кто действует, do / does не нужен: <strong>Who helps your mother?</strong></p>
+<h3>Главное правило</h3>
+<blockquote>
+<p><strong>Does / doesn&#39;t</strong> забирают окончание <strong>-s</strong> у основного глагола.</p>
+<p>He <strong>plays</strong> → He <strong>doesn&#39;t play</strong> / <strong>Does</strong> he <strong>play</strong>?</p>
+</blockquote>
+</template>
+<template id="theory-14"><h2>Present Continuous: am / is / are + -ing</h2>
+<p>Present Continuous показывает действие в процессе: что происходит сейчас или в текущий период.</p>
+<h3>1. Утверждение</h3>
+<p>Формула: <strong>Подлежащее + am / is / are + глагол с -ing</strong></p>
+<p><strong>Am</strong> — с I, <strong>is</strong> — с he / she / it, <strong>are</strong> — с you / we / they.</p>
+<ul>
+<li>I&#39;m <strong>reading now</strong>. — Я сейчас читаю.</li>
+<li>She&#39;s <strong>working today</strong>. — Она сегодня работает.</li>
+</ul>
+<h3>2. Как добавить -ing</h3>
+<p>Обычно добавляем <strong>-ing</strong>. Конечная немая e исчезает; в некоторых коротких словах согласная удваивается.</p>
+<ul>
+<li>play → <strong>playing</strong></li>
+<li>write → <strong>writing</strong></li>
+<li>run → <strong>running</strong></li>
+</ul>
+<h3>3. Вопрос и отрицание</h3>
+<p>Вопрос: <strong>Am / Is / Are + подлежащее + глагол с -ing?</strong></p>
+<p>Отрицание: <strong>Подлежащее + am / is / are + not + глагол с -ing</strong></p>
+<ul>
+<li><strong>Are you reading?</strong> — Ты читаешь?</li>
+<li>He <strong>isn&#39;t working</strong>. — Он не работает сейчас.</li>
+<li>Is he swimming? — <strong>Yes, he is.</strong> — Он плавает? Да.</li>
+</ul>
+<h3>Главное правило</h3>
+<blockquote>
+<p>Нужны <strong>обе части: am / is / are и -ing</strong>. Глаголы like, want, know в обычных значениях обычно не используют в Continuous.</p>
+</blockquote>
+</template>
+<template id="theory-15"><h2>Have / has: у кого что есть</h2>
+<p><strong>Have</strong> помогает сказать «у меня есть», «у неё есть» или назвать части предмета.</p>
+<h3>1. Утверждение</h3>
+<p>С <strong>I / you / we / they</strong> используем <strong>have</strong>. С <strong>he / she / it</strong> — <strong>has</strong>.</p>
+<p>Формула: <strong>Подлежащее + have / has + что есть</strong></p>
+<ul>
+<li>I <strong>have</strong> a car. — У меня есть машина.</li>
+<li>My sister <strong>has</strong> a cat. — У моей сестры есть кошка.</li>
+<li>Their coats <strong>have pockets</strong>. — У их пальто есть карманы.</li>
+</ul>
+<h3>2. Вопрос</h3>
+<p>Формула: <strong>Do / Does + подлежащее + have + что есть?</strong></p>
+<ul>
+<li><strong>Do you have</strong> a dog? — У тебя есть собака?</li>
+<li><strong>Does she have</strong> a computer? — У неё есть компьютер?</li>
+</ul>
+<h3>3. Отрицание</h3>
+<p>Формула: <strong>Подлежащее + don&#39;t / doesn&#39;t + have + что есть</strong></p>
+<ul>
+<li>I <strong>don&#39;t have</strong> a dog. — У меня нет собаки.</li>
+<li>She <strong>doesn&#39;t have</strong> a car. — У неё нет машины.</li>
+</ul>
+<h3>Главное правило</h3>
+<blockquote>
+<p>В утверждении: <strong>she has</strong>. После <strong>does / doesn&#39;t</strong>: только <strong>have</strong>. Связка am / is / are перед have не нужна.</p>
+</blockquote>
+</template>
+<template id="theory-16"><h2>Past Simple: правильные глаголы на -ed</h2>
+<p>Past Simple помогает рассказать о событиях в прошлом: например, что произошло вчера. У правильных глаголов для этого добавляем <strong>-ed</strong>.</p>
+<h3>1. Утверждение</h3>
+<p>Формула: <strong>Подлежащее + глагол с -ed</strong></p>
+<p>Форма одинаковая для всех лиц.</p>
+<ul>
+<li>I <strong>played</strong>. / She <strong>played</strong>. — Я играл. / Она играла.</li>
+<li>She <strong>visited</strong> her mother yesterday. — Она навестила маму вчера.</li>
+</ul>
+<h3>2. Как пишется окончание</h3>
+<p>Обычно добавляем <strong>-ed</strong>. После e нужна только d. После согласной y меняется на i. В некоторых коротких словах последняя согласная удваивается.</p>
+<ul>
+<li>work → <strong>worked</strong></li>
+<li>hope → <strong>hoped</strong></li>
+<li>try → <strong>tried</strong></li>
+<li>stop → <strong>stopped</strong></li>
+</ul>
+<p>После гласной y остаётся: <strong>play → played</strong>.</p>
+<h3>3. Как произнести -ed</h3>
+<p>Окончание звучит как «т», «д» или «ид». Дополнительный слог появляется после звуков t и d.</p>
+<ul>
+<li>worked — окончание «т».</li>
+<li>played — окончание «д».</li>
+<li>wanted — окончание «ид».</li>
+</ul>
+<h3>Главное правило</h3>
+<blockquote>
+<p>Прошедшая форма правильного глагола одинакова для <strong>I, she, they</strong>. Дополнительное <strong>-s</strong> для he / she / it не нужно.</p>
+</blockquote>
+</template>
+<template id="theory-17"><h2>Past Simple: was / were и неправильные глаголы</h2>
+<p>У неправильных глаголов прошедшую форму нельзя получить простым добавлением <strong>-ed</strong>. Её запоминают вместе с исходным словом.</p>
+<h3>1. Обычный глагол в прошлом</h3>
+<p>Формула: <strong>Подлежащее + прошедшая форма</strong></p>
+<ul>
+<li>go → <strong>went</strong> — идти → пошёл</li>
+<li>see → <strong>saw</strong> — видеть → видел</li>
+<li>have → <strong>had</strong> — иметь → имел</li>
+<li>buy → <strong>bought</strong> — покупать → купил</li>
+<li>come → <strong>came</strong> — приходить → пришёл</li>
+</ul>
+<p>Форма одинакова для всех лиц.</p>
+<ul>
+<li>I <strong>went</strong> home. / She <strong>went</strong> home. — Я пошёл домой. / Она пошла домой.</li>
+</ul>
+<h3>2. Связка be: was или were</h3>
+<p><strong>Was</strong> используем с I / he / she / it. <strong>Were</strong> — с you / we / they.</p>
+<p>Формула: <strong>Подлежащее + was / were + признак или место</strong></p>
+<ul>
+<li>I <strong>was</strong> busy. — Я был занят.</li>
+<li>They <strong>were</strong> here. — Они были здесь.</li>
+</ul>
+<h3>Главное правило</h3>
+<blockquote>
+<p>У обычного неправильного глагола берём особую прошедшую форму. У <strong>be</strong> выбираем <strong>was / were</strong> по подлежащему.</p>
+</blockquote>
+</template>
+<template id="theory-18"><h2>Past Simple: вопросы и отрицания с did</h2>
+<p>Для вопроса и отрицания в Past Simple с обычным глаголом нужен <strong>did</strong>. Он одинаковый с I, she, they и другими подлежащими.</p>
+<h3>1. Отрицание</h3>
+<p>Формула: <strong>Подлежащее + didn&#39;t + обычная форма глагола</strong></p>
+<p><strong>Didn&#39;t</strong> — сокращение <strong>did not</strong>.</p>
+<ul>
+<li>She <strong>didn&#39;t go</strong> home. — Она не пошла домой.</li>
+<li>We <strong>didn&#39;t work</strong> yesterday. — Мы вчера не работали.</li>
+</ul>
+<h3>2. Вопрос и короткий ответ</h3>
+<p>Формула: <strong>Did + подлежащее + обычная форма глагола?</strong></p>
+<ul>
+<li><strong>Did</strong> she <strong>go</strong> home? — Она пошла домой?</li>
+<li>Did you work yesterday? — <strong>Yes, I did.</strong> — Ты вчера работал? Да.</li>
+</ul>
+<p>Если <strong>who</strong> спрашивает, кто действовал, did обычно не нужен: <strong>Who came?</strong></p>
+<h3>3. Со связкой was / were</h3>
+<p>Связка сама выходит вперёд в вопросе и получает <strong>not</strong> в отрицании. Сокращения: <strong>wasn&#39;t / weren&#39;t</strong>.</p>
+<ul>
+<li><strong>Was</strong> she here? — Она была здесь?</li>
+<li>They <strong>weren&#39;t</strong> ready. — Они не были готовы.</li>
+</ul>
+<h3>Главное правило</h3>
+<blockquote>
+<p><strong>Did / didn&#39;t</strong> уже показывает прошлое: <strong>went → didn&#39;t go</strong>, <strong>worked → Did you work?</strong> С <strong>was / were</strong> did не используем.</p>
+</blockquote>
+</template>
+<template id="theory-19"><h2>Past Continuous: was / were + -ing</h2>
+<p>Past Continuous показывает действие, которое <strong>шло в определённый момент в прошлом</strong>.</p>
+<h3>1. Утверждение</h3>
+<p>Формула: <strong>Подлежащее + was / were + глагол с -ing</strong></p>
+<p><strong>Was</strong> — с I / he / she / it. <strong>Were</strong> — с you / we / they.</p>
+<ul>
+<li>I <strong>was reading</strong>. — Я читал в тот момент.</li>
+<li>They <strong>were working</strong>. — Они работали в тот момент.</li>
+</ul>
+<h3>2. Вопрос и отрицание</h3>
+<p>Вопрос: <strong>Was / Were + подлежащее + глагол с -ing?</strong></p>
+<p>Отрицание: <strong>Подлежащее + wasn&#39;t / weren&#39;t + глагол с -ing</strong></p>
+<ul>
+<li><strong>Were you working?</strong> — Ты работал в тот момент?</li>
+<li><strong>No, I wasn&#39;t.</strong> — Нет.</li>
+<li>She <strong>wasn&#39;t sleeping</strong>. — Она не спала в тот момент.</li>
+</ul>
+<h3>3. Действие на фоне другого события</h3>
+<p>Процесс выражаем через <strong>was / were + -ing</strong>, а случившееся событие — через Past Simple.</p>
+<ul>
+<li>She <strong>was cooking</strong> when I <strong>came</strong>. — Она готовила, когда я пришёл.</li>
+</ul>
+<h3>Главное правило</h3>
+<blockquote>
+<p>Процесс в прошлом выражаем через <strong>was / were + -ing</strong>, а не просто прошедшую форму. В вопросах и отрицаниях <strong>did</strong> не нужен.</p>
+</blockquote>
+</template>
+<template id="theory-20"><h2>One book / two books: количество</h2>
+<p>Чтобы сказать, сколько предметов, ставим число перед существительным.</p>
+<h3>1. Один предмет</h3>
+<p>Формула: <strong>one + существительное в единственном числе</strong></p>
+<ul>
+<li><strong>One book.</strong> — Одна книга.</li>
+<li>I have <strong>one key</strong>. — У меня один ключ.</li>
+</ul>
+<h3>2. Несколько предметов</h3>
+<p>Формула: <strong>two / three / four… + существительное во множественном числе</strong></p>
+<ul>
+<li><strong>Two books.</strong> — Две книги.</li>
+<li>My sister has <strong>three bags</strong>. — У моей сестры три сумки.</li>
+</ul>
+<p>Особые формы тоже сохраняются:</p>
+<ul>
+<li><strong>Two children.</strong> — Двое детей.</li>
+</ul>
+<h3>3. Число внутри сочетания</h3>
+<p><strong>My, these, the</strong> и похожие слова могут стоять перед числом. <strong>A / an</strong> вместе с числом не добавляем.</p>
+<ul>
+<li><strong>These two books</strong> are good. — Эти две книги хорошие.</li>
+<li><strong>My three keys</strong> are here. — Мои три ключа здесь.</li>
+</ul>
+<h3>Главное правило</h3>
+<blockquote>
+<p><strong>One book</strong>, но <strong>two books</strong>. Число относится к своему предмету: несколько книг могут быть в <strong>одной</strong> комнате.</p>
+</blockquote>
+</template>
+<template id="theory-21"><h2>First / second / third: порядок</h2>
+<p>Порядковые числительные отвечают на вопрос «который по счёту?»: первый, второй, третий.</p>
+<h3>1. Как образуется форма</h3>
+<p>Первые три формы особые:</p>
+<ul>
+<li>one → <strong>first</strong> — один → первый</li>
+<li>two → <strong>second</strong> — два → второй</li>
+<li>three → <strong>third</strong> — три → третий</li>
+</ul>
+<p>У многих остальных добавляется <strong>-th</strong>. Иногда меняется написание:</p>
+<ul>
+<li>four → <strong>fourth</strong> — четвёртый</li>
+<li>five → <strong>fifth</strong> — пятый</li>
+<li>eight → <strong>eighth</strong> — восьмой</li>
+<li>nine → <strong>ninth</strong> — девятый</li>
+</ul>
+<h3>2. Перед существительным</h3>
+<p>Формула: <strong>the + порядковое числительное + существительное</strong></p>
+<ul>
+<li><strong>The second book</strong> is new. — Вторая книга новая.</li>
+</ul>
+<p>Если стоит <strong>my, your, her</strong> или похожее слово, the не добавляем.</p>
+<ul>
+<li>This is <strong>my first book</strong>. — Это моя первая книга.</li>
+</ul>
+<h3>Главное правило</h3>
+<blockquote>
+<p><strong>Two books</strong> — две книги, количество. <strong>The second book</strong> — вторая книга, место по порядку.</p>
+</blockquote>
+</template>
+<template id="theory-22"><h2>Me / him / her / us / them: кого и кому</h2>
+<p>Местоимение меняет форму в зависимости от роли: <strong>I</strong> — «я», а <strong>me</strong> — «меня / мне».</p>
+<h3>1. После глагола</h3>
+<p>Если действие направлено на человека, используем объектную форму.</p>
+<ul>
+<li>I → <strong>me</strong></li>
+<li>he → <strong>him</strong></li>
+<li>she → <strong>her</strong></li>
+<li>we → <strong>us</strong></li>
+<li>they → <strong>them</strong></li>
+</ul>
+<p><strong>You</strong> и <strong>it</strong> не меняются.</p>
+<ul>
+<li>I see <strong>him</strong>. — Я вижу его.</li>
+<li>He sees <strong>me</strong>. — Он видит меня.</li>
+<li>They help <strong>us</strong>. — Они помогают нам.</li>
+</ul>
+<h3>2. После предлога</h3>
+<p>После <strong>with, at</strong> и других предлогов тоже нужна объектная форма.</p>
+<ul>
+<li>She&#39;s with <strong>him</strong>. — Она с ним.</li>
+<li>My brother is with <strong>me</strong>. — Мой брат со мной.</li>
+</ul>
+<h3>Главное правило</h3>
+<blockquote>
+<p>Кто действует: <strong>I / he / she / we / they</strong>. Кого, кому, с кем: <strong>me / him / her / us / them</strong>.</p>
+</blockquote>
+</template>
+<template id="theory-23"><h2>Open it / don&#39;t open it / let&#39;s go: просьбы и команды</h2>
+<p>Чтобы попросить человека что-то сделать, можно начать прямо с глагола. Подлежащее <strong>you</strong> обычно не произносим.</p>
+<h3>1. Сделай</h3>
+<p>Формула: <strong>Обычная форма глагола + остальная фраза</strong></p>
+<ul>
+<li><strong>Open</strong> the door. — Открой дверь.</li>
+<li><strong>Wait</strong> here. — Подожди здесь.</li>
+</ul>
+<p>Форма одинакова при обращении к одному человеку и к нескольким.</p>
+<h3>2. Не делай</h3>
+<p>Формула: <strong>Don&#39;t + обычная форма глагола</strong></p>
+<ul>
+<li><strong>Don&#39;t close</strong> the window. — Не закрывай окно.</li>
+<li><strong>Don&#39;t run.</strong> — Не беги / не бегите.</li>
+</ul>
+<h3>3. Давай сделаем</h3>
+<p>Формула: <strong>Let&#39;s + обычная форма глагола</strong></p>
+<p><strong>Let&#39;s</strong> — сокращение <strong>let us</strong>, предложение сделать что-то вместе.</p>
+<ul>
+<li><strong>Let&#39;s go.</strong> — Давай пойдём.</li>
+</ul>
+<p>А <strong>let me</strong> означает «позволь мне»:</p>
+<ul>
+<li><strong>Let me help.</strong> — Дай мне помочь.</li>
+</ul>
+<h3>Главное правило</h3>
+<blockquote>
+<p><strong>Open</strong> — сделай. <strong>Don&#39;t open</strong> — не делай. <strong>Let&#39;s go</strong> — давай сделаем вместе.</p>
+</blockquote>
+</template>
+<template id="theory-24"><h2>Can / can&#39;t / can you: могу и умею</h2>
+<p><strong>Can</strong> помогает сказать об умении, возможности или разрешении.</p>
+<h3>1. Утверждение</h3>
+<p>Формула: <strong>Подлежащее + can + обычная форма глагола</strong></p>
+<p>Can одинаково для всех лиц. После него нет окончания -s.</p>
+<ul>
+<li>She <strong>can swim</strong> well. — Она умеет хорошо плавать.</li>
+<li>We <strong>can help</strong>. — Мы можем помочь.</li>
+</ul>
+<h3>2. Отрицание</h3>
+<p>Формула: <strong>Подлежащее + can&#39;t + глагол</strong></p>
+<p>Полная форма отрицания — <strong>cannot</strong>.</p>
+<ul>
+<li>I <strong>can&#39;t swim</strong>. — Я не умею плавать.</li>
+</ul>
+<h3>3. Вопрос и короткий ответ</h3>
+<p>Формула: <strong>Can + подлежащее + глагол?</strong></p>
+<ul>
+<li><strong>Can you help</strong> me, please? — Можешь мне помочь, пожалуйста?</li>
+<li><strong>Yes, I can.</strong> — Да, могу.</li>
+<li><strong>Can I go?</strong> — Можно мне идти?</li>
+</ul>
+<p>Вопрос может быть просьбой о действии или о разрешении, а не только проверкой умения.</p>
+<h3>Главное правило</h3>
+<blockquote>
+<p>После <strong>can</strong> — обычная форма глагола, <strong>без to и -s</strong>. Для вопроса и отрицания <strong>do / does</strong> не нужны.</p>
+</blockquote>
+</template>
+<template id="theory-25"><h2>To + глагол: хочу сделать и делаю, чтобы</h2>
+<p>Сочетание <strong>to + обычная форма глагола</strong> называет действие: читать, плавать, помочь.</p>
+<h3>1. После want и need</h3>
+<p>Формула: <strong>Подлежащее + want / need + to + действие</strong></p>
+<ul>
+<li>I <strong>want to swim</strong>. — Я хочу плавать.</li>
+<li>She <strong>wants to dance</strong>. — Она хочет танцевать.</li>
+<li><strong>Does he want to come?</strong> — Он хочет прийти?</li>
+</ul>
+<p>Лицо и время выражает первый глагол. После <strong>to</strong> форма не меняется.</p>
+<h3>2. Цель: чтобы сделать</h3>
+<p>Формула: <strong>Основное действие + to + цель</strong></p>
+<ul>
+<li>I came <strong>to help</strong>. — Я пришёл, чтобы помочь.</li>
+<li>We use this <strong>to open the door</strong>. — Мы используем это, чтобы открыть дверь.</li>
+</ul>
+<h3>3. To перед человеком — другая роль</h3>
+<p>В <strong>listen to me</strong> слово to — предлог: после него назван тот, кого слушают, а не действие.</p>
+<ul>
+<li><strong>Listen to me.</strong> — Послушай меня.</li>
+</ul>
+<h3>Главное правило</h3>
+<blockquote>
+<p><strong>Want to swim</strong> — что хочу сделать. <strong>Came to help</strong> — зачем пришёл. В обоих случаях после <strong>to</strong> стоит обычная форма глагола.</p>
+</blockquote>
+</template>
+<template id="theory-26"><h2>There is / there are: где-то что-то есть</h2>
+<p><strong>There is / there are</strong> сообщает о наличии: «на столе есть книга», «возле дерева есть скамейка».</p>
+<h3>1. Утверждение</h3>
+<p>Формула: <strong>There is / are + что есть + место</strong></p>
+<p><strong>Is</strong> — один предмет или вещество. <strong>Are</strong> — несколько предметов.</p>
+<ul>
+<li><strong>There is a bench</strong> near the tree. — Возле дерева есть скамейка.</li>
+<li><strong>There are some books</strong> on the table. — На столе есть несколько книг.</li>
+</ul>
+<p><strong>Some</strong> обозначает некоторое количество. <strong>There is</strong> сокращается до <strong>there&#39;s</strong>.</p>
+<h3>2. Вопрос</h3>
+<p>Формула: <strong>Is / Are there + что есть + место?</strong></p>
+<ul>
+<li><strong>Are there any books</strong> in the bag? — В сумке есть книги?</li>
+<li><strong>No, there aren&#39;t.</strong> — Нет.</li>
+</ul>
+<p>В обычном вопросе часто используется <strong>any</strong>.</p>
+<h3>3. Отрицание и вещество</h3>
+<ul>
+<li><strong>There aren&#39;t any books</strong> here. — Здесь нет книг.</li>
+<li><strong>There is some water.</strong> — Есть вода.</li>
+</ul>
+<p>Воду не считаем штуками: <strong>water</strong> употребляется с <strong>is</strong>, без a / an.</p>
+<h3>Главное правило</h3>
+<blockquote>
+<p><strong>There is / are</strong> сообщает, что есть в каком-то месте. Начальное <strong>there</strong> здесь не означает «там».</p>
+</blockquote>
+</template>
+<template id="theory-27"><h2>Have got / has got: у кого что есть</h2>
+<p><strong>Have got</strong> означает «есть / имеется», когда говорим о владении или наличии сейчас.</p>
+<h3>1. Утверждение</h3>
+<p>Формула: <strong>Подлежащее + have / has got + что есть</strong></p>
+<p><strong>Have</strong> — с I / you / we / they. <strong>Has</strong> — с he / she / it.</p>
+<ul>
+<li>I <strong>have got</strong> an idea. — У меня есть идея.</li>
+<li>She <strong>has got</strong> a bike. — У неё есть велосипед.</li>
+</ul>
+<p>Частые сокращения: <strong>I&#39;ve got, you&#39;ve got, he&#39;s got, she&#39;s got, we&#39;ve got, they&#39;ve got</strong>.</p>
+<h3>2. Вопрос</h3>
+<p>Формула: <strong>Have / Has + подлежащее + got + что есть?</strong></p>
+<ul>
+<li><strong>Has your sister got</strong> a bike? — У твоей сестры есть велосипед?</li>
+<li><strong>Yes, she has.</strong> — Да.</li>
+</ul>
+<p>В коротком ответе <strong>got</strong> не повторяем.</p>
+<h3>3. Отрицание</h3>
+<p>Формула: <strong>Подлежащее + haven&#39;t / hasn&#39;t got + что есть</strong></p>
+<ul>
+<li>I <strong>haven&#39;t got</strong> a pen. — У меня нет ручки.</li>
+</ul>
+<h3>Главное правило</h3>
+<blockquote>
+<p>В этой конструкции вопрос и отрицание строятся через <strong>have / has</strong>, без do / does. <strong>Got</strong> отдельно как «получил» не переводим.</p>
+</blockquote>
+</template>
+<template id="theory-28"><h2>At / on / in: когда происходит действие</h2>
+<p>Перед временем, днём или периодом часто нужен предлог. Выбор зависит от того, как мы называем время.</p>
+<h3>1. At: точное время</h3>
+<ul>
+<li><strong>At six o&#39;clock.</strong> — В шесть часов.</li>
+<li><strong>At night.</strong> — Ночью. Это устойчивое сочетание.</li>
+</ul>
+<h3>2. On: день</h3>
+<ul>
+<li><strong>On Monday.</strong> — В понедельник.</li>
+<li><strong>On Friday morning.</strong> — В пятницу утром.</li>
+</ul>
+<p>Когда часть дня относится к конкретному дню, используем <strong>on</strong>.</p>
+<h3>3. In: период или часть дня</h3>
+<ul>
+<li><strong>In the morning.</strong> — Утром.</li>
+<li><strong>In the evening.</strong> — Вечером.</li>
+</ul>
+<p><strong>In</strong> также употребляется с месяцами и годами.</p>
+<h3>4. До, после, во время</h3>
+<p><strong>Before</strong> — до, <strong>after</strong> — после, <strong>during</strong> — во время названного периода.</p>
+<ul>
+<li><strong>During the week.</strong> — В течение недели.</li>
+</ul>
+<p>Перед <strong>yesterday, today, tomorrow, last week, next week</strong> дополнительные at / on / in обычно не нужны.</p>
+<ul>
+<li>I worked here <strong>last week</strong>. — Я работал здесь на прошлой неделе.</li>
+</ul>
+<h3>Главное правило</h3>
+<blockquote>
+<p><strong>At</strong> — время, <strong>on</strong> — день, <strong>in</strong> — период. Устойчивые сочетания вроде <strong>at night</strong> запоминаем целиком.</p>
+</blockquote>
+</template>
+<template id="theory-29"><h2>Done / seen / written: третья форма глагола</h2>
+<p>Третья форма — особая форма глагола, которую используют в Perfect и пассивных конструкциях. В словаре она обычно стоит после исходной и прошедшей форм.</p>
+<h3>1. Правильные глаголы</h3>
+<p>У правильного глагола вторая и третья формы одинаковые: обе образуются через <strong>-ed</strong>.</p>
+<p>Формула: <strong>Обычная форма → прошедшая форма → третья форма</strong></p>
+<ul>
+<li>work → worked → <strong>worked</strong></li>
+<li>play → played → <strong>played</strong></li>
+<li>visit → visited → <strong>visited</strong></li>
+</ul>
+<h3>2. Неправильные глаголы</h3>
+<p>Формы могут различаться или совпадать. Их запоминают вместе.</p>
+<ul>
+<li>go → went → <strong>gone</strong></li>
+<li>see → saw → <strong>seen</strong></li>
+<li>write → wrote → <strong>written</strong></li>
+<li>make → made → <strong>made</strong></li>
+<li>be → was / were → <strong>been</strong></li>
+</ul>
+<h3>3. Третья форма — не отдельное время</h3>
+<p>Она соединяется с другими глаголами: <strong>have / has</strong> в Perfect или формой <strong>be</strong> в пассиве. Сама по себе форма <strong>written</strong> ещё не составляет предложение «он написал».</p>
+<h3>Главное правило</h3>
+<blockquote>
+<p>У правильных глаголов третья форма — <strong>-ed</strong>. У неправильных берём <strong>отдельную словарную форму</strong>, которая не всегда совпадает с прошедшей.</p>
+</blockquote>
+</template>
+<template id="theory-30"><h2>Present Perfect: have / has + третья форма</h2>
+<p>Present Perfect связывает прошлое с настоящим: важен результат сейчас, опыт к этому моменту или ситуация, которая продолжается.</p>
+<h3>1. Утверждение</h3>
+<p>Формула: <strong>Подлежащее + have / has + третья форма</strong></p>
+<p><strong>Have</strong> — с I / you / we / they, <strong>has</strong> — с he / she / it. Третья форма: <strong>worked, seen, lost</strong> и другие словарные формы.</p>
+<ul>
+<li>I <strong>have lost</strong> the key. — Я потерял ключ: сейчас его нет.</li>
+<li>She <strong>has just arrived</strong>. — Она только что приехала.</li>
+</ul>
+<p>Сокращения: <strong>I&#39;ve</strong> — I have; <strong>she&#39;s arrived</strong> — she has arrived.</p>
+<h3>2. Вопрос и отрицание</h3>
+<p>Вопрос: <strong>Have / Has + подлежащее + третья форма?</strong></p>
+<p>Отрицание: <strong>Подлежащее + haven&#39;t / hasn&#39;t + третья форма</strong></p>
+<ul>
+<li><strong>Have you ever seen</strong> this film? — Ты когда-нибудь видел этот фильм?</li>
+<li><strong>Yes, I have.</strong> — Да.</li>
+<li>I <strong>haven&#39;t finished yet</strong>. — Я ещё не закончил.</li>
+</ul>
+<h3>3. Слова-подсказки</h3>
+<p><strong>Just</strong> — только что, <strong>already</strong> — уже, <strong>ever</strong> — когда-нибудь, <strong>never</strong> — никогда, <strong>yet</strong> — уже в вопросах / ещё в отрицаниях.</p>
+<h3>Главное правило</h3>
+<blockquote>
+<p>Важна <strong>связь с настоящим</strong>. Если называем законченное время вроде <strong>yesterday</strong>, обычно нужен Past Simple.</p>
+</blockquote>
+</template>
+<template id="theory-31"><h2>For / since: как долго и с какого момента</h2>
+<p><strong>For</strong> называет длительность, а <strong>since</strong> — момент начала.</p>
+<h3>1. For: сколько времени</h3>
+<p>Формула: <strong>for + промежуток времени</strong></p>
+<ul>
+<li><strong>For two years.</strong> — В течение двух лет.</li>
+<li>I have known her <strong>for two years</strong>. — Я знаю её уже два года.</li>
+</ul>
+<h3>2. Since: с какого момента</h3>
+<p>Формула: <strong>since + момент начала</strong></p>
+<ul>
+<li><strong>Since Monday.</strong> — С понедельника.</li>
+<li>She has been here <strong>since Monday</strong>. — Она здесь с понедельника.</li>
+</ul>
+<h3>3. Продолжается ли ситуация?</h3>
+<p>Если состояние началось раньше и сохраняется сейчас, часто используем <strong>have / has + третья форма</strong>.</p>
+<ul>
+<li><strong>How long have you had</strong> this bag? — Как давно у тебя эта сумка?</li>
+</ul>
+<p>Но <strong>for</strong> не привязан к одному времени. Он подходит и для законченного периода в прошлом.</p>
+<ul>
+<li>I <strong>had</strong> the bag <strong>for two years</strong>. — Эта сумка была у меня два года.</li>
+</ul>
+<h3>Главное правило</h3>
+<blockquote>
+<p><strong>For</strong> — сколько длилось. <strong>Since</strong> — когда началось. Время глагола выбираем по смыслу всей ситуации.</p>
+</blockquote>
+</template>
+<template id="theory-32"><h2>Be going to: собираюсь сделать</h2>
+<p>Конструкция <strong>am / is / are going to</strong> помогает сказать о намерении или плане.</p>
+<h3>1. Утверждение</h3>
+<p>Формула: <strong>Подлежащее + am / is / are + going to + глагол</strong></p>
+<p><strong>Am</strong> — с I, <strong>is</strong> — с he / she / it, <strong>are</strong> — с you / we / they. После to — обычная форма глагола.</p>
+<ul>
+<li>I&#39;m <strong>going to cook</strong>. — Я собираюсь готовить.</li>
+<li>She&#39;s <strong>going to visit</strong> her mother tomorrow. — Она собирается навестить маму завтра.</li>
+</ul>
+<h3>2. Вопрос</h3>
+<p>Формула: <strong>Am / Is / Are + подлежащее + going to + глагол?</strong></p>
+<ul>
+<li><strong>Are you going to cook?</strong> — Ты собираешься готовить?</li>
+<li><strong>Yes, I am.</strong> — Да.</li>
+</ul>
+<h3>3. Отрицание</h3>
+<p>Формула: <strong>Подлежащее + am / is / are + not + going to + глагол</strong></p>
+<ul>
+<li>I&#39;m <strong>not going to cook</strong>. — Я не собираюсь готовить.</li>
+</ul>
+<h3>Главное правило</h3>
+<blockquote>
+<p>Намерение: <strong>going to + действие</strong>. В <strong>I&#39;m going to school</strong> после to названо место: это буквально «я иду в школу».</p>
+</blockquote>
+</template>
+<template id="theory-33"><h2>Future Simple: will / won&#39;t</h2>
+<p><strong>Will</strong> помогает сделать прогноз, пообещать или сообщить о решении, принятом сейчас.</p>
+<h3>1. Утверждение</h3>
+<p>Формула: <strong>Подлежащее + will + обычная форма глагола</strong></p>
+<p>Will одинаково для всех лиц. Частые сокращения: <strong>I&#39;ll, you&#39;ll, he&#39;ll, she&#39;ll, it&#39;ll, we&#39;ll, they&#39;ll</strong>.</p>
+<ul>
+<li><strong>I&#39;ll help</strong> you. — Я тебе помогу.</li>
+<li>It <strong>will be</strong> cold. — Будет холодно.</li>
+</ul>
+<h3>2. Вопрос</h3>
+<p>Формула: <strong>Will + подлежащее + глагол?</strong></p>
+<ul>
+<li><strong>Will you come</strong> tomorrow? — Ты придёшь завтра?</li>
+<li><strong>Yes, I will.</strong> — Да.</li>
+</ul>
+<h3>3. Отрицание</h3>
+<p>Формула: <strong>Подлежащее + won&#39;t + глагол</strong></p>
+<p><strong>Won&#39;t</strong> — сокращение <strong>will not</strong>.</p>
+<ul>
+<li>She <strong>won&#39;t come</strong> tomorrow. — Она завтра не придёт.</li>
+</ul>
+<h3>Главное правило</h3>
+<blockquote>
+<p>После <strong>will / won&#39;t</strong> ставим обычную форму, без -s. Вопрос начинается с <strong>will</strong>; do / does не нужны. Заранее намеченное намерение часто выражают через <strong>be going to</strong>.</p>
+</blockquote>
+</template>
+<template id="theory-34"><h2>If / when / until / while: условие и время</h2>
+<p><strong>If</strong> означает «если», <strong>when</strong> — «когда», <strong>until</strong> — «до тех пор пока», <strong>while</strong> — «пока / в то время как».</p>
+<h3>1. Условие и результат</h3>
+<p>Формула: <strong>If + условие, результат</strong></p>
+<ul>
+<li>If I&#39;m tired, I go home. — Если я устал, я иду домой.</li>
+<li>If you are ready, we can go. — Если ты готов, мы можем идти.</li>
+</ul>
+<h3>2. Будущее после if и when</h3>
+<p>В части с <strong>if / when</strong> обычно ставим Present Simple, даже если говорим о будущем. <strong>Will</strong> можно поставить в части с результатом.</p>
+<ul>
+<li>If it <strong>rains</strong>, we <strong>will stay</strong> here. — Если пойдёт дождь, мы останемся здесь.</li>
+<li>When she <strong>arrives</strong>, I <strong>will call</strong> you. — Когда она приедет, я тебе позвоню.</li>
+</ul>
+<h3>3. До какого момента и одновременно</h3>
+<ul>
+<li>Wait here <strong>until I come</strong>. — Подожди здесь, пока я не приду.</li>
+<li>I cook <strong>while she reads</strong>. — Я готовлю, пока она читает.</li>
+</ul>
+<p>В примере с <strong>until</strong> английское not не нужно, хотя в русском переводе есть «не».</p>
+<h3>Главное правило</h3>
+<blockquote>
+<p>В обычном условии о будущем <strong>if / when + настоящее</strong>, а <strong>will</strong> относится к результату.</p>
+</blockquote>
+</template>
+<template id="theory-35"><h2>Bigger / the biggest: степени сравнения</h2>
+<p>Сравнительная степень означает «больше / интереснее», превосходная — «самый большой / самый интересный».</p>
+<h3>1. Короткие прилагательные: -er / -est</h3>
+<ul>
+<li>long → <strong>longer</strong> → <strong>the longest</strong> — длинный → длиннее → самый длинный</li>
+</ul>
+<p>Перед превосходной степенью обычно стоит <strong>the</strong>.</p>
+<h3>2. Изменения написания</h3>
+<p>После e добавляем только <strong>-r / -st</strong>. После согласной y меняем на i. В некоторых коротких словах последнюю согласную удваиваем.</p>
+<ul>
+<li>nice → <strong>nicer</strong> → <strong>the nicest</strong></li>
+<li>heavy → <strong>heavier</strong> → <strong>the heaviest</strong></li>
+<li>big → <strong>bigger</strong> → <strong>the biggest</strong></li>
+</ul>
+<p>Это варианты одного способа образования, а не отдельные степени.</p>
+<h3>3. Длинные прилагательные: more / most</h3>
+<p>Само прилагательное не меняется.</p>
+<ul>
+<li>interesting → <strong>more interesting</strong> → <strong>the most interesting</strong></li>
+</ul>
+<h3>4. Чем: than</h3>
+<p>Формула: <strong>Предмет + сравнительная степень + than + с чем сравниваем</strong></p>
+<ul>
+<li>This phone is <strong>cheaper than</strong> that phone. — Этот телефон дешевле того.</li>
+</ul>
+<h3>Главное правило</h3>
+<blockquote>
+<p>Используем <strong>-er / -est</strong> или <strong>more / most</strong>. Два способа в одной форме не соединяем.</p>
+</blockquote>
+</template>
+<template id="theory-36"><h2>Good / better / the best: особые степени сравнения</h2>
+<p>У некоторых частых слов сравнительная и превосходная степени образуются не через обычные окончания. Их запоминают тройками.</p>
+<h3>1. Хороший, плохой, далёкий</h3>
+<ul>
+<li>good → <strong>better</strong> → <strong>the best</strong> — хороший → лучше → самый хороший</li>
+<li>bad → <strong>worse</strong> → <strong>the worst</strong> — плохой → хуже → самый плохой</li>
+<li>far → <strong>farther / further</strong> → <strong>the farthest / furthest</strong> — далеко → дальше → дальше всего</li>
+</ul>
+<p>Для расстояния используются оба варианта: <strong>farther</strong> и <strong>further</strong>.</p>
+<h3>2. Больше и меньше</h3>
+<p>Слова количества тоже имеют особые формы.</p>
+<ul>
+<li>much / many → <strong>more</strong> → <strong>the most</strong> — много → больше → больше всего</li>
+<li>little → <strong>less</strong> → <strong>the least</strong> — мало → меньше → меньше всего</li>
+</ul>
+<p>Здесь <strong>little</strong> означает небольшое количество, а не размер предмета.</p>
+<h3>3. В предложении</h3>
+<ul>
+<li>This book is <strong>better than</strong> that book. — Эта книга лучше той.</li>
+<li>This is <strong>the best</strong> book. — Это самая хорошая книга.</li>
+</ul>
+<h3>Главное правило</h3>
+<blockquote>
+<p>Берём <strong>готовую особую форму</strong>. Дополнительные -er / -est к better или best не добавляем.</p>
+</blockquote>
+</template>
+<template id="theory-37"><h2>Many / much / a few / a little: количество</h2>
+<p>Выбор слова зависит от того, считаем ли мы отдельные предметы или говорим об общем количестве вещества.</p>
+<h3>1. Много</h3>
+<p><strong>Many</strong> — с исчисляемыми существительными во множественном числе. <strong>Much</strong> — с неисчисляемыми.</p>
+<ul>
+<li><strong>Many books.</strong> — Много книг.</li>
+<li><strong>Much water.</strong> — Много воды.</li>
+</ul>
+<p>В обычном утверждении часто удобнее <strong>a lot of</strong>: подходит к обоим типам.</p>
+<ul>
+<li>We have <strong>a lot of food</strong>. — У нас много еды.</li>
+</ul>
+<h3>2. Немного или мало</h3>
+<ul>
+<li><strong>A few apples.</strong> — Немного яблок.</li>
+<li><strong>A little milk.</strong> — Немного молока.</li>
+</ul>
+<p>Без a слова <strong>few / little</strong> подчёркивают нехватку: «мало».</p>
+<h3>3. Порция или часть</h3>
+<p>Формула: <strong>Название порции + of + вещество</strong></p>
+<ul>
+<li><strong>A piece of bread.</strong> — Кусочек хлеба.</li>
+</ul>
+<h3>4. Каждый и все</h3>
+<p>После <strong>every</strong> — единственное число. <strong>All</strong> может относиться ко всей группе.</p>
+<ul>
+<li><strong>Every child is</strong> here. — Каждый ребёнок здесь.</li>
+<li><strong>All the children are</strong> here. — Все дети здесь.</li>
+</ul>
+<h3>Главное правило</h3>
+<blockquote>
+<p>Отдельные предметы: <strong>many / a few</strong>. Вещество или общее количество: <strong>much / a little</strong>.</p>
+</blockquote>
+</template>
+<template id="theory-38"><h2>Too big / big enough: слишком и достаточно</h2>
+<p><strong>Too</strong> перед признаком означает «слишком», а <strong>enough</strong> показывает, что чего-то достаточно.</p>
+<h3>1. Too: больше, чем нужно</h3>
+<p>Формула: <strong>too + прилагательное</strong></p>
+<ul>
+<li>This box is <strong>too heavy</strong>. — Эта коробка слишком тяжёлая.</li>
+<li>The room is <strong>too small</strong>. — Комната слишком маленькая.</li>
+</ul>
+<p><strong>Very heavy</strong> — просто «очень тяжёлый». <strong>Too heavy</strong> — настолько тяжёлый, что это мешает.</p>
+<h3>2. Enough после признака</h3>
+<p>Формула: <strong>прилагательное + enough</strong></p>
+<ul>
+<li>The bag is <strong>big enough</strong>. — Сумка достаточно большая.</li>
+<li>The fridge <strong>isn&#39;t big enough</strong>. — Холодильник недостаточно большой.</li>
+</ul>
+<h3>3. Enough перед предметом</h3>
+<p>Формула: <strong>enough + существительное</strong></p>
+<ul>
+<li>We have <strong>enough water</strong>. — У нас достаточно воды.</li>
+<li>We have <strong>enough cups</strong>. — У нас достаточно чашек.</li>
+</ul>
+<h3>Главное правило</h3>
+<blockquote>
+<p><strong>Too</strong> стоит перед признаком. <strong>Enough</strong> — после признака, но перед существительным: <strong>big enough</strong>, <strong>enough water</strong>.</p>
+</blockquote>
+</template>
+<template id="theory-39"><h2>As big as / looks like: равенство и сходство</h2>
+<p>Чтобы сказать «такой же большой» или «похож на», используем разные конструкции.</p>
+<h3>1. Такой же по признаку</h3>
+<p>Формула: <strong>as + обычное прилагательное + as</strong></p>
+<ul>
+<li>This box is <strong>as big as</strong> that box. — Эта коробка такая же большая, как та.</li>
+</ul>
+<p>Окончание -er здесь не нужно.</p>
+<h3>2. Не такой по признаку</h3>
+<p>Формула: <strong>not as + прилагательное + as</strong></p>
+<ul>
+<li>This room <strong>isn&#39;t as big as</strong> that room. — Эта комната не такая большая, как та.</li>
+</ul>
+<h3>3. Похож на</h3>
+<p>Формула: <strong>look like + человек или предмет</strong></p>
+<ul>
+<li>She <strong>looks like her mother</strong>. — Она похожа на свою маму.</li>
+</ul>
+<p>Здесь <strong>like</strong> означает «на / как», а не «нравиться».</p>
+<h3>4. Как выглядит, звучит, пахнет</h3>
+<p>После <strong>look, sound, smell, taste</strong> можно поставить прилагательное.</p>
+<ul>
+<li>The bread <strong>smells delicious</strong>. — Хлеб вкусно пахнет.</li>
+<li>That <strong>sounds strange</strong>. — Это звучит странно.</li>
+</ul>
+<h3>Главное правило</h3>
+<blockquote>
+<p><strong>As + признак + as</strong> сравнивает степень признака. <strong>Look like + предмет</strong> показывает сходство.</p>
+</blockquote>
+</template>
+<template id="theory-40"><h2>A car door: два существительных рядом</h2>
+<p>В английском одно существительное может уточнять другое: <strong>car door</strong> — дверь машины, <strong>school bag</strong> — школьная сумка.</p>
+<h3>1. Главное слово — последнее</h3>
+<p>Формула: <strong>Уточняющее существительное + главный предмет</strong></p>
+<ul>
+<li>A <strong>car door</strong>. — Дверь машины: главное — дверь.</li>
+<li>A <strong>computer desk</strong>. — Компьютерный стол: главное — стол.</li>
+<li>A <strong>school bag</strong>. — Школьная сумка: главное — сумка.</li>
+</ul>
+<p>Первое слово показывает назначение, тип или связь с другим предметом.</p>
+<h3>2. Несколько предметов</h3>
+<p>Множественное число обычно получает <strong>последнее слово</strong>. Первое чаще остаётся в единственном.</p>
+<ul>
+<li>A car door → <strong>car doors</strong> — дверь машины → двери машины.</li>
+<li>A school bag → <strong>school bags</strong> — школьная сумка → школьные сумки.</li>
+</ul>
+<h3>3. Не обязательно владелец</h3>
+<p><strong>Car door</strong> — название вида детали. Оно не требует указать конкретную машину-владельца. Поэтому апостроф не нужен просто из-за русского перевода «дверь машины».</p>
+<h3>Главное правило</h3>
+<blockquote>
+<p>Читаем смысл от последнего слова: <strong>что это?</strong> Затем первое слово уточняет: <strong>какого типа или для чего?</strong></p>
+</blockquote>
+</template>
+<template id="theory-41"><h2>&#39;s / s&#39;: принадлежность и число владельцев</h2>
+<p>Чтобы сказать, кому принадлежит вещь, после названия владельца добавляем <strong>&#39;s</strong> или апостроф.</p>
+<h3>1. Один владелец: &#39;s</h3>
+<p>Формула: <strong>Владелец + &#39;s + вещь</strong></p>
+<ul>
+<li>The <strong>visitor&#39;s coat</strong>. — Пальто посетителя.</li>
+<li>My <strong>sister&#39;s phone</strong> is new. — Телефон моей сестры новый.</li>
+</ul>
+<h3>2. Несколько владельцев на -s: только апостроф</h3>
+<p>Формула: <strong>Множественное число на -s + &#39; + вещь</strong></p>
+<ul>
+<li>The <strong>teachers&#39; room</strong>. — Комната учителей.</li>
+</ul>
+<p>Букву s ещё раз не добавляем.</p>
+<h3>3. Особое множественное число: &#39;s</h3>
+<p>Если форма не заканчивается на s, нужно <strong>&#39;s</strong>.</p>
+<ul>
+<li>The <strong>children&#39;s books</strong>. — Книги детей.</li>
+</ul>
+<h3>4. Число вещей выбираем отдельно</h3>
+<p>У одного владельца может быть несколько вещей, а у нескольких — одна общая.</p>
+<ul>
+<li>My <strong>brother&#39;s shoes</strong>. — Ботинки одного брата.</li>
+<li>The <strong>doctors&#39; room</strong>. — Одна комната нескольких врачей.</li>
+</ul>
+<h3>Главное правило</h3>
+<blockquote>
+<p>Смотрим на <strong>форму слова-владельца</strong>, а не на число вещей: <strong>teacher&#39;s</strong>, <strong>teachers&#39;</strong>, <strong>children&#39;s</strong>.</p>
+</blockquote>
+</template>
+<template id="theory-42"><h2>Of / with / without: уточнение после существительного</h2>
+<p>После названия предмета можно добавить, частью чего он является, что у него есть или чего нет.</p>
+<h3>1. Часть целого: of</h3>
+<p>Формула: <strong>Часть + of + целое</strong></p>
+<ul>
+<li>The <strong>top of the box</strong>. — Верх коробки.</li>
+<li>The <strong>end of the film</strong>. — Конец фильма.</li>
+<li>The <strong>side of the house</strong>. — Боковая сторона дома.</li>
+</ul>
+<h3>2. С чем: with</h3>
+<p>Формула: <strong>Предмет + with + что у него есть</strong></p>
+<ul>
+<li>A <strong>room with a window</strong>. — Комната с окном.</li>
+<li>A <strong>bag with a key</strong>. — Сумка с ключом.</li>
+</ul>
+<h3>3. Без чего: without</h3>
+<p>Формула: <strong>Предмет + without + чего нет</strong></p>
+<ul>
+<li>A <strong>room without a window</strong>. — Комната без окна.</li>
+</ul>
+<p>Не каждое русское сочетание с родительным падежом нужно переводить через <strong>of</strong>. Название типа <strong>car door</strong> и принадлежность <strong>my sister&#39;s phone</strong> выражают другие связи.</p>
+<h3>Главное правило</h3>
+<blockquote>
+<p>Сначала называем <strong>предмет</strong>, потом уточняем: <strong>of</strong> — часть чего, <strong>with</strong> — с чем, <strong>without</strong> — без чего.</p>
+</blockquote>
+</template>
+<template id="theory-43"><h2>Is made / was invented: пассив</h2>
+<p>Пассив позволяет начать фразу с того, <strong>над чем совершают действие</strong>: дом построили, бумагу изобрели.</p>
+<h3>1. Утверждение</h3>
+<p>Формула: <strong>Предмет + форма be + третья форма глагола</strong></p>
+<p>В настоящем — <strong>am / is / are</strong>, в прошлом — <strong>was / were</strong>.</p>
+<ul>
+<li>The table <strong>is made</strong> of wood. — Стол сделан из дерева.</li>
+<li>Paper <strong>was invented</strong> in China. — Бумагу изобрели в Китае.</li>
+</ul>
+<p>Третья форма: например, <strong>made, built, invented</strong>.</p>
+<h3>2. Вопрос и отрицание</h3>
+<p>Вопрос: <strong>Форма be + предмет + третья форма?</strong></p>
+<p>Отрицание: <strong>Предмет + форма be + not + третья форма</strong></p>
+<ul>
+<li><strong>Was</strong> the house <strong>built</strong> here? — Дом построили здесь?</li>
+<li>These books <strong>weren&#39;t made</strong> here. — Эти книги изготовлены не здесь.</li>
+</ul>
+<h3>3. Кто выполнил действие: by</h3>
+<p>Если исполнитель важен, называем его после <strong>by</strong>.</p>
+<ul>
+<li>The house was built <strong>by my father</strong>. — Дом построил мой отец.</li>
+</ul>
+<h3>Главное правило</h3>
+<blockquote>
+<p>В пассиве нужны <strong>be + третья форма</strong>. Время выражает be. Исполнителя можно не называть; do / did для вопроса и отрицания не нужны.</p>
+</blockquote>
+</template>
+<template id="theory-44"><h2>Could you…? / Would you like…? Вежливая просьба</h2>
+<p><strong>Could you…?</strong> помогает мягко попросить о действии. <strong>Would like</strong> выражает вежливое желание.</p>
+<h3>1. Не могли бы вы?</h3>
+<p>Формула: <strong>Could you + обычная форма глагола?</strong></p>
+<ul>
+<li><strong>Could you help</strong> me, please? — Не могли бы вы мне помочь?</li>
+<li><strong>Could I borrow</strong> your pen? — Можно мне одолжить вашу ручку?</li>
+</ul>
+<p>В просьбе <strong>could</strong> не означает прошедшее время. Но в рассказе об общем умении в прошлом оно может значить «умел»:</p>
+<ul>
+<li>I <strong>could swim</strong> when I was five. — Я умел плавать в пять лет.</li>
+</ul>
+<h3>2. Я хотел бы</h3>
+<p>Формула: <strong>Подлежащее + would like + предмет / to + действие</strong></p>
+<p><strong>I&#39;d</strong> — сокращение <strong>I would</strong>.</p>
+<ul>
+<li><strong>I&#39;d like</strong> some water. — Я хотел бы воды.</li>
+<li><strong>I&#39;d like to sit</strong> here. — Я хотел бы сесть здесь.</li>
+</ul>
+<h3>3. Хотели бы вы?</h3>
+<ul>
+<li><strong>Would you like to come?</strong> — Вы хотели бы прийти?</li>
+<li><strong>No, thanks.</strong> — Нет, спасибо.</li>
+</ul>
+<h3>Главное правило</h3>
+<blockquote>
+<p>Просьба: <strong>Could you help?</strong> Желание: <strong>I&#39;d like to help</strong>. После could и would глагол не получает -s.</p>
+</blockquote>
+</template>
+<template id="theory-45"><h2>Should / must / may / might: совет, необходимость, возможность</h2>
+<p>Эти глаголы ставятся перед действием и показывают отношение к нему: стоит сделать, нужно сделать или, возможно, произойдёт.</p>
+<h3>1. Какой смысл?</h3>
+<ul>
+<li>You <strong>should rest</strong>. — Тебе стоит отдохнуть.</li>
+<li>We <strong>must go</strong>. — Нам нужно идти.</li>
+<li>She <strong>may come</strong> tomorrow. — Возможно, она придёт завтра.</li>
+<li>She <strong>might come</strong> tomorrow. — Возможно, она придёт завтра.</li>
+</ul>
+<p><strong>May</strong> и <strong>might</strong> выражают возможность, но не обещание.</p>
+<h3>2. Общая формула</h3>
+<p>Формула: <strong>Подлежащее + should / must / may / might + обычный глагол</strong></p>
+<p>После модального глагола нет <strong>to</strong> и окончания <strong>-s</strong>. Сам модальный глагол не меняется по лицам.</p>
+<h3>3. Вопрос и отрицание</h3>
+<p>Для вопроса модальный глагол ставим перед подлежащим; для отрицания добавляем <strong>not</strong>, без do / does.</p>
+<ul>
+<li><strong>May I help</strong> you? — Можно вам помочь?</li>
+<li>You <strong>shouldn&#39;t work</strong> today. — Тебе не стоит сегодня работать.</li>
+<li>You <strong>mustn&#39;t open</strong> it. — Тебе нельзя это открывать.</li>
+</ul>
+<h3>Главное правило</h3>
+<blockquote>
+<p><strong>Should</strong> — совет, <strong>must</strong> — необходимость, <strong>may / might</strong> — возможность. <strong>Mustn&#39;t</strong> означает запрет: «нельзя», а не «необязательно».</p>
+</blockquote>
+</template>
+<template id="theory-46"><h2>Have to / don&#39;t have to: нужно и необязательно</h2>
+<p><strong>Have to</strong> означает «нужно / приходится». Эта конструкция помогает сказать о необходимости.</p>
+<h3>1. Утверждение</h3>
+<p>Формула: <strong>Подлежащее + have / has to + глагол</strong></p>
+<p><strong>Have to</strong> — с I / you / we / they. <strong>Has to</strong> — с he / she / it.</p>
+<ul>
+<li>I <strong>have to work</strong>. — Мне нужно работать.</li>
+<li>She <strong>has to go</strong>. — Ей нужно идти.</li>
+</ul>
+<h3>2. Вопрос</h3>
+<p>Формула: <strong>Do / Does + подлежащее + have to + глагол?</strong></p>
+<ul>
+<li><strong>Does your sister have to go?</strong> — Твоей сестре нужно идти?</li>
+</ul>
+<p>После does используем <strong>have</strong>, а не has.</p>
+<h3>3. Отрицание: не требуется</h3>
+<p>Формула: <strong>Подлежащее + don&#39;t / doesn&#39;t have to + глагол</strong></p>
+<ul>
+<li>You <strong>don&#39;t have to come</strong>. — Тебе необязательно приходить.</li>
+</ul>
+<p>Сравните с запретом:</p>
+<ul>
+<li>You <strong>mustn&#39;t go</strong>. — Тебе нельзя идти.</li>
+</ul>
+<h3>Главное правило</h3>
+<blockquote>
+<p><strong>Don&#39;t have to</strong> снимает необходимость: можно не делать. <strong>Mustn&#39;t</strong> запрещает: делать нельзя. Это разные смыслы.</p>
+</blockquote>
+</template>
+<template id="theory-47"><h2>I think that… / I know where…: мысль внутри фразы</h2>
+<p>После <strong>think, know, believe, say</strong> и похожих глаголов можно поставить целую мысль: «я думаю, что она готова», «я знаю, где она».</p>
+<h3>1. Что думаю или знаю: that</h3>
+<p>Формула: <strong>Подлежащее + глагол + that + утверждение</strong></p>
+<ul>
+<li>I think <strong>that she is ready</strong>. — Я думаю, что она готова.</li>
+<li>She says <strong>that the book is good</strong>. — Она говорит, что книга хорошая.</li>
+</ul>
+<p><strong>That</strong> здесь означает «что». Его часто можно опустить:</p>
+<ul>
+<li>I think <strong>she is ready</strong>. — Я думаю, она готова.</li>
+</ul>
+<h3>2. Где, что, почему: без перестановки внутри</h3>
+<p>Формула: <strong>Основная фраза + вопросительное слово + подлежащее + глагол</strong></p>
+<ul>
+<li>I know <strong>where he is</strong>. — Я знаю, где он.</li>
+<li>Do you know <strong>where she is</strong>? — Ты знаешь, где она?</li>
+</ul>
+<p>Вопросом может быть вся фраза, но внутри остаётся порядок <strong>she is</strong>, а не is she.</p>
+<h3>Главное правило</h3>
+<blockquote>
+<p>Внутри такой фразы — <strong>порядок утверждения</strong>: <strong>I know where she is</strong>, даже если всё предложение является вопросом.</p>
+</blockquote>
+</template>
+<template id="theory-48"><h2>Like doing / after doing: действие как занятие</h2>
+<p>Форма на <strong>-ing</strong> может называть само занятие: чтение, плавание, приготовление еды. Она не обязательно означает процесс прямо сейчас.</p>
+<h3>1. После like / love / enjoy</h3>
+<p>Формула: <strong>Подлежащее + like / love / enjoy + глагол с -ing</strong></p>
+<ul>
+<li>I <strong>like cooking</strong>. — Мне нравится готовить.</li>
+<li>They <strong>enjoy painting</strong>. — Им нравится рисовать красками.</li>
+</ul>
+<p>После like и love также возможен инфинитив с to. После <strong>enjoy</strong> используем <strong>-ing</strong>.</p>
+<h3>2. После предлога</h3>
+<p>Если после <strong>before, after, at</strong> и других предлогов называем действие, нужна форма на -ing.</p>
+<ul>
+<li><strong>Before eating</strong>, we wash our hands. — Перед едой мы моем руки.</li>
+<li><strong>After driving</strong>, I&#39;m tired. — После вождения я устаю.</li>
+<li>She is good <strong>at swimming</strong>. — Она хорошо плавает.</li>
+</ul>
+<h3>3. Как образовать -ing</h3>
+<p>Обычно добавляем -ing. Конечная немая e исчезает; иногда согласная удваивается.</p>
+<ul>
+<li>cook → <strong>cooking</strong></li>
+<li>drive → <strong>driving</strong></li>
+<li>swim → <strong>swimming</strong></li>
+</ul>
+<h3>Главное правило</h3>
+<blockquote>
+<p>После <strong>enjoy</strong> и после <strong>предлога</strong>, за которым идёт действие, нужна форма <strong>-ing</strong>. Сравните: <strong>want to swim</strong>, но <strong>enjoy swimming</strong>.</p>
+</blockquote>
+</template>
+<template id="theory-49"><h2>Give me the book: кому и что</h2>
+<p>С глаголами <strong>give, show, send</strong> можно назвать и вещь, и её получателя.</p>
+<h3>1. Сначала кому, потом что</h3>
+<p>Формула: <strong>Глагол + получатель + предмет</strong></p>
+<ul>
+<li><strong>Give me the book.</strong> — Дай мне книгу.</li>
+<li>My mother <strong>sends me letters</strong>. — Моя мама отправляет мне письма.</li>
+</ul>
+<p>Получателем может быть местоимение: <strong>me, him, her, us, them</strong>.</p>
+<h3>2. Сначала что, потом кому</h3>
+<p>Формула: <strong>Глагол + предмет + to + получатель</strong></p>
+<ul>
+<li><strong>Give the book to me.</strong> — Дай книгу мне.</li>
+<li>She <strong>sent a letter to her brother</strong>. — Она отправила письмо брату.</li>
+</ul>
+<p>Оба порядка обычно передают одну ситуацию.</p>
+<h3>3. Если предмет назван местоимением</h3>
+<p>С <strong>it</strong> или <strong>them</strong> в роли вещи обычно выбираем порядок <strong>предмет + to + получатель</strong>.</p>
+<ul>
+<li><strong>Give it to me.</strong> — Дай это мне.</li>
+<li>I <strong>show it to you</strong>. — Я показываю это тебе.</li>
+</ul>
+<h3>Главное правило</h3>
+<blockquote>
+<p><strong>Give me the book</strong> или <strong>give the book to me</strong>. Эта модель подходит не каждому глаголу: его сочетаемость нужно проверять.</p>
+</blockquote>
+</template>
+<template id="theory-50"><h2>Isn&#39;t it…? / Don&#39;t you…? Отрицательный вопрос</h2>
+<p>Отрицательный вопрос часто выражает удивление или проверяет ожидание: «разве она не готова?», «разве ты не знаешь?».</p>
+<h3>1. Порядок слов</h3>
+<p>Формула: <strong>Отрицательный вспомогательный глагол + подлежащее + остальная фраза?</strong></p>
+<ul>
+<li><strong>Isn&#39;t she</strong> ready? — Разве она не готова?</li>
+<li><strong>Don&#39;t you know?</strong> — Разве ты не знаешь?</li>
+<li><strong>Doesn&#39;t he work</strong> here? — Разве он не работает здесь?</li>
+</ul>
+<p>После <strong>doesn&#39;t</strong> и <strong>didn&#39;t</strong> основной глагол стоит в обычной форме, без -s и прошедшего окончания.</p>
+<h3>2. Как ответить</h3>
+<p>Отвечаем по факту. <strong>Yes</strong> подтверждает действие или признак, <strong>no</strong> отрицает.</p>
+<ul>
+<li>Isn&#39;t she ready? — <strong>Yes, she is.</strong> — Она готова.</li>
+<li>Isn&#39;t she ready? — <strong>No, she isn&#39;t.</strong> — Она не готова.</li>
+</ul>
+<h3>3. Особый вопрос с I</h3>
+<p>Для «разве я не…?» со связкой am в разговоре используют <strong>aren&#39;t I</strong>.</p>
+<ul>
+<li><strong>Aren&#39;t I right?</strong> — Разве я не прав?</li>
+</ul>
+<h3>Главное правило</h3>
+<blockquote>
+<p>Не переводим русское «да / нет» отдельно от смысла. Смотрите на продолжение: <strong>Yes, she is</strong> — готова; <strong>No, she isn&#39;t</strong> — не готова.</p>
+</blockquote>
+</template>
+<template id="theory-51"><h2>Isn&#39;t it? / So do I: короткие вопросы и реакции</h2>
+<p>В конце фразы можно добавить «не так ли?». А в ответ на чужую мысль — коротко сказать «я тоже». Для этого нужен подходящий вспомогательный глагол.</p>
+<h3>1. Вопрос-хвостик</h3>
+<p>Формула: <strong>Основная фраза, вспомогательный глагол + местоимение?</strong></p>
+<p>После утверждения хвостик обычно отрицательный, после отрицания — положительный.</p>
+<ul>
+<li>You&#39;re ready, <strong>aren&#39;t you</strong>? — Ты готов, да?</li>
+<li>He doesn&#39;t like music, <strong>does he</strong>? — Ему не нравится музыка, да?</li>
+</ul>
+<p>Берём помощник из основной фразы: <strong>be, can, have, will</strong>. Для обычного действия в Present Simple — <strong>do / does</strong>, в Past Simple — <strong>did</strong>.</p>
+<h3>2. Я тоже</h3>
+<p>Формула: <strong>So + помощник + подлежащее</strong></p>
+<ul>
+<li>I like music. — <strong>So do I.</strong> — Мне нравится музыка. Мне тоже.</li>
+<li>I&#39;m tired. — <strong>So am I.</strong> — Я устал. Я тоже.</li>
+</ul>
+<h3>3. Я тоже не…</h3>
+<p>Формула: <strong>Neither + помощник + подлежащее</strong></p>
+<ul>
+<li>I don&#39;t like cold water. — <strong>Neither do I.</strong> — Мне не нравится холодная вода. Мне тоже.</li>
+</ul>
+<h3>Главное правило</h3>
+<blockquote>
+<p>Помощник зависит от исходной фразы. <strong>So</strong> поддерживает утверждение, <strong>neither</strong> — отрицание.</p>
+</blockquote>
+</template>
+<template id="theory-52"><h2>Slowly / gently: как выполняют действие</h2>
+<p>Прилагательное описывает человека или предмет: «тихий». Наречие показывает, <strong>как выполняют действие</strong>: «тихо».</p>
+<h3>1. Обычный способ: -ly</h3>
+<p>Формула: <strong>Прилагательное + -ly</strong></p>
+<ul>
+<li>slow → <strong>slowly</strong> — медленный → медленно</li>
+<li>quiet → <strong>quietly</strong> — тихий → тихо</li>
+<li>quick → <strong>quickly</strong> — быстрый → быстро</li>
+</ul>
+<p>Наречие часто стоит после действия или его дополнения.</p>
+<ul>
+<li>She sings <strong>quietly</strong>. — Она тихо поёт.</li>
+</ul>
+<h3>2. Написание меняется</h3>
+<p>После согласной y меняется на i. У <strong>gentle</strong> окончание -le превращается в -ly.</p>
+<ul>
+<li>happy → <strong>happily</strong> — счастливый → счастливо</li>
+<li>gentle → <strong>gently</strong> — мягкий → мягко</li>
+</ul>
+<h3>3. Частые особые формы</h3>
+<ul>
+<li>good → <strong>well</strong> — хороший → хорошо</li>
+<li>fast → <strong>fast</strong> — быстрый → быстро</li>
+<li>hard → <strong>hard</strong> — усердный / трудный → усердно</li>
+</ul>
+<p><strong>Hardly</strong> означает «едва», а не «усердно».</p>
+<ul>
+<li>He can cook <strong>well</strong>. — Он умеет хорошо готовить.</li>
+</ul>
+<h3>Главное правило</h3>
+<blockquote>
+<p>Какой человек или предмет — <strong>прилагательное</strong>. Как выполняется действие — <strong>наречие</strong>, часто с окончанием <strong>-ly</strong>.</p>
+</blockquote>
+</template>
+<template id="theory-53"><h2>Mine / yours / hers: моё, твоё, её</h2>
+<p>Если предмет понятен из разговора, название можно не повторять: вместо <strong>my book</strong> сказать <strong>mine</strong>.</p>
+<h3>1. Как меняется форма</h3>
+<ul>
+<li>my → <strong>mine</strong> — мой → моё / моя вещь</li>
+<li>your → <strong>yours</strong> — твой / ваш</li>
+<li>his → <strong>his</strong> — его</li>
+<li>her → <strong>hers</strong> — её</li>
+<li>our → <strong>ours</strong> — наш</li>
+<li>their → <strong>theirs</strong> — их</li>
+</ul>
+<p>Форма <strong>his</strong> не меняется.</p>
+<h3>2. Самостоятельное употребление</h3>
+<p>Формула: <strong>Предмет + be + mine / yours / his / hers / ours / theirs</strong></p>
+<ul>
+<li>Whose brush is this? — It&#39;s <strong>mine</strong>. — Чья это щётка? Моя.</li>
+<li>Are these books yours? — No, they&#39;re <strong>hers</strong>. — Эти книги твои? Нет, её.</li>
+</ul>
+<p>Можно начать с самой формы:</p>
+<ul>
+<li>Your bag is small. <strong>Mine is big.</strong> — Твоя сумка маленькая. Моя большая.</li>
+</ul>
+<h3>Главное правило</h3>
+<blockquote>
+<p>После <strong>my / your / her</strong> называем предмет. <strong>Mine / yours / hers</strong> заменяют всё сочетание: предмет после них не нужен. Апостроф не ставим.</p>
+</blockquote>
+</template>
+<template id="theory-54"><h2>The red one: не повторяем название предмета</h2>
+<p>Если понятно, о каком виде предметов речь, существительное можно заменить словом <strong>one</strong>, а во множественном числе — <strong>ones</strong>.</p>
+<h3>1. Один предмет: one</h3>
+<p>Формула: <strong>Описание + one</strong></p>
+<ul>
+<li>Which bag do you like? — <strong>The black one.</strong> — Какая сумка тебе нравится? Чёрная.</li>
+<li>This box is small. I need <strong>a bigger one</strong>. — Эта коробка маленькая. Мне нужна побольше.</li>
+</ul>
+<p>Здесь one заменяет «сумка» или «коробка», а не подчёркивает число «один».</p>
+<h3>2. Несколько предметов: ones</h3>
+<ul>
+<li>These phones are cheap. <strong>The white ones</strong> are new. — Эти телефоны дешёвые. Белые — новые.</li>
+</ul>
+<h3>3. Что можно заменить</h3>
+<p>Так заменяют названия <strong>считаемых предметов</strong>: сумок, коробок, телефонов. Вместо воды или другого неисчисляемого вещества one обычно не ставят.</p>
+<h3>Главное правило</h3>
+<blockquote>
+<p><strong>One</strong> — замена существительного в единственном числе. <strong>Ones</strong> — во множественном. Цвет, размер и другое описание можно оставить.</p>
+</blockquote>
+</template>
+<template id="theory-55"><h2>Myself / yourself / themselves: себя и сам</h2>
+<p>Возвратное местоимение показывает, что действие направлено на самого действующего. Оно также может подчёркивать: «сам, без чужой помощи».</p>
+<h3>1. Какую форму выбрать</h3>
+<ul>
+<li>I → <strong>myself</strong></li>
+<li>you → <strong>yourself</strong> — один собеседник</li>
+<li>he → <strong>himself</strong></li>
+<li>she → <strong>herself</strong></li>
+<li>it → <strong>itself</strong></li>
+<li>we → <strong>ourselves</strong></li>
+<li>you → <strong>yourselves</strong> — несколько собеседников</li>
+<li>they → <strong>themselves</strong></li>
+</ul>
+<h3>2. Себя</h3>
+<p>Формула: <strong>Подлежащее + действие + возвратное местоимение</strong></p>
+<ul>
+<li>I see <strong>myself</strong> in the mirror. — Я вижу себя в зеркале.</li>
+<li>She&#39;s looking at <strong>herself</strong>. — Она смотрит на себя.</li>
+<li>We can see <strong>ourselves</strong>. — Мы видим себя.</li>
+</ul>
+<h3>3. Сам</h3>
+<ul>
+<li>I can do it <strong>myself</strong>. — Я могу сделать это сам.</li>
+</ul>
+<p>Русское «-ся» не всегда требует возвратного местоимения:</p>
+<ul>
+<li>I <strong>smile</strong>. — Я улыбаюсь.</li>
+</ul>
+<h3>Главное правило</h3>
+<blockquote>
+<p>Форму выбираем по тому, <strong>кто действует</strong>. <strong>Myself</strong> — себя, если действую я; <strong>herself</strong> — себя, если действует она.</p>
+</blockquote>
+</template>
+<template id="theory-56"><h2>Someone / anything / nothing: кто-то и что-нибудь</h2>
+<p>Эти слова позволяют говорить о людях, вещах и местах, не называя их точно.</p>
+<h3>1. Человек, вещь, место</h3>
+<p>Окончание <strong>-one</strong> относится к человеку, <strong>-thing</strong> — к вещи, <strong>-where</strong> — к месту.</p>
+<p>Начало показывает смысл: <strong>some-</strong> — кто-то / что-то, <strong>any-</strong> — кто-нибудь / что-нибудь, <strong>every-</strong> — все / всё, <strong>no-</strong> — никто / ничто.</p>
+<h3>2. Утверждение и вопрос</h3>
+<ul>
+<li><strong>Someone is</strong> here. — Кто-то здесь.</li>
+<li>Is <strong>anyone</strong> here? — Здесь кто-нибудь есть?</li>
+<li><strong>Everyone is</strong> ready. — Все готовы.</li>
+<li>I looked <strong>everywhere</strong>. — Я посмотрел везде.</li>
+</ul>
+<p>Слова <strong>someone, everyone, something</strong> и подобные согласуются как единственное число.</p>
+<h3>3. Отрицание</h3>
+<p><strong>Nobody</strong> и <strong>nothing</strong> уже содержат отрицательный смысл. Дополнительное not не нужно.</p>
+<ul>
+<li><strong>Nobody is</strong> here. — Здесь никого нет.</li>
+<li><strong>Nothing happened.</strong> — Ничего не случилось.</li>
+</ul>
+<p>Можно использовать отрицательный глагол и <strong>any-</strong>:</p>
+<ul>
+<li>I <strong>don&#39;t know anything</strong>. — Я ничего не знаю.</li>
+</ul>
+<h3>Главное правило</h3>
+<blockquote>
+<p><strong>Nobody came</strong> или <strong>I didn&#39;t see anyone</strong>: в обычной фразе не складываем <strong>not</strong> и <strong>no-</strong>.</p>
+</blockquote>
+</template>
+<template id="theory-57"><h2>The child who…: какой именно человек или предмет</h2>
+<p>После существительного можно добавить фразу, которая уточняет, <strong>о ком или о чём именно</strong> мы говорим.</p>
+<h3>1. Кто или который</h3>
+<p>Формула: <strong>Существительное + who / which / that + уточнение</strong></p>
+<p>Для человека подходят <strong>who / that</strong>. Для предмета — <strong>which / that</strong>.</p>
+<ul>
+<li>I know the woman <strong>who works here</strong>. — Я знаю женщину, которая здесь работает.</li>
+<li>This is the book <strong>that I like</strong>. — Это книга, которая мне нравится.</li>
+</ul>
+<h3>2. Без лишнего местоимения</h3>
+<p>Если <strong>who</strong> само называет действующего, he / she не добавляем.</p>
+<ul>
+<li>The neighbour <strong>who lives near our school</strong> is a doctor. — Сосед, который живёт возле нашей школы, — врач.</li>
+</ul>
+<h3>3. Когда можно убрать that</h3>
+<p>Если внутри уточнения есть собственное подлежащее, а <strong>that</strong> обозначает объект действия, его часто можно опустить.</p>
+<ul>
+<li>This is the book <strong>I like</strong>. — Это книга, которая мне нравится.</li>
+</ul>
+<h3>Главное правило</h3>
+<blockquote>
+<p>Уточнение стоит <strong>после существительного</strong>. Если оно нужно, чтобы определить человека или предмет, запятыми его не отделяем.</p>
+</blockquote>
+</template>
+<template id="theory-58"><h2>Want him to come: хочу, чтобы он пришёл</h2>
+<p>Когда после желания, просьбы или указания действие должен выполнить другой человек, называем его перед <strong>to + глагол</strong>.</p>
+<h3>1. Один или разные исполнители</h3>
+<ul>
+<li>I <strong>want to go</strong>. — Я хочу уйти: уйду я.</li>
+<li>I <strong>want you to go</strong>. — Я хочу, чтобы ты ушёл: уйдёшь ты.</li>
+</ul>
+<p>Формула: <strong>Подлежащее + want / ask / tell + человек + to + действие</strong></p>
+<h3>2. Форма местоимения</h3>
+<p>После первого глагола используем <strong>me, him, her, us, them</strong>, а не I, he, she, we, they.</p>
+<ul>
+<li>She <strong>asked me to help</strong>. — Она попросила меня помочь.</li>
+<li>I <strong>want him to come</strong>. — Я хочу, чтобы он пришёл.</li>
+</ul>
+<p>Время выражает первый глагол. После to форма не меняется.</p>
+<h3>3. Просьба не делать</h3>
+<p>Формула: <strong>Глагол + человек + not to + действие</strong></p>
+<ul>
+<li>Tell her <strong>not to go</strong>. — Скажи ей не уходить.</li>
+</ul>
+<h3>Главное правило</h3>
+<blockquote>
+<p>Сначала называем <strong>того, кто выполнит действие</strong>, потом само действие с <strong>to</strong>. Исключения: после <strong>let / make</strong> в этой модели to нет — <strong>Let him go</strong>.</p>
+</blockquote>
+</template>
+<template id="theory-59"><h2>Present Perfect Continuous: have / has been + -ing</h2>
+<p>Present Perfect Continuous подчёркивает процесс, который начался раньше и продолжается сейчас или недавно закончился с заметным результатом.</p>
+<h3>1. Утверждение</h3>
+<p>Формула: <strong>Подлежащее + have / has been + глагол с -ing</strong></p>
+<p><strong>Have</strong> — с I / you / we / they, <strong>has</strong> — с he / she / it.</p>
+<ul>
+<li>I <strong>have been reading</strong> for two hours. — Я читаю уже два часа.</li>
+<li>It <strong>has been raining</strong>. — Шёл дождь: видны его следы.</li>
+</ul>
+<h3>2. Вопрос и отрицание</h3>
+<p>Вопрос: <strong>Have / Has + подлежащее + been + глагол с -ing?</strong></p>
+<p>Отрицание: <strong>Подлежащее + haven&#39;t / hasn&#39;t been + глагол с -ing</strong></p>
+<ul>
+<li><strong>Has she been working?</strong> — Она работала всё это время?</li>
+<li><strong>Yes, she has.</strong> — Да.</li>
+<li>They <strong>haven&#39;t been sleeping</strong>. — Они не спали всё это время.</li>
+</ul>
+<h3>3. Длительность и начало</h3>
+<p><strong>For</strong> — сколько времени: for two hours. <strong>Since</strong> — с какого момента: since Monday.</p>
+<p>Состояния вроде «знать» обычно выражаются через Present Perfect:</p>
+<ul>
+<li>I <strong>have known</strong> her for two years. — Я знаю её уже два года.</li>
+</ul>
+<h3>Главное правило</h3>
+<blockquote>
+<p>Процесс до настоящего момента: <strong>have / has been + -ing</strong>. В вопросе переставляем <strong>have / has</strong>; been и -ing остаются на месте.</p>
+</blockquote>
+</template>
+  <script>
+    const rows = [...document.querySelectorAll('.lesson')];
+    const search = document.querySelector('#search');
+    const clearSearch = document.querySelector('#clear-search');
+    const dialog = document.querySelector('#theory-dialog');
+    const content = document.querySelector('#theory-content');
+    const previous = document.querySelector('#previous');
+    const next = document.querySelector('#next');
+    let activeIndex = 0;
+    let opener = null;
+    let savedScroll = 0;
+    let backdropDown = false;
+
+    const normalize = text => text.toLocaleLowerCase('ru').normalize('NFKC').replaceAll('ё', 'е').replace(/[’‘]/g, "'");
+    const searchableRows = rows.map(row => ({ row, text: normalize(row.dataset.search) }));
+
+    function filterLessons() {
+      const terms = normalize(search.value).trim().split(/\s+/).filter(Boolean);
+      let count = 0;
+      for (const { row, text } of searchableRows) {
+        row.hidden = !terms.every(term => text.includes(term));
+        if (!row.hidden) count++;
+      }
+      clearSearch.hidden = search.value.length === 0;
+      document.querySelector('#results').textContent = count + ' / ' + rows.length;
+      document.querySelector('#empty').hidden = count !== 0;
+    }
+
+    function showTheory(index) {
+      const template = document.querySelector('#theory-' + index);
+      if (!template) return;
+      activeIndex = index;
+      content.replaceChildren(template.content.cloneNode(true));
+      content.querySelector('h2').id = 'theory-title';
+      content.scrollTop = 0;
+      document.querySelector('#theory-counter').textContent = 'Урок ' + (index + 1) + ' / ' + rows.length;
+      previous.disabled = index === 0;
+      next.disabled = index === rows.length - 1;
+    }
+
+    document.querySelector('#lessons').addEventListener('click', event => {
+      const button = event.target.closest('[data-open]');
+      if (!button) return;
+      opener = button;
+      savedScroll = window.scrollY;
+      showTheory(Number(button.dataset.open));
+      document.body.style.overflow = 'hidden';
+      dialog.showModal();
+    });
+    document.querySelector('#close-theory').addEventListener('click', () => dialog.close());
+    dialog.addEventListener('keydown', event => {
+      if (event.key !== 'Tab') return;
+      const controls = [...dialog.querySelectorAll('button:not([disabled]), a[href], [tabindex="0"]')].filter(element => element.getClientRects().length);
+      const first = controls[0];
+      const last = controls[controls.length - 1];
+      if (event.shiftKey && document.activeElement === first) {
+        event.preventDefault();
+        last.focus();
+      } else if (!event.shiftKey && document.activeElement === last) {
+        event.preventDefault();
+        first.focus();
+      }
+    });
+    dialog.addEventListener('close', () => {
+      document.body.style.overflow = '';
+      opener?.focus({ preventScroll: true });
+      window.scrollTo(0, savedScroll);
+    });
+    dialog.addEventListener('pointerdown', event => {
+      const bounds = dialog.getBoundingClientRect();
+      backdropDown = event.clientX < bounds.left || event.clientX > bounds.right || event.clientY < bounds.top || event.clientY > bounds.bottom;
+    });
+    dialog.addEventListener('click', event => {
+      const bounds = dialog.getBoundingClientRect();
+      const outside = event.clientX < bounds.left || event.clientX > bounds.right || event.clientY < bounds.top || event.clientY > bounds.bottom;
+      if (backdropDown && outside) dialog.close();
+      backdropDown = false;
+    });
+    previous.addEventListener('click', () => {
+      showTheory(activeIndex - 1);
+      if (previous.disabled) document.querySelector('#close-theory').focus();
+    });
+    next.addEventListener('click', () => {
+      showTheory(activeIndex + 1);
+      if (next.disabled) document.querySelector('#close-theory').focus();
+    });
+    search.addEventListener('input', filterLessons);
+    search.addEventListener('keydown', event => {
+      if (event.key === 'Escape') { search.value = ''; filterLessons(); }
+    });
+    clearSearch.addEventListener('click', () => { search.value = ''; filterLessons(); search.focus(); });
+    filterLessons();
+  </script>
+</body>
+</html>

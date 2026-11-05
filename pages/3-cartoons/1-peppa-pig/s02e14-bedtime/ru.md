@@ -1,5 +1,5 @@
 ---
-title: Перед сном (s02e14)
+title: Перед сном
 description: ''
 type: richVideo
 mediaLink: 'https://archive.org/download/peppa-pig-all-episodes/s02e14-bedtime.mp4'

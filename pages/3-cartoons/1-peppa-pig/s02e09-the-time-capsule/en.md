@@ -1,5 +1,5 @@
 ---
-title: The Time Capsule (s02e09)
+title: 2.9. The Time Capsule
 description: ''
 type: richVideo
 mediaLink: >-

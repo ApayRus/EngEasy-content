@@ -1,6 +1,6 @@
 ---
 type: richVideo
-title: Flying on Holiday (s04e36)
+title: 4.36. Flying on Holiday
 mediaLink: >-
   https://archive.org/download/peppa-pig-all-episodes/s04e36-flying-on-holiday.mp4
 peaksLink: >-

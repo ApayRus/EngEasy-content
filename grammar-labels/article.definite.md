@@ -1,22 +1,6 @@
----
-mediaLink: 'https://archive.org/download/engeasy-theory/9.mp4'
----
+# The: понятно, о каком предмете речь
 
-# Определённый артикль `the`
+**The** ставим, когда собеседнику понятно, какой именно предмет или человек имеется в виду. Сначала можно назвать предмет с **a / an**, а затем говорить о нём с **the**: **It is a room. The room is small.** Собеседник понимает, что речь о той самой комнате. Слово **the** не меняется из-за того, большой предмет или маленький.
 
-## Формула
-
-`the + known noun`
-
-## Что здесь осваивается
-
-- `the` перед уже известным или конкретным предметом;
-- `the` перед единственным числом;
-- `the` перед множественным числом;
-- отличие `a/an` от `the`.
-
-## Примеры
-
-- `This is a book. The book is new.`
-- `These are books. The books are old.`
-- `Is the phone ready?`
+- It is a book. The book is good.
+- She is a teacher. The teacher is busy.

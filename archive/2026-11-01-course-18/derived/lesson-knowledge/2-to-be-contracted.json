@@ -1,0 +1,43 @@
+{
+  "generatedAt": "2026-11-01T17:15:11.548Z",
+  "lesson": 2,
+  "slug": "2-to-be-contracted",
+  "path": [
+    "course",
+    "to-be-contracted"
+  ],
+  "sourceFile": "content/pages/1-course/2-to-be-contracted/en.md",
+  "grammarIntroductions": {
+    "verbBe.present.statement": 1,
+    "verbBe.present.contracted": 2
+  },
+  "sentenceCount": 35,
+  "knowledge": {
+    "added": {
+      "grammar": [
+        "verbBe.present.contracted"
+      ],
+      "morphology": [
+        "contraction.short",
+        "contraction.full"
+      ]
+    },
+    "cumulative": {
+      "grammar": [
+        "verbBe.present.statement",
+        "verbBe.present.contracted"
+      ],
+      "morphology": [
+        "verbBe.base",
+        "verbBe.present.singular.first",
+        "verbBe.present.singular.second",
+        "verbBe.present.singular.third",
+        "verbBe.present.plural",
+        "adjective.base",
+        "pronoun.subject",
+        "contraction.short",
+        "contraction.full"
+      ]
+    }
+  }
+}

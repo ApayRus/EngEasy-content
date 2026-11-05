@@ -1,0 +1,44 @@
+{
+  "generatedAt": "2026-11-01T17:15:11.547Z",
+  "lesson": 1,
+  "slug": "1-to-be",
+  "path": [
+    "course",
+    "to-be"
+  ],
+  "sourceFile": "content/pages/1-course/1-to-be/en.md",
+  "grammarIntroductions": {
+    "verbBe.present.statement": 1
+  },
+  "sentenceCount": 14,
+  "knowledge": {
+    "added": {
+      "grammar": [
+        "verbBe.present.statement"
+      ],
+      "morphology": [
+        "verbBe.base",
+        "verbBe.present.singular.first",
+        "verbBe.present.singular.second",
+        "verbBe.present.singular.third",
+        "verbBe.present.plural",
+        "adjective.base",
+        "pronoun.subject"
+      ]
+    },
+    "cumulative": {
+      "grammar": [
+        "verbBe.present.statement"
+      ],
+      "morphology": [
+        "verbBe.base",
+        "verbBe.present.singular.first",
+        "verbBe.present.singular.second",
+        "verbBe.present.singular.third",
+        "verbBe.present.plural",
+        "adjective.base",
+        "pronoun.subject"
+      ]
+    }
+  }
+}

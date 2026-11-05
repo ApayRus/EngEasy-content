@@ -1,5 +1,5 @@
 ---
-title: Папина видеокамера (s01e51)
+title: Папина видеокамера
 description: ''
 type: richVideo
 mediaLink: >-

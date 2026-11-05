@@ -1,0 +1,56 @@
+{
+  "generatedAt": "2026-11-01T17:15:11.548Z",
+  "lesson": 6,
+  "slug": "6-a-an",
+  "path": [
+    "course",
+    "a-an"
+  ],
+  "sourceFile": "content/pages/1-course/6-a-an/en.md",
+  "grammarIntroductions": {
+    "verbBe.present.statement": 1,
+    "verbBe.present.contracted": 2,
+    "verbBe.present.question": 3,
+    "verbBe.present.negative": 4,
+    "verbBe.present.question.negative": 5,
+    "verbBe.present.question.negative.contracted": 5,
+    "article.indefinite": 6
+  },
+  "sentenceCount": 75,
+  "knowledge": {
+    "added": {
+      "grammar": [
+        "article.indefinite"
+      ],
+      "morphology": [
+        "article.indefinite",
+        "noun.singular"
+      ]
+    },
+    "cumulative": {
+      "grammar": [
+        "verbBe.present.statement",
+        "verbBe.present.contracted",
+        "verbBe.present.question",
+        "verbBe.present.negative",
+        "verbBe.present.question.negative",
+        "verbBe.present.question.negative.contracted",
+        "article.indefinite"
+      ],
+      "morphology": [
+        "verbBe.base",
+        "verbBe.present.singular.first",
+        "verbBe.present.singular.second",
+        "verbBe.present.singular.third",
+        "verbBe.present.plural",
+        "adjective.base",
+        "pronoun.subject",
+        "contraction.short",
+        "contraction.full",
+        "interjection.base",
+        "article.indefinite",
+        "noun.singular"
+      ]
+    }
+  }
+}

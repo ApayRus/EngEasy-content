@@ -1,6 +1,6 @@
 ---
 type: richVideo
-title: Captain Daddy Dog (s04e15)
+title: 4.15. Captain Daddy Dog
 mediaLink: >-
   https://archive.org/download/peppa-pig-all-episodes/s04e15-captain-daddy-dog.mp4
 peaksLink: >-

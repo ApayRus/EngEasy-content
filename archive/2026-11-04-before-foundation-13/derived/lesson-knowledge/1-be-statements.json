@@ -1,0 +1,44 @@
+{
+  "generatedAt": "2026-11-02T10:19:34.021Z",
+  "lesson": 1,
+  "slug": "1-be-statements",
+  "path": [
+    "course",
+    "be-statements"
+  ],
+  "sourceFile": "content/pages/1-course/1-be-statements/en.md",
+  "grammarIntroductions": {
+    "be.present.statement": 1
+  },
+  "sentenceCount": 14,
+  "knowledge": {
+    "added": {
+      "grammar": [
+        "be.present.statement"
+      ],
+      "morphology": [
+        "verbBe.base",
+        "verbBe.present.singular.first",
+        "verbBe.present.singular.second",
+        "verbBe.present.singular.third",
+        "verbBe.present.plural",
+        "pronoun.subject",
+        "adjective.base"
+      ]
+    },
+    "cumulative": {
+      "grammar": [
+        "be.present.statement"
+      ],
+      "morphology": [
+        "verbBe.base",
+        "verbBe.present.singular.first",
+        "verbBe.present.singular.second",
+        "verbBe.present.singular.third",
+        "verbBe.present.plural",
+        "pronoun.subject",
+        "adjective.base"
+      ]
+    }
+  }
+}

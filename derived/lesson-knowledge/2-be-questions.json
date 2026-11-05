@@ -1,0 +1,49 @@
+{
+  "generatedAt": "2026-11-05T12:09:21.125Z",
+  "lesson": 2,
+  "slug": "2-be-questions",
+  "path": [
+    "course",
+    "be-questions"
+  ],
+  "sourceFile": "content/pages/1-course/2-be-questions/en.md",
+  "grammarIntroductions": {
+    "be.present.statement": 1,
+    "be.present.question": 2,
+    "be.present.negative": 2,
+    "answer.be": 2
+  },
+  "sentenceCount": 58,
+  "knowledge": {
+    "added": {
+      "grammar": [
+        "be.present.question",
+        "be.present.negative",
+        "answer.be"
+      ],
+      "morphology": [
+        "interjection.base",
+        "adverb.base"
+      ]
+    },
+    "cumulative": {
+      "grammar": [
+        "be.present.statement",
+        "be.present.question",
+        "be.present.negative",
+        "answer.be"
+      ],
+      "morphology": [
+        "pronoun.subject",
+        "verbBe.base",
+        "verbBe.present.singular.first",
+        "verbBe.present.singular.second",
+        "verbBe.present.singular.third",
+        "verbBe.present.plural",
+        "adjective.base",
+        "interjection.base",
+        "adverb.base"
+      ]
+    }
+  }
+}

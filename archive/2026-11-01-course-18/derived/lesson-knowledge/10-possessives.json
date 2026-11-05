@@ -1,0 +1,70 @@
+{
+  "generatedAt": "2026-11-01T17:15:11.548Z",
+  "lesson": 10,
+  "slug": "10-possessives",
+  "path": [
+    "course",
+    "possessives"
+  ],
+  "sourceFile": "content/pages/1-course/10-possessives/en.md",
+  "grammarIntroductions": {
+    "verbBe.present.statement": 1,
+    "verbBe.present.contracted": 2,
+    "verbBe.present.question": 3,
+    "verbBe.present.negative": 4,
+    "verbBe.present.question.negative": 5,
+    "verbBe.present.question.negative.contracted": 5,
+    "article.indefinite": 6,
+    "demonstrative.thisThat": 7,
+    "demonstrative.theseThose": 8,
+    "noun.plural": 8,
+    "article.definite": 9,
+    "pronoun.possessiveAdjective": 10
+  },
+  "sentenceCount": 82,
+  "knowledge": {
+    "added": {
+      "grammar": [
+        "pronoun.possessiveAdjective"
+      ],
+      "morphology": [
+        "pronoun.possessiveAdjective"
+      ]
+    },
+    "cumulative": {
+      "grammar": [
+        "verbBe.present.statement",
+        "verbBe.present.contracted",
+        "verbBe.present.question",
+        "verbBe.present.negative",
+        "verbBe.present.question.negative",
+        "verbBe.present.question.negative.contracted",
+        "article.indefinite",
+        "demonstrative.thisThat",
+        "demonstrative.theseThose",
+        "noun.plural",
+        "article.definite",
+        "pronoun.possessiveAdjective"
+      ],
+      "morphology": [
+        "verbBe.base",
+        "verbBe.present.singular.first",
+        "verbBe.present.singular.second",
+        "verbBe.present.singular.third",
+        "verbBe.present.plural",
+        "adjective.base",
+        "pronoun.subject",
+        "contraction.short",
+        "contraction.full",
+        "interjection.base",
+        "article.indefinite",
+        "noun.singular",
+        "demonstrative.singular",
+        "demonstrative.plural",
+        "noun.plural",
+        "article.definite",
+        "pronoun.possessiveAdjective"
+      ]
+    }
+  }
+}

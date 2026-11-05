@@ -1,0 +1,45 @@
+{
+  "generatedAt": "2026-11-01T17:15:11.548Z",
+  "lesson": 3,
+  "slug": "3-to-be-question",
+  "path": [
+    "course",
+    "to-be-question"
+  ],
+  "sourceFile": "content/pages/1-course/3-to-be-question/en.md",
+  "grammarIntroductions": {
+    "verbBe.present.statement": 1,
+    "verbBe.present.contracted": 2,
+    "verbBe.present.question": 3
+  },
+  "sentenceCount": 71,
+  "knowledge": {
+    "added": {
+      "grammar": [
+        "verbBe.present.question"
+      ],
+      "morphology": [
+        "interjection.base"
+      ]
+    },
+    "cumulative": {
+      "grammar": [
+        "verbBe.present.statement",
+        "verbBe.present.contracted",
+        "verbBe.present.question"
+      ],
+      "morphology": [
+        "verbBe.base",
+        "verbBe.present.singular.first",
+        "verbBe.present.singular.second",
+        "verbBe.present.singular.third",
+        "verbBe.present.plural",
+        "adjective.base",
+        "pronoun.subject",
+        "contraction.short",
+        "contraction.full",
+        "interjection.base"
+      ]
+    }
+  }
+}

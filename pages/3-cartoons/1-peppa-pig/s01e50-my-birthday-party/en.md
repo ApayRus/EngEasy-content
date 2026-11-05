@@ -1,6 +1,6 @@
 ---
 type: richVideo
-title: My Birthday Party (s01e50)
+title: 1.50. My Birthday Party
 description: >-
   It's Peppa's birthday and she wakes up early to make sure her special day
   lasts.

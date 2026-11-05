@@ -1,6 +1,6 @@
 ---
 type: richVideo
-title: Pirate Treasure (s04e52)
+title: 4.52. Pirate Treasure
 description: >-
   Peppa and her friends are playing pirates. But when they put together a
   treasure chest and bury it in a marked spot, Pedro soon realises that he needs

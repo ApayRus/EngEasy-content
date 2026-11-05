@@ -1,22 +1,8 @@
----
-mediaLink: 'https://archive.org/download/engeasy-theory/13.mp4'
----
+# Mother’s phone: один владелец
 
-# Принадлежность через `'s`
+После одного владельца добавляем **’s**, затем название предмета. **My mother’s phone** означает телефон моей матери. Владельцем может быть человек или группа, названная существительным. Сравним принадлежность **my sister’s bag** и тип предмета **a school bag**.
 
-## Формула
-
-`person + 's + noun`
-
-## Что здесь осваивается
-
-- `'s` показывает принадлежность;
-- в начале курса используем `'s` прежде всего с людьми;
-- после `'s` ставится предмет или другой существительный смысл.
-
-## Примеры
-
-- `the manager's computer`
-- `the doctor's coat`
-- `the worker's bottle`
-- `the visitor's photo`
+- my mother’s phone
+- the doctor’s computer
+- the worker’s jacket
+- the team’s room

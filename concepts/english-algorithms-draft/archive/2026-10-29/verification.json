@@ -1,0 +1,489 @@
+{
+  "lessons": 60,
+  "wordEntries": 604,
+  "unassignedWordEntries": 398,
+  "estimate": "Narration words / 115 words per minute; actual recording may differ.",
+  "scope": "Checks vocabulary and licensed forms in English-led Markdown bullets, blockquotes and fenced text illustrations, not English syntax, semantics, or measured language coverage.",
+  "theories": [
+    {
+      "number": 1,
+      "id": "be-statements",
+      "words": 10,
+      "narrationWords": 109,
+      "estimatedSeconds": 57,
+      "theoryFile": "theory/be-statements.md"
+    },
+    {
+      "number": 2,
+      "id": "be-transformations",
+      "words": 10,
+      "narrationWords": 113,
+      "estimatedSeconds": 59,
+      "theoryFile": "theory/be-transformations.md"
+    },
+    {
+      "number": 3,
+      "id": "be-contractions",
+      "words": 10,
+      "narrationWords": 118,
+      "estimatedSeconds": 62,
+      "theoryFile": "theory/be-contractions.md"
+    },
+    {
+      "number": 4,
+      "id": "indefinite-article",
+      "words": 10,
+      "narrationWords": 114,
+      "estimatedSeconds": 60,
+      "theoryFile": "theory/indefinite-article.md"
+    },
+    {
+      "number": 5,
+      "id": "plural-regular",
+      "words": 10,
+      "narrationWords": 89,
+      "estimatedSeconds": 47,
+      "theoryFile": "theory/plural-regular.md"
+    },
+    {
+      "number": 6,
+      "id": "plural-irregular",
+      "words": 10,
+      "narrationWords": 97,
+      "estimatedSeconds": 51,
+      "theoryFile": "theory/plural-irregular.md"
+    },
+    {
+      "number": 7,
+      "id": "demonstratives",
+      "words": 10,
+      "narrationWords": 90,
+      "estimatedSeconds": 47,
+      "theoryFile": "theory/demonstratives.md"
+    },
+    {
+      "number": 8,
+      "id": "definite-article",
+      "words": 10,
+      "narrationWords": 100,
+      "estimatedSeconds": 53,
+      "theoryFile": "theory/definite-article.md"
+    },
+    {
+      "number": 9,
+      "id": "possessives",
+      "words": 11,
+      "narrationWords": 111,
+      "estimatedSeconds": 58,
+      "theoryFile": "theory/possessives.md"
+    },
+    {
+      "number": 10,
+      "id": "connections",
+      "words": 10,
+      "narrationWords": 112,
+      "estimatedSeconds": 59,
+      "theoryFile": "theory/connections.md"
+    },
+    {
+      "number": 11,
+      "id": "wh-questions",
+      "words": 9,
+      "narrationWords": 121,
+      "estimatedSeconds": 64,
+      "theoryFile": "theory/wh-questions.md"
+    },
+    {
+      "number": 12,
+      "id": "place",
+      "words": 11,
+      "narrationWords": 132,
+      "estimatedSeconds": 69,
+      "theoryFile": "theory/place.md"
+    },
+    {
+      "number": 13,
+      "id": "present-statements",
+      "words": 12,
+      "narrationWords": 117,
+      "estimatedSeconds": 62,
+      "theoryFile": "theory/present-statements.md"
+    },
+    {
+      "number": 14,
+      "id": "present-do",
+      "words": 10,
+      "narrationWords": 131,
+      "estimatedSeconds": 69,
+      "theoryFile": "theory/present-do.md"
+    },
+    {
+      "number": 15,
+      "id": "continuous-present",
+      "words": 10,
+      "narrationWords": 123,
+      "estimatedSeconds": 65,
+      "theoryFile": "theory/continuous-present.md"
+    },
+    {
+      "number": 16,
+      "id": "have-statements",
+      "words": 10,
+      "narrationWords": 125,
+      "estimatedSeconds": 66,
+      "theoryFile": "theory/have-statements.md"
+    },
+    {
+      "number": 17,
+      "id": "past-regular",
+      "words": 10,
+      "narrationWords": 122,
+      "estimatedSeconds": 64,
+      "theoryFile": "theory/past-regular.md"
+    },
+    {
+      "number": 18,
+      "id": "past-irregular",
+      "words": 10,
+      "narrationWords": 103,
+      "estimatedSeconds": 54,
+      "theoryFile": "theory/past-irregular.md"
+    },
+    {
+      "number": 19,
+      "id": "past-do",
+      "words": 10,
+      "narrationWords": 127,
+      "estimatedSeconds": 67,
+      "theoryFile": "theory/past-do.md"
+    },
+    {
+      "number": 20,
+      "id": "past-continuous",
+      "words": 10,
+      "narrationWords": 123,
+      "estimatedSeconds": 65,
+      "theoryFile": "theory/past-continuous.md"
+    },
+    {
+      "number": 21,
+      "id": "cardinal-numbers",
+      "words": 10,
+      "narrationWords": 108,
+      "estimatedSeconds": 57,
+      "theoryFile": "theory/cardinal-numbers.md"
+    },
+    {
+      "number": 22,
+      "id": "ordinal-numbers",
+      "words": 10,
+      "narrationWords": 93,
+      "estimatedSeconds": 49,
+      "theoryFile": "theory/ordinal-numbers.md"
+    },
+    {
+      "number": 23,
+      "id": "object-pronouns",
+      "words": 10,
+      "narrationWords": 95,
+      "estimatedSeconds": 50,
+      "theoryFile": "theory/object-pronouns.md"
+    },
+    {
+      "number": 24,
+      "id": "imperative",
+      "words": 10,
+      "narrationWords": 98,
+      "estimatedSeconds": 52,
+      "theoryFile": "theory/imperative.md"
+    },
+    {
+      "number": 25,
+      "id": "can",
+      "words": 10,
+      "narrationWords": 108,
+      "estimatedSeconds": 57,
+      "theoryFile": "theory/can.md"
+    },
+    {
+      "number": 26,
+      "id": "to-infinitive",
+      "words": 10,
+      "narrationWords": 116,
+      "estimatedSeconds": 61,
+      "theoryFile": "theory/to-infinitive.md"
+    },
+    {
+      "number": 27,
+      "id": "there",
+      "words": 10,
+      "narrationWords": 130,
+      "estimatedSeconds": 68,
+      "theoryFile": "theory/there.md"
+    },
+    {
+      "number": 28,
+      "id": "have-got",
+      "words": 10,
+      "narrationWords": 125,
+      "estimatedSeconds": 66,
+      "theoryFile": "theory/have-got.md"
+    },
+    {
+      "number": 29,
+      "id": "time-prepositions",
+      "words": 10,
+      "narrationWords": 116,
+      "estimatedSeconds": 61,
+      "theoryFile": "theory/time-prepositions.md"
+    },
+    {
+      "number": 30,
+      "id": "past-participle",
+      "words": 10,
+      "narrationWords": 117,
+      "estimatedSeconds": 62,
+      "theoryFile": "theory/past-participle.md"
+    },
+    {
+      "number": 31,
+      "id": "perfect",
+      "words": 10,
+      "narrationWords": 136,
+      "estimatedSeconds": 71,
+      "theoryFile": "theory/perfect.md"
+    },
+    {
+      "number": 32,
+      "id": "duration",
+      "words": 10,
+      "narrationWords": 117,
+      "estimatedSeconds": 62,
+      "theoryFile": "theory/duration.md"
+    },
+    {
+      "number": 33,
+      "id": "going-to",
+      "words": 10,
+      "narrationWords": 114,
+      "estimatedSeconds": 60,
+      "theoryFile": "theory/going-to.md"
+    },
+    {
+      "number": 34,
+      "id": "will",
+      "words": 10,
+      "narrationWords": 99,
+      "estimatedSeconds": 52,
+      "theoryFile": "theory/will.md"
+    },
+    {
+      "number": 35,
+      "id": "real-conditions",
+      "words": 10,
+      "narrationWords": 140,
+      "estimatedSeconds": 74,
+      "theoryFile": "theory/real-conditions.md"
+    },
+    {
+      "number": 36,
+      "id": "comparison-regular",
+      "words": 11,
+      "narrationWords": 106,
+      "estimatedSeconds": 56,
+      "theoryFile": "theory/comparison-regular.md"
+    },
+    {
+      "number": 37,
+      "id": "comparison-irregular",
+      "words": 10,
+      "narrationWords": 115,
+      "estimatedSeconds": 60,
+      "theoryFile": "theory/comparison-irregular.md"
+    },
+    {
+      "number": 38,
+      "id": "quantity",
+      "words": 11,
+      "narrationWords": 122,
+      "estimatedSeconds": 64,
+      "theoryFile": "theory/quantity.md"
+    },
+    {
+      "number": 39,
+      "id": "degree-limits",
+      "words": 10,
+      "narrationWords": 95,
+      "estimatedSeconds": 50,
+      "theoryFile": "theory/degree-limits.md"
+    },
+    {
+      "number": 40,
+      "id": "likeness",
+      "words": 10,
+      "narrationWords": 112,
+      "estimatedSeconds": 59,
+      "theoryFile": "theory/likeness.md"
+    },
+    {
+      "number": 41,
+      "id": "noun-compounds",
+      "words": 10,
+      "narrationWords": 117,
+      "estimatedSeconds": 62,
+      "theoryFile": "theory/noun-compounds.md"
+    },
+    {
+      "number": 42,
+      "id": "possessive-s",
+      "words": 10,
+      "narrationWords": 97,
+      "estimatedSeconds": 51,
+      "theoryFile": "theory/possessive-s.md"
+    },
+    {
+      "number": 43,
+      "id": "of-and-details",
+      "words": 9,
+      "narrationWords": 115,
+      "estimatedSeconds": 60,
+      "theoryFile": "theory/of-and-details.md"
+    },
+    {
+      "number": 44,
+      "id": "passive",
+      "words": 10,
+      "narrationWords": 125,
+      "estimatedSeconds": 66,
+      "theoryFile": "theory/passive.md"
+    },
+    {
+      "number": 45,
+      "id": "polite-requests",
+      "words": 10,
+      "narrationWords": 130,
+      "estimatedSeconds": 68,
+      "theoryFile": "theory/polite-requests.md"
+    },
+    {
+      "number": 46,
+      "id": "modal-family",
+      "words": 10,
+      "narrationWords": 128,
+      "estimatedSeconds": 67,
+      "theoryFile": "theory/modal-family.md"
+    },
+    {
+      "number": 47,
+      "id": "have-to",
+      "words": 10,
+      "narrationWords": 107,
+      "estimatedSeconds": 56,
+      "theoryFile": "theory/have-to.md"
+    },
+    {
+      "number": 48,
+      "id": "thought-clauses",
+      "words": 10,
+      "narrationWords": 123,
+      "estimatedSeconds": 65,
+      "theoryFile": "theory/thought-clauses.md"
+    },
+    {
+      "number": 49,
+      "id": "ing-activities",
+      "words": 10,
+      "narrationWords": 128,
+      "estimatedSeconds": 67,
+      "theoryFile": "theory/ing-activities.md"
+    },
+    {
+      "number": 50,
+      "id": "double-object",
+      "words": 10,
+      "narrationWords": 121,
+      "estimatedSeconds": 64,
+      "theoryFile": "theory/double-object.md"
+    },
+    {
+      "number": 51,
+      "id": "negative-questions",
+      "words": 10,
+      "narrationWords": 127,
+      "estimatedSeconds": 67,
+      "theoryFile": "theory/negative-questions.md"
+    },
+    {
+      "number": 52,
+      "id": "tags-and-agreement",
+      "words": 10,
+      "narrationWords": 130,
+      "estimatedSeconds": 68,
+      "theoryFile": "theory/tags-and-agreement.md"
+    },
+    {
+      "number": 53,
+      "id": "adverb-manner",
+      "words": 10,
+      "narrationWords": 102,
+      "estimatedSeconds": 54,
+      "theoryFile": "theory/adverb-manner.md"
+    },
+    {
+      "number": 54,
+      "id": "possessive-independent",
+      "words": 10,
+      "narrationWords": 108,
+      "estimatedSeconds": 57,
+      "theoryFile": "theory/possessive-independent.md"
+    },
+    {
+      "number": 55,
+      "id": "one-substitute",
+      "words": 10,
+      "narrationWords": 107,
+      "estimatedSeconds": 56,
+      "theoryFile": "theory/one-substitute.md"
+    },
+    {
+      "number": 56,
+      "id": "reflexives",
+      "words": 10,
+      "narrationWords": 105,
+      "estimatedSeconds": 55,
+      "theoryFile": "theory/reflexives.md"
+    },
+    {
+      "number": 57,
+      "id": "indefinite-pronouns",
+      "words": 10,
+      "narrationWords": 122,
+      "estimatedSeconds": 64,
+      "theoryFile": "theory/indefinite-pronouns.md"
+    },
+    {
+      "number": 58,
+      "id": "relative-clauses",
+      "words": 10,
+      "narrationWords": 123,
+      "estimatedSeconds": 65,
+      "theoryFile": "theory/relative-clauses.md"
+    },
+    {
+      "number": 59,
+      "id": "object-infinitive",
+      "words": 10,
+      "narrationWords": 127,
+      "estimatedSeconds": 67,
+      "theoryFile": "theory/object-infinitive.md"
+    },
+    {
+      "number": 60,
+      "id": "perfect-continuous",
+      "words": 10,
+      "narrationWords": 148,
+      "estimatedSeconds": 78,
+      "theoryFile": "theory/perfect-continuous.md"
+    }
+  ]
+}

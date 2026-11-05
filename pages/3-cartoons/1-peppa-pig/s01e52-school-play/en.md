@@ -1,6 +1,6 @@
 ---
 type: richVideo
-title: School Play (s01e52)
+title: 1.52. School Play
 description: >-
   The playgroup do a play of "The Little Red Riding Hood". Pedro Pony feels a
   bit shy being in it.

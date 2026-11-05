@@ -1,6 +1,6 @@
 ---
 type: richVideo
-title: Hiccups (s01e11)
+title: 1.11. Hiccups
 description: >-
   George drinks his juice too quickly and gets hiccups. Peppa attempts to cure
   them.

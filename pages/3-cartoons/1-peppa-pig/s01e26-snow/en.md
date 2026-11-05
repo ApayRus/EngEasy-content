@@ -1,6 +1,6 @@
 ---
 type: richVideo
-title: Snow (s01e26)
+title: 1.26. Snow
 description: >-
   Peppa and George have fun in the snow, throwing snowballs and making a
   snowman.

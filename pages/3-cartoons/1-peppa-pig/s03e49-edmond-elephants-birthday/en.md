@@ -1,6 +1,6 @@
 ---
 type: richVideo
-title: Edmond Elephant's Birthday (s03e49)
+title: 3.49. Edmond Elephant's Birthday
 mediaLink: >-
   https://archive.org/download/peppa-pig-all-episodes/s03e49-edmond-elephants-birthday.mp4
 peaksLink: >-

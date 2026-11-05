@@ -1,5 +1,5 @@
 ---
-title: "Костюмированная вечеринка (s01e38)"
+title: "Костюмированная вечеринка"
 description: "Пеппа устраивает у себя дома костюмированную вечеринку, но вскоре понимает, что выбрать лучший костюм совсем непросто.\n"
 mediaLink: "https://archive.org/download/peppa-pig-all-episodes/s01e38-fancy-dress-party.mp4"
 ---

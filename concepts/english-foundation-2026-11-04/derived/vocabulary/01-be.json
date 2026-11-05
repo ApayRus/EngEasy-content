@@ -1,0 +1,239 @@
+{
+  "sourceFile": "plan.json",
+  "sha256": "a98c2932c04c7e97df86ea13223c4e334a358939cbaaea1dbb7908b8b6544ff7",
+  "dictionarySha256": "d58050459170038aabe6f4b1eb9c5d67d7899dfca74a0821ef30e72d9f420b56",
+  "lesson": 1,
+  "id": "be",
+  "vocabulary": {
+    "before": [],
+    "added": [
+      {
+        "lexeme": "pronoun:I",
+        "slot": "subject",
+        "surface": "I",
+        "introducedAt": 1,
+        "reason": "new-word"
+      },
+      {
+        "lexeme": "pronoun:you",
+        "slot": "subject",
+        "surface": "you",
+        "introducedAt": 1,
+        "reason": "new-word"
+      },
+      {
+        "lexeme": "pronoun:he",
+        "slot": "subject",
+        "surface": "he",
+        "introducedAt": 1,
+        "reason": "new-word"
+      },
+      {
+        "lexeme": "pronoun:she",
+        "slot": "subject",
+        "surface": "she",
+        "introducedAt": 1,
+        "reason": "new-word"
+      },
+      {
+        "lexeme": "pronoun:it",
+        "slot": "subject",
+        "surface": "it",
+        "introducedAt": 1,
+        "reason": "new-word"
+      },
+      {
+        "lexeme": "pronoun:we",
+        "slot": "subject",
+        "surface": "we",
+        "introducedAt": 1,
+        "reason": "new-word"
+      },
+      {
+        "lexeme": "pronoun:they",
+        "slot": "subject",
+        "surface": "they",
+        "introducedAt": 1,
+        "reason": "new-word"
+      },
+      {
+        "lexeme": "verbBe:be",
+        "slot": "base",
+        "surface": "be",
+        "introducedAt": 1,
+        "reason": "new-word"
+      },
+      {
+        "lexeme": "adjective:big",
+        "slot": "base",
+        "surface": "big",
+        "introducedAt": 1,
+        "reason": "new-word"
+      },
+      {
+        "lexeme": "adjective:small",
+        "slot": "base",
+        "surface": "small",
+        "introducedAt": 1,
+        "reason": "new-word"
+      },
+      {
+        "lexeme": "verbBe:be",
+        "slot": "present.singular.first",
+        "surface": "am",
+        "introducedAt": 1,
+        "reason": "explicit-form"
+      },
+      {
+        "lexeme": "verbBe:be",
+        "slot": "present.singular.third",
+        "surface": "is",
+        "introducedAt": 1,
+        "reason": "explicit-form"
+      },
+      {
+        "lexeme": "verbBe:be",
+        "slot": "present.plural",
+        "surface": "are",
+        "introducedAt": 1,
+        "reason": "explicit-form"
+      }
+    ],
+    "cumulative": [
+      {
+        "lexeme": "pronoun:I",
+        "slot": "subject",
+        "surface": "I",
+        "introducedAt": 1,
+        "reason": "new-word"
+      },
+      {
+        "lexeme": "pronoun:you",
+        "slot": "subject",
+        "surface": "you",
+        "introducedAt": 1,
+        "reason": "new-word"
+      },
+      {
+        "lexeme": "pronoun:he",
+        "slot": "subject",
+        "surface": "he",
+        "introducedAt": 1,
+        "reason": "new-word"
+      },
+      {
+        "lexeme": "pronoun:she",
+        "slot": "subject",
+        "surface": "she",
+        "introducedAt": 1,
+        "reason": "new-word"
+      },
+      {
+        "lexeme": "pronoun:it",
+        "slot": "subject",
+        "surface": "it",
+        "introducedAt": 1,
+        "reason": "new-word"
+      },
+      {
+        "lexeme": "pronoun:we",
+        "slot": "subject",
+        "surface": "we",
+        "introducedAt": 1,
+        "reason": "new-word"
+      },
+      {
+        "lexeme": "pronoun:they",
+        "slot": "subject",
+        "surface": "they",
+        "introducedAt": 1,
+        "reason": "new-word"
+      },
+      {
+        "lexeme": "verbBe:be",
+        "slot": "base",
+        "surface": "be",
+        "introducedAt": 1,
+        "reason": "new-word"
+      },
+      {
+        "lexeme": "adjective:big",
+        "slot": "base",
+        "surface": "big",
+        "introducedAt": 1,
+        "reason": "new-word"
+      },
+      {
+        "lexeme": "adjective:small",
+        "slot": "base",
+        "surface": "small",
+        "introducedAt": 1,
+        "reason": "new-word"
+      },
+      {
+        "lexeme": "verbBe:be",
+        "slot": "present.singular.first",
+        "surface": "am",
+        "introducedAt": 1,
+        "reason": "explicit-form"
+      },
+      {
+        "lexeme": "verbBe:be",
+        "slot": "present.singular.third",
+        "surface": "is",
+        "introducedAt": 1,
+        "reason": "explicit-form"
+      },
+      {
+        "lexeme": "verbBe:be",
+        "slot": "present.plural",
+        "surface": "are",
+        "introducedAt": 1,
+        "reason": "explicit-form"
+      }
+    ],
+    "lexemes": [
+      {
+        "id": "pronoun:I",
+        "introducedAt": 1
+      },
+      {
+        "id": "pronoun:you",
+        "introducedAt": 1
+      },
+      {
+        "id": "pronoun:he",
+        "introducedAt": 1
+      },
+      {
+        "id": "pronoun:she",
+        "introducedAt": 1
+      },
+      {
+        "id": "pronoun:it",
+        "introducedAt": 1
+      },
+      {
+        "id": "pronoun:we",
+        "introducedAt": 1
+      },
+      {
+        "id": "pronoun:they",
+        "introducedAt": 1
+      },
+      {
+        "id": "verbBe:be",
+        "introducedAt": 1
+      },
+      {
+        "id": "adjective:big",
+        "introducedAt": 1
+      },
+      {
+        "id": "adjective:small",
+        "introducedAt": 1
+      }
+    ]
+  },
+  "fixedExpressions": []
+}

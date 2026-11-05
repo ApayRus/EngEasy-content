@@ -5,10 +5,21 @@ forms:
     name: beɪs fɔːm
 ---
 
-# 3
+# 2
 
 jes
+nəʊ
 
 # 4
 
-nəʊ
+pliːz
+
+# 7
+
+baɪ
+həˈləʊ
+
+# 10
+
+θæŋks
+ˌəʊˈkeɪ

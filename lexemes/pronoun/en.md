@@ -11,14 +11,32 @@ forms:
     name: possessive pronoun
   - id: reflexive
     name: reflexive form
+  - id: indefinite
+    name: indefinite pronoun
+  - id: relative
+    name: relative pronoun
+  - id: substitute
+    name: countable noun substitute
 ---
 
 # 1
 
-I | me | my | mine | myself
-you | you | your | yours | yourself / yourselves
-he | him | his | his | himself
-she | her | her | hers | herself
-it | it | its | its | itself
-we | us | our | ours | ourselves
-they | them | their | theirs | themselves
+I | me | my | mine | myself | | |
+you | you | your | yours | yourself / yourselves | | |
+he | him | his | his | himself | | |
+she | her | her | hers | herself | | |
+it | it | its | | itself | | |
+we | us | our | ours | ourselves | | |
+they | them | their | theirs | themselves | | |
+
+# 17
+
+| | | | | no one | |
+
+# 50
+
+| | | | | | that |
+
+# 52
+
+| | | | | | | one

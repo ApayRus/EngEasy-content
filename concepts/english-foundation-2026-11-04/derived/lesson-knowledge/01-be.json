@@ -1,0 +1,32 @@
+{
+  "sourceFile": "plan.json",
+  "sha256": "a98c2932c04c7e97df86ea13223c4e334a358939cbaaea1dbb7908b8b6544ff7",
+  "dictionarySha256": "d58050459170038aabe6f4b1eb9c5d67d7899dfca74a0821ef30e72d9f420b56",
+  "lesson": 1,
+  "id": "be",
+  "title": "I am big: называем признак",
+  "knowledge": {
+    "before": {
+      "grammar": [],
+      "morphology": []
+    },
+    "added": {
+      "grammar": [
+        "be"
+      ],
+      "morphology": []
+    },
+    "cumulative": {
+      "grammar": [
+        "be"
+      ],
+      "morphology": []
+    }
+  },
+  "introductions": {
+    "grammar": {
+      "be": 1
+    },
+    "morphology": {}
+  }
+}

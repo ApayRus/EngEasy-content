@@ -9,10 +9,5 @@ forms:
 
 # 7
 
-this | this
-that | that
-
-# 8
-
-these | these
-those | those
+this | !these
+that | !those

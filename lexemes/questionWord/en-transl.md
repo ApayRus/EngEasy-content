@@ -5,14 +5,16 @@ forms:
     name: beɪs fɔːm
 ---
 
-# 5
-
-wɒt
-
-# 6
+# 11
 
 weə
 
-# 14
+# 15
 
 wɒt
+huː
+wen
+waɪ
+haʊ
+wɪtʃ
+huːz

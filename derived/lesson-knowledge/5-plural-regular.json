@@ -1,0 +1,64 @@
+{
+  "generatedAt": "2026-11-05T12:09:21.125Z",
+  "lesson": 5,
+  "slug": "5-plural-regular",
+  "path": [
+    "course",
+    "plural-regular"
+  ],
+  "sourceFile": "content/pages/1-course/5-plural-regular/en.md",
+  "grammarIntroductions": {
+    "be.present.statement": 1,
+    "be.present.question": 2,
+    "be.present.negative": 2,
+    "answer.be": 2,
+    "be.present.contraction": 3,
+    "article.indefinite": 4,
+    "article.definite": 4,
+    "noun.singular": 4,
+    "adjective.beforeNoun": 4,
+    "noun.plural.regular": 5
+  },
+  "sentenceCount": 62,
+  "knowledge": {
+    "added": {
+      "grammar": [
+        "noun.plural.regular"
+      ],
+      "morphology": [
+        "noun.plural"
+      ]
+    },
+    "cumulative": {
+      "grammar": [
+        "be.present.statement",
+        "be.present.question",
+        "be.present.negative",
+        "answer.be",
+        "be.present.contraction",
+        "article.indefinite",
+        "article.definite",
+        "noun.singular",
+        "adjective.beforeNoun",
+        "noun.plural.regular"
+      ],
+      "morphology": [
+        "pronoun.subject",
+        "verbBe.base",
+        "verbBe.present.singular.first",
+        "verbBe.present.singular.second",
+        "verbBe.present.singular.third",
+        "verbBe.present.plural",
+        "adjective.base",
+        "interjection.base",
+        "adverb.base",
+        "contraction.short",
+        "contraction.full",
+        "article.indefinite",
+        "article.definite",
+        "noun.singular",
+        "noun.plural"
+      ]
+    }
+  }
+}

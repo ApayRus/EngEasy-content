@@ -1,6 +1,6 @@
 ---
 type: richVideo
-title: Mister Skinnylegs (s01e47)
+title: 1.47. Mister Skinnylegs
 description: >-
   George finds a spider in the bathroom to play with for the dolls' house and
   made Peppa scared.

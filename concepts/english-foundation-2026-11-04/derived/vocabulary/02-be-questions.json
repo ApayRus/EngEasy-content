@@ -1,0 +1,438 @@
+{
+  "sourceFile": "plan.json",
+  "sha256": "a98c2932c04c7e97df86ea13223c4e334a358939cbaaea1dbb7908b8b6544ff7",
+  "dictionarySha256": "d58050459170038aabe6f4b1eb9c5d67d7899dfca74a0821ef30e72d9f420b56",
+  "lesson": 2,
+  "id": "be-questions",
+  "vocabulary": {
+    "before": [
+      {
+        "lexeme": "pronoun:I",
+        "slot": "subject",
+        "surface": "I",
+        "introducedAt": 1,
+        "reason": "new-word"
+      },
+      {
+        "lexeme": "pronoun:you",
+        "slot": "subject",
+        "surface": "you",
+        "introducedAt": 1,
+        "reason": "new-word"
+      },
+      {
+        "lexeme": "pronoun:he",
+        "slot": "subject",
+        "surface": "he",
+        "introducedAt": 1,
+        "reason": "new-word"
+      },
+      {
+        "lexeme": "pronoun:she",
+        "slot": "subject",
+        "surface": "she",
+        "introducedAt": 1,
+        "reason": "new-word"
+      },
+      {
+        "lexeme": "pronoun:it",
+        "slot": "subject",
+        "surface": "it",
+        "introducedAt": 1,
+        "reason": "new-word"
+      },
+      {
+        "lexeme": "pronoun:we",
+        "slot": "subject",
+        "surface": "we",
+        "introducedAt": 1,
+        "reason": "new-word"
+      },
+      {
+        "lexeme": "pronoun:they",
+        "slot": "subject",
+        "surface": "they",
+        "introducedAt": 1,
+        "reason": "new-word"
+      },
+      {
+        "lexeme": "verbBe:be",
+        "slot": "base",
+        "surface": "be",
+        "introducedAt": 1,
+        "reason": "new-word"
+      },
+      {
+        "lexeme": "adjective:big",
+        "slot": "base",
+        "surface": "big",
+        "introducedAt": 1,
+        "reason": "new-word"
+      },
+      {
+        "lexeme": "adjective:small",
+        "slot": "base",
+        "surface": "small",
+        "introducedAt": 1,
+        "reason": "new-word"
+      },
+      {
+        "lexeme": "verbBe:be",
+        "slot": "present.singular.first",
+        "surface": "am",
+        "introducedAt": 1,
+        "reason": "explicit-form"
+      },
+      {
+        "lexeme": "verbBe:be",
+        "slot": "present.singular.third",
+        "surface": "is",
+        "introducedAt": 1,
+        "reason": "explicit-form"
+      },
+      {
+        "lexeme": "verbBe:be",
+        "slot": "present.plural",
+        "surface": "are",
+        "introducedAt": 1,
+        "reason": "explicit-form"
+      }
+    ],
+    "added": [
+      {
+        "lexeme": "interjection:yes",
+        "slot": "base",
+        "surface": "yes",
+        "introducedAt": 2,
+        "reason": "new-word"
+      },
+      {
+        "lexeme": "interjection:no",
+        "slot": "base",
+        "surface": "no",
+        "introducedAt": 2,
+        "reason": "new-word"
+      },
+      {
+        "lexeme": "adverb:not",
+        "slot": "base",
+        "surface": "not",
+        "introducedAt": 2,
+        "reason": "new-word"
+      },
+      {
+        "lexeme": "adjective:good",
+        "slot": "base",
+        "surface": "good",
+        "introducedAt": 2,
+        "reason": "new-word"
+      },
+      {
+        "lexeme": "adjective:bad",
+        "slot": "base",
+        "surface": "bad",
+        "introducedAt": 2,
+        "reason": "new-word"
+      },
+      {
+        "lexeme": "adjective:ready",
+        "slot": "base",
+        "surface": "ready",
+        "introducedAt": 2,
+        "reason": "new-word"
+      },
+      {
+        "lexeme": "adjective:happy",
+        "slot": "base",
+        "surface": "happy",
+        "introducedAt": 2,
+        "reason": "new-word"
+      },
+      {
+        "lexeme": "adjective:red",
+        "slot": "base",
+        "surface": "red",
+        "introducedAt": 2,
+        "reason": "new-word"
+      },
+      {
+        "lexeme": "adjective:blue",
+        "slot": "base",
+        "surface": "blue",
+        "introducedAt": 2,
+        "reason": "new-word"
+      },
+      {
+        "lexeme": "adjective:green",
+        "slot": "base",
+        "surface": "green",
+        "introducedAt": 2,
+        "reason": "new-word"
+      },
+      {
+        "lexeme": "adjective:nice",
+        "slot": "base",
+        "surface": "nice",
+        "introducedAt": 2,
+        "reason": "new-word"
+      }
+    ],
+    "cumulative": [
+      {
+        "lexeme": "pronoun:I",
+        "slot": "subject",
+        "surface": "I",
+        "introducedAt": 1,
+        "reason": "new-word"
+      },
+      {
+        "lexeme": "pronoun:you",
+        "slot": "subject",
+        "surface": "you",
+        "introducedAt": 1,
+        "reason": "new-word"
+      },
+      {
+        "lexeme": "pronoun:he",
+        "slot": "subject",
+        "surface": "he",
+        "introducedAt": 1,
+        "reason": "new-word"
+      },
+      {
+        "lexeme": "pronoun:she",
+        "slot": "subject",
+        "surface": "she",
+        "introducedAt": 1,
+        "reason": "new-word"
+      },
+      {
+        "lexeme": "pronoun:it",
+        "slot": "subject",
+        "surface": "it",
+        "introducedAt": 1,
+        "reason": "new-word"
+      },
+      {
+        "lexeme": "pronoun:we",
+        "slot": "subject",
+        "surface": "we",
+        "introducedAt": 1,
+        "reason": "new-word"
+      },
+      {
+        "lexeme": "pronoun:they",
+        "slot": "subject",
+        "surface": "they",
+        "introducedAt": 1,
+        "reason": "new-word"
+      },
+      {
+        "lexeme": "verbBe:be",
+        "slot": "base",
+        "surface": "be",
+        "introducedAt": 1,
+        "reason": "new-word"
+      },
+      {
+        "lexeme": "adjective:big",
+        "slot": "base",
+        "surface": "big",
+        "introducedAt": 1,
+        "reason": "new-word"
+      },
+      {
+        "lexeme": "adjective:small",
+        "slot": "base",
+        "surface": "small",
+        "introducedAt": 1,
+        "reason": "new-word"
+      },
+      {
+        "lexeme": "verbBe:be",
+        "slot": "present.singular.first",
+        "surface": "am",
+        "introducedAt": 1,
+        "reason": "explicit-form"
+      },
+      {
+        "lexeme": "verbBe:be",
+        "slot": "present.singular.third",
+        "surface": "is",
+        "introducedAt": 1,
+        "reason": "explicit-form"
+      },
+      {
+        "lexeme": "verbBe:be",
+        "slot": "present.plural",
+        "surface": "are",
+        "introducedAt": 1,
+        "reason": "explicit-form"
+      },
+      {
+        "lexeme": "interjection:yes",
+        "slot": "base",
+        "surface": "yes",
+        "introducedAt": 2,
+        "reason": "new-word"
+      },
+      {
+        "lexeme": "interjection:no",
+        "slot": "base",
+        "surface": "no",
+        "introducedAt": 2,
+        "reason": "new-word"
+      },
+      {
+        "lexeme": "adverb:not",
+        "slot": "base",
+        "surface": "not",
+        "introducedAt": 2,
+        "reason": "new-word"
+      },
+      {
+        "lexeme": "adjective:good",
+        "slot": "base",
+        "surface": "good",
+        "introducedAt": 2,
+        "reason": "new-word"
+      },
+      {
+        "lexeme": "adjective:bad",
+        "slot": "base",
+        "surface": "bad",
+        "introducedAt": 2,
+        "reason": "new-word"
+      },
+      {
+        "lexeme": "adjective:ready",
+        "slot": "base",
+        "surface": "ready",
+        "introducedAt": 2,
+        "reason": "new-word"
+      },
+      {
+        "lexeme": "adjective:happy",
+        "slot": "base",
+        "surface": "happy",
+        "introducedAt": 2,
+        "reason": "new-word"
+      },
+      {
+        "lexeme": "adjective:red",
+        "slot": "base",
+        "surface": "red",
+        "introducedAt": 2,
+        "reason": "new-word"
+      },
+      {
+        "lexeme": "adjective:blue",
+        "slot": "base",
+        "surface": "blue",
+        "introducedAt": 2,
+        "reason": "new-word"
+      },
+      {
+        "lexeme": "adjective:green",
+        "slot": "base",
+        "surface": "green",
+        "introducedAt": 2,
+        "reason": "new-word"
+      },
+      {
+        "lexeme": "adjective:nice",
+        "slot": "base",
+        "surface": "nice",
+        "introducedAt": 2,
+        "reason": "new-word"
+      }
+    ],
+    "lexemes": [
+      {
+        "id": "pronoun:I",
+        "introducedAt": 1
+      },
+      {
+        "id": "pronoun:you",
+        "introducedAt": 1
+      },
+      {
+        "id": "pronoun:he",
+        "introducedAt": 1
+      },
+      {
+        "id": "pronoun:she",
+        "introducedAt": 1
+      },
+      {
+        "id": "pronoun:it",
+        "introducedAt": 1
+      },
+      {
+        "id": "pronoun:we",
+        "introducedAt": 1
+      },
+      {
+        "id": "pronoun:they",
+        "introducedAt": 1
+      },
+      {
+        "id": "verbBe:be",
+        "introducedAt": 1
+      },
+      {
+        "id": "adjective:big",
+        "introducedAt": 1
+      },
+      {
+        "id": "adjective:small",
+        "introducedAt": 1
+      },
+      {
+        "id": "interjection:yes",
+        "introducedAt": 2
+      },
+      {
+        "id": "interjection:no",
+        "introducedAt": 2
+      },
+      {
+        "id": "adverb:not",
+        "introducedAt": 2
+      },
+      {
+        "id": "adjective:good",
+        "introducedAt": 2
+      },
+      {
+        "id": "adjective:bad",
+        "introducedAt": 2
+      },
+      {
+        "id": "adjective:ready",
+        "introducedAt": 2
+      },
+      {
+        "id": "adjective:happy",
+        "introducedAt": 2
+      },
+      {
+        "id": "adjective:red",
+        "introducedAt": 2
+      },
+      {
+        "id": "adjective:blue",
+        "introducedAt": 2
+      },
+      {
+        "id": "adjective:green",
+        "introducedAt": 2
+      },
+      {
+        "id": "adjective:nice",
+        "introducedAt": 2
+      }
+    ]
+  },
+  "fixedExpressions": []
+}

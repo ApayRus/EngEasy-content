@@ -1,6 +1,6 @@
 ---
 type: richVideo
-title: Polly Parrot (s01e04)
+title: 1.4. Polly Parrot
 description: >-
   Peppa and George meet their Granny and Grandpa's new pet: a green parrot
   called Polly.

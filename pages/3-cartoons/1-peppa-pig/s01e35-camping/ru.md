@@ -1,5 +1,5 @@
 ---
-title: "Поход (s01e35)"
+title: "Поход"
 description: "Папа Свин слишком большой, чтобы поместиться в палатке, поэтому он ложится спать снаружи. Но ненадолго.\n"
 mediaLink: "https://archive.org/download/peppa-pig-all-episodes/s01e35-camping.mp4"
 ---

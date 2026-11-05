@@ -1,6 +1,6 @@
 ---
 type: richVideo
 title: Предательство Намаари
-mediaLink: 'https://archive.org/download/raya-scenes-42/7.mp4'
+mediaLink: 'https://archive.org/download/raya_20260821/7.mp4'
 ---
 

@@ -1,0 +1,24 @@
+{
+  "sourceFile": "plan.json",
+  "sha256": "a98c2932c04c7e97df86ea13223c4e334a358939cbaaea1dbb7908b8b6544ff7",
+  "dictionarySha256": "d58050459170038aabe6f4b1eb9c5d67d7899dfca74a0821ef30e72d9f420b56",
+  "lessons": 56,
+  "newLexemes": 491,
+  "explicitForms": 87,
+  "contractionPairs": 42,
+  "checkedExamples": 178,
+  "checks": [
+    "lexeme uniqueness",
+    "form registry membership",
+    "explicit irregular dates",
+    "no unknown words in anchors",
+    "prerequisite chronology",
+    "fresh generated views"
+  ],
+  "limits": [
+    "Not a syntactic parser: homographs and semantic roles still require editorial review.",
+    "No measured claim of 80% language coverage.",
+    "Diagnostic anchors are not full lessons.",
+    "The dictionary snapshot is isolated from production; no production dates are reused."
+  ]
+}

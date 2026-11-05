@@ -1,0 +1,29 @@
+{
+  "date": "2026-10-30",
+  "source": "content/pages/3-cartoons/1-peppa-pig/*/en.txt",
+  "files": 199,
+  "method": "Case-insensitive whole-word counts in local en.txt, including narration and introductions. Exact spellings, not lemmatised frequencies; not a general-English ranking.",
+  "rawTokenCounts": {
+    "always": 64,
+    "sometimes": 7,
+    "often": 2,
+    "usually": 3,
+    "soon": 24,
+    "later": 50,
+    "probably": 10,
+    "perhaps": 7,
+    "maybe": 102,
+    "future": 12,
+    "responsibility": 0,
+    "habit": 0,
+    "rest": 10,
+    "excuse": 5,
+    "thanks": 17
+  },
+  "decisions": [
+    "Always / sometimes accompany habits; often / usually remain in reserve.",
+    "Maybe, soon and later replace perhaps, future and thanks in the will / would set.",
+    "Thanks accompanies requests and commands instead."
+  ],
+  "limits": "This selected comparison informs a few word choices. It establishes neither corpus coverage nor grammatical-construction frequencies."
+}

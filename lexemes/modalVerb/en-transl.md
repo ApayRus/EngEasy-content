@@ -1,8 +1,25 @@
 ---
 name: ˈməʊdəl vɜːb
 forms:
-  - id: modal
-    name: ˈməʊdəl fɔːm
-  - id: past
-    name: pɑːst fɔːm
+  - id: base
+    name: beɪs fɔːm
+  - id: negative
+    name: ˈneɡətɪv fɔːm
 ---
+
+# 24
+
+kæn | ˈkænɒt
+kʊd |
+
+# 25
+
+wɪl |
+wʊd |
+
+# 26
+
+ʃʊd |
+mʌst |
+meɪ |
+maɪt |

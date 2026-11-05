@@ -1,0 +1,70 @@
+{
+  "generatedAt": "2026-11-02T10:19:34.021Z",
+  "lesson": 7,
+  "slug": "7-demonstratives",
+  "path": [
+    "course",
+    "demonstratives"
+  ],
+  "sourceFile": "content/pages/1-course/7-demonstratives/en.md",
+  "grammarIntroductions": {
+    "be.present.statement": 1,
+    "be.present.question": 2,
+    "be.present.negative": 2,
+    "answer.be": 2,
+    "be.present.contraction": 3,
+    "article.indefinite": 4,
+    "noun.singular": 4,
+    "adjective.beforeNoun": 4,
+    "noun.plural.regular": 5,
+    "noun.plural.irregular": 6,
+    "noun.pluralOnly": 6,
+    "demonstrative.number": 7
+  },
+  "sentenceCount": 78,
+  "knowledge": {
+    "added": {
+      "grammar": [
+        "demonstrative.number"
+      ],
+      "morphology": [
+        "demonstrative.singular",
+        "demonstrative.plural"
+      ]
+    },
+    "cumulative": {
+      "grammar": [
+        "be.present.statement",
+        "be.present.question",
+        "be.present.negative",
+        "answer.be",
+        "be.present.contraction",
+        "article.indefinite",
+        "noun.singular",
+        "adjective.beforeNoun",
+        "noun.plural.regular",
+        "noun.plural.irregular",
+        "noun.pluralOnly",
+        "demonstrative.number"
+      ],
+      "morphology": [
+        "verbBe.base",
+        "verbBe.present.singular.first",
+        "verbBe.present.singular.second",
+        "verbBe.present.singular.third",
+        "verbBe.present.plural",
+        "pronoun.subject",
+        "adjective.base",
+        "interjection.base",
+        "adverb.base",
+        "contraction.short",
+        "contraction.full",
+        "article.indefinite",
+        "noun.singular",
+        "noun.plural",
+        "demonstrative.singular",
+        "demonstrative.plural"
+      ]
+    }
+  }
+}

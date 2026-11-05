@@ -1,0 +1,66 @@
+{
+  "generatedAt": "2026-11-05T12:09:21.125Z",
+  "lesson": 4,
+  "slug": "4-articles",
+  "path": [
+    "course",
+    "articles"
+  ],
+  "sourceFile": "content/pages/1-course/4-articles/en.md",
+  "grammarIntroductions": {
+    "be.present.statement": 1,
+    "be.present.question": 2,
+    "be.present.negative": 2,
+    "answer.be": 2,
+    "be.present.contraction": 3,
+    "article.indefinite": 4,
+    "article.definite": 4,
+    "noun.singular": 4,
+    "adjective.beforeNoun": 4
+  },
+  "sentenceCount": 60,
+  "knowledge": {
+    "added": {
+      "grammar": [
+        "article.indefinite",
+        "article.definite",
+        "noun.singular",
+        "adjective.beforeNoun"
+      ],
+      "morphology": [
+        "article.indefinite",
+        "article.definite",
+        "noun.singular"
+      ]
+    },
+    "cumulative": {
+      "grammar": [
+        "be.present.statement",
+        "be.present.question",
+        "be.present.negative",
+        "answer.be",
+        "be.present.contraction",
+        "article.indefinite",
+        "article.definite",
+        "noun.singular",
+        "adjective.beforeNoun"
+      ],
+      "morphology": [
+        "pronoun.subject",
+        "verbBe.base",
+        "verbBe.present.singular.first",
+        "verbBe.present.singular.second",
+        "verbBe.present.singular.third",
+        "verbBe.present.plural",
+        "adjective.base",
+        "interjection.base",
+        "adverb.base",
+        "contraction.short",
+        "contraction.full",
+        "article.indefinite",
+        "article.definite",
+        "noun.singular"
+      ]
+    }
+  }
+}

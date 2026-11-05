@@ -1,6 +1,6 @@
 ---
 type: richVideo
-title: Holiday in the Sun (s04e38)
+title: 4.38. Holiday in the Sun
 mediaLink: >-
   https://archive.org/download/peppa-pig-all-episodes/s04e38-holiday-in-the-sun.mp4
 peaksLink: >-

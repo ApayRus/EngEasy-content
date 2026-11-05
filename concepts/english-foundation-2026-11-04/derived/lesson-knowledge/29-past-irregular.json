@@ -1,0 +1,132 @@
+{
+  "sourceFile": "plan.json",
+  "sha256": "a98c2932c04c7e97df86ea13223c4e334a358939cbaaea1dbb7908b8b6544ff7",
+  "dictionarySha256": "d58050459170038aabe6f4b1eb9c5d67d7899dfca74a0821ef30e72d9f420b56",
+  "lesson": 29,
+  "id": "past-irregular",
+  "title": "Was / were; went / came / had",
+  "knowledge": {
+    "before": {
+      "grammar": [
+        "be",
+        "be-questions",
+        "articles",
+        "demonstratives",
+        "connections",
+        "place",
+        "present",
+        "present-do",
+        "continuous",
+        "wh",
+        "there",
+        "have",
+        "have-got",
+        "imperative",
+        "infinitive",
+        "ing-activity",
+        "can",
+        "will",
+        "modal-family",
+        "have-to"
+      ],
+      "morphology": [
+        "be-contractions",
+        "plural-regular",
+        "noun.plural",
+        "plural-irregular",
+        "possessives",
+        "numbers",
+        "verb.present.singular.third",
+        "verb.participle.present",
+        "indefinite-pronouns",
+        "object-pronouns",
+        "past-regular",
+        "verb.past.regular"
+      ]
+    },
+    "added": {
+      "grammar": [],
+      "morphology": [
+        "past-irregular"
+      ]
+    },
+    "cumulative": {
+      "grammar": [
+        "be",
+        "be-questions",
+        "articles",
+        "demonstratives",
+        "connections",
+        "place",
+        "present",
+        "present-do",
+        "continuous",
+        "wh",
+        "there",
+        "have",
+        "have-got",
+        "imperative",
+        "infinitive",
+        "ing-activity",
+        "can",
+        "will",
+        "modal-family",
+        "have-to"
+      ],
+      "morphology": [
+        "be-contractions",
+        "plural-regular",
+        "noun.plural",
+        "plural-irregular",
+        "possessives",
+        "numbers",
+        "verb.present.singular.third",
+        "verb.participle.present",
+        "indefinite-pronouns",
+        "object-pronouns",
+        "past-regular",
+        "verb.past.regular",
+        "past-irregular"
+      ]
+    }
+  },
+  "introductions": {
+    "grammar": {
+      "be": 1,
+      "be-questions": 2,
+      "articles": 4,
+      "demonstratives": 7,
+      "connections": 10,
+      "place": 11,
+      "present": 12,
+      "present-do": 13,
+      "continuous": 14,
+      "wh": 15,
+      "there": 16,
+      "have": 19,
+      "have-got": 20,
+      "imperative": 21,
+      "infinitive": 22,
+      "ing-activity": 23,
+      "can": 24,
+      "will": 25,
+      "modal-family": 26,
+      "have-to": 27
+    },
+    "morphology": {
+      "be-contractions": 3,
+      "plural-regular": 5,
+      "noun.plural": 5,
+      "plural-irregular": 6,
+      "possessives": 8,
+      "numbers": 9,
+      "verb.present.singular.third": 12,
+      "verb.participle.present": 14,
+      "indefinite-pronouns": 17,
+      "object-pronouns": 18,
+      "past-regular": 28,
+      "verb.past.regular": 28,
+      "past-irregular": 29
+    }
+  }
+}

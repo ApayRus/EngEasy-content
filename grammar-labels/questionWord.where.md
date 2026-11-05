@@ -1,23 +1,7 @@
----
-mediaLink: 'https://archive.org/download/engeasy-theory/12.mp4'
----
+# Where: где?
 
-# Вопрос `where`
+Чтобы спросить «где?», ставим **where** перед вопросом с **am / is / are**: **Where is the book?** В ответе называем место: **It is on the shelf.** Можно ответить и короче: **On the shelf.** С несколькими предметами используем **are**: **Where are the keys?**
 
-## Формула
-
-`where + am / is / are + subject?`
-
-## Что здесь осваивается
-
-- `where` спрашивает о местоположении;
-- `is` используется с одним предметом или человеком;
-- `are` используется с несколькими предметами или людьми;
-- ответ строится с `to be` и предлогом места или со словами `here / there`.
-
-## Примеры
-
-- `Where is the book? — It is on the table.`
-- `Where are the keys? — They are in the box.`
-- `Where is the manager? — He is at work.`
-- `Where is the visitor? — He is here.`
+- Where is your sister? She's at home.
+- Where are the keys? They're in my bag.
+- Where is the book? It's here.

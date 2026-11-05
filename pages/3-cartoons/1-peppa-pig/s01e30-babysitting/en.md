@@ -1,6 +1,6 @@
 ---
 type: richVideo
-title: Babysitting (s01e30)
+title: 1.30. Babysitting
 description: >-
   Granny and Grandpa Pig look after Peppa and George while Mummy and Daddy Pig
   go out for the night.

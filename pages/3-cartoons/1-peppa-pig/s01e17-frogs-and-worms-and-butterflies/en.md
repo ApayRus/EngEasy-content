@@ -1,6 +1,6 @@
 ---
 type: richVideo
-title: Frogs and Worms and Butterflies (s01e17)
+title: 1.17. Frogs and Worms and Butterflies
 description: >-
   Peppa and George are fascinated by all the creatures in Granny and Grandpa's
   garden.

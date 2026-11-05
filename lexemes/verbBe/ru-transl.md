@@ -4,19 +4,19 @@ forms:
   - id: base
     name: бейс фоːм
   - id: present.singular.first
-    name: ˈпрезəнт, ˈсин̣гйəлə, фёːст ˈпёːсəн
+    name: 'ˈпрезəнт, ˈсин̣гйəлə, фёːст ˈпёːсəн'
   - id: present.singular.second
-    name: ˈпрезəнт, ˈсин̣гйəлə, ˈсекəнд ˈпёːсəн
+    name: 'ˈпрезəнт, ˈсин̣гйəлə, ˈсекəнд ˈпёːсəн'
   - id: present.singular.third
-    name: ˈпрезəнт, ˈсин̣гйəлə, с̣ёːд ˈпёːсəн
+    name: 'ˈпрезəнт, ˈсин̣гйəлə, с̣ёːд ˈпёːсəн'
   - id: present.plural
-    name: ˈпрезəнт, ˈплуəрəл
+    name: 'ˈпрезəнт, ˈплуəрəл'
   - id: past.singular.firstThird
-    name: паːст, ˈсин̣гйəлə, фёːст янд с̣ёːд ˈпёːсəн
+    name: 'паːст, ˈсин̣гйəлə, фёːст янд с̣ёːд ˈпёːсəн'
   - id: past.singular.second
-    name: паːст, ˈсин̣гйəлə, ˈсекəнд ˈпёːсəн
+    name: 'паːст, ˈсин̣гйəлə, ˈсекəнд ˈпёːсəн'
   - id: past.plural
-    name: паːст, ˈплуəрəл
+    name: 'паːст, ˈплуəрəл'
   - id: participle.past
     name: паːст паːˈтисипəл
   - id: participle.present

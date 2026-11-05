@@ -1,6 +1,6 @@
 ---
 type: richVideo
 title: 'Страна Клык '
-mediaLink: 'https://archive.org/download/raya-scenes-42/26.mp4'
+mediaLink: 'https://archive.org/download/raya_20260821/26.mp4'
 ---
 

@@ -1,5 +1,5 @@
 ---
-title: "Сонная принцесса (s01e36)"
+title: "Сонная принцесса"
 description: "Мама Свинка и папа Свин придумывают сказку, чтобы Пеппа и Джордж поскорее уснули."
 mediaLink: "https://archive.org/download/peppa-pig-all-episodes/s01e36-the-sleepy-princess.mp4"
 ---

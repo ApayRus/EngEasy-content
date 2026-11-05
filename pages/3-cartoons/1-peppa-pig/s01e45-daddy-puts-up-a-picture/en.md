@@ -1,6 +1,6 @@
 ---
 type: richVideo
-title: Daddy Puts up a Picture (s01e45)
+title: 1.45. Daddy Puts up a Picture
 description: >-
   Daddy Pig makes a simple job like putting up a picture more difficult than it
   should be.

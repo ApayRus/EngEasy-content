@@ -1,0 +1,54 @@
+{
+  "sourceFile": "plan.json",
+  "sha256": "a98c2932c04c7e97df86ea13223c4e334a358939cbaaea1dbb7908b8b6544ff7",
+  "dictionarySha256": "d58050459170038aabe6f4b1eb9c5d67d7899dfca74a0821ef30e72d9f420b56",
+  "lesson": 6,
+  "id": "plural-irregular",
+  "title": "Children / people / men / women",
+  "knowledge": {
+    "before": {
+      "grammar": [
+        "be",
+        "be-questions",
+        "articles"
+      ],
+      "morphology": [
+        "be-contractions",
+        "plural-regular",
+        "noun.plural"
+      ]
+    },
+    "added": {
+      "grammar": [],
+      "morphology": [
+        "plural-irregular"
+      ]
+    },
+    "cumulative": {
+      "grammar": [
+        "be",
+        "be-questions",
+        "articles"
+      ],
+      "morphology": [
+        "be-contractions",
+        "plural-regular",
+        "noun.plural",
+        "plural-irregular"
+      ]
+    }
+  },
+  "introductions": {
+    "grammar": {
+      "be": 1,
+      "be-questions": 2,
+      "articles": 4
+    },
+    "morphology": {
+      "be-contractions": 3,
+      "plural-regular": 5,
+      "noun.plural": 5,
+      "plural-irregular": 6
+    }
+  }
+}

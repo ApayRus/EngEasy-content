@@ -1,0 +1,220 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="color-scheme" content="light">
+  <title>EngEasy — содержание курса</title>
+  <style>
+    :root { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Arial, sans-serif; color: #242929; background: #fff; font-synthesis: none; line-height: 1.55; }
+    * { box-sizing: border-box; }
+    html { scrollbar-gutter: stable; }
+    body { margin: 0; }
+    button, input { font: inherit; }
+    button { cursor: pointer; }
+    button:disabled { cursor: default; }
+    button, a, input { -webkit-tap-highlight-color: transparent; }
+    :focus-visible { outline: 3px solid #27877c; outline-offset: 4px; }
+    [hidden] { display: none !important; }
+    .sr-only { position: absolute; width: 1px; height: 1px; padding: 0; margin: -1px; overflow: hidden; clip-path: inset(50%); white-space: nowrap; border: 0; }
+    .page { max-width: 1032px; margin: 0 auto; padding: 0 36px 64px; }
+    .masthead { padding: 40px 0 24px; }
+    .brand { margin: 0 0 14px; font-size: 14px; font-weight: 650; }
+    .brand span { color: #777d7c; font-weight: 400; margin-left: 10px; }
+    h1 { margin: 0 0 8px; font-size: 32px; line-height: 1.25; font-weight: 650; overflow-wrap: anywhere; }
+    .summary { color: #6c7271; margin: 0; font-size: 15px; }
+    .summary span + span::before { content: "·"; margin: 0 10px; color: #a1a6a4; }
+    .search-bar { position: sticky; top: 0; z-index: 2; background: #fff; padding: 12px 0; border-bottom: 1px solid #dce3e0; display: flex; gap: 16px; align-items: center; }
+    .search-field { position: relative; flex: 1; min-width: 0; max-width: 530px; }
+    input { width: 100%; height: 44px; padding: 0 44px 0 14px; border: 1px solid #cfd8d4; border-radius: 6px; background: #fafcfb; color: #242929; }
+    input::placeholder { color: #757e79; opacity: 1; }
+    .icon-button { display: inline-grid; place-items: center; width: 40px; height: 40px; padding: 0; border: 0; border-radius: 5px; background: transparent; color: #49564f; font-size: 25px; line-height: 1; flex-shrink: 0; }
+    .icon-button:hover:not(:disabled) { background: #edf2ef; }
+    .clear-search { position: absolute; right: 2px; top: 2px; }
+    .results { margin-left: auto; font-size: 13px; color: #737c77; font-variant-numeric: tabular-nums; white-space: nowrap; }
+    .lessons { list-style: none; padding: 0; margin: 0; }
+    .lesson { display: grid; grid-template-columns: 34px minmax(0, 1fr) 99px; gap: 22px; align-items: start; padding: 25px 0; border-bottom: 1px solid #e6eae7; scroll-margin-top: 90px; }
+    .lesson-number { color: #858c88; font-size: 14px; padding-top: 1px; font-variant-numeric: tabular-nums; }
+    .lesson-meta { display: flex; gap: 14px; color: #858b88; font-size: 12px; margin-bottom: 6px; }
+    .lesson-kind.syntax { color: #36786c; }
+    .lesson-kind.morphology { color: #95615f; }
+    .lesson-kind.lexicon { color: #766a43; }
+    .lesson h2 { font-size: 18px; font-weight: 600; margin: 0 0 8px; line-height: 1.45; overflow-wrap: anywhere; }
+    .words { margin: 0; color: #5f6862; font-size: 16px; overflow-wrap: anywhere; }
+    .senses { color: #727b76; font-size: 13px; margin: 8px 0 0; overflow-wrap: anywhere; }
+    .contractions, .forms { color: #5f6862; font-size: 13px; margin: 8px 0 0; overflow-wrap: anywhere; }
+    .theory-button { display: flex; align-items: center; justify-content: space-between; gap: 12px; min-height: 44px; margin-top: 20px; padding: 8px 4px 8px 8px; border: 0; background: transparent; color: #226c5f; border-radius: 4px; font-size: 14px; font-weight: 600; }
+    .theory-button:hover { background: #f0f6f2; }
+    .theory-button span { font-size: 20px; }
+    .empty { margin: 60px 0; color: #767d79; text-align: center; }
+    dialog { width: min(800px, calc(100% - 48px)); max-height: calc(100dvh - 64px); padding: 0; margin: auto; border: 1px solid #dce2de; border-radius: 8px; background: white; color: #242929; box-shadow: 0 20px 70px #15231b33; overflow: hidden; }
+    dialog[open] { display: flex; flex-direction: column; }
+    dialog::backdrop { background: #17221cc4; }
+    .modal-toolbar { display: flex; align-items: center; justify-content: space-between; flex-shrink: 0; min-height: 62px; padding: 10px 18px 10px 32px; border-bottom: 1px solid #e3e9e5; }
+    .counter { color: #707a73; font-size: 13px; font-variant-numeric: tabular-nums; }
+    .theory-scroll { overflow-y: auto; overscroll-behavior: contain; min-height: 0; padding: 26px 40px 34px; scrollbar-gutter: stable; }
+    .theory-scroll h2 { font-size: 25px; line-height: 1.35; font-weight: 650; margin: 0 0 20px; overflow-wrap: anywhere; }
+    .theory-scroll h3 { font-size: 18px; line-height: 1.4; font-weight: 650; margin: 27px 0 12px; }
+    .theory-scroll p { margin: 12px 0; overflow-wrap: anywhere; }
+    .theory-scroll ul, .theory-scroll ol { padding-left: 24px; margin: 12px 0; }
+    .theory-scroll li { margin: 7px 0; overflow-wrap: anywhere; }
+    .theory-scroll strong { font-weight: 650; }
+    .theory-scroll blockquote { margin: 14px 0 0; border-left: 3px solid #509d7c; padding: 3px 0 3px 18px; color: #354f41; }
+    .theory-scroll blockquote p { margin: 8px 0; }
+    .theory-scroll code { background: #f0f3f1; border-radius: 3px; padding: 2px 4px; font-size: 14px; }
+    .theory-scroll pre { overflow-x: auto; white-space: pre-wrap; overflow-wrap: anywhere; }
+    .theory-scroll a { color: #226c5f; }
+    .theory-scroll details { margin-top: 24px; }
+    .theory-scroll summary { cursor: pointer; color: #226c5f; font-size: 14px; padding: 8px 0; }
+    .modal-footer { min-height: 58px; flex-shrink: 0; border-top: 1px solid #e3e9e5; padding: 8px 20px; display: flex; align-items: center; justify-content: space-between; }
+    .modal-footer button { min-height: 40px; padding: 8px 12px; color: #476052; background: transparent; border: 0; border-radius: 4px; font-size: 14px; }
+    .modal-footer button:hover:not(:disabled) { background: #edf2ef; }
+    .modal-footer button:disabled { opacity: .35; }
+    @media (max-width: 600px) {
+      .page { padding: 0 18px 36px; }
+      .masthead { padding-top: 24px; }
+      h1 { font-size: 27px; }
+      .search-bar { gap: 8px; }
+      .results { font-size: 12px; }
+      .lesson { grid-template-columns: 26px minmax(0, 1fr); gap: 4px 12px; padding: 22px 0 16px; }
+      .lesson h2 { font-size: 17px; }
+      .theory-button { grid-column: 2; margin-top: 4px; width: 100px; }
+      dialog { width: calc(100% - 16px); max-height: calc(100dvh - 24px); }
+      .modal-toolbar { min-height: 56px; padding: 8px 10px 8px 20px; }
+      .theory-scroll { padding: 20px 20px 28px; }
+      .theory-scroll h2 { font-size: 22px; }
+      .theory-scroll h3 { font-size: 17px; }
+      .modal-footer { padding: 8px; }
+    }
+    @media print {
+      .search-bar, .theory-button, dialog { display: none !important; }
+      .lesson { break-inside: avoid; }
+    }
+  </style>
+</head>
+<body>
+  <main class="page">
+    <header class="masthead">
+      <p class="brand">EngEasy <span>Редакция от 30 октября 2026</span></p>
+      <h1>Темы и слова</h1>
+      <p class="summary"><span>Уроков: <!-- LESSON_COUNT --></span><span>Новых написаний: <!-- WORD_COUNT --></span></p>
+    </header>
+    <div class="search-bar" role="search">
+      <div class="search-field">
+        <label class="sr-only" for="search">Поиск по темам, словам и номеру урока</label>
+        <input id="search" type="text" placeholder="Найти тему или слово" autocomplete="off" spellcheck="false" aria-controls="lessons">
+        <button id="clear-search" class="icon-button clear-search" type="button" aria-label="Очистить поиск" title="Очистить поиск" hidden>×</button>
+      </div>
+      <span class="results" id="results" role="status" aria-live="polite"><!-- LESSON_COUNT --> / <!-- LESSON_COUNT --></span>
+    </div>
+    <noscript><p>Для открытия теории в модальном окне включите JavaScript.</p></noscript>
+    <ol class="lessons" id="lessons"><!-- LESSONS --></ol>
+    <p class="empty" id="empty" hidden>Ничего не найдено.</p>
+  </main>
+  <dialog id="theory-dialog" aria-labelledby="theory-title">
+    <div class="modal-toolbar">
+      <span class="counter" id="theory-counter"></span>
+      <button id="close-theory" class="icon-button" type="button" title="Закрыть" aria-label="Закрыть теорию" autofocus>×</button>
+    </div>
+    <article class="theory-scroll" id="theory-content"></article>
+    <nav class="modal-footer" aria-label="Переключение теорий">
+      <button id="previous" type="button"><span aria-hidden="true">←</span> Предыдущая</button>
+      <button id="next" type="button">Следующая <span aria-hidden="true">→</span></button>
+    </nav>
+  </dialog>
+  <!-- THEORIES -->
+  <script>
+    const rows = [...document.querySelectorAll('.lesson')];
+    const search = document.querySelector('#search');
+    const clearSearch = document.querySelector('#clear-search');
+    const dialog = document.querySelector('#theory-dialog');
+    const content = document.querySelector('#theory-content');
+    const previous = document.querySelector('#previous');
+    const next = document.querySelector('#next');
+    let activeIndex = 0;
+    let opener = null;
+    let savedScroll = 0;
+    let backdropDown = false;
+
+    const normalize = text => text.toLocaleLowerCase('ru').normalize('NFKC').replaceAll('ё', 'е').replace(/[’‘]/g, "'");
+    const searchableRows = rows.map(row => ({ row, text: normalize(row.dataset.search) }));
+
+    function filterLessons() {
+      const terms = normalize(search.value).trim().split(/\s+/).filter(Boolean);
+      let count = 0;
+      for (const { row, text } of searchableRows) {
+        row.hidden = !terms.every(term => text.includes(term));
+        if (!row.hidden) count++;
+      }
+      clearSearch.hidden = search.value.length === 0;
+      document.querySelector('#results').textContent = count + ' / ' + rows.length;
+      document.querySelector('#empty').hidden = count !== 0;
+    }
+
+    function showTheory(index) {
+      const template = document.querySelector('#theory-' + index);
+      if (!template) return;
+      activeIndex = index;
+      content.replaceChildren(template.content.cloneNode(true));
+      content.querySelector('h2').id = 'theory-title';
+      content.scrollTop = 0;
+      document.querySelector('#theory-counter').textContent = 'Урок ' + (index + 1) + ' / ' + rows.length;
+      previous.disabled = index === 0;
+      next.disabled = index === rows.length - 1;
+    }
+
+    document.querySelector('#lessons').addEventListener('click', event => {
+      const button = event.target.closest('[data-open]');
+      if (!button) return;
+      opener = button;
+      savedScroll = window.scrollY;
+      showTheory(Number(button.dataset.open));
+      document.body.style.overflow = 'hidden';
+      dialog.showModal();
+    });
+    document.querySelector('#close-theory').addEventListener('click', () => dialog.close());
+    dialog.addEventListener('keydown', event => {
+      if (event.key !== 'Tab') return;
+      const controls = [...dialog.querySelectorAll('button:not([disabled]), summary, a[href], [tabindex="0"]')].filter(element => element.getClientRects().length);
+      const first = controls[0];
+      const last = controls[controls.length - 1];
+      if (event.shiftKey && document.activeElement === first) {
+        event.preventDefault();
+        last.focus();
+      } else if (!event.shiftKey && document.activeElement === last) {
+        event.preventDefault();
+        first.focus();
+      }
+    });
+    dialog.addEventListener('close', () => {
+      document.body.style.overflow = '';
+      opener?.focus({ preventScroll: true });
+      window.scrollTo(0, savedScroll);
+    });
+    dialog.addEventListener('pointerdown', event => {
+      const bounds = dialog.getBoundingClientRect();
+      backdropDown = event.clientX < bounds.left || event.clientX > bounds.right || event.clientY < bounds.top || event.clientY > bounds.bottom;
+    });
+    dialog.addEventListener('click', event => {
+      const bounds = dialog.getBoundingClientRect();
+      const outside = event.clientX < bounds.left || event.clientX > bounds.right || event.clientY < bounds.top || event.clientY > bounds.bottom;
+      if (backdropDown && outside) dialog.close();
+      backdropDown = false;
+    });
+    previous.addEventListener('click', () => {
+      showTheory(activeIndex - 1);
+      if (previous.disabled) document.querySelector('#close-theory').focus();
+    });
+    next.addEventListener('click', () => {
+      showTheory(activeIndex + 1);
+      if (next.disabled) document.querySelector('#close-theory').focus();
+    });
+    search.addEventListener('input', filterLessons);
+    search.addEventListener('keydown', event => {
+      if (event.key === 'Escape') { search.value = ''; filterLessons(); }
+    });
+    clearSearch.addEventListener('click', () => { search.value = ''; filterLessons(); search.focus(); });
+    filterLessons();
+  </script>
+</body>
+</html>

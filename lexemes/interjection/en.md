@@ -5,10 +5,21 @@ forms:
     name: base form
 ---
 
-# 3
+# 2
 
 yes
+no
 
 # 4
 
-no
+please
+
+# 7
+
+bye
+hello
+
+# 10
+
+thanks
+okay

@@ -1,6 +1,6 @@
 ---
 type: richVideo
-title: Madame Gazelle's Leaving Party (s04e26)
+title: 4.26. Madame Gazelle's Leaving Party
 mediaLink: >-
   https://archive.org/download/peppa-pig-all-episodes/s04e26-madame-gazelles-leaving-party.mp4
 peaksLink: >-

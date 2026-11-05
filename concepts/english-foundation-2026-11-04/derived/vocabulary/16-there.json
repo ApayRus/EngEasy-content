@@ -1,0 +1,4440 @@
+{
+  "sourceFile": "plan.json",
+  "sha256": "a98c2932c04c7e97df86ea13223c4e334a358939cbaaea1dbb7908b8b6544ff7",
+  "dictionarySha256": "d58050459170038aabe6f4b1eb9c5d67d7899dfca74a0821ef30e72d9f420b56",
+  "lesson": 16,
+  "id": "there",
+  "vocabulary": {
+    "before": [
+      {
+        "lexeme": "pronoun:I",
+        "slot": "subject",
+        "surface": "I",
+        "introducedAt": 1,
+        "reason": "new-word"
+      },
+      {
+        "lexeme": "pronoun:you",
+        "slot": "subject",
+        "surface": "you",
+        "introducedAt": 1,
+        "reason": "new-word"
+      },
+      {
+        "lexeme": "pronoun:he",
+        "slot": "subject",
+        "surface": "he",
+        "introducedAt": 1,
+        "reason": "new-word"
+      },
+      {
+        "lexeme": "pronoun:she",
+        "slot": "subject",
+        "surface": "she",
+        "introducedAt": 1,
+        "reason": "new-word"
+      },
+      {
+        "lexeme": "pronoun:it",
+        "slot": "subject",
+        "surface": "it",
+        "introducedAt": 1,
+        "reason": "new-word"
+      },
+      {
+        "lexeme": "pronoun:we",
+        "slot": "subject",
+        "surface": "we",
+        "introducedAt": 1,
+        "reason": "new-word"
+      },
+      {
+        "lexeme": "pronoun:they",
+        "slot": "subject",
+        "surface": "they",
+        "introducedAt": 1,
+        "reason": "new-word"
+      },
+      {
+        "lexeme": "verbBe:be",
+        "slot": "base",
+        "surface": "be",
+        "introducedAt": 1,
+        "reason": "new-word"
+      },
+      {
+        "lexeme": "adjective:big",
+        "slot": "base",
+        "surface": "big",
+        "introducedAt": 1,
+        "reason": "new-word"
+      },
+      {
+        "lexeme": "adjective:small",
+        "slot": "base",
+        "surface": "small",
+        "introducedAt": 1,
+        "reason": "new-word"
+      },
+      {
+        "lexeme": "verbBe:be",
+        "slot": "present.singular.first",
+        "surface": "am",
+        "introducedAt": 1,
+        "reason": "explicit-form"
+      },
+      {
+        "lexeme": "verbBe:be",
+        "slot": "present.singular.third",
+        "surface": "is",
+        "introducedAt": 1,
+        "reason": "explicit-form"
+      },
+      {
+        "lexeme": "verbBe:be",
+        "slot": "present.plural",
+        "surface": "are",
+        "introducedAt": 1,
+        "reason": "explicit-form"
+      },
+      {
+        "lexeme": "interjection:yes",
+        "slot": "base",
+        "surface": "yes",
+        "introducedAt": 2,
+        "reason": "new-word"
+      },
+      {
+        "lexeme": "interjection:no",
+        "slot": "base",
+        "surface": "no",
+        "introducedAt": 2,
+        "reason": "new-word"
+      },
+      {
+        "lexeme": "adverb:not",
+        "slot": "base",
+        "surface": "not",
+        "introducedAt": 2,
+        "reason": "new-word"
+      },
+      {
+        "lexeme": "adjective:good",
+        "slot": "base",
+        "surface": "good",
+        "introducedAt": 2,
+        "reason": "new-word"
+      },
+      {
+        "lexeme": "adjective:bad",
+        "slot": "base",
+        "surface": "bad",
+        "introducedAt": 2,
+        "reason": "new-word"
+      },
+      {
+        "lexeme": "adjective:ready",
+        "slot": "base",
+        "surface": "ready",
+        "introducedAt": 2,
+        "reason": "new-word"
+      },
+      {
+        "lexeme": "adjective:happy",
+        "slot": "base",
+        "surface": "happy",
+        "introducedAt": 2,
+        "reason": "new-word"
+      },
+      {
+        "lexeme": "adjective:red",
+        "slot": "base",
+        "surface": "red",
+        "introducedAt": 2,
+        "reason": "new-word"
+      },
+      {
+        "lexeme": "adjective:blue",
+        "slot": "base",
+        "surface": "blue",
+        "introducedAt": 2,
+        "reason": "new-word"
+      },
+      {
+        "lexeme": "adjective:green",
+        "slot": "base",
+        "surface": "green",
+        "introducedAt": 2,
+        "reason": "new-word"
+      },
+      {
+        "lexeme": "adjective:nice",
+        "slot": "base",
+        "surface": "nice",
+        "introducedAt": 2,
+        "reason": "new-word"
+      },
+      {
+        "lexeme": "adjective:tired",
+        "slot": "base",
+        "surface": "tired",
+        "introducedAt": 3,
+        "reason": "new-word"
+      },
+      {
+        "lexeme": "adjective:busy",
+        "slot": "base",
+        "surface": "busy",
+        "introducedAt": 3,
+        "reason": "new-word"
+      },
+      {
+        "lexeme": "adjective:hungry",
+        "slot": "base",
+        "surface": "hungry",
+        "introducedAt": 3,
+        "reason": "new-word"
+      },
+      {
+        "lexeme": "adjective:angry",
+        "slot": "base",
+        "surface": "angry",
+        "introducedAt": 3,
+        "reason": "new-word"
+      },
+      {
+        "lexeme": "adjective:kind",
+        "slot": "base",
+        "surface": "kind",
+        "introducedAt": 3,
+        "reason": "new-word"
+      },
+      {
+        "lexeme": "adjective:sad",
+        "slot": "base",
+        "surface": "sad",
+        "introducedAt": 3,
+        "reason": "new-word"
+      },
+      {
+        "lexeme": "contraction:I'm",
+        "slot": "I am",
+        "surface": "I'm",
+        "introducedAt": 3,
+        "reason": "contraction"
+      },
+      {
+        "lexeme": "contraction:you're",
+        "slot": "you are",
+        "surface": "you're",
+        "introducedAt": 3,
+        "reason": "contraction"
+      },
+      {
+        "lexeme": "contraction:he's",
+        "slot": "he is",
+        "surface": "he's",
+        "introducedAt": 3,
+        "reason": "contraction"
+      },
+      {
+        "lexeme": "contraction:she's",
+        "slot": "she is",
+        "surface": "she's",
+        "introducedAt": 3,
+        "reason": "contraction"
+      },
+      {
+        "lexeme": "contraction:it's",
+        "slot": "it is",
+        "surface": "it's",
+        "introducedAt": 3,
+        "reason": "contraction"
+      },
+      {
+        "lexeme": "contraction:we're",
+        "slot": "we are",
+        "surface": "we're",
+        "introducedAt": 3,
+        "reason": "contraction"
+      },
+      {
+        "lexeme": "contraction:they're",
+        "slot": "they are",
+        "surface": "they're",
+        "introducedAt": 3,
+        "reason": "contraction"
+      },
+      {
+        "lexeme": "contraction:isn't",
+        "slot": "is not",
+        "surface": "isn't",
+        "introducedAt": 3,
+        "reason": "contraction"
+      },
+      {
+        "lexeme": "contraction:aren't",
+        "slot": "are not",
+        "surface": "aren't",
+        "introducedAt": 3,
+        "reason": "contraction"
+      },
+      {
+        "lexeme": "article:a",
+        "slot": "indefinite",
+        "surface": "a",
+        "introducedAt": 4,
+        "reason": "new-word"
+      },
+      {
+        "lexeme": "article:an",
+        "slot": "indefinite",
+        "surface": "an",
+        "introducedAt": 4,
+        "reason": "new-word"
+      },
+      {
+        "lexeme": "article:the",
+        "slot": "definite",
+        "surface": "the",
+        "introducedAt": 4,
+        "reason": "new-word"
+      },
+      {
+        "lexeme": "noun:book",
+        "slot": "singular",
+        "surface": "book",
+        "introducedAt": 4,
+        "reason": "new-word"
+      },
+      {
+        "lexeme": "noun:apple",
+        "slot": "singular",
+        "surface": "apple",
+        "introducedAt": 4,
+        "reason": "new-word"
+      },
+      {
+        "lexeme": "noun:friend",
+        "slot": "singular",
+        "surface": "friend",
+        "introducedAt": 4,
+        "reason": "new-word"
+      },
+      {
+        "lexeme": "noun:teacher",
+        "slot": "singular",
+        "surface": "teacher",
+        "introducedAt": 4,
+        "reason": "new-word"
+      },
+      {
+        "lexeme": "noun:child",
+        "slot": "singular",
+        "surface": "child",
+        "introducedAt": 4,
+        "reason": "new-word"
+      },
+      {
+        "lexeme": "noun:person",
+        "slot": "singular",
+        "surface": "person",
+        "introducedAt": 4,
+        "reason": "new-word"
+      },
+      {
+        "lexeme": "noun:room",
+        "slot": "singular",
+        "surface": "room",
+        "introducedAt": 4,
+        "reason": "new-word"
+      },
+      {
+        "lexeme": "interjection:please",
+        "slot": "base",
+        "surface": "please",
+        "introducedAt": 4,
+        "reason": "new-word"
+      },
+      {
+        "lexeme": "adjective:yellow",
+        "slot": "base",
+        "surface": "yellow",
+        "introducedAt": 4,
+        "reason": "new-word"
+      },
+      {
+        "lexeme": "noun:bag",
+        "slot": "singular",
+        "surface": "bag",
+        "introducedAt": 5,
+        "reason": "new-word"
+      },
+      {
+        "lexeme": "noun:key",
+        "slot": "singular",
+        "surface": "key",
+        "introducedAt": 5,
+        "reason": "new-word"
+      },
+      {
+        "lexeme": "noun:box",
+        "slot": "singular",
+        "surface": "box",
+        "introducedAt": 5,
+        "reason": "new-word"
+      },
+      {
+        "lexeme": "noun:watch",
+        "slot": "singular",
+        "surface": "watch",
+        "introducedAt": 5,
+        "reason": "new-word"
+      },
+      {
+        "lexeme": "noun:bus",
+        "slot": "singular",
+        "surface": "bus",
+        "introducedAt": 5,
+        "reason": "new-word"
+      },
+      {
+        "lexeme": "noun:battery",
+        "slot": "singular",
+        "surface": "battery",
+        "introducedAt": 5,
+        "reason": "new-word"
+      },
+      {
+        "lexeme": "noun:shelf",
+        "slot": "singular",
+        "surface": "shelf",
+        "introducedAt": 5,
+        "reason": "new-word"
+      },
+      {
+        "lexeme": "noun:knife",
+        "slot": "singular",
+        "surface": "knife",
+        "introducedAt": 5,
+        "reason": "new-word"
+      },
+      {
+        "lexeme": "adjective:old",
+        "slot": "base",
+        "surface": "old",
+        "introducedAt": 5,
+        "reason": "new-word"
+      },
+      {
+        "lexeme": "adjective:new",
+        "slot": "base",
+        "surface": "new",
+        "introducedAt": 5,
+        "reason": "new-word"
+      },
+      {
+        "lexeme": "adjective:brown",
+        "slot": "base",
+        "surface": "brown",
+        "introducedAt": 5,
+        "reason": "new-word"
+      },
+      {
+        "lexeme": "noun:book",
+        "slot": "plural",
+        "surface": "books",
+        "introducedAt": 5,
+        "reason": "rule:noun.plural"
+      },
+      {
+        "lexeme": "noun:apple",
+        "slot": "plural",
+        "surface": "apples",
+        "introducedAt": 5,
+        "reason": "rule:noun.plural"
+      },
+      {
+        "lexeme": "noun:friend",
+        "slot": "plural",
+        "surface": "friends",
+        "introducedAt": 5,
+        "reason": "rule:noun.plural"
+      },
+      {
+        "lexeme": "noun:teacher",
+        "slot": "plural",
+        "surface": "teachers",
+        "introducedAt": 5,
+        "reason": "rule:noun.plural"
+      },
+      {
+        "lexeme": "noun:room",
+        "slot": "plural",
+        "surface": "rooms",
+        "introducedAt": 5,
+        "reason": "rule:noun.plural"
+      },
+      {
+        "lexeme": "noun:bag",
+        "slot": "plural",
+        "surface": "bags",
+        "introducedAt": 5,
+        "reason": "rule:noun.plural"
+      },
+      {
+        "lexeme": "noun:key",
+        "slot": "plural",
+        "surface": "keys",
+        "introducedAt": 5,
+        "reason": "rule:noun.plural"
+      },
+      {
+        "lexeme": "noun:box",
+        "slot": "plural",
+        "surface": "boxes",
+        "introducedAt": 5,
+        "reason": "rule:noun.plural"
+      },
+      {
+        "lexeme": "noun:watch",
+        "slot": "plural",
+        "surface": "watches",
+        "introducedAt": 5,
+        "reason": "rule:noun.plural"
+      },
+      {
+        "lexeme": "noun:bus",
+        "slot": "plural",
+        "surface": "buses",
+        "introducedAt": 5,
+        "reason": "rule:noun.plural"
+      },
+      {
+        "lexeme": "noun:battery",
+        "slot": "plural",
+        "surface": "batteries",
+        "introducedAt": 5,
+        "reason": "rule:noun.plural"
+      },
+      {
+        "lexeme": "noun:shelf",
+        "slot": "plural",
+        "surface": "shelves",
+        "introducedAt": 5,
+        "reason": "rule:noun.plural"
+      },
+      {
+        "lexeme": "noun:knife",
+        "slot": "plural",
+        "surface": "knives",
+        "introducedAt": 5,
+        "reason": "rule:noun.plural"
+      },
+      {
+        "lexeme": "noun:man",
+        "slot": "singular",
+        "surface": "man",
+        "introducedAt": 6,
+        "reason": "new-word"
+      },
+      {
+        "lexeme": "noun:woman",
+        "slot": "singular",
+        "surface": "woman",
+        "introducedAt": 6,
+        "reason": "new-word"
+      },
+      {
+        "lexeme": "noun:mouse",
+        "slot": "singular",
+        "surface": "mouse",
+        "introducedAt": 6,
+        "reason": "new-word"
+      },
+      {
+        "lexeme": "noun:fish",
+        "slot": "singular",
+        "surface": "fish",
+        "introducedAt": 6,
+        "reason": "new-word"
+      },
+      {
+        "lexeme": "noun:sheep",
+        "slot": "singular",
+        "surface": "sheep",
+        "introducedAt": 6,
+        "reason": "new-word"
+      },
+      {
+        "lexeme": "noun:clothes",
+        "slot": "plural",
+        "surface": "clothes",
+        "introducedAt": 6,
+        "reason": "new-word"
+      },
+      {
+        "lexeme": "adjective:pink",
+        "slot": "base",
+        "surface": "pink",
+        "introducedAt": 6,
+        "reason": "new-word"
+      },
+      {
+        "lexeme": "noun:child",
+        "slot": "plural",
+        "surface": "children",
+        "introducedAt": 6,
+        "reason": "explicit-form"
+      },
+      {
+        "lexeme": "noun:person",
+        "slot": "plural",
+        "surface": "people",
+        "introducedAt": 6,
+        "reason": "explicit-form"
+      },
+      {
+        "lexeme": "noun:man",
+        "slot": "plural",
+        "surface": "men",
+        "introducedAt": 6,
+        "reason": "explicit-form"
+      },
+      {
+        "lexeme": "noun:woman",
+        "slot": "plural",
+        "surface": "women",
+        "introducedAt": 6,
+        "reason": "explicit-form"
+      },
+      {
+        "lexeme": "noun:mouse",
+        "slot": "plural",
+        "surface": "mice",
+        "introducedAt": 6,
+        "reason": "explicit-form"
+      },
+      {
+        "lexeme": "noun:fish",
+        "slot": "plural",
+        "surface": "fish",
+        "introducedAt": 6,
+        "reason": "explicit-form"
+      },
+      {
+        "lexeme": "noun:sheep",
+        "slot": "plural",
+        "surface": "sheep",
+        "introducedAt": 6,
+        "reason": "explicit-form"
+      },
+      {
+        "lexeme": "demonstrative:this",
+        "slot": "singular",
+        "surface": "this",
+        "introducedAt": 7,
+        "reason": "new-word"
+      },
+      {
+        "lexeme": "demonstrative:that",
+        "slot": "singular",
+        "surface": "that",
+        "introducedAt": 7,
+        "reason": "new-word"
+      },
+      {
+        "lexeme": "adjective:hot",
+        "slot": "base",
+        "surface": "hot",
+        "introducedAt": 7,
+        "reason": "new-word"
+      },
+      {
+        "lexeme": "adjective:cold",
+        "slot": "base",
+        "surface": "cold",
+        "introducedAt": 7,
+        "reason": "new-word"
+      },
+      {
+        "lexeme": "adjective:black",
+        "slot": "base",
+        "surface": "black",
+        "introducedAt": 7,
+        "reason": "new-word"
+      },
+      {
+        "lexeme": "adjective:white",
+        "slot": "base",
+        "surface": "white",
+        "introducedAt": 7,
+        "reason": "new-word"
+      },
+      {
+        "lexeme": "adjective:orange",
+        "slot": "base",
+        "surface": "orange",
+        "introducedAt": 7,
+        "reason": "new-word"
+      },
+      {
+        "lexeme": "interjection:bye",
+        "slot": "base",
+        "surface": "bye",
+        "introducedAt": 7,
+        "reason": "new-word"
+      },
+      {
+        "lexeme": "interjection:hello",
+        "slot": "base",
+        "surface": "hello",
+        "introducedAt": 7,
+        "reason": "new-word"
+      },
+      {
+        "lexeme": "demonstrative:this",
+        "slot": "plural",
+        "surface": "these",
+        "introducedAt": 7,
+        "reason": "explicit-form"
+      },
+      {
+        "lexeme": "demonstrative:that",
+        "slot": "plural",
+        "surface": "those",
+        "introducedAt": 7,
+        "reason": "explicit-form"
+      },
+      {
+        "lexeme": "contraction:that's",
+        "slot": "that is",
+        "surface": "that's",
+        "introducedAt": 7,
+        "reason": "contraction"
+      },
+      {
+        "lexeme": "noun:mother",
+        "slot": "singular",
+        "surface": "mother",
+        "introducedAt": 8,
+        "reason": "new-word"
+      },
+      {
+        "lexeme": "noun:father",
+        "slot": "singular",
+        "surface": "father",
+        "introducedAt": 8,
+        "reason": "new-word"
+      },
+      {
+        "lexeme": "noun:brother",
+        "slot": "singular",
+        "surface": "brother",
+        "introducedAt": 8,
+        "reason": "new-word"
+      },
+      {
+        "lexeme": "noun:sister",
+        "slot": "singular",
+        "surface": "sister",
+        "introducedAt": 8,
+        "reason": "new-word"
+      },
+      {
+        "lexeme": "noun:window",
+        "slot": "singular",
+        "surface": "window",
+        "introducedAt": 8,
+        "reason": "new-word"
+      },
+      {
+        "lexeme": "noun:mother",
+        "slot": "plural",
+        "surface": "mothers",
+        "introducedAt": 8,
+        "reason": "rule:noun.plural"
+      },
+      {
+        "lexeme": "noun:father",
+        "slot": "plural",
+        "surface": "fathers",
+        "introducedAt": 8,
+        "reason": "rule:noun.plural"
+      },
+      {
+        "lexeme": "noun:brother",
+        "slot": "plural",
+        "surface": "brothers",
+        "introducedAt": 8,
+        "reason": "rule:noun.plural"
+      },
+      {
+        "lexeme": "noun:sister",
+        "slot": "plural",
+        "surface": "sisters",
+        "introducedAt": 8,
+        "reason": "rule:noun.plural"
+      },
+      {
+        "lexeme": "noun:window",
+        "slot": "plural",
+        "surface": "windows",
+        "introducedAt": 8,
+        "reason": "rule:noun.plural"
+      },
+      {
+        "lexeme": "pronoun:I",
+        "slot": "possessiveAdjective",
+        "surface": "my",
+        "introducedAt": 8,
+        "reason": "explicit-form"
+      },
+      {
+        "lexeme": "pronoun:you",
+        "slot": "possessiveAdjective",
+        "surface": "your",
+        "introducedAt": 8,
+        "reason": "explicit-form"
+      },
+      {
+        "lexeme": "pronoun:he",
+        "slot": "possessiveAdjective",
+        "surface": "his",
+        "introducedAt": 8,
+        "reason": "explicit-form"
+      },
+      {
+        "lexeme": "pronoun:she",
+        "slot": "possessiveAdjective",
+        "surface": "her",
+        "introducedAt": 8,
+        "reason": "explicit-form"
+      },
+      {
+        "lexeme": "pronoun:it",
+        "slot": "possessiveAdjective",
+        "surface": "its",
+        "introducedAt": 8,
+        "reason": "explicit-form"
+      },
+      {
+        "lexeme": "pronoun:we",
+        "slot": "possessiveAdjective",
+        "surface": "our",
+        "introducedAt": 8,
+        "reason": "explicit-form"
+      },
+      {
+        "lexeme": "pronoun:they",
+        "slot": "possessiveAdjective",
+        "surface": "their",
+        "introducedAt": 8,
+        "reason": "explicit-form"
+      },
+      {
+        "lexeme": "numeral:zero",
+        "slot": "cardinal",
+        "surface": "zero",
+        "introducedAt": 9,
+        "reason": "new-word"
+      },
+      {
+        "lexeme": "numeral:one",
+        "slot": "cardinal",
+        "surface": "one",
+        "introducedAt": 9,
+        "reason": "new-word"
+      },
+      {
+        "lexeme": "numeral:two",
+        "slot": "cardinal",
+        "surface": "two",
+        "introducedAt": 9,
+        "reason": "new-word"
+      },
+      {
+        "lexeme": "numeral:three",
+        "slot": "cardinal",
+        "surface": "three",
+        "introducedAt": 9,
+        "reason": "new-word"
+      },
+      {
+        "lexeme": "numeral:four",
+        "slot": "cardinal",
+        "surface": "four",
+        "introducedAt": 9,
+        "reason": "new-word"
+      },
+      {
+        "lexeme": "numeral:five",
+        "slot": "cardinal",
+        "surface": "five",
+        "introducedAt": 9,
+        "reason": "new-word"
+      },
+      {
+        "lexeme": "numeral:six",
+        "slot": "cardinal",
+        "surface": "six",
+        "introducedAt": 9,
+        "reason": "new-word"
+      },
+      {
+        "lexeme": "numeral:seven",
+        "slot": "cardinal",
+        "surface": "seven",
+        "introducedAt": 9,
+        "reason": "new-word"
+      },
+      {
+        "lexeme": "numeral:eight",
+        "slot": "cardinal",
+        "surface": "eight",
+        "introducedAt": 9,
+        "reason": "new-word"
+      },
+      {
+        "lexeme": "numeral:nine",
+        "slot": "cardinal",
+        "surface": "nine",
+        "introducedAt": 9,
+        "reason": "new-word"
+      },
+      {
+        "lexeme": "numeral:ten",
+        "slot": "cardinal",
+        "surface": "ten",
+        "introducedAt": 9,
+        "reason": "new-word"
+      },
+      {
+        "lexeme": "conjunction:and",
+        "slot": "base",
+        "surface": "and",
+        "introducedAt": 10,
+        "reason": "new-word"
+      },
+      {
+        "lexeme": "conjunction:but",
+        "slot": "base",
+        "surface": "but",
+        "introducedAt": 10,
+        "reason": "new-word"
+      },
+      {
+        "lexeme": "conjunction:or",
+        "slot": "base",
+        "surface": "or",
+        "introducedAt": 10,
+        "reason": "new-word"
+      },
+      {
+        "lexeme": "conjunction:so",
+        "slot": "base",
+        "surface": "so",
+        "introducedAt": 10,
+        "reason": "new-word"
+      },
+      {
+        "lexeme": "adverb:very",
+        "slot": "base",
+        "surface": "very",
+        "introducedAt": 10,
+        "reason": "new-word"
+      },
+      {
+        "lexeme": "adverb:really",
+        "slot": "base",
+        "surface": "really",
+        "introducedAt": 10,
+        "reason": "new-word"
+      },
+      {
+        "lexeme": "adverb:also",
+        "slot": "base",
+        "surface": "also",
+        "introducedAt": 10,
+        "reason": "new-word"
+      },
+      {
+        "lexeme": "adverb:too",
+        "slot": "base",
+        "surface": "too",
+        "introducedAt": 10,
+        "reason": "new-word"
+      },
+      {
+        "lexeme": "interjection:thanks",
+        "slot": "base",
+        "surface": "thanks",
+        "introducedAt": 10,
+        "reason": "new-word"
+      },
+      {
+        "lexeme": "interjection:okay",
+        "slot": "base",
+        "surface": "okay",
+        "introducedAt": 10,
+        "reason": "new-word"
+      },
+      {
+        "lexeme": "fixedAdverb:today",
+        "slot": "base",
+        "surface": "today",
+        "introducedAt": 10,
+        "reason": "new-word"
+      },
+      {
+        "lexeme": "questionWord:where",
+        "slot": "base",
+        "surface": "where",
+        "introducedAt": 11,
+        "reason": "new-word"
+      },
+      {
+        "lexeme": "preposition:in",
+        "slot": "base",
+        "surface": "in",
+        "introducedAt": 11,
+        "reason": "new-word"
+      },
+      {
+        "lexeme": "preposition:on",
+        "slot": "base",
+        "surface": "on",
+        "introducedAt": 11,
+        "reason": "new-word"
+      },
+      {
+        "lexeme": "preposition:under",
+        "slot": "base",
+        "surface": "under",
+        "introducedAt": 11,
+        "reason": "new-word"
+      },
+      {
+        "lexeme": "preposition:near",
+        "slot": "base",
+        "surface": "near",
+        "introducedAt": 11,
+        "reason": "new-word"
+      },
+      {
+        "lexeme": "preposition:at",
+        "slot": "base",
+        "surface": "at",
+        "introducedAt": 11,
+        "reason": "new-word"
+      },
+      {
+        "lexeme": "noun:home",
+        "slot": "singular",
+        "surface": "home",
+        "introducedAt": 11,
+        "reason": "new-word"
+      },
+      {
+        "lexeme": "noun:school",
+        "slot": "singular",
+        "surface": "school",
+        "introducedAt": 11,
+        "reason": "new-word"
+      },
+      {
+        "lexeme": "fixedAdverb:here",
+        "slot": "base",
+        "surface": "here",
+        "introducedAt": 11,
+        "reason": "new-word"
+      },
+      {
+        "lexeme": "fixedAdverb:there",
+        "slot": "base",
+        "surface": "there",
+        "introducedAt": 11,
+        "reason": "new-word"
+      },
+      {
+        "lexeme": "preposition:from",
+        "slot": "base",
+        "surface": "from",
+        "introducedAt": 11,
+        "reason": "new-word"
+      },
+      {
+        "lexeme": "noun:home",
+        "slot": "plural",
+        "surface": "homes",
+        "introducedAt": 11,
+        "reason": "rule:noun.plural"
+      },
+      {
+        "lexeme": "noun:school",
+        "slot": "plural",
+        "surface": "schools",
+        "introducedAt": 11,
+        "reason": "rule:noun.plural"
+      },
+      {
+        "lexeme": "verb:like",
+        "slot": "base",
+        "surface": "like",
+        "introducedAt": 12,
+        "reason": "new-word"
+      },
+      {
+        "lexeme": "verb:want",
+        "slot": "base",
+        "surface": "want",
+        "introducedAt": 12,
+        "reason": "new-word"
+      },
+      {
+        "lexeme": "verb:need",
+        "slot": "base",
+        "surface": "need",
+        "introducedAt": 12,
+        "reason": "new-word"
+      },
+      {
+        "lexeme": "verb:live",
+        "slot": "base",
+        "surface": "live",
+        "introducedAt": 12,
+        "reason": "new-word"
+      },
+      {
+        "lexeme": "verb:work",
+        "slot": "base",
+        "surface": "work",
+        "introducedAt": 12,
+        "reason": "new-word"
+      },
+      {
+        "lexeme": "verb:play",
+        "slot": "base",
+        "surface": "play",
+        "introducedAt": 12,
+        "reason": "new-word"
+      },
+      {
+        "lexeme": "verb:eat",
+        "slot": "base",
+        "surface": "eat",
+        "introducedAt": 12,
+        "reason": "new-word"
+      },
+      {
+        "lexeme": "verb:drink",
+        "slot": "base",
+        "surface": "drink",
+        "introducedAt": 12,
+        "reason": "new-word"
+      },
+      {
+        "lexeme": "verb:go",
+        "slot": "base",
+        "surface": "go",
+        "introducedAt": 12,
+        "reason": "new-word"
+      },
+      {
+        "lexeme": "verb:come",
+        "slot": "base",
+        "surface": "come",
+        "introducedAt": 12,
+        "reason": "new-word"
+      },
+      {
+        "lexeme": "adverb:always",
+        "slot": "base",
+        "surface": "always",
+        "introducedAt": 12,
+        "reason": "new-word"
+      },
+      {
+        "lexeme": "adverb:sometimes",
+        "slot": "base",
+        "surface": "sometimes",
+        "introducedAt": 12,
+        "reason": "new-word"
+      },
+      {
+        "lexeme": "adverb:home",
+        "slot": "base",
+        "surface": "home",
+        "introducedAt": 12,
+        "reason": "sense:домой без предлога: go home"
+      },
+      {
+        "lexeme": "verb:like",
+        "slot": "present.singular.third",
+        "surface": "likes",
+        "introducedAt": 12,
+        "reason": "rule:verb.present.singular.third"
+      },
+      {
+        "lexeme": "verb:want",
+        "slot": "present.singular.third",
+        "surface": "wants",
+        "introducedAt": 12,
+        "reason": "rule:verb.present.singular.third"
+      },
+      {
+        "lexeme": "verb:need",
+        "slot": "present.singular.third",
+        "surface": "needs",
+        "introducedAt": 12,
+        "reason": "rule:verb.present.singular.third"
+      },
+      {
+        "lexeme": "verb:live",
+        "slot": "present.singular.third",
+        "surface": "lives",
+        "introducedAt": 12,
+        "reason": "rule:verb.present.singular.third"
+      },
+      {
+        "lexeme": "verb:work",
+        "slot": "present.singular.third",
+        "surface": "works",
+        "introducedAt": 12,
+        "reason": "rule:verb.present.singular.third"
+      },
+      {
+        "lexeme": "verb:play",
+        "slot": "present.singular.third",
+        "surface": "plays",
+        "introducedAt": 12,
+        "reason": "rule:verb.present.singular.third"
+      },
+      {
+        "lexeme": "verb:eat",
+        "slot": "present.singular.third",
+        "surface": "eats",
+        "introducedAt": 12,
+        "reason": "rule:verb.present.singular.third"
+      },
+      {
+        "lexeme": "verb:drink",
+        "slot": "present.singular.third",
+        "surface": "drinks",
+        "introducedAt": 12,
+        "reason": "rule:verb.present.singular.third"
+      },
+      {
+        "lexeme": "verb:go",
+        "slot": "present.singular.third",
+        "surface": "goes",
+        "introducedAt": 12,
+        "reason": "rule:verb.present.singular.third"
+      },
+      {
+        "lexeme": "verb:come",
+        "slot": "present.singular.third",
+        "surface": "comes",
+        "introducedAt": 12,
+        "reason": "rule:verb.present.singular.third"
+      },
+      {
+        "lexeme": "verb:do",
+        "slot": "base",
+        "surface": "do",
+        "introducedAt": 13,
+        "reason": "new-word"
+      },
+      {
+        "lexeme": "verb:know",
+        "slot": "base",
+        "surface": "know",
+        "introducedAt": 13,
+        "reason": "new-word"
+      },
+      {
+        "lexeme": "verb:think",
+        "slot": "base",
+        "surface": "think",
+        "introducedAt": 13,
+        "reason": "new-word"
+      },
+      {
+        "lexeme": "verb:see",
+        "slot": "base",
+        "surface": "see",
+        "introducedAt": 13,
+        "reason": "new-word"
+      },
+      {
+        "lexeme": "verb:read",
+        "slot": "base",
+        "surface": "read",
+        "introducedAt": 13,
+        "reason": "new-word"
+      },
+      {
+        "lexeme": "verb:write",
+        "slot": "base",
+        "surface": "write",
+        "introducedAt": 13,
+        "reason": "new-word"
+      },
+      {
+        "lexeme": "verb:understand",
+        "slot": "base",
+        "surface": "understand",
+        "introducedAt": 13,
+        "reason": "new-word"
+      },
+      {
+        "lexeme": "noun:English",
+        "slot": "singular",
+        "surface": "English",
+        "introducedAt": 13,
+        "reason": "new-word"
+      },
+      {
+        "lexeme": "noun:word",
+        "slot": "singular",
+        "surface": "word",
+        "introducedAt": 13,
+        "reason": "new-word"
+      },
+      {
+        "lexeme": "verb:know",
+        "slot": "present.singular.third",
+        "surface": "knows",
+        "introducedAt": 13,
+        "reason": "rule:verb.present.singular.third"
+      },
+      {
+        "lexeme": "verb:think",
+        "slot": "present.singular.third",
+        "surface": "thinks",
+        "introducedAt": 13,
+        "reason": "rule:verb.present.singular.third"
+      },
+      {
+        "lexeme": "verb:see",
+        "slot": "present.singular.third",
+        "surface": "sees",
+        "introducedAt": 13,
+        "reason": "rule:verb.present.singular.third"
+      },
+      {
+        "lexeme": "verb:read",
+        "slot": "present.singular.third",
+        "surface": "reads",
+        "introducedAt": 13,
+        "reason": "rule:verb.present.singular.third"
+      },
+      {
+        "lexeme": "verb:write",
+        "slot": "present.singular.third",
+        "surface": "writes",
+        "introducedAt": 13,
+        "reason": "rule:verb.present.singular.third"
+      },
+      {
+        "lexeme": "verb:understand",
+        "slot": "present.singular.third",
+        "surface": "understands",
+        "introducedAt": 13,
+        "reason": "rule:verb.present.singular.third"
+      },
+      {
+        "lexeme": "noun:word",
+        "slot": "plural",
+        "surface": "words",
+        "introducedAt": 13,
+        "reason": "rule:noun.plural"
+      },
+      {
+        "lexeme": "verb:do",
+        "slot": "present.singular.third",
+        "surface": "does",
+        "introducedAt": 13,
+        "reason": "explicit-form"
+      },
+      {
+        "lexeme": "contraction:don't",
+        "slot": "do not",
+        "surface": "don't",
+        "introducedAt": 13,
+        "reason": "contraction"
+      },
+      {
+        "lexeme": "contraction:doesn't",
+        "slot": "does not",
+        "surface": "doesn't",
+        "introducedAt": 13,
+        "reason": "contraction"
+      },
+      {
+        "lexeme": "fixedAdverb:now",
+        "slot": "base",
+        "surface": "now",
+        "introducedAt": 14,
+        "reason": "new-word"
+      },
+      {
+        "lexeme": "verb:wash",
+        "slot": "base",
+        "surface": "wash",
+        "introducedAt": 14,
+        "reason": "new-word"
+      },
+      {
+        "lexeme": "verb:clean",
+        "slot": "base",
+        "surface": "clean",
+        "introducedAt": 14,
+        "reason": "new-word"
+      },
+      {
+        "lexeme": "verb:cook",
+        "slot": "base",
+        "surface": "cook",
+        "introducedAt": 14,
+        "reason": "new-word"
+      },
+      {
+        "lexeme": "verb:run",
+        "slot": "base",
+        "surface": "run",
+        "introducedAt": 14,
+        "reason": "new-word"
+      },
+      {
+        "lexeme": "verb:walk",
+        "slot": "base",
+        "surface": "walk",
+        "introducedAt": 14,
+        "reason": "new-word"
+      },
+      {
+        "lexeme": "verb:swim",
+        "slot": "base",
+        "surface": "swim",
+        "introducedAt": 14,
+        "reason": "new-word"
+      },
+      {
+        "lexeme": "verb:sleep",
+        "slot": "base",
+        "surface": "sleep",
+        "introducedAt": 14,
+        "reason": "new-word"
+      },
+      {
+        "lexeme": "verb:carry",
+        "slot": "base",
+        "surface": "carry",
+        "introducedAt": 14,
+        "reason": "new-word"
+      },
+      {
+        "lexeme": "verb:look",
+        "slot": "base",
+        "surface": "look",
+        "introducedAt": 14,
+        "reason": "new-word"
+      },
+      {
+        "lexeme": "noun:bed",
+        "slot": "singular",
+        "surface": "bed",
+        "introducedAt": 14,
+        "reason": "new-word"
+      },
+      {
+        "lexeme": "verb:like",
+        "slot": "participle.present",
+        "surface": "liking",
+        "introducedAt": 14,
+        "reason": "rule:verb.participle.present"
+      },
+      {
+        "lexeme": "verb:want",
+        "slot": "participle.present",
+        "surface": "wanting",
+        "introducedAt": 14,
+        "reason": "rule:verb.participle.present"
+      },
+      {
+        "lexeme": "verb:need",
+        "slot": "participle.present",
+        "surface": "needing",
+        "introducedAt": 14,
+        "reason": "rule:verb.participle.present"
+      },
+      {
+        "lexeme": "verb:live",
+        "slot": "participle.present",
+        "surface": "living",
+        "introducedAt": 14,
+        "reason": "rule:verb.participle.present"
+      },
+      {
+        "lexeme": "verb:work",
+        "slot": "participle.present",
+        "surface": "working",
+        "introducedAt": 14,
+        "reason": "rule:verb.participle.present"
+      },
+      {
+        "lexeme": "verb:play",
+        "slot": "participle.present",
+        "surface": "playing",
+        "introducedAt": 14,
+        "reason": "rule:verb.participle.present"
+      },
+      {
+        "lexeme": "verb:eat",
+        "slot": "participle.present",
+        "surface": "eating",
+        "introducedAt": 14,
+        "reason": "rule:verb.participle.present"
+      },
+      {
+        "lexeme": "verb:drink",
+        "slot": "participle.present",
+        "surface": "drinking",
+        "introducedAt": 14,
+        "reason": "rule:verb.participle.present"
+      },
+      {
+        "lexeme": "verb:go",
+        "slot": "participle.present",
+        "surface": "going",
+        "introducedAt": 14,
+        "reason": "rule:verb.participle.present"
+      },
+      {
+        "lexeme": "verb:come",
+        "slot": "participle.present",
+        "surface": "coming",
+        "introducedAt": 14,
+        "reason": "rule:verb.participle.present"
+      },
+      {
+        "lexeme": "verb:do",
+        "slot": "participle.present",
+        "surface": "doing",
+        "introducedAt": 14,
+        "reason": "rule:verb.participle.present"
+      },
+      {
+        "lexeme": "verb:know",
+        "slot": "participle.present",
+        "surface": "knowing",
+        "introducedAt": 14,
+        "reason": "rule:verb.participle.present"
+      },
+      {
+        "lexeme": "verb:think",
+        "slot": "participle.present",
+        "surface": "thinking",
+        "introducedAt": 14,
+        "reason": "rule:verb.participle.present"
+      },
+      {
+        "lexeme": "verb:see",
+        "slot": "participle.present",
+        "surface": "seeing",
+        "introducedAt": 14,
+        "reason": "rule:verb.participle.present"
+      },
+      {
+        "lexeme": "verb:read",
+        "slot": "participle.present",
+        "surface": "reading",
+        "introducedAt": 14,
+        "reason": "rule:verb.participle.present"
+      },
+      {
+        "lexeme": "verb:write",
+        "slot": "participle.present",
+        "surface": "writing",
+        "introducedAt": 14,
+        "reason": "rule:verb.participle.present"
+      },
+      {
+        "lexeme": "verb:understand",
+        "slot": "participle.present",
+        "surface": "understanding",
+        "introducedAt": 14,
+        "reason": "rule:verb.participle.present"
+      },
+      {
+        "lexeme": "verb:wash",
+        "slot": "present.singular.third",
+        "surface": "washes",
+        "introducedAt": 14,
+        "reason": "rule:verb.present.singular.third"
+      },
+      {
+        "lexeme": "verb:wash",
+        "slot": "participle.present",
+        "surface": "washing",
+        "introducedAt": 14,
+        "reason": "rule:verb.participle.present"
+      },
+      {
+        "lexeme": "verb:clean",
+        "slot": "present.singular.third",
+        "surface": "cleans",
+        "introducedAt": 14,
+        "reason": "rule:verb.present.singular.third"
+      },
+      {
+        "lexeme": "verb:clean",
+        "slot": "participle.present",
+        "surface": "cleaning",
+        "introducedAt": 14,
+        "reason": "rule:verb.participle.present"
+      },
+      {
+        "lexeme": "verb:cook",
+        "slot": "present.singular.third",
+        "surface": "cooks",
+        "introducedAt": 14,
+        "reason": "rule:verb.present.singular.third"
+      },
+      {
+        "lexeme": "verb:cook",
+        "slot": "participle.present",
+        "surface": "cooking",
+        "introducedAt": 14,
+        "reason": "rule:verb.participle.present"
+      },
+      {
+        "lexeme": "verb:run",
+        "slot": "present.singular.third",
+        "surface": "runs",
+        "introducedAt": 14,
+        "reason": "rule:verb.present.singular.third"
+      },
+      {
+        "lexeme": "verb:run",
+        "slot": "participle.present",
+        "surface": "running",
+        "introducedAt": 14,
+        "reason": "rule:verb.participle.present"
+      },
+      {
+        "lexeme": "verb:walk",
+        "slot": "present.singular.third",
+        "surface": "walks",
+        "introducedAt": 14,
+        "reason": "rule:verb.present.singular.third"
+      },
+      {
+        "lexeme": "verb:walk",
+        "slot": "participle.present",
+        "surface": "walking",
+        "introducedAt": 14,
+        "reason": "rule:verb.participle.present"
+      },
+      {
+        "lexeme": "verb:swim",
+        "slot": "present.singular.third",
+        "surface": "swims",
+        "introducedAt": 14,
+        "reason": "rule:verb.present.singular.third"
+      },
+      {
+        "lexeme": "verb:swim",
+        "slot": "participle.present",
+        "surface": "swimming",
+        "introducedAt": 14,
+        "reason": "rule:verb.participle.present"
+      },
+      {
+        "lexeme": "verb:sleep",
+        "slot": "present.singular.third",
+        "surface": "sleeps",
+        "introducedAt": 14,
+        "reason": "rule:verb.present.singular.third"
+      },
+      {
+        "lexeme": "verb:sleep",
+        "slot": "participle.present",
+        "surface": "sleeping",
+        "introducedAt": 14,
+        "reason": "rule:verb.participle.present"
+      },
+      {
+        "lexeme": "verb:carry",
+        "slot": "present.singular.third",
+        "surface": "carries",
+        "introducedAt": 14,
+        "reason": "rule:verb.present.singular.third"
+      },
+      {
+        "lexeme": "verb:carry",
+        "slot": "participle.present",
+        "surface": "carrying",
+        "introducedAt": 14,
+        "reason": "rule:verb.participle.present"
+      },
+      {
+        "lexeme": "verb:look",
+        "slot": "present.singular.third",
+        "surface": "looks",
+        "introducedAt": 14,
+        "reason": "rule:verb.present.singular.third"
+      },
+      {
+        "lexeme": "verb:look",
+        "slot": "participle.present",
+        "surface": "looking",
+        "introducedAt": 14,
+        "reason": "rule:verb.participle.present"
+      },
+      {
+        "lexeme": "noun:bed",
+        "slot": "plural",
+        "surface": "beds",
+        "introducedAt": 14,
+        "reason": "rule:noun.plural"
+      },
+      {
+        "lexeme": "questionWord:what",
+        "slot": "base",
+        "surface": "what",
+        "introducedAt": 15,
+        "reason": "new-word"
+      },
+      {
+        "lexeme": "questionWord:who",
+        "slot": "base",
+        "surface": "who",
+        "introducedAt": 15,
+        "reason": "new-word"
+      },
+      {
+        "lexeme": "questionWord:when",
+        "slot": "base",
+        "surface": "when",
+        "introducedAt": 15,
+        "reason": "new-word"
+      },
+      {
+        "lexeme": "questionWord:why",
+        "slot": "base",
+        "surface": "why",
+        "introducedAt": 15,
+        "reason": "new-word"
+      },
+      {
+        "lexeme": "questionWord:how",
+        "slot": "base",
+        "surface": "how",
+        "introducedAt": 15,
+        "reason": "new-word"
+      },
+      {
+        "lexeme": "questionWord:which",
+        "slot": "base",
+        "surface": "which",
+        "introducedAt": 15,
+        "reason": "new-word"
+      },
+      {
+        "lexeme": "questionWord:whose",
+        "slot": "base",
+        "surface": "whose",
+        "introducedAt": 15,
+        "reason": "new-word"
+      },
+      {
+        "lexeme": "conjunction:because",
+        "slot": "base",
+        "surface": "because",
+        "introducedAt": 15,
+        "reason": "new-word"
+      },
+      {
+        "lexeme": "noun:name",
+        "slot": "singular",
+        "surface": "name",
+        "introducedAt": 15,
+        "reason": "new-word"
+      },
+      {
+        "lexeme": "noun:colour",
+        "slot": "singular",
+        "surface": "colour",
+        "introducedAt": 15,
+        "reason": "new-word"
+      },
+      {
+        "lexeme": "noun:name",
+        "slot": "plural",
+        "surface": "names",
+        "introducedAt": 15,
+        "reason": "rule:noun.plural"
+      },
+      {
+        "lexeme": "noun:colour",
+        "slot": "plural",
+        "surface": "colours",
+        "introducedAt": 15,
+        "reason": "rule:noun.plural"
+      },
+      {
+        "lexeme": "contraction:what's",
+        "slot": "what is",
+        "surface": "what's",
+        "introducedAt": 15,
+        "reason": "contraction"
+      },
+      {
+        "lexeme": "contraction:where's",
+        "slot": "where is",
+        "surface": "where's",
+        "introducedAt": 15,
+        "reason": "contraction"
+      },
+      {
+        "lexeme": "contraction:who's",
+        "slot": "who is",
+        "surface": "who's",
+        "introducedAt": 15,
+        "reason": "contraction"
+      }
+    ],
+    "added": [
+      {
+        "lexeme": "quantifier:some",
+        "slot": "base",
+        "surface": "some",
+        "introducedAt": 16,
+        "reason": "new-word"
+      },
+      {
+        "lexeme": "quantifier:any",
+        "slot": "base",
+        "surface": "any",
+        "introducedAt": 16,
+        "reason": "new-word"
+      },
+      {
+        "lexeme": "preposition:of",
+        "slot": "base",
+        "surface": "of",
+        "introducedAt": 16,
+        "reason": "new-word"
+      },
+      {
+        "lexeme": "noun:water",
+        "slot": "singular",
+        "surface": "water",
+        "introducedAt": 16,
+        "reason": "new-word"
+      },
+      {
+        "lexeme": "noun:milk",
+        "slot": "singular",
+        "surface": "milk",
+        "introducedAt": 16,
+        "reason": "new-word"
+      },
+      {
+        "lexeme": "noun:food",
+        "slot": "singular",
+        "surface": "food",
+        "introducedAt": 16,
+        "reason": "new-word"
+      },
+      {
+        "lexeme": "noun:table",
+        "slot": "singular",
+        "surface": "table",
+        "introducedAt": 16,
+        "reason": "new-word"
+      },
+      {
+        "lexeme": "noun:chair",
+        "slot": "singular",
+        "surface": "chair",
+        "introducedAt": 16,
+        "reason": "new-word"
+      },
+      {
+        "lexeme": "noun:cup",
+        "slot": "singular",
+        "surface": "cup",
+        "introducedAt": 16,
+        "reason": "new-word"
+      },
+      {
+        "lexeme": "noun:bread",
+        "slot": "singular",
+        "surface": "bread",
+        "introducedAt": 16,
+        "reason": "new-word"
+      },
+      {
+        "lexeme": "noun:table",
+        "slot": "plural",
+        "surface": "tables",
+        "introducedAt": 16,
+        "reason": "rule:noun.plural"
+      },
+      {
+        "lexeme": "noun:chair",
+        "slot": "plural",
+        "surface": "chairs",
+        "introducedAt": 16,
+        "reason": "rule:noun.plural"
+      },
+      {
+        "lexeme": "noun:cup",
+        "slot": "plural",
+        "surface": "cups",
+        "introducedAt": 16,
+        "reason": "rule:noun.plural"
+      },
+      {
+        "lexeme": "contraction:there's",
+        "slot": "there is",
+        "surface": "there's",
+        "introducedAt": 16,
+        "reason": "contraction"
+      }
+    ],
+    "cumulative": [
+      {
+        "lexeme": "pronoun:I",
+        "slot": "subject",
+        "surface": "I",
+        "introducedAt": 1,
+        "reason": "new-word"
+      },
+      {
+        "lexeme": "pronoun:you",
+        "slot": "subject",
+        "surface": "you",
+        "introducedAt": 1,
+        "reason": "new-word"
+      },
+      {
+        "lexeme": "pronoun:he",
+        "slot": "subject",
+        "surface": "he",
+        "introducedAt": 1,
+        "reason": "new-word"
+      },
+      {
+        "lexeme": "pronoun:she",
+        "slot": "subject",
+        "surface": "she",
+        "introducedAt": 1,
+        "reason": "new-word"
+      },
+      {
+        "lexeme": "pronoun:it",
+        "slot": "subject",
+        "surface": "it",
+        "introducedAt": 1,
+        "reason": "new-word"
+      },
+      {
+        "lexeme": "pronoun:we",
+        "slot": "subject",
+        "surface": "we",
+        "introducedAt": 1,
+        "reason": "new-word"
+      },
+      {
+        "lexeme": "pronoun:they",
+        "slot": "subject",
+        "surface": "they",
+        "introducedAt": 1,
+        "reason": "new-word"
+      },
+      {
+        "lexeme": "verbBe:be",
+        "slot": "base",
+        "surface": "be",
+        "introducedAt": 1,
+        "reason": "new-word"
+      },
+      {
+        "lexeme": "adjective:big",
+        "slot": "base",
+        "surface": "big",
+        "introducedAt": 1,
+        "reason": "new-word"
+      },
+      {
+        "lexeme": "adjective:small",
+        "slot": "base",
+        "surface": "small",
+        "introducedAt": 1,
+        "reason": "new-word"
+      },
+      {
+        "lexeme": "verbBe:be",
+        "slot": "present.singular.first",
+        "surface": "am",
+        "introducedAt": 1,
+        "reason": "explicit-form"
+      },
+      {
+        "lexeme": "verbBe:be",
+        "slot": "present.singular.third",
+        "surface": "is",
+        "introducedAt": 1,
+        "reason": "explicit-form"
+      },
+      {
+        "lexeme": "verbBe:be",
+        "slot": "present.plural",
+        "surface": "are",
+        "introducedAt": 1,
+        "reason": "explicit-form"
+      },
+      {
+        "lexeme": "interjection:yes",
+        "slot": "base",
+        "surface": "yes",
+        "introducedAt": 2,
+        "reason": "new-word"
+      },
+      {
+        "lexeme": "interjection:no",
+        "slot": "base",
+        "surface": "no",
+        "introducedAt": 2,
+        "reason": "new-word"
+      },
+      {
+        "lexeme": "adverb:not",
+        "slot": "base",
+        "surface": "not",
+        "introducedAt": 2,
+        "reason": "new-word"
+      },
+      {
+        "lexeme": "adjective:good",
+        "slot": "base",
+        "surface": "good",
+        "introducedAt": 2,
+        "reason": "new-word"
+      },
+      {
+        "lexeme": "adjective:bad",
+        "slot": "base",
+        "surface": "bad",
+        "introducedAt": 2,
+        "reason": "new-word"
+      },
+      {
+        "lexeme": "adjective:ready",
+        "slot": "base",
+        "surface": "ready",
+        "introducedAt": 2,
+        "reason": "new-word"
+      },
+      {
+        "lexeme": "adjective:happy",
+        "slot": "base",
+        "surface": "happy",
+        "introducedAt": 2,
+        "reason": "new-word"
+      },
+      {
+        "lexeme": "adjective:red",
+        "slot": "base",
+        "surface": "red",
+        "introducedAt": 2,
+        "reason": "new-word"
+      },
+      {
+        "lexeme": "adjective:blue",
+        "slot": "base",
+        "surface": "blue",
+        "introducedAt": 2,
+        "reason": "new-word"
+      },
+      {
+        "lexeme": "adjective:green",
+        "slot": "base",
+        "surface": "green",
+        "introducedAt": 2,
+        "reason": "new-word"
+      },
+      {
+        "lexeme": "adjective:nice",
+        "slot": "base",
+        "surface": "nice",
+        "introducedAt": 2,
+        "reason": "new-word"
+      },
+      {
+        "lexeme": "adjective:tired",
+        "slot": "base",
+        "surface": "tired",
+        "introducedAt": 3,
+        "reason": "new-word"
+      },
+      {
+        "lexeme": "adjective:busy",
+        "slot": "base",
+        "surface": "busy",
+        "introducedAt": 3,
+        "reason": "new-word"
+      },
+      {
+        "lexeme": "adjective:hungry",
+        "slot": "base",
+        "surface": "hungry",
+        "introducedAt": 3,
+        "reason": "new-word"
+      },
+      {
+        "lexeme": "adjective:angry",
+        "slot": "base",
+        "surface": "angry",
+        "introducedAt": 3,
+        "reason": "new-word"
+      },
+      {
+        "lexeme": "adjective:kind",
+        "slot": "base",
+        "surface": "kind",
+        "introducedAt": 3,
+        "reason": "new-word"
+      },
+      {
+        "lexeme": "adjective:sad",
+        "slot": "base",
+        "surface": "sad",
+        "introducedAt": 3,
+        "reason": "new-word"
+      },
+      {
+        "lexeme": "contraction:I'm",
+        "slot": "I am",
+        "surface": "I'm",
+        "introducedAt": 3,
+        "reason": "contraction"
+      },
+      {
+        "lexeme": "contraction:you're",
+        "slot": "you are",
+        "surface": "you're",
+        "introducedAt": 3,
+        "reason": "contraction"
+      },
+      {
+        "lexeme": "contraction:he's",
+        "slot": "he is",
+        "surface": "he's",
+        "introducedAt": 3,
+        "reason": "contraction"
+      },
+      {
+        "lexeme": "contraction:she's",
+        "slot": "she is",
+        "surface": "she's",
+        "introducedAt": 3,
+        "reason": "contraction"
+      },
+      {
+        "lexeme": "contraction:it's",
+        "slot": "it is",
+        "surface": "it's",
+        "introducedAt": 3,
+        "reason": "contraction"
+      },
+      {
+        "lexeme": "contraction:we're",
+        "slot": "we are",
+        "surface": "we're",
+        "introducedAt": 3,
+        "reason": "contraction"
+      },
+      {
+        "lexeme": "contraction:they're",
+        "slot": "they are",
+        "surface": "they're",
+        "introducedAt": 3,
+        "reason": "contraction"
+      },
+      {
+        "lexeme": "contraction:isn't",
+        "slot": "is not",
+        "surface": "isn't",
+        "introducedAt": 3,
+        "reason": "contraction"
+      },
+      {
+        "lexeme": "contraction:aren't",
+        "slot": "are not",
+        "surface": "aren't",
+        "introducedAt": 3,
+        "reason": "contraction"
+      },
+      {
+        "lexeme": "article:a",
+        "slot": "indefinite",
+        "surface": "a",
+        "introducedAt": 4,
+        "reason": "new-word"
+      },
+      {
+        "lexeme": "article:an",
+        "slot": "indefinite",
+        "surface": "an",
+        "introducedAt": 4,
+        "reason": "new-word"
+      },
+      {
+        "lexeme": "article:the",
+        "slot": "definite",
+        "surface": "the",
+        "introducedAt": 4,
+        "reason": "new-word"
+      },
+      {
+        "lexeme": "noun:book",
+        "slot": "singular",
+        "surface": "book",
+        "introducedAt": 4,
+        "reason": "new-word"
+      },
+      {
+        "lexeme": "noun:apple",
+        "slot": "singular",
+        "surface": "apple",
+        "introducedAt": 4,
+        "reason": "new-word"
+      },
+      {
+        "lexeme": "noun:friend",
+        "slot": "singular",
+        "surface": "friend",
+        "introducedAt": 4,
+        "reason": "new-word"
+      },
+      {
+        "lexeme": "noun:teacher",
+        "slot": "singular",
+        "surface": "teacher",
+        "introducedAt": 4,
+        "reason": "new-word"
+      },
+      {
+        "lexeme": "noun:child",
+        "slot": "singular",
+        "surface": "child",
+        "introducedAt": 4,
+        "reason": "new-word"
+      },
+      {
+        "lexeme": "noun:person",
+        "slot": "singular",
+        "surface": "person",
+        "introducedAt": 4,
+        "reason": "new-word"
+      },
+      {
+        "lexeme": "noun:room",
+        "slot": "singular",
+        "surface": "room",
+        "introducedAt": 4,
+        "reason": "new-word"
+      },
+      {
+        "lexeme": "interjection:please",
+        "slot": "base",
+        "surface": "please",
+        "introducedAt": 4,
+        "reason": "new-word"
+      },
+      {
+        "lexeme": "adjective:yellow",
+        "slot": "base",
+        "surface": "yellow",
+        "introducedAt": 4,
+        "reason": "new-word"
+      },
+      {
+        "lexeme": "noun:bag",
+        "slot": "singular",
+        "surface": "bag",
+        "introducedAt": 5,
+        "reason": "new-word"
+      },
+      {
+        "lexeme": "noun:key",
+        "slot": "singular",
+        "surface": "key",
+        "introducedAt": 5,
+        "reason": "new-word"
+      },
+      {
+        "lexeme": "noun:box",
+        "slot": "singular",
+        "surface": "box",
+        "introducedAt": 5,
+        "reason": "new-word"
+      },
+      {
+        "lexeme": "noun:watch",
+        "slot": "singular",
+        "surface": "watch",
+        "introducedAt": 5,
+        "reason": "new-word"
+      },
+      {
+        "lexeme": "noun:bus",
+        "slot": "singular",
+        "surface": "bus",
+        "introducedAt": 5,
+        "reason": "new-word"
+      },
+      {
+        "lexeme": "noun:battery",
+        "slot": "singular",
+        "surface": "battery",
+        "introducedAt": 5,
+        "reason": "new-word"
+      },
+      {
+        "lexeme": "noun:shelf",
+        "slot": "singular",
+        "surface": "shelf",
+        "introducedAt": 5,
+        "reason": "new-word"
+      },
+      {
+        "lexeme": "noun:knife",
+        "slot": "singular",
+        "surface": "knife",
+        "introducedAt": 5,
+        "reason": "new-word"
+      },
+      {
+        "lexeme": "adjective:old",
+        "slot": "base",
+        "surface": "old",
+        "introducedAt": 5,
+        "reason": "new-word"
+      },
+      {
+        "lexeme": "adjective:new",
+        "slot": "base",
+        "surface": "new",
+        "introducedAt": 5,
+        "reason": "new-word"
+      },
+      {
+        "lexeme": "adjective:brown",
+        "slot": "base",
+        "surface": "brown",
+        "introducedAt": 5,
+        "reason": "new-word"
+      },
+      {
+        "lexeme": "noun:book",
+        "slot": "plural",
+        "surface": "books",
+        "introducedAt": 5,
+        "reason": "rule:noun.plural"
+      },
+      {
+        "lexeme": "noun:apple",
+        "slot": "plural",
+        "surface": "apples",
+        "introducedAt": 5,
+        "reason": "rule:noun.plural"
+      },
+      {
+        "lexeme": "noun:friend",
+        "slot": "plural",
+        "surface": "friends",
+        "introducedAt": 5,
+        "reason": "rule:noun.plural"
+      },
+      {
+        "lexeme": "noun:teacher",
+        "slot": "plural",
+        "surface": "teachers",
+        "introducedAt": 5,
+        "reason": "rule:noun.plural"
+      },
+      {
+        "lexeme": "noun:room",
+        "slot": "plural",
+        "surface": "rooms",
+        "introducedAt": 5,
+        "reason": "rule:noun.plural"
+      },
+      {
+        "lexeme": "noun:bag",
+        "slot": "plural",
+        "surface": "bags",
+        "introducedAt": 5,
+        "reason": "rule:noun.plural"
+      },
+      {
+        "lexeme": "noun:key",
+        "slot": "plural",
+        "surface": "keys",
+        "introducedAt": 5,
+        "reason": "rule:noun.plural"
+      },
+      {
+        "lexeme": "noun:box",
+        "slot": "plural",
+        "surface": "boxes",
+        "introducedAt": 5,
+        "reason": "rule:noun.plural"
+      },
+      {
+        "lexeme": "noun:watch",
+        "slot": "plural",
+        "surface": "watches",
+        "introducedAt": 5,
+        "reason": "rule:noun.plural"
+      },
+      {
+        "lexeme": "noun:bus",
+        "slot": "plural",
+        "surface": "buses",
+        "introducedAt": 5,
+        "reason": "rule:noun.plural"
+      },
+      {
+        "lexeme": "noun:battery",
+        "slot": "plural",
+        "surface": "batteries",
+        "introducedAt": 5,
+        "reason": "rule:noun.plural"
+      },
+      {
+        "lexeme": "noun:shelf",
+        "slot": "plural",
+        "surface": "shelves",
+        "introducedAt": 5,
+        "reason": "rule:noun.plural"
+      },
+      {
+        "lexeme": "noun:knife",
+        "slot": "plural",
+        "surface": "knives",
+        "introducedAt": 5,
+        "reason": "rule:noun.plural"
+      },
+      {
+        "lexeme": "noun:man",
+        "slot": "singular",
+        "surface": "man",
+        "introducedAt": 6,
+        "reason": "new-word"
+      },
+      {
+        "lexeme": "noun:woman",
+        "slot": "singular",
+        "surface": "woman",
+        "introducedAt": 6,
+        "reason": "new-word"
+      },
+      {
+        "lexeme": "noun:mouse",
+        "slot": "singular",
+        "surface": "mouse",
+        "introducedAt": 6,
+        "reason": "new-word"
+      },
+      {
+        "lexeme": "noun:fish",
+        "slot": "singular",
+        "surface": "fish",
+        "introducedAt": 6,
+        "reason": "new-word"
+      },
+      {
+        "lexeme": "noun:sheep",
+        "slot": "singular",
+        "surface": "sheep",
+        "introducedAt": 6,
+        "reason": "new-word"
+      },
+      {
+        "lexeme": "noun:clothes",
+        "slot": "plural",
+        "surface": "clothes",
+        "introducedAt": 6,
+        "reason": "new-word"
+      },
+      {
+        "lexeme": "adjective:pink",
+        "slot": "base",
+        "surface": "pink",
+        "introducedAt": 6,
+        "reason": "new-word"
+      },
+      {
+        "lexeme": "noun:child",
+        "slot": "plural",
+        "surface": "children",
+        "introducedAt": 6,
+        "reason": "explicit-form"
+      },
+      {
+        "lexeme": "noun:person",
+        "slot": "plural",
+        "surface": "people",
+        "introducedAt": 6,
+        "reason": "explicit-form"
+      },
+      {
+        "lexeme": "noun:man",
+        "slot": "plural",
+        "surface": "men",
+        "introducedAt": 6,
+        "reason": "explicit-form"
+      },
+      {
+        "lexeme": "noun:woman",
+        "slot": "plural",
+        "surface": "women",
+        "introducedAt": 6,
+        "reason": "explicit-form"
+      },
+      {
+        "lexeme": "noun:mouse",
+        "slot": "plural",
+        "surface": "mice",
+        "introducedAt": 6,
+        "reason": "explicit-form"
+      },
+      {
+        "lexeme": "noun:fish",
+        "slot": "plural",
+        "surface": "fish",
+        "introducedAt": 6,
+        "reason": "explicit-form"
+      },
+      {
+        "lexeme": "noun:sheep",
+        "slot": "plural",
+        "surface": "sheep",
+        "introducedAt": 6,
+        "reason": "explicit-form"
+      },
+      {
+        "lexeme": "demonstrative:this",
+        "slot": "singular",
+        "surface": "this",
+        "introducedAt": 7,
+        "reason": "new-word"
+      },
+      {
+        "lexeme": "demonstrative:that",
+        "slot": "singular",
+        "surface": "that",
+        "introducedAt": 7,
+        "reason": "new-word"
+      },
+      {
+        "lexeme": "adjective:hot",
+        "slot": "base",
+        "surface": "hot",
+        "introducedAt": 7,
+        "reason": "new-word"
+      },
+      {
+        "lexeme": "adjective:cold",
+        "slot": "base",
+        "surface": "cold",
+        "introducedAt": 7,
+        "reason": "new-word"
+      },
+      {
+        "lexeme": "adjective:black",
+        "slot": "base",
+        "surface": "black",
+        "introducedAt": 7,
+        "reason": "new-word"
+      },
+      {
+        "lexeme": "adjective:white",
+        "slot": "base",
+        "surface": "white",
+        "introducedAt": 7,
+        "reason": "new-word"
+      },
+      {
+        "lexeme": "adjective:orange",
+        "slot": "base",
+        "surface": "orange",
+        "introducedAt": 7,
+        "reason": "new-word"
+      },
+      {
+        "lexeme": "interjection:bye",
+        "slot": "base",
+        "surface": "bye",
+        "introducedAt": 7,
+        "reason": "new-word"
+      },
+      {
+        "lexeme": "interjection:hello",
+        "slot": "base",
+        "surface": "hello",
+        "introducedAt": 7,
+        "reason": "new-word"
+      },
+      {
+        "lexeme": "demonstrative:this",
+        "slot": "plural",
+        "surface": "these",
+        "introducedAt": 7,
+        "reason": "explicit-form"
+      },
+      {
+        "lexeme": "demonstrative:that",
+        "slot": "plural",
+        "surface": "those",
+        "introducedAt": 7,
+        "reason": "explicit-form"
+      },
+      {
+        "lexeme": "contraction:that's",
+        "slot": "that is",
+        "surface": "that's",
+        "introducedAt": 7,
+        "reason": "contraction"
+      },
+      {
+        "lexeme": "noun:mother",
+        "slot": "singular",
+        "surface": "mother",
+        "introducedAt": 8,
+        "reason": "new-word"
+      },
+      {
+        "lexeme": "noun:father",
+        "slot": "singular",
+        "surface": "father",
+        "introducedAt": 8,
+        "reason": "new-word"
+      },
+      {
+        "lexeme": "noun:brother",
+        "slot": "singular",
+        "surface": "brother",
+        "introducedAt": 8,
+        "reason": "new-word"
+      },
+      {
+        "lexeme": "noun:sister",
+        "slot": "singular",
+        "surface": "sister",
+        "introducedAt": 8,
+        "reason": "new-word"
+      },
+      {
+        "lexeme": "noun:window",
+        "slot": "singular",
+        "surface": "window",
+        "introducedAt": 8,
+        "reason": "new-word"
+      },
+      {
+        "lexeme": "noun:mother",
+        "slot": "plural",
+        "surface": "mothers",
+        "introducedAt": 8,
+        "reason": "rule:noun.plural"
+      },
+      {
+        "lexeme": "noun:father",
+        "slot": "plural",
+        "surface": "fathers",
+        "introducedAt": 8,
+        "reason": "rule:noun.plural"
+      },
+      {
+        "lexeme": "noun:brother",
+        "slot": "plural",
+        "surface": "brothers",
+        "introducedAt": 8,
+        "reason": "rule:noun.plural"
+      },
+      {
+        "lexeme": "noun:sister",
+        "slot": "plural",
+        "surface": "sisters",
+        "introducedAt": 8,
+        "reason": "rule:noun.plural"
+      },
+      {
+        "lexeme": "noun:window",
+        "slot": "plural",
+        "surface": "windows",
+        "introducedAt": 8,
+        "reason": "rule:noun.plural"
+      },
+      {
+        "lexeme": "pronoun:I",
+        "slot": "possessiveAdjective",
+        "surface": "my",
+        "introducedAt": 8,
+        "reason": "explicit-form"
+      },
+      {
+        "lexeme": "pronoun:you",
+        "slot": "possessiveAdjective",
+        "surface": "your",
+        "introducedAt": 8,
+        "reason": "explicit-form"
+      },
+      {
+        "lexeme": "pronoun:he",
+        "slot": "possessiveAdjective",
+        "surface": "his",
+        "introducedAt": 8,
+        "reason": "explicit-form"
+      },
+      {
+        "lexeme": "pronoun:she",
+        "slot": "possessiveAdjective",
+        "surface": "her",
+        "introducedAt": 8,
+        "reason": "explicit-form"
+      },
+      {
+        "lexeme": "pronoun:it",
+        "slot": "possessiveAdjective",
+        "surface": "its",
+        "introducedAt": 8,
+        "reason": "explicit-form"
+      },
+      {
+        "lexeme": "pronoun:we",
+        "slot": "possessiveAdjective",
+        "surface": "our",
+        "introducedAt": 8,
+        "reason": "explicit-form"
+      },
+      {
+        "lexeme": "pronoun:they",
+        "slot": "possessiveAdjective",
+        "surface": "their",
+        "introducedAt": 8,
+        "reason": "explicit-form"
+      },
+      {
+        "lexeme": "numeral:zero",
+        "slot": "cardinal",
+        "surface": "zero",
+        "introducedAt": 9,
+        "reason": "new-word"
+      },
+      {
+        "lexeme": "numeral:one",
+        "slot": "cardinal",
+        "surface": "one",
+        "introducedAt": 9,
+        "reason": "new-word"
+      },
+      {
+        "lexeme": "numeral:two",
+        "slot": "cardinal",
+        "surface": "two",
+        "introducedAt": 9,
+        "reason": "new-word"
+      },
+      {
+        "lexeme": "numeral:three",
+        "slot": "cardinal",
+        "surface": "three",
+        "introducedAt": 9,
+        "reason": "new-word"
+      },
+      {
+        "lexeme": "numeral:four",
+        "slot": "cardinal",
+        "surface": "four",
+        "introducedAt": 9,
+        "reason": "new-word"
+      },
+      {
+        "lexeme": "numeral:five",
+        "slot": "cardinal",
+        "surface": "five",
+        "introducedAt": 9,
+        "reason": "new-word"
+      },
+      {
+        "lexeme": "numeral:six",
+        "slot": "cardinal",
+        "surface": "six",
+        "introducedAt": 9,
+        "reason": "new-word"
+      },
+      {
+        "lexeme": "numeral:seven",
+        "slot": "cardinal",
+        "surface": "seven",
+        "introducedAt": 9,
+        "reason": "new-word"
+      },
+      {
+        "lexeme": "numeral:eight",
+        "slot": "cardinal",
+        "surface": "eight",
+        "introducedAt": 9,
+        "reason": "new-word"
+      },
+      {
+        "lexeme": "numeral:nine",
+        "slot": "cardinal",
+        "surface": "nine",
+        "introducedAt": 9,
+        "reason": "new-word"
+      },
+      {
+        "lexeme": "numeral:ten",
+        "slot": "cardinal",
+        "surface": "ten",
+        "introducedAt": 9,
+        "reason": "new-word"
+      },
+      {
+        "lexeme": "conjunction:and",
+        "slot": "base",
+        "surface": "and",
+        "introducedAt": 10,
+        "reason": "new-word"
+      },
+      {
+        "lexeme": "conjunction:but",
+        "slot": "base",
+        "surface": "but",
+        "introducedAt": 10,
+        "reason": "new-word"
+      },
+      {
+        "lexeme": "conjunction:or",
+        "slot": "base",
+        "surface": "or",
+        "introducedAt": 10,
+        "reason": "new-word"
+      },
+      {
+        "lexeme": "conjunction:so",
+        "slot": "base",
+        "surface": "so",
+        "introducedAt": 10,
+        "reason": "new-word"
+      },
+      {
+        "lexeme": "adverb:very",
+        "slot": "base",
+        "surface": "very",
+        "introducedAt": 10,
+        "reason": "new-word"
+      },
+      {
+        "lexeme": "adverb:really",
+        "slot": "base",
+        "surface": "really",
+        "introducedAt": 10,
+        "reason": "new-word"
+      },
+      {
+        "lexeme": "adverb:also",
+        "slot": "base",
+        "surface": "also",
+        "introducedAt": 10,
+        "reason": "new-word"
+      },
+      {
+        "lexeme": "adverb:too",
+        "slot": "base",
+        "surface": "too",
+        "introducedAt": 10,
+        "reason": "new-word"
+      },
+      {
+        "lexeme": "interjection:thanks",
+        "slot": "base",
+        "surface": "thanks",
+        "introducedAt": 10,
+        "reason": "new-word"
+      },
+      {
+        "lexeme": "interjection:okay",
+        "slot": "base",
+        "surface": "okay",
+        "introducedAt": 10,
+        "reason": "new-word"
+      },
+      {
+        "lexeme": "fixedAdverb:today",
+        "slot": "base",
+        "surface": "today",
+        "introducedAt": 10,
+        "reason": "new-word"
+      },
+      {
+        "lexeme": "questionWord:where",
+        "slot": "base",
+        "surface": "where",
+        "introducedAt": 11,
+        "reason": "new-word"
+      },
+      {
+        "lexeme": "preposition:in",
+        "slot": "base",
+        "surface": "in",
+        "introducedAt": 11,
+        "reason": "new-word"
+      },
+      {
+        "lexeme": "preposition:on",
+        "slot": "base",
+        "surface": "on",
+        "introducedAt": 11,
+        "reason": "new-word"
+      },
+      {
+        "lexeme": "preposition:under",
+        "slot": "base",
+        "surface": "under",
+        "introducedAt": 11,
+        "reason": "new-word"
+      },
+      {
+        "lexeme": "preposition:near",
+        "slot": "base",
+        "surface": "near",
+        "introducedAt": 11,
+        "reason": "new-word"
+      },
+      {
+        "lexeme": "preposition:at",
+        "slot": "base",
+        "surface": "at",
+        "introducedAt": 11,
+        "reason": "new-word"
+      },
+      {
+        "lexeme": "noun:home",
+        "slot": "singular",
+        "surface": "home",
+        "introducedAt": 11,
+        "reason": "new-word"
+      },
+      {
+        "lexeme": "noun:school",
+        "slot": "singular",
+        "surface": "school",
+        "introducedAt": 11,
+        "reason": "new-word"
+      },
+      {
+        "lexeme": "fixedAdverb:here",
+        "slot": "base",
+        "surface": "here",
+        "introducedAt": 11,
+        "reason": "new-word"
+      },
+      {
+        "lexeme": "fixedAdverb:there",
+        "slot": "base",
+        "surface": "there",
+        "introducedAt": 11,
+        "reason": "new-word"
+      },
+      {
+        "lexeme": "preposition:from",
+        "slot": "base",
+        "surface": "from",
+        "introducedAt": 11,
+        "reason": "new-word"
+      },
+      {
+        "lexeme": "noun:home",
+        "slot": "plural",
+        "surface": "homes",
+        "introducedAt": 11,
+        "reason": "rule:noun.plural"
+      },
+      {
+        "lexeme": "noun:school",
+        "slot": "plural",
+        "surface": "schools",
+        "introducedAt": 11,
+        "reason": "rule:noun.plural"
+      },
+      {
+        "lexeme": "verb:like",
+        "slot": "base",
+        "surface": "like",
+        "introducedAt": 12,
+        "reason": "new-word"
+      },
+      {
+        "lexeme": "verb:want",
+        "slot": "base",
+        "surface": "want",
+        "introducedAt": 12,
+        "reason": "new-word"
+      },
+      {
+        "lexeme": "verb:need",
+        "slot": "base",
+        "surface": "need",
+        "introducedAt": 12,
+        "reason": "new-word"
+      },
+      {
+        "lexeme": "verb:live",
+        "slot": "base",
+        "surface": "live",
+        "introducedAt": 12,
+        "reason": "new-word"
+      },
+      {
+        "lexeme": "verb:work",
+        "slot": "base",
+        "surface": "work",
+        "introducedAt": 12,
+        "reason": "new-word"
+      },
+      {
+        "lexeme": "verb:play",
+        "slot": "base",
+        "surface": "play",
+        "introducedAt": 12,
+        "reason": "new-word"
+      },
+      {
+        "lexeme": "verb:eat",
+        "slot": "base",
+        "surface": "eat",
+        "introducedAt": 12,
+        "reason": "new-word"
+      },
+      {
+        "lexeme": "verb:drink",
+        "slot": "base",
+        "surface": "drink",
+        "introducedAt": 12,
+        "reason": "new-word"
+      },
+      {
+        "lexeme": "verb:go",
+        "slot": "base",
+        "surface": "go",
+        "introducedAt": 12,
+        "reason": "new-word"
+      },
+      {
+        "lexeme": "verb:come",
+        "slot": "base",
+        "surface": "come",
+        "introducedAt": 12,
+        "reason": "new-word"
+      },
+      {
+        "lexeme": "adverb:always",
+        "slot": "base",
+        "surface": "always",
+        "introducedAt": 12,
+        "reason": "new-word"
+      },
+      {
+        "lexeme": "adverb:sometimes",
+        "slot": "base",
+        "surface": "sometimes",
+        "introducedAt": 12,
+        "reason": "new-word"
+      },
+      {
+        "lexeme": "adverb:home",
+        "slot": "base",
+        "surface": "home",
+        "introducedAt": 12,
+        "reason": "sense:домой без предлога: go home"
+      },
+      {
+        "lexeme": "verb:like",
+        "slot": "present.singular.third",
+        "surface": "likes",
+        "introducedAt": 12,
+        "reason": "rule:verb.present.singular.third"
+      },
+      {
+        "lexeme": "verb:want",
+        "slot": "present.singular.third",
+        "surface": "wants",
+        "introducedAt": 12,
+        "reason": "rule:verb.present.singular.third"
+      },
+      {
+        "lexeme": "verb:need",
+        "slot": "present.singular.third",
+        "surface": "needs",
+        "introducedAt": 12,
+        "reason": "rule:verb.present.singular.third"
+      },
+      {
+        "lexeme": "verb:live",
+        "slot": "present.singular.third",
+        "surface": "lives",
+        "introducedAt": 12,
+        "reason": "rule:verb.present.singular.third"
+      },
+      {
+        "lexeme": "verb:work",
+        "slot": "present.singular.third",
+        "surface": "works",
+        "introducedAt": 12,
+        "reason": "rule:verb.present.singular.third"
+      },
+      {
+        "lexeme": "verb:play",
+        "slot": "present.singular.third",
+        "surface": "plays",
+        "introducedAt": 12,
+        "reason": "rule:verb.present.singular.third"
+      },
+      {
+        "lexeme": "verb:eat",
+        "slot": "present.singular.third",
+        "surface": "eats",
+        "introducedAt": 12,
+        "reason": "rule:verb.present.singular.third"
+      },
+      {
+        "lexeme": "verb:drink",
+        "slot": "present.singular.third",
+        "surface": "drinks",
+        "introducedAt": 12,
+        "reason": "rule:verb.present.singular.third"
+      },
+      {
+        "lexeme": "verb:go",
+        "slot": "present.singular.third",
+        "surface": "goes",
+        "introducedAt": 12,
+        "reason": "rule:verb.present.singular.third"
+      },
+      {
+        "lexeme": "verb:come",
+        "slot": "present.singular.third",
+        "surface": "comes",
+        "introducedAt": 12,
+        "reason": "rule:verb.present.singular.third"
+      },
+      {
+        "lexeme": "verb:do",
+        "slot": "base",
+        "surface": "do",
+        "introducedAt": 13,
+        "reason": "new-word"
+      },
+      {
+        "lexeme": "verb:know",
+        "slot": "base",
+        "surface": "know",
+        "introducedAt": 13,
+        "reason": "new-word"
+      },
+      {
+        "lexeme": "verb:think",
+        "slot": "base",
+        "surface": "think",
+        "introducedAt": 13,
+        "reason": "new-word"
+      },
+      {
+        "lexeme": "verb:see",
+        "slot": "base",
+        "surface": "see",
+        "introducedAt": 13,
+        "reason": "new-word"
+      },
+      {
+        "lexeme": "verb:read",
+        "slot": "base",
+        "surface": "read",
+        "introducedAt": 13,
+        "reason": "new-word"
+      },
+      {
+        "lexeme": "verb:write",
+        "slot": "base",
+        "surface": "write",
+        "introducedAt": 13,
+        "reason": "new-word"
+      },
+      {
+        "lexeme": "verb:understand",
+        "slot": "base",
+        "surface": "understand",
+        "introducedAt": 13,
+        "reason": "new-word"
+      },
+      {
+        "lexeme": "noun:English",
+        "slot": "singular",
+        "surface": "English",
+        "introducedAt": 13,
+        "reason": "new-word"
+      },
+      {
+        "lexeme": "noun:word",
+        "slot": "singular",
+        "surface": "word",
+        "introducedAt": 13,
+        "reason": "new-word"
+      },
+      {
+        "lexeme": "verb:know",
+        "slot": "present.singular.third",
+        "surface": "knows",
+        "introducedAt": 13,
+        "reason": "rule:verb.present.singular.third"
+      },
+      {
+        "lexeme": "verb:think",
+        "slot": "present.singular.third",
+        "surface": "thinks",
+        "introducedAt": 13,
+        "reason": "rule:verb.present.singular.third"
+      },
+      {
+        "lexeme": "verb:see",
+        "slot": "present.singular.third",
+        "surface": "sees",
+        "introducedAt": 13,
+        "reason": "rule:verb.present.singular.third"
+      },
+      {
+        "lexeme": "verb:read",
+        "slot": "present.singular.third",
+        "surface": "reads",
+        "introducedAt": 13,
+        "reason": "rule:verb.present.singular.third"
+      },
+      {
+        "lexeme": "verb:write",
+        "slot": "present.singular.third",
+        "surface": "writes",
+        "introducedAt": 13,
+        "reason": "rule:verb.present.singular.third"
+      },
+      {
+        "lexeme": "verb:understand",
+        "slot": "present.singular.third",
+        "surface": "understands",
+        "introducedAt": 13,
+        "reason": "rule:verb.present.singular.third"
+      },
+      {
+        "lexeme": "noun:word",
+        "slot": "plural",
+        "surface": "words",
+        "introducedAt": 13,
+        "reason": "rule:noun.plural"
+      },
+      {
+        "lexeme": "verb:do",
+        "slot": "present.singular.third",
+        "surface": "does",
+        "introducedAt": 13,
+        "reason": "explicit-form"
+      },
+      {
+        "lexeme": "contraction:don't",
+        "slot": "do not",
+        "surface": "don't",
+        "introducedAt": 13,
+        "reason": "contraction"
+      },
+      {
+        "lexeme": "contraction:doesn't",
+        "slot": "does not",
+        "surface": "doesn't",
+        "introducedAt": 13,
+        "reason": "contraction"
+      },
+      {
+        "lexeme": "fixedAdverb:now",
+        "slot": "base",
+        "surface": "now",
+        "introducedAt": 14,
+        "reason": "new-word"
+      },
+      {
+        "lexeme": "verb:wash",
+        "slot": "base",
+        "surface": "wash",
+        "introducedAt": 14,
+        "reason": "new-word"
+      },
+      {
+        "lexeme": "verb:clean",
+        "slot": "base",
+        "surface": "clean",
+        "introducedAt": 14,
+        "reason": "new-word"
+      },
+      {
+        "lexeme": "verb:cook",
+        "slot": "base",
+        "surface": "cook",
+        "introducedAt": 14,
+        "reason": "new-word"
+      },
+      {
+        "lexeme": "verb:run",
+        "slot": "base",
+        "surface": "run",
+        "introducedAt": 14,
+        "reason": "new-word"
+      },
+      {
+        "lexeme": "verb:walk",
+        "slot": "base",
+        "surface": "walk",
+        "introducedAt": 14,
+        "reason": "new-word"
+      },
+      {
+        "lexeme": "verb:swim",
+        "slot": "base",
+        "surface": "swim",
+        "introducedAt": 14,
+        "reason": "new-word"
+      },
+      {
+        "lexeme": "verb:sleep",
+        "slot": "base",
+        "surface": "sleep",
+        "introducedAt": 14,
+        "reason": "new-word"
+      },
+      {
+        "lexeme": "verb:carry",
+        "slot": "base",
+        "surface": "carry",
+        "introducedAt": 14,
+        "reason": "new-word"
+      },
+      {
+        "lexeme": "verb:look",
+        "slot": "base",
+        "surface": "look",
+        "introducedAt": 14,
+        "reason": "new-word"
+      },
+      {
+        "lexeme": "noun:bed",
+        "slot": "singular",
+        "surface": "bed",
+        "introducedAt": 14,
+        "reason": "new-word"
+      },
+      {
+        "lexeme": "verb:like",
+        "slot": "participle.present",
+        "surface": "liking",
+        "introducedAt": 14,
+        "reason": "rule:verb.participle.present"
+      },
+      {
+        "lexeme": "verb:want",
+        "slot": "participle.present",
+        "surface": "wanting",
+        "introducedAt": 14,
+        "reason": "rule:verb.participle.present"
+      },
+      {
+        "lexeme": "verb:need",
+        "slot": "participle.present",
+        "surface": "needing",
+        "introducedAt": 14,
+        "reason": "rule:verb.participle.present"
+      },
+      {
+        "lexeme": "verb:live",
+        "slot": "participle.present",
+        "surface": "living",
+        "introducedAt": 14,
+        "reason": "rule:verb.participle.present"
+      },
+      {
+        "lexeme": "verb:work",
+        "slot": "participle.present",
+        "surface": "working",
+        "introducedAt": 14,
+        "reason": "rule:verb.participle.present"
+      },
+      {
+        "lexeme": "verb:play",
+        "slot": "participle.present",
+        "surface": "playing",
+        "introducedAt": 14,
+        "reason": "rule:verb.participle.present"
+      },
+      {
+        "lexeme": "verb:eat",
+        "slot": "participle.present",
+        "surface": "eating",
+        "introducedAt": 14,
+        "reason": "rule:verb.participle.present"
+      },
+      {
+        "lexeme": "verb:drink",
+        "slot": "participle.present",
+        "surface": "drinking",
+        "introducedAt": 14,
+        "reason": "rule:verb.participle.present"
+      },
+      {
+        "lexeme": "verb:go",
+        "slot": "participle.present",
+        "surface": "going",
+        "introducedAt": 14,
+        "reason": "rule:verb.participle.present"
+      },
+      {
+        "lexeme": "verb:come",
+        "slot": "participle.present",
+        "surface": "coming",
+        "introducedAt": 14,
+        "reason": "rule:verb.participle.present"
+      },
+      {
+        "lexeme": "verb:do",
+        "slot": "participle.present",
+        "surface": "doing",
+        "introducedAt": 14,
+        "reason": "rule:verb.participle.present"
+      },
+      {
+        "lexeme": "verb:know",
+        "slot": "participle.present",
+        "surface": "knowing",
+        "introducedAt": 14,
+        "reason": "rule:verb.participle.present"
+      },
+      {
+        "lexeme": "verb:think",
+        "slot": "participle.present",
+        "surface": "thinking",
+        "introducedAt": 14,
+        "reason": "rule:verb.participle.present"
+      },
+      {
+        "lexeme": "verb:see",
+        "slot": "participle.present",
+        "surface": "seeing",
+        "introducedAt": 14,
+        "reason": "rule:verb.participle.present"
+      },
+      {
+        "lexeme": "verb:read",
+        "slot": "participle.present",
+        "surface": "reading",
+        "introducedAt": 14,
+        "reason": "rule:verb.participle.present"
+      },
+      {
+        "lexeme": "verb:write",
+        "slot": "participle.present",
+        "surface": "writing",
+        "introducedAt": 14,
+        "reason": "rule:verb.participle.present"
+      },
+      {
+        "lexeme": "verb:understand",
+        "slot": "participle.present",
+        "surface": "understanding",
+        "introducedAt": 14,
+        "reason": "rule:verb.participle.present"
+      },
+      {
+        "lexeme": "verb:wash",
+        "slot": "present.singular.third",
+        "surface": "washes",
+        "introducedAt": 14,
+        "reason": "rule:verb.present.singular.third"
+      },
+      {
+        "lexeme": "verb:wash",
+        "slot": "participle.present",
+        "surface": "washing",
+        "introducedAt": 14,
+        "reason": "rule:verb.participle.present"
+      },
+      {
+        "lexeme": "verb:clean",
+        "slot": "present.singular.third",
+        "surface": "cleans",
+        "introducedAt": 14,
+        "reason": "rule:verb.present.singular.third"
+      },
+      {
+        "lexeme": "verb:clean",
+        "slot": "participle.present",
+        "surface": "cleaning",
+        "introducedAt": 14,
+        "reason": "rule:verb.participle.present"
+      },
+      {
+        "lexeme": "verb:cook",
+        "slot": "present.singular.third",
+        "surface": "cooks",
+        "introducedAt": 14,
+        "reason": "rule:verb.present.singular.third"
+      },
+      {
+        "lexeme": "verb:cook",
+        "slot": "participle.present",
+        "surface": "cooking",
+        "introducedAt": 14,
+        "reason": "rule:verb.participle.present"
+      },
+      {
+        "lexeme": "verb:run",
+        "slot": "present.singular.third",
+        "surface": "runs",
+        "introducedAt": 14,
+        "reason": "rule:verb.present.singular.third"
+      },
+      {
+        "lexeme": "verb:run",
+        "slot": "participle.present",
+        "surface": "running",
+        "introducedAt": 14,
+        "reason": "rule:verb.participle.present"
+      },
+      {
+        "lexeme": "verb:walk",
+        "slot": "present.singular.third",
+        "surface": "walks",
+        "introducedAt": 14,
+        "reason": "rule:verb.present.singular.third"
+      },
+      {
+        "lexeme": "verb:walk",
+        "slot": "participle.present",
+        "surface": "walking",
+        "introducedAt": 14,
+        "reason": "rule:verb.participle.present"
+      },
+      {
+        "lexeme": "verb:swim",
+        "slot": "present.singular.third",
+        "surface": "swims",
+        "introducedAt": 14,
+        "reason": "rule:verb.present.singular.third"
+      },
+      {
+        "lexeme": "verb:swim",
+        "slot": "participle.present",
+        "surface": "swimming",
+        "introducedAt": 14,
+        "reason": "rule:verb.participle.present"
+      },
+      {
+        "lexeme": "verb:sleep",
+        "slot": "present.singular.third",
+        "surface": "sleeps",
+        "introducedAt": 14,
+        "reason": "rule:verb.present.singular.third"
+      },
+      {
+        "lexeme": "verb:sleep",
+        "slot": "participle.present",
+        "surface": "sleeping",
+        "introducedAt": 14,
+        "reason": "rule:verb.participle.present"
+      },
+      {
+        "lexeme": "verb:carry",
+        "slot": "present.singular.third",
+        "surface": "carries",
+        "introducedAt": 14,
+        "reason": "rule:verb.present.singular.third"
+      },
+      {
+        "lexeme": "verb:carry",
+        "slot": "participle.present",
+        "surface": "carrying",
+        "introducedAt": 14,
+        "reason": "rule:verb.participle.present"
+      },
+      {
+        "lexeme": "verb:look",
+        "slot": "present.singular.third",
+        "surface": "looks",
+        "introducedAt": 14,
+        "reason": "rule:verb.present.singular.third"
+      },
+      {
+        "lexeme": "verb:look",
+        "slot": "participle.present",
+        "surface": "looking",
+        "introducedAt": 14,
+        "reason": "rule:verb.participle.present"
+      },
+      {
+        "lexeme": "noun:bed",
+        "slot": "plural",
+        "surface": "beds",
+        "introducedAt": 14,
+        "reason": "rule:noun.plural"
+      },
+      {
+        "lexeme": "questionWord:what",
+        "slot": "base",
+        "surface": "what",
+        "introducedAt": 15,
+        "reason": "new-word"
+      },
+      {
+        "lexeme": "questionWord:who",
+        "slot": "base",
+        "surface": "who",
+        "introducedAt": 15,
+        "reason": "new-word"
+      },
+      {
+        "lexeme": "questionWord:when",
+        "slot": "base",
+        "surface": "when",
+        "introducedAt": 15,
+        "reason": "new-word"
+      },
+      {
+        "lexeme": "questionWord:why",
+        "slot": "base",
+        "surface": "why",
+        "introducedAt": 15,
+        "reason": "new-word"
+      },
+      {
+        "lexeme": "questionWord:how",
+        "slot": "base",
+        "surface": "how",
+        "introducedAt": 15,
+        "reason": "new-word"
+      },
+      {
+        "lexeme": "questionWord:which",
+        "slot": "base",
+        "surface": "which",
+        "introducedAt": 15,
+        "reason": "new-word"
+      },
+      {
+        "lexeme": "questionWord:whose",
+        "slot": "base",
+        "surface": "whose",
+        "introducedAt": 15,
+        "reason": "new-word"
+      },
+      {
+        "lexeme": "conjunction:because",
+        "slot": "base",
+        "surface": "because",
+        "introducedAt": 15,
+        "reason": "new-word"
+      },
+      {
+        "lexeme": "noun:name",
+        "slot": "singular",
+        "surface": "name",
+        "introducedAt": 15,
+        "reason": "new-word"
+      },
+      {
+        "lexeme": "noun:colour",
+        "slot": "singular",
+        "surface": "colour",
+        "introducedAt": 15,
+        "reason": "new-word"
+      },
+      {
+        "lexeme": "noun:name",
+        "slot": "plural",
+        "surface": "names",
+        "introducedAt": 15,
+        "reason": "rule:noun.plural"
+      },
+      {
+        "lexeme": "noun:colour",
+        "slot": "plural",
+        "surface": "colours",
+        "introducedAt": 15,
+        "reason": "rule:noun.plural"
+      },
+      {
+        "lexeme": "contraction:what's",
+        "slot": "what is",
+        "surface": "what's",
+        "introducedAt": 15,
+        "reason": "contraction"
+      },
+      {
+        "lexeme": "contraction:where's",
+        "slot": "where is",
+        "surface": "where's",
+        "introducedAt": 15,
+        "reason": "contraction"
+      },
+      {
+        "lexeme": "contraction:who's",
+        "slot": "who is",
+        "surface": "who's",
+        "introducedAt": 15,
+        "reason": "contraction"
+      },
+      {
+        "lexeme": "quantifier:some",
+        "slot": "base",
+        "surface": "some",
+        "introducedAt": 16,
+        "reason": "new-word"
+      },
+      {
+        "lexeme": "quantifier:any",
+        "slot": "base",
+        "surface": "any",
+        "introducedAt": 16,
+        "reason": "new-word"
+      },
+      {
+        "lexeme": "preposition:of",
+        "slot": "base",
+        "surface": "of",
+        "introducedAt": 16,
+        "reason": "new-word"
+      },
+      {
+        "lexeme": "noun:water",
+        "slot": "singular",
+        "surface": "water",
+        "introducedAt": 16,
+        "reason": "new-word"
+      },
+      {
+        "lexeme": "noun:milk",
+        "slot": "singular",
+        "surface": "milk",
+        "introducedAt": 16,
+        "reason": "new-word"
+      },
+      {
+        "lexeme": "noun:food",
+        "slot": "singular",
+        "surface": "food",
+        "introducedAt": 16,
+        "reason": "new-word"
+      },
+      {
+        "lexeme": "noun:table",
+        "slot": "singular",
+        "surface": "table",
+        "introducedAt": 16,
+        "reason": "new-word"
+      },
+      {
+        "lexeme": "noun:chair",
+        "slot": "singular",
+        "surface": "chair",
+        "introducedAt": 16,
+        "reason": "new-word"
+      },
+      {
+        "lexeme": "noun:cup",
+        "slot": "singular",
+        "surface": "cup",
+        "introducedAt": 16,
+        "reason": "new-word"
+      },
+      {
+        "lexeme": "noun:bread",
+        "slot": "singular",
+        "surface": "bread",
+        "introducedAt": 16,
+        "reason": "new-word"
+      },
+      {
+        "lexeme": "noun:table",
+        "slot": "plural",
+        "surface": "tables",
+        "introducedAt": 16,
+        "reason": "rule:noun.plural"
+      },
+      {
+        "lexeme": "noun:chair",
+        "slot": "plural",
+        "surface": "chairs",
+        "introducedAt": 16,
+        "reason": "rule:noun.plural"
+      },
+      {
+        "lexeme": "noun:cup",
+        "slot": "plural",
+        "surface": "cups",
+        "introducedAt": 16,
+        "reason": "rule:noun.plural"
+      },
+      {
+        "lexeme": "contraction:there's",
+        "slot": "there is",
+        "surface": "there's",
+        "introducedAt": 16,
+        "reason": "contraction"
+      }
+    ],
+    "lexemes": [
+      {
+        "id": "pronoun:I",
+        "introducedAt": 1
+      },
+      {
+        "id": "pronoun:you",
+        "introducedAt": 1
+      },
+      {
+        "id": "pronoun:he",
+        "introducedAt": 1
+      },
+      {
+        "id": "pronoun:she",
+        "introducedAt": 1
+      },
+      {
+        "id": "pronoun:it",
+        "introducedAt": 1
+      },
+      {
+        "id": "pronoun:we",
+        "introducedAt": 1
+      },
+      {
+        "id": "pronoun:they",
+        "introducedAt": 1
+      },
+      {
+        "id": "verbBe:be",
+        "introducedAt": 1
+      },
+      {
+        "id": "adjective:big",
+        "introducedAt": 1
+      },
+      {
+        "id": "adjective:small",
+        "introducedAt": 1
+      },
+      {
+        "id": "interjection:yes",
+        "introducedAt": 2
+      },
+      {
+        "id": "interjection:no",
+        "introducedAt": 2
+      },
+      {
+        "id": "adverb:not",
+        "introducedAt": 2
+      },
+      {
+        "id": "adjective:good",
+        "introducedAt": 2
+      },
+      {
+        "id": "adjective:bad",
+        "introducedAt": 2
+      },
+      {
+        "id": "adjective:ready",
+        "introducedAt": 2
+      },
+      {
+        "id": "adjective:happy",
+        "introducedAt": 2
+      },
+      {
+        "id": "adjective:red",
+        "introducedAt": 2
+      },
+      {
+        "id": "adjective:blue",
+        "introducedAt": 2
+      },
+      {
+        "id": "adjective:green",
+        "introducedAt": 2
+      },
+      {
+        "id": "adjective:nice",
+        "introducedAt": 2
+      },
+      {
+        "id": "adjective:tired",
+        "introducedAt": 3
+      },
+      {
+        "id": "adjective:busy",
+        "introducedAt": 3
+      },
+      {
+        "id": "adjective:hungry",
+        "introducedAt": 3
+      },
+      {
+        "id": "adjective:angry",
+        "introducedAt": 3
+      },
+      {
+        "id": "adjective:kind",
+        "introducedAt": 3
+      },
+      {
+        "id": "adjective:sad",
+        "introducedAt": 3
+      },
+      {
+        "id": "article:a",
+        "introducedAt": 4
+      },
+      {
+        "id": "article:an",
+        "introducedAt": 4
+      },
+      {
+        "id": "article:the",
+        "introducedAt": 4
+      },
+      {
+        "id": "noun:book",
+        "introducedAt": 4
+      },
+      {
+        "id": "noun:apple",
+        "introducedAt": 4
+      },
+      {
+        "id": "noun:friend",
+        "introducedAt": 4
+      },
+      {
+        "id": "noun:teacher",
+        "introducedAt": 4
+      },
+      {
+        "id": "noun:child",
+        "introducedAt": 4
+      },
+      {
+        "id": "noun:person",
+        "introducedAt": 4
+      },
+      {
+        "id": "noun:room",
+        "introducedAt": 4
+      },
+      {
+        "id": "interjection:please",
+        "introducedAt": 4
+      },
+      {
+        "id": "adjective:yellow",
+        "introducedAt": 4
+      },
+      {
+        "id": "noun:bag",
+        "introducedAt": 5
+      },
+      {
+        "id": "noun:key",
+        "introducedAt": 5
+      },
+      {
+        "id": "noun:box",
+        "introducedAt": 5
+      },
+      {
+        "id": "noun:watch",
+        "introducedAt": 5
+      },
+      {
+        "id": "noun:bus",
+        "introducedAt": 5
+      },
+      {
+        "id": "noun:battery",
+        "introducedAt": 5
+      },
+      {
+        "id": "noun:shelf",
+        "introducedAt": 5
+      },
+      {
+        "id": "noun:knife",
+        "introducedAt": 5
+      },
+      {
+        "id": "adjective:old",
+        "introducedAt": 5
+      },
+      {
+        "id": "adjective:new",
+        "introducedAt": 5
+      },
+      {
+        "id": "adjective:brown",
+        "introducedAt": 5
+      },
+      {
+        "id": "noun:man",
+        "introducedAt": 6
+      },
+      {
+        "id": "noun:woman",
+        "introducedAt": 6
+      },
+      {
+        "id": "noun:mouse",
+        "introducedAt": 6
+      },
+      {
+        "id": "noun:fish",
+        "introducedAt": 6
+      },
+      {
+        "id": "noun:sheep",
+        "introducedAt": 6
+      },
+      {
+        "id": "noun:clothes",
+        "introducedAt": 6
+      },
+      {
+        "id": "adjective:pink",
+        "introducedAt": 6
+      },
+      {
+        "id": "demonstrative:this",
+        "introducedAt": 7
+      },
+      {
+        "id": "demonstrative:that",
+        "introducedAt": 7
+      },
+      {
+        "id": "adjective:hot",
+        "introducedAt": 7
+      },
+      {
+        "id": "adjective:cold",
+        "introducedAt": 7
+      },
+      {
+        "id": "adjective:black",
+        "introducedAt": 7
+      },
+      {
+        "id": "adjective:white",
+        "introducedAt": 7
+      },
+      {
+        "id": "adjective:orange",
+        "introducedAt": 7
+      },
+      {
+        "id": "interjection:bye",
+        "introducedAt": 7
+      },
+      {
+        "id": "interjection:hello",
+        "introducedAt": 7
+      },
+      {
+        "id": "noun:mother",
+        "introducedAt": 8
+      },
+      {
+        "id": "noun:father",
+        "introducedAt": 8
+      },
+      {
+        "id": "noun:brother",
+        "introducedAt": 8
+      },
+      {
+        "id": "noun:sister",
+        "introducedAt": 8
+      },
+      {
+        "id": "noun:window",
+        "introducedAt": 8
+      },
+      {
+        "id": "numeral:zero",
+        "introducedAt": 9
+      },
+      {
+        "id": "numeral:one",
+        "introducedAt": 9
+      },
+      {
+        "id": "numeral:two",
+        "introducedAt": 9
+      },
+      {
+        "id": "numeral:three",
+        "introducedAt": 9
+      },
+      {
+        "id": "numeral:four",
+        "introducedAt": 9
+      },
+      {
+        "id": "numeral:five",
+        "introducedAt": 9
+      },
+      {
+        "id": "numeral:six",
+        "introducedAt": 9
+      },
+      {
+        "id": "numeral:seven",
+        "introducedAt": 9
+      },
+      {
+        "id": "numeral:eight",
+        "introducedAt": 9
+      },
+      {
+        "id": "numeral:nine",
+        "introducedAt": 9
+      },
+      {
+        "id": "numeral:ten",
+        "introducedAt": 9
+      },
+      {
+        "id": "conjunction:and",
+        "introducedAt": 10
+      },
+      {
+        "id": "conjunction:but",
+        "introducedAt": 10
+      },
+      {
+        "id": "conjunction:or",
+        "introducedAt": 10
+      },
+      {
+        "id": "conjunction:so",
+        "introducedAt": 10
+      },
+      {
+        "id": "adverb:very",
+        "introducedAt": 10
+      },
+      {
+        "id": "adverb:really",
+        "introducedAt": 10
+      },
+      {
+        "id": "adverb:also",
+        "introducedAt": 10
+      },
+      {
+        "id": "adverb:too",
+        "introducedAt": 10
+      },
+      {
+        "id": "interjection:thanks",
+        "introducedAt": 10
+      },
+      {
+        "id": "interjection:okay",
+        "introducedAt": 10
+      },
+      {
+        "id": "fixedAdverb:today",
+        "introducedAt": 10
+      },
+      {
+        "id": "questionWord:where",
+        "introducedAt": 11
+      },
+      {
+        "id": "preposition:in",
+        "introducedAt": 11
+      },
+      {
+        "id": "preposition:on",
+        "introducedAt": 11
+      },
+      {
+        "id": "preposition:under",
+        "introducedAt": 11
+      },
+      {
+        "id": "preposition:near",
+        "introducedAt": 11
+      },
+      {
+        "id": "preposition:at",
+        "introducedAt": 11
+      },
+      {
+        "id": "noun:home",
+        "introducedAt": 11
+      },
+      {
+        "id": "noun:school",
+        "introducedAt": 11
+      },
+      {
+        "id": "fixedAdverb:here",
+        "introducedAt": 11
+      },
+      {
+        "id": "fixedAdverb:there",
+        "introducedAt": 11
+      },
+      {
+        "id": "preposition:from",
+        "introducedAt": 11
+      },
+      {
+        "id": "verb:like",
+        "introducedAt": 12
+      },
+      {
+        "id": "verb:want",
+        "introducedAt": 12
+      },
+      {
+        "id": "verb:need",
+        "introducedAt": 12
+      },
+      {
+        "id": "verb:live",
+        "introducedAt": 12
+      },
+      {
+        "id": "verb:work",
+        "introducedAt": 12
+      },
+      {
+        "id": "verb:play",
+        "introducedAt": 12
+      },
+      {
+        "id": "verb:eat",
+        "introducedAt": 12
+      },
+      {
+        "id": "verb:drink",
+        "introducedAt": 12
+      },
+      {
+        "id": "verb:go",
+        "introducedAt": 12
+      },
+      {
+        "id": "verb:come",
+        "introducedAt": 12
+      },
+      {
+        "id": "adverb:always",
+        "introducedAt": 12
+      },
+      {
+        "id": "adverb:sometimes",
+        "introducedAt": 12
+      },
+      {
+        "id": "adverb:home",
+        "introducedAt": 12
+      },
+      {
+        "id": "verb:do",
+        "introducedAt": 13
+      },
+      {
+        "id": "verb:know",
+        "introducedAt": 13
+      },
+      {
+        "id": "verb:think",
+        "introducedAt": 13
+      },
+      {
+        "id": "verb:see",
+        "introducedAt": 13
+      },
+      {
+        "id": "verb:read",
+        "introducedAt": 13
+      },
+      {
+        "id": "verb:write",
+        "introducedAt": 13
+      },
+      {
+        "id": "verb:understand",
+        "introducedAt": 13
+      },
+      {
+        "id": "noun:English",
+        "introducedAt": 13
+      },
+      {
+        "id": "noun:word",
+        "introducedAt": 13
+      },
+      {
+        "id": "fixedAdverb:now",
+        "introducedAt": 14
+      },
+      {
+        "id": "verb:wash",
+        "introducedAt": 14
+      },
+      {
+        "id": "verb:clean",
+        "introducedAt": 14
+      },
+      {
+        "id": "verb:cook",
+        "introducedAt": 14
+      },
+      {
+        "id": "verb:run",
+        "introducedAt": 14
+      },
+      {
+        "id": "verb:walk",
+        "introducedAt": 14
+      },
+      {
+        "id": "verb:swim",
+        "introducedAt": 14
+      },
+      {
+        "id": "verb:sleep",
+        "introducedAt": 14
+      },
+      {
+        "id": "verb:carry",
+        "introducedAt": 14
+      },
+      {
+        "id": "verb:look",
+        "introducedAt": 14
+      },
+      {
+        "id": "noun:bed",
+        "introducedAt": 14
+      },
+      {
+        "id": "questionWord:what",
+        "introducedAt": 15
+      },
+      {
+        "id": "questionWord:who",
+        "introducedAt": 15
+      },
+      {
+        "id": "questionWord:when",
+        "introducedAt": 15
+      },
+      {
+        "id": "questionWord:why",
+        "introducedAt": 15
+      },
+      {
+        "id": "questionWord:how",
+        "introducedAt": 15
+      },
+      {
+        "id": "questionWord:which",
+        "introducedAt": 15
+      },
+      {
+        "id": "questionWord:whose",
+        "introducedAt": 15
+      },
+      {
+        "id": "conjunction:because",
+        "introducedAt": 15
+      },
+      {
+        "id": "noun:name",
+        "introducedAt": 15
+      },
+      {
+        "id": "noun:colour",
+        "introducedAt": 15
+      },
+      {
+        "id": "quantifier:some",
+        "introducedAt": 16
+      },
+      {
+        "id": "quantifier:any",
+        "introducedAt": 16
+      },
+      {
+        "id": "preposition:of",
+        "introducedAt": 16
+      },
+      {
+        "id": "noun:water",
+        "introducedAt": 16
+      },
+      {
+        "id": "noun:milk",
+        "introducedAt": 16
+      },
+      {
+        "id": "noun:food",
+        "introducedAt": 16
+      },
+      {
+        "id": "noun:table",
+        "introducedAt": 16
+      },
+      {
+        "id": "noun:chair",
+        "introducedAt": 16
+      },
+      {
+        "id": "noun:cup",
+        "introducedAt": 16
+      },
+      {
+        "id": "noun:bread",
+        "introducedAt": 16
+      }
+    ]
+  },
+  "fixedExpressions": []
+}

@@ -1,0 +1,61 @@
+{
+  "generatedAt": "2026-11-02T10:19:34.021Z",
+  "lesson": 4,
+  "slug": "4-indefinite-article",
+  "path": [
+    "course",
+    "indefinite-article"
+  ],
+  "sourceFile": "content/pages/1-course/4-indefinite-article/en.md",
+  "grammarIntroductions": {
+    "be.present.statement": 1,
+    "be.present.question": 2,
+    "be.present.negative": 2,
+    "answer.be": 2,
+    "be.present.contraction": 3,
+    "article.indefinite": 4,
+    "noun.singular": 4,
+    "adjective.beforeNoun": 4
+  },
+  "sentenceCount": 74,
+  "knowledge": {
+    "added": {
+      "grammar": [
+        "article.indefinite",
+        "noun.singular",
+        "adjective.beforeNoun"
+      ],
+      "morphology": [
+        "article.indefinite",
+        "noun.singular"
+      ]
+    },
+    "cumulative": {
+      "grammar": [
+        "be.present.statement",
+        "be.present.question",
+        "be.present.negative",
+        "answer.be",
+        "be.present.contraction",
+        "article.indefinite",
+        "noun.singular",
+        "adjective.beforeNoun"
+      ],
+      "morphology": [
+        "verbBe.base",
+        "verbBe.present.singular.first",
+        "verbBe.present.singular.second",
+        "verbBe.present.singular.third",
+        "verbBe.present.plural",
+        "pronoun.subject",
+        "adjective.base",
+        "interjection.base",
+        "adverb.base",
+        "contraction.short",
+        "contraction.full",
+        "article.indefinite",
+        "noun.singular"
+      ]
+    }
+  }
+}

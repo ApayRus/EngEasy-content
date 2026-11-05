@@ -1,8 +1,25 @@
 ---
 name: modal verb
 forms:
-  - id: modal
-    name: modal form
-  - id: past
-    name: past form
+  - id: base
+    name: base form
+  - id: negative
+    name: negative form
 ---
+
+# 24
+
+can | cannot
+could |
+
+# 25
+
+will |
+would |
+
+# 26
+
+should |
+must |
+may |
+might |

@@ -1,0 +1,41 @@
+{
+  "sourceFile": "plan.json",
+  "sha256": "a98c2932c04c7e97df86ea13223c4e334a358939cbaaea1dbb7908b8b6544ff7",
+  "dictionarySha256": "d58050459170038aabe6f4b1eb9c5d67d7899dfca74a0821ef30e72d9f420b56",
+  "lesson": 3,
+  "id": "be-contractions",
+  "title": "I'm / you're / isn't / aren't",
+  "knowledge": {
+    "before": {
+      "grammar": [
+        "be",
+        "be-questions"
+      ],
+      "morphology": []
+    },
+    "added": {
+      "grammar": [],
+      "morphology": [
+        "be-contractions"
+      ]
+    },
+    "cumulative": {
+      "grammar": [
+        "be",
+        "be-questions"
+      ],
+      "morphology": [
+        "be-contractions"
+      ]
+    }
+  },
+  "introductions": {
+    "grammar": {
+      "be": 1,
+      "be-questions": 2
+    },
+    "morphology": {
+      "be-contractions": 3
+    }
+  }
+}

@@ -1,5 +1,5 @@
 ---
-title: "Музей (s01e39)"
+title: "Музей"
 description: "Семья идет в музей."
 mediaLink: "https://archive.org/download/peppa-pig-all-episodes/s01e39-the-museum.mp4"
 ---

@@ -1,0 +1,287 @@
+# 1
+big
+small
+I | me | my
+you | you | your
+he | him | his
+she | her | her
+it | it | its
+we | us | our
+they | them | their
+be | am | are | is | are
+
+# 2
+good
+bad
+ready
+happy
+red
+blue
+green
+nice
+not
+yes
+no
+
+# 3
+tired
+busy
+hungry
+angry
+kind
+sad
+I'm | I am
+you're | you are
+he's | he is / he has
+she's | she is / she has
+it's | it is / it has
+we're | we are
+they're | they are
+isn't | is not
+aren't | are not
+
+# 4
+yellow
+a
+an
+the
+please
+book | books
+apple | apples
+friend | friends
+teacher | teachers
+child | children
+person | people
+room | rooms
+
+# 5
+old
+new
+brown
+bag | bags
+key | keys
+box | boxes
+watch | watches
+bus | buses
+battery | batteries
+shelf | shelves
+knife | knives
+
+# 6
+pink
+man | men
+woman | women
+mouse | mice
+fish | fish
+sheep | sheep
+clothes
+
+# 7
+hot
+cold
+black
+white
+orange
+that's | that is
+this | these
+that | those
+bye
+hello
+
+# 8
+mother | mothers
+father | fathers
+brother | brothers
+sister | sisters
+window | windows
+
+# 9
+zero
+one
+two
+three
+four
+five
+six
+seven
+eight
+nine
+ten
+
+# 10
+very
+really
+also
+too
+and
+but
+or
+so
+today
+thanks
+okay
+
+# 11
+here
+there
+home | homes
+school | schools
+in
+on
+under
+near
+at
+from
+where
+
+# 12
+always
+sometimes
+home
+like | likes | liking
+want | wants | wanting
+need | needs | needing
+live | lives | living
+work | works | working
+play | plays | playing
+eat | eats | eating
+drink | drinks | drinking
+go | goes | going
+come | comes | coming
+
+# 13
+don't | do not
+doesn't | does not
+English
+word | words
+do | does | doing
+know | knows | knowing
+think | thinks | thinking
+see | sees | seeing
+read | reads | reading
+write | writes | writing
+understand | understands | understanding
+
+# 14
+now
+bed | beds
+wash | washes | washing
+clean | cleans | cleaning
+cook | cooks | cooking
+run | runs | running
+walk | walks | walking
+swim | swims | swimming
+sleep | sleeps | sleeping
+carry | carries | carrying
+look | looks | looking
+
+# 15
+because
+what's | what is
+where's | where is
+who's | who is
+name | names
+colour | colours
+what
+who
+when
+why
+how
+which
+whose
+
+# 16
+there's | there is
+water
+milk
+food
+table | tables
+chair | chairs
+cup | cups
+bread
+of
+some | someone | somebody | something | somewhere
+any | anyone | anybody | anything | anywhere
+there
+
+# 17
+own
+else
+thing | things
+body | bodies
+life | lives
+world | worlds
+no one
+every | everyone | everybody | everything | everywhere
+each
+both
+no | nobody | nothing | nowhere
+
+# 18
+with
+for
+help | helps | helping
+
+# 19
+car | cars
+dog | dogs
+cat | cats
+phone | phones
+computer | computers
+jacket | jackets
+time | times
+money
+have | has | having
+get | gets | getting
+
+# 20
+I've | I have
+you've | you have
+we've | we have
+they've | they have
+haven't | have not
+hasn't | has not
+family | families
+idea | ideas
+tea
+bike | bikes
+picture | pictures
+toy | toys
+have got
+has got
+have I got
+have you got
+have we got
+have they got
+has he got
+has she got
+has it got
+have not got
+has not got
+
+# 21
+out
+up
+down
+let's | let us
+to
+open | opens | opening
+close | closes | closing
+wait | waits | waiting
+give | gives | giving
+put | puts | putting
+sit | sits | sitting
+let | lets | letting
+
+# 22
+again
+together
+message | messages
+question | questions
+answer | answers
+about
+ask | asks | asking
+try | tries | trying
+talk | talks | talking
+listen | listens | listening
+hope | hopes | hoping

@@ -1,13 +1,8 @@
-I'm Peppa Pig.
-This is my little brother, George.
-This is Mommy Pig.
-And this is Daddy Pig.
-Peppa Pig.
-Today Peppa and her family
-are driving out to the countryside.
-Daddy, what will we see in the countryside?
+Nature Trail
+Today Peppa and her family are driving out to the countryside.
+Daddy, what will we see in the countryside
 We'll see birds and trees and flowers and bees.
-Dine saw.
+Dinesaur.
 No, George.
 I don't think we'll see any dinosaurs.
 This is the start of the nature trail.
@@ -18,7 +13,8 @@ As if I would.
 Daddy, how do we know which way to go?
 Easy.
 The map says there should be a sign
-showing the start of the nature trail here.
+showing the start of the nature trail 
+here.
 Well done, Daddy Pig.
 Oh, dear.
 Daddy Pig has forgotten the picnic.
@@ -30,7 +26,7 @@ I'll look really hard, and I still won't see anything.
 Oh! What's that?
 Peppa has found some footprints.
 Whose footprints are these?
-Dine saw!
+Dinesaur!
 Oh, George.
 They're not dinosaur footprints.
 Let's follow the footprints and see who made them.
@@ -80,19 +76,19 @@ Uh, yes.
 How are we going to find our little car?
 George has found more footprints.
 Ooh, what big footprints!
-Dine saw.
+Dinesaur
 Very interesting.
 What?
 Has George found some real dinosaur footprints?
 No.
-There are our footprints.
+There is are our footprints.
 And if we follow our footprints,
 we'll find the way back to our car.
 And our picnic.
 Hooray!
 Nothing can stop us finding our car now.
 We're home and dry.
-Oh, I wasn't expecting that.
+I wasn't expecting that.
 Luckily, I remembered the umbrella.
 The rain is washing the footprints away.
 How are we going to find the car now?
@@ -103,7 +99,8 @@ Sorry, Mrs. Duck.
 We haven't got a picnic this time.
 We can't find it.
 I know!
-Mrs. Duck, can you help us find our picnic, please?
+Mrs. Duck, 
+can you help us find our picnic, please?
 We're here!
 Hooray!
 Thank you, Mrs. Duck.
@@ -113,6 +110,3 @@ And the ducks love picnics.
 And the little birds love picnics.
 And the ants love picnics.
 Everybody loves picnics.
-Peppa Pig
-Peppa Pig
-Peppa Pig

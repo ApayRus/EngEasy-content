@@ -1,0 +1,2443 @@
+{
+  "date": "2026-11-01",
+  "lessons": [
+    "1-to-be",
+    "2-to-be-contracted",
+    "3-to-be-question",
+    "4-to-be-negative",
+    "5-to-be-negative-question",
+    "6-a-an",
+    "7-this-that",
+    "8-these-those",
+    "9-the",
+    "10-possessives",
+    "11-have-has",
+    "12-location",
+    "13-there-is",
+    "14-where",
+    "15-noun-links",
+    "16-what",
+    "17-comparison",
+    "18-numbers"
+  ],
+  "files": [
+    {
+      "source": "content/pages/1-course/1-to-be/en-transl.md",
+      "archive": "lessons/1-to-be/en-transl.md",
+      "bytes": 1035,
+      "sha256": "98f860436f971ef68ef5ce2964b3ad5b12941b7e9e38ea7569cf17aff15de00d"
+    },
+    {
+      "source": "content/pages/1-course/1-to-be/en.md",
+      "archive": "lessons/1-to-be/en.md",
+      "bytes": 833,
+      "sha256": "e6a9d42560fe18c1c5785def2501fcfe0f55b33bdbf420e579b1e8c95b54211c"
+    },
+    {
+      "source": "content/pages/1-course/1-to-be/ru-transl.md",
+      "archive": "lessons/1-to-be/ru-transl.md",
+      "bytes": 1176,
+      "sha256": "31ca8c26b8000ffafae675e8f7fd175f67084648f410b03cc376b8d18f184438"
+    },
+    {
+      "source": "content/pages/1-course/1-to-be/ru.md",
+      "archive": "lessons/1-to-be/ru.md",
+      "bytes": 1350,
+      "sha256": "04004d48e0dc6ab1a45faed38d7b2c39da739da59dd6bc7f950eb731161a4dc6"
+    },
+    {
+      "source": "content/pages/1-course/2-to-be-contracted/en-transl.md",
+      "archive": "lessons/2-to-be-contracted/en-transl.md",
+      "bytes": 865,
+      "sha256": "1fceffba98e9196f1c18a34c6ea5275156d803aa799c02bc7cf8e1b2d25c66ef"
+    },
+    {
+      "source": "content/pages/1-course/2-to-be-contracted/en.md",
+      "archive": "lessons/2-to-be-contracted/en.md",
+      "bytes": 737,
+      "sha256": "94d015f0bbe3636b5b3ee73344f0e784bed9fad05b5298347efd040b4db0af57"
+    },
+    {
+      "source": "content/pages/1-course/2-to-be-contracted/ru-transl.md",
+      "archive": "lessons/2-to-be-contracted/ru-transl.md",
+      "bytes": 1054,
+      "sha256": "3b131cef83d6871b6796742e1133291fac5db7afd97ddec8c9f67fa5b68cc7ae"
+    },
+    {
+      "source": "content/pages/1-course/2-to-be-contracted/ru.md",
+      "archive": "lessons/2-to-be-contracted/ru.md",
+      "bytes": 1357,
+      "sha256": "3db07a2ca1864befee8ca096970aabe6a6f7a8dd055339104a9b813eb526a3ce"
+    },
+    {
+      "source": "content/pages/1-course/3-to-be-question/en-transl.md",
+      "archive": "lessons/3-to-be-question/en-transl.md",
+      "bytes": 1942,
+      "sha256": "a6b60e0532a88fd72ed65d946d00f5b48854922fa4b4d296bcd0e220a97d5f58"
+    },
+    {
+      "source": "content/pages/1-course/3-to-be-question/en.md",
+      "archive": "lessons/3-to-be-question/en.md",
+      "bytes": 1527,
+      "sha256": "07f1708caa8879db14d5364a611922e814bd5e6146a4366a310b7d86226a896d"
+    },
+    {
+      "source": "content/pages/1-course/3-to-be-question/ru-transl.md",
+      "archive": "lessons/3-to-be-question/ru-transl.md",
+      "bytes": 2497,
+      "sha256": "8d9e36fa3ecc84d8bec14b53b6f3307fc28aa8365f364b833ee310dd15bb6f21"
+    },
+    {
+      "source": "content/pages/1-course/3-to-be-question/ru.md",
+      "archive": "lessons/3-to-be-question/ru.md",
+      "bytes": 2701,
+      "sha256": "fabd7f108b28bc857238f5b65c8be1a39ab88fb5d3051245b00c39bd4c627664"
+    },
+    {
+      "source": "content/pages/1-course/4-to-be-negative/en-transl.md",
+      "archive": "lessons/4-to-be-negative/en-transl.md",
+      "bytes": 2323,
+      "sha256": "d479ad935d868891ae453ff696c319463b756cdd7278c9e6cdc13d0ec2be9698"
+    },
+    {
+      "source": "content/pages/1-course/4-to-be-negative/en.md",
+      "archive": "lessons/4-to-be-negative/en.md",
+      "bytes": 1758,
+      "sha256": "bcdb4953e9c1d618de15d39c586324459a81b1df921e4f3f22bd493372be1736"
+    },
+    {
+      "source": "content/pages/1-course/4-to-be-negative/ru-transl.md",
+      "archive": "lessons/4-to-be-negative/ru-transl.md",
+      "bytes": 3030,
+      "sha256": "8f9cc08a2d2a3011806a0fe78aaac6b3e87f088050037a7d677063927a44fbae"
+    },
+    {
+      "source": "content/pages/1-course/4-to-be-negative/ru.md",
+      "archive": "lessons/4-to-be-negative/ru.md",
+      "bytes": 2782,
+      "sha256": "8c847bd6367bc9296b109fe9a2246a9bf5fbf26adc9cd164a4854f73c51fc686"
+    },
+    {
+      "source": "content/pages/1-course/5-to-be-negative-question/en-transl.md",
+      "archive": "lessons/5-to-be-negative-question/en-transl.md",
+      "bytes": 2390,
+      "sha256": "6d730de46f1a55c850aba4aaa13ee1288985f904d509364b5620be02529de300"
+    },
+    {
+      "source": "content/pages/1-course/5-to-be-negative-question/en.md",
+      "archive": "lessons/5-to-be-negative-question/en.md",
+      "bytes": 1830,
+      "sha256": "2550e37b1b3c224f50e0ac6b5c77112380b8a5eb59693c9fe9208dc87c2534cd"
+    },
+    {
+      "source": "content/pages/1-course/5-to-be-negative-question/ru-transl.md",
+      "archive": "lessons/5-to-be-negative-question/ru-transl.md",
+      "bytes": 3028,
+      "sha256": "876786248b65ca31e3209a83bc22221026046ec6818f9a742e63bd87399d347e"
+    },
+    {
+      "source": "content/pages/1-course/5-to-be-negative-question/ru.md",
+      "archive": "lessons/5-to-be-negative-question/ru.md",
+      "bytes": 3416,
+      "sha256": "0d1157b605f012f1afe9da2add9b8678ebbf01eb9a287a923276a995f75a1603"
+    },
+    {
+      "source": "content/pages/1-course/6-a-an/en-transl.md",
+      "archive": "lessons/6-a-an/en-transl.md",
+      "bytes": 2605,
+      "sha256": "00e71e50543d2baaf5fa692ac4a4a6db0af5efeb0708a32e296f6e20e2fc5a11"
+    },
+    {
+      "source": "content/pages/1-course/6-a-an/en.md",
+      "archive": "lessons/6-a-an/en.md",
+      "bytes": 1889,
+      "sha256": "08880685b51397caed40388f17ddc604d126de6cad3af134a15767c1c49d4227"
+    },
+    {
+      "source": "content/pages/1-course/6-a-an/ru-transl.md",
+      "archive": "lessons/6-a-an/ru-transl.md",
+      "bytes": 3263,
+      "sha256": "10e4445a13b377c8d27a0b823f3ddf6d2eba00e2fdeae52eaf75f8870984ac68"
+    },
+    {
+      "source": "content/pages/1-course/6-a-an/ru.md",
+      "archive": "lessons/6-a-an/ru.md",
+      "bytes": 2926,
+      "sha256": "7af6a2ba4d96c9f72534a34919f61f791542be0daf3d2e78ac74d1a2ef509cc1"
+    },
+    {
+      "source": "content/pages/1-course/7-this-that/en-transl.md",
+      "archive": "lessons/7-this-that/en-transl.md",
+      "bytes": 2943,
+      "sha256": "d840066a6e47d6a512c08cba5c351b52d591dacc61d4ff2b89dfaeb33e864544"
+    },
+    {
+      "source": "content/pages/1-course/7-this-that/en.md",
+      "archive": "lessons/7-this-that/en.md",
+      "bytes": 2230,
+      "sha256": "3f83eab098662516f95883f56ecd127f8b27768de9c345c27fbc52a108f90e27"
+    },
+    {
+      "source": "content/pages/1-course/7-this-that/ru-transl.md",
+      "archive": "lessons/7-this-that/ru-transl.md",
+      "bytes": 3772,
+      "sha256": "47ed4dee02588e853d6eb50f4326ab674078139e3bd382ff3c90a24aff2cca32"
+    },
+    {
+      "source": "content/pages/1-course/7-this-that/ru.md",
+      "archive": "lessons/7-this-that/ru.md",
+      "bytes": 3390,
+      "sha256": "3cdd887ed8a99ab9b4148afe4df69a0f62dc7acbee5056a3b986426ebef29f51"
+    },
+    {
+      "source": "content/pages/1-course/8-these-those/en-transl.md",
+      "archive": "lessons/8-these-those/en-transl.md",
+      "bytes": 3067,
+      "sha256": "4b5388179024e3f4b9373c89c531fcf29d67393ff300f85084adee8d0fd4248c"
+    },
+    {
+      "source": "content/pages/1-course/8-these-those/en.md",
+      "archive": "lessons/8-these-those/en.md",
+      "bytes": 2437,
+      "sha256": "bd9485db50348ad1d91e6912fa7f83c7e68828654754b05bbf727ff8cd4091e3"
+    },
+    {
+      "source": "content/pages/1-course/8-these-those/ru-transl.md",
+      "archive": "lessons/8-these-those/ru-transl.md",
+      "bytes": 3949,
+      "sha256": "b05818bc7e5aefa607c3189eb1ab131c26b8df7dd3a1db45765534ad3a073d3c"
+    },
+    {
+      "source": "content/pages/1-course/8-these-those/ru.md",
+      "archive": "lessons/8-these-those/ru.md",
+      "bytes": 3783,
+      "sha256": "b0d7c1062806eb1b1e6b7529a3829286bdabec93ee138075da8dd8065c114dc8"
+    },
+    {
+      "source": "content/pages/1-course/9-the/en-transl.md",
+      "archive": "lessons/9-the/en-transl.md",
+      "bytes": 2843,
+      "sha256": "87c29ab41a17731a0b31748f7f644fc701d8cc2c4719bd53164f4c91f1c867d5"
+    },
+    {
+      "source": "content/pages/1-course/9-the/en.md",
+      "archive": "lessons/9-the/en.md",
+      "bytes": 2180,
+      "sha256": "4be778b118f7386437a2cc05d6c4be10dd8028003707710ecf6221c601a6d486"
+    },
+    {
+      "source": "content/pages/1-course/9-the/ru-transl.md",
+      "archive": "lessons/9-the/ru-transl.md",
+      "bytes": 3640,
+      "sha256": "9bd028c3cb21a9e467d7c1dcf5e3f5c3fc9830dc8ef44ae1e5c8454920b7e081"
+    },
+    {
+      "source": "content/pages/1-course/9-the/ru.md",
+      "archive": "lessons/9-the/ru.md",
+      "bytes": 3276,
+      "sha256": "2620a49dc98643f9cab0192549fe90c4e0a7505b165f10ccbf031ac0f64977eb"
+    },
+    {
+      "source": "content/pages/1-course/10-possessives/en-transl.md",
+      "archive": "lessons/10-possessives/en-transl.md",
+      "bytes": 3060,
+      "sha256": "3766465881e17099c3ab05859bd17f389a4ea8324e4a95b86f13cfe0f8cbc471"
+    },
+    {
+      "source": "content/pages/1-course/10-possessives/en.md",
+      "archive": "lessons/10-possessives/en.md",
+      "bytes": 2326,
+      "sha256": "5bc41e773ddd6a4931484e2799f65e073a1056b306c0daa5e6284c1353979845"
+    },
+    {
+      "source": "content/pages/1-course/10-possessives/ru-transl.md",
+      "archive": "lessons/10-possessives/ru-transl.md",
+      "bytes": 3871,
+      "sha256": "61fa26e545c30054a6c2b6e9d1560d65d5ae140cc0c91bc8f821dc4d8f99cd35"
+    },
+    {
+      "source": "content/pages/1-course/10-possessives/ru.md",
+      "archive": "lessons/10-possessives/ru.md",
+      "bytes": 3465,
+      "sha256": "8366855d4cbd2d3a63ce99a5a484cc8d5d6f5ad3dc3fc3af4699773c4e32c30e"
+    },
+    {
+      "source": "content/pages/1-course/11-have-has/en-transl.md",
+      "archive": "lessons/11-have-has/en-transl.md",
+      "bytes": 3020,
+      "sha256": "b98178ca4277e21e8c2a225e0ad1ce86594c124811cff4b7ac918b91a5b0a1f4"
+    },
+    {
+      "source": "content/pages/1-course/11-have-has/en.md",
+      "archive": "lessons/11-have-has/en.md",
+      "bytes": 2319,
+      "sha256": "c34c06dae68a4c8d091326afe51eae8f19805d221d279a0d291eb5bbe63d3974"
+    },
+    {
+      "source": "content/pages/1-course/11-have-has/ru-transl.md",
+      "archive": "lessons/11-have-has/ru-transl.md",
+      "bytes": 3830,
+      "sha256": "b3ffd57bdfc44ae6b3d424720cce1a5ed28f5df7f8ff3d1d6765cb92279de6aa"
+    },
+    {
+      "source": "content/pages/1-course/11-have-has/ru.md",
+      "archive": "lessons/11-have-has/ru.md",
+      "bytes": 4436,
+      "sha256": "cecf2dc1e796fb7b9a1d9e01981e1d3c4e6cd40863fd133bd9b875ca54de8f31"
+    },
+    {
+      "source": "content/pages/1-course/12-location/en-transl.md",
+      "archive": "lessons/12-location/en-transl.md",
+      "bytes": 3736,
+      "sha256": "4e7e8cbd8872dffd05eeaba38b51f75434030c06972e6c4cbb044f529bc6b019"
+    },
+    {
+      "source": "content/pages/1-course/12-location/en.md",
+      "archive": "lessons/12-location/en.md",
+      "bytes": 2862,
+      "sha256": "c66e61e3778c6a61596fb872d0a204a7e7953bb8adb8f4c8f934b3bc6a1d72bc"
+    },
+    {
+      "source": "content/pages/1-course/12-location/ru-transl.md",
+      "archive": "lessons/12-location/ru-transl.md",
+      "bytes": 4794,
+      "sha256": "28a31d8c82e1507d2fa7e59bf6ee01eb0386dbbace2c45cbc1f6a07ad22879ba"
+    },
+    {
+      "source": "content/pages/1-course/12-location/ru.md",
+      "archive": "lessons/12-location/ru.md",
+      "bytes": 3995,
+      "sha256": "b735967778a9f2217e4f54307d99d092860582ca730b5764a89c7949d7047b8b"
+    },
+    {
+      "source": "content/pages/1-course/13-there-is/en-transl.md",
+      "archive": "lessons/13-there-is/en-transl.md",
+      "bytes": 4332,
+      "sha256": "bdd23d7d9b0b010951ebe5e4dbb013c1732f32e0985edf0747c37d4a2a644c56"
+    },
+    {
+      "source": "content/pages/1-course/13-there-is/en.md",
+      "archive": "lessons/13-there-is/en.md",
+      "bytes": 3338,
+      "sha256": "fb2d1db4fed89826bdb6e4657e647f46587aae3befc6d4164e87c6a45bc16496"
+    },
+    {
+      "source": "content/pages/1-course/13-there-is/ru-transl.md",
+      "archive": "lessons/13-there-is/ru-transl.md",
+      "bytes": 5713,
+      "sha256": "4860f91dbf53a1688246d88ae3cfc2848ae5fdda5e666d73cbbbf52dd52c42b8"
+    },
+    {
+      "source": "content/pages/1-course/13-there-is/ru.md",
+      "archive": "lessons/13-there-is/ru.md",
+      "bytes": 4662,
+      "sha256": "e8af1bc2b6b4d4e206d1ab7486eb37807ba48de52404da006fffd9d50bace9c6"
+    },
+    {
+      "source": "content/pages/1-course/14-where/en-transl.md",
+      "archive": "lessons/14-where/en-transl.md",
+      "bytes": 3125,
+      "sha256": "604b2e9249cb578fe58b62ca6fe0dd58727a54d2b7d038bc5a35219f4e778cd3"
+    },
+    {
+      "source": "content/pages/1-course/14-where/en.md",
+      "archive": "lessons/14-where/en.md",
+      "bytes": 2528,
+      "sha256": "f2f4ec02090fefa3155155e4937b3e98b205b3e9d8067d2db8c9d08d0c2edea3"
+    },
+    {
+      "source": "content/pages/1-course/14-where/ru-transl.md",
+      "archive": "lessons/14-where/ru-transl.md",
+      "bytes": 4034,
+      "sha256": "f08689d17390cb5e0b7eba5062531a6adcaaad7e9ff5f1c2dbba973023d5b076"
+    },
+    {
+      "source": "content/pages/1-course/14-where/ru.md",
+      "archive": "lessons/14-where/ru.md",
+      "bytes": 3135,
+      "sha256": "ea6156443574779c13f3ee6b2ce7092220a29af55b611d89976f5364b80729d2"
+    },
+    {
+      "source": "content/pages/1-course/15-noun-links/en-transl.md",
+      "archive": "lessons/15-noun-links/en-transl.md",
+      "bytes": 4108,
+      "sha256": "da8900ec33e528377c7b9fdc8d4a36df52e6c29b95780755c95b420b6a357fe1"
+    },
+    {
+      "source": "content/pages/1-course/15-noun-links/en.md",
+      "archive": "lessons/15-noun-links/en.md",
+      "bytes": 3153,
+      "sha256": "4d320b4dcec9cb043a332a0606e26cbeb50096d42c926e2f1bf7d491628fdae9"
+    },
+    {
+      "source": "content/pages/1-course/15-noun-links/ru-transl.md",
+      "archive": "lessons/15-noun-links/ru-transl.md",
+      "bytes": 5311,
+      "sha256": "e826bf668c84f1d2d2555f101821e8686a409eaec686401e2d094625dcd80913"
+    },
+    {
+      "source": "content/pages/1-course/15-noun-links/ru.md",
+      "archive": "lessons/15-noun-links/ru.md",
+      "bytes": 4974,
+      "sha256": "2c989f8cd8b669685b02a591348631803d7b1ab5dfac5329b28737929cb1468b"
+    },
+    {
+      "source": "content/pages/1-course/16-what/en-transl.md",
+      "archive": "lessons/16-what/en-transl.md",
+      "bytes": 3298,
+      "sha256": "a0d0777876ec3034504824e2c078d3ea8516d8bfcebbcfdf64cc77f0dc67a1b3"
+    },
+    {
+      "source": "content/pages/1-course/16-what/en.md",
+      "archive": "lessons/16-what/en.md",
+      "bytes": 2650,
+      "sha256": "83017192b6f63172aed459870061264bf699c812c2fe3e97c38417c8585c0617"
+    },
+    {
+      "source": "content/pages/1-course/16-what/ru-transl.md",
+      "archive": "lessons/16-what/ru-transl.md",
+      "bytes": 4278,
+      "sha256": "c8ca200a313331f3fa3e4a9eda6ee91987085467bb3304b8fd690ab7c73ccafd"
+    },
+    {
+      "source": "content/pages/1-course/16-what/ru.md",
+      "archive": "lessons/16-what/ru.md",
+      "bytes": 3640,
+      "sha256": "b2db0e56ec7e64f95f3b66184630186d8a46975a7228b06b8fedce0ddd03f9c7"
+    },
+    {
+      "source": "content/pages/1-course/17-comparison/en-transl.md",
+      "archive": "lessons/17-comparison/en-transl.md",
+      "bytes": 4777,
+      "sha256": "d0d654aa283ccd6d0e5573a1b4ff7e71af54fa07ef9f6d74e38ddbb4e7371084"
+    },
+    {
+      "source": "content/pages/1-course/17-comparison/en.md",
+      "archive": "lessons/17-comparison/en.md",
+      "bytes": 3643,
+      "sha256": "16ad83a2b40738f44b4169539eb62100b43d5ca5114606ed86fd4ad6cd76f7d8"
+    },
+    {
+      "source": "content/pages/1-course/17-comparison/ru-transl.md",
+      "archive": "lessons/17-comparison/ru-transl.md",
+      "bytes": 6271,
+      "sha256": "57cf7803e96a3fa9db8ac6e3edfc1e7623aa0accd9e4408efa954067e17ee94b"
+    },
+    {
+      "source": "content/pages/1-course/17-comparison/ru.md",
+      "archive": "lessons/17-comparison/ru.md",
+      "bytes": 6208,
+      "sha256": "aa9d60b379115edd205a947f9e5bcf706d87ec061de0a9a0bdf952aad95bd8cd"
+    },
+    {
+      "source": "content/pages/1-course/18-numbers/en-transl.md",
+      "archive": "lessons/18-numbers/en-transl.md",
+      "bytes": 4141,
+      "sha256": "c252a496c7d5afc87355cdf456c170d7266399224a22fd49d61d12eb7a79fe63"
+    },
+    {
+      "source": "content/pages/1-course/18-numbers/en.md",
+      "archive": "lessons/18-numbers/en.md",
+      "bytes": 3237,
+      "sha256": "72c0af3e475e967fec50cdfb4b13e7a7720be1760fabf0ece7e8862faff1c3e8"
+    },
+    {
+      "source": "content/pages/1-course/18-numbers/ru-transl.md",
+      "archive": "lessons/18-numbers/ru-transl.md",
+      "bytes": 5448,
+      "sha256": "cfbd41bfb8cc5ff7ae30efb952dc7c26289f1cb49375f25d072bda3fb432291d"
+    },
+    {
+      "source": "content/pages/1-course/18-numbers/ru.md",
+      "archive": "lessons/18-numbers/ru.md",
+      "bytes": 4788,
+      "sha256": "4ec2ca89d61ce272535c927909e7ccb9d82adc435a33bf16456897bf8472865a"
+    },
+    {
+      "source": "content/lexemes/adjective/en-transl.md",
+      "archive": "lexemes/adjective/en-transl.md",
+      "bytes": 1981,
+      "sha256": "8f18651b976959d23bdf8e3d8c3e13782ff9d1d38bd0352df42b5cfd8917b588"
+    },
+    {
+      "source": "content/lexemes/adjective/en.md",
+      "archive": "lexemes/adjective/en.md",
+      "bytes": 1459,
+      "sha256": "fe4d0998b6e09367783ecdc71dd2a6a99b778577c3f2657be139fd2a686fd5f5"
+    },
+    {
+      "source": "content/lexemes/adjective/ru-transl.md",
+      "archive": "lexemes/adjective/ru-transl.md",
+      "bytes": 2562,
+      "sha256": "1da8c09bebafe3e049724dd6fb893cec8edd1051183ca3f99709e3908d9d6137"
+    },
+    {
+      "source": "content/lexemes/adjective/ru.md",
+      "archive": "lexemes/adjective/ru.md",
+      "bytes": 3317,
+      "sha256": "7419e5119ee86d1d76eef3de342615a5e2b4cc72ec0cb056ca17c3d3d1c35284"
+    },
+    {
+      "source": "content/lexemes/adverb/en-transl.md",
+      "archive": "lexemes/adverb/en-transl.md",
+      "bytes": 179,
+      "sha256": "5dd6a2a2fed5da2e89d112e2737f96299b7d0b78424a1c5d45b560d733631734"
+    },
+    {
+      "source": "content/lexemes/adverb/en.md",
+      "archive": "lexemes/adverb/en.md",
+      "bytes": 155,
+      "sha256": "be1edc6aafa18131502e65783645b5431f9f7b0b38dc0517dd10ceb48bd988d1"
+    },
+    {
+      "source": "content/lexemes/adverb/ru-transl.md",
+      "archive": "lexemes/adverb/ru-transl.md",
+      "bytes": 203,
+      "sha256": "f95005aa1b742fa6f1d977e046bc1bcf8014b9831031b934f9ee824274f001a5"
+    },
+    {
+      "source": "content/lexemes/adverb/ru.md",
+      "archive": "lexemes/adverb/ru.md",
+      "bytes": 219,
+      "sha256": "a8ff50858f844a1bba3504d40aac0ff0cf9937234ba03369d57b2b5a99bb5f7e"
+    },
+    {
+      "source": "content/lexemes/article/en-transl.md",
+      "archive": "lexemes/article/en-transl.md",
+      "bytes": 188,
+      "sha256": "333c3ba703404f100cd4772d7cadb01b911be7de35bbdf22a7ea2c577956ef76"
+    },
+    {
+      "source": "content/lexemes/article/en.md",
+      "archive": "lexemes/article/en.md",
+      "bytes": 149,
+      "sha256": "5623b54a0b3d518a502c1143d7de5c50d4db74c3a02b23f429d6a38401d14bad"
+    },
+    {
+      "source": "content/lexemes/article/ru-transl.md",
+      "archive": "lexemes/article/ru-transl.md",
+      "bytes": 213,
+      "sha256": "8984877b30cbb68ab4a04ab08199445aa169f6ddb53eae704f20c0f1e7c65f81"
+    },
+    {
+      "source": "content/lexemes/article/ru.md",
+      "archive": "lexemes/article/ru.md",
+      "bytes": 457,
+      "sha256": "451ea5dc4fe413609d1cbaf89b3a618210d9a987856eba1b0fb1799d960dd328"
+    },
+    {
+      "source": "content/lexemes/conjunction/en-transl.md",
+      "archive": "lexemes/conjunction/en-transl.md",
+      "bytes": 90,
+      "sha256": "b9e931dfc0b44a062a32570b085de6b854afd2f65ec090395f6ee43d3ff02025"
+    },
+    {
+      "source": "content/lexemes/conjunction/en.md",
+      "archive": "lexemes/conjunction/en.md",
+      "bytes": 78,
+      "sha256": "076dc6d21725efdf88765f744a11540d23f78878896de8848d08ef9d0d80d5a1"
+    },
+    {
+      "source": "content/lexemes/conjunction/ru-transl.md",
+      "archive": "lexemes/conjunction/ru-transl.md",
+      "bytes": 105,
+      "sha256": "000af3c16bbe36761f18e1bd3390a7b9b90a004651e5369b86db9ce2a43dce6e"
+    },
+    {
+      "source": "content/lexemes/conjunction/ru.md",
+      "archive": "lexemes/conjunction/ru.md",
+      "bytes": 93,
+      "sha256": "61f415f37c60433c92781f1c7fc66af9516661616c99deef2b7df43ccd71109b"
+    },
+    {
+      "source": "content/lexemes/contraction/en-transl.md",
+      "archive": "lexemes/contraction/en-transl.md",
+      "bytes": 358,
+      "sha256": "f76c20b580f9d46e92f40802961a54b6a1a6ced3c4b963d74e4f694826269862"
+    },
+    {
+      "source": "content/lexemes/contraction/en.md",
+      "archive": "lexemes/contraction/en.md",
+      "bytes": 321,
+      "sha256": "5e1abfd8c12e93613579c663508431fbc811af63cf2d30a960f4827616afaa76"
+    },
+    {
+      "source": "content/lexemes/contraction/ru-transl.md",
+      "archive": "lexemes/contraction/ru-transl.md",
+      "bytes": 431,
+      "sha256": "81675078734411b3bcf911fc4fb141b4c2f21d2e8b9c4d04099352154a161bfc"
+    },
+    {
+      "source": "content/lexemes/contraction/ru.md",
+      "archive": "lexemes/contraction/ru.md",
+      "bytes": 793,
+      "sha256": "e8c6bde518630ed317366abe8e990f0fc4b942e1ae6d76d7934d48710ffc89e4"
+    },
+    {
+      "source": "content/lexemes/demonstrative/en-transl.md",
+      "archive": "lexemes/demonstrative/en-transl.md",
+      "bytes": 209,
+      "sha256": "88e23bf515d5b223ac4a923dac2cf08486c84eb19282d1175d1f6f2009b6b1a0"
+    },
+    {
+      "source": "content/lexemes/demonstrative/en.md",
+      "archive": "lexemes/demonstrative/en.md",
+      "bytes": 177,
+      "sha256": "6f251c66158819edd2310384631801170da359fe05600f69d9ef4d35b7b68bc9"
+    },
+    {
+      "source": "content/lexemes/demonstrative/ru-transl.md",
+      "archive": "lexemes/demonstrative/ru-transl.md",
+      "bytes": 256,
+      "sha256": "ec350b6a4bf4dd29475d0d560e165b27898e99a1b7b7313c5de5576b778cfdc3"
+    },
+    {
+      "source": "content/lexemes/demonstrative/ru.md",
+      "archive": "lexemes/demonstrative/ru.md",
+      "bytes": 313,
+      "sha256": "baa11505e627345000dd53f32ec16bbf44919b73ea885952f0f40e9300d87bb0"
+    },
+    {
+      "source": "content/lexemes/fixedAdverb/en-transl.md",
+      "archive": "lexemes/fixedAdverb/en-transl.md",
+      "bytes": 95,
+      "sha256": "7a575a44e02f300217c105be697ab1077d8f6e0b047b07774cb171b97f7f4ffc"
+    },
+    {
+      "source": "content/lexemes/fixedAdverb/en.md",
+      "archive": "lexemes/fixedAdverb/en.md",
+      "bytes": 85,
+      "sha256": "8ff6bae9ac10a9d53a33af9f98a512ceb0cf09a9db811921c87b252ea5697017"
+    },
+    {
+      "source": "content/lexemes/fixedAdverb/ru-transl.md",
+      "archive": "lexemes/fixedAdverb/ru-transl.md",
+      "bytes": 111,
+      "sha256": "a43601f9e9802a70c5a41f908ddea1072d96bd6b34f9f4e281cdc174524c52b3"
+    },
+    {
+      "source": "content/lexemes/fixedAdverb/ru.md",
+      "archive": "lexemes/fixedAdverb/ru.md",
+      "bytes": 137,
+      "sha256": "8b0548cf5a06a27dc5ceb890aeef0f2a0c14e12f6ad90fb7f10c5edb0a2b9e8c"
+    },
+    {
+      "source": "content/lexemes/interjection/en-transl.md",
+      "archive": "lexemes/interjection/en-transl.md",
+      "bytes": 100,
+      "sha256": "3628a97cbf9abeba2ffe56a5e6faee55d8966adaaa87710b214d70b8c67b7bde"
+    },
+    {
+      "source": "content/lexemes/interjection/en.md",
+      "archive": "lexemes/interjection/en.md",
+      "bytes": 86,
+      "sha256": "5592ee44acb341d3d61a7e3d7db82c0b089cdcdd89e842006d0b1a6a685d08ea"
+    },
+    {
+      "source": "content/lexemes/interjection/ru-transl.md",
+      "archive": "lexemes/interjection/ru-transl.md",
+      "bytes": 115,
+      "sha256": "e5e48d2bf152876b9b60f89c93ab7241ac4e6c9387b0157ffc1ab8fd6b35bbe6"
+    },
+    {
+      "source": "content/lexemes/interjection/ru.md",
+      "archive": "lexemes/interjection/ru.md",
+      "bytes": 115,
+      "sha256": "e40d4becf23c387e6d0254c7e77a20a8863fe7bb9f1f8c64a29cd7ecb0322bdf"
+    },
+    {
+      "source": "content/lexemes/modalVerb/en-transl.md",
+      "archive": "lexemes/modalVerb/en-transl.md",
+      "bytes": 121,
+      "sha256": "14dc91c5e729d07b9c7d8986b0a044d546160ed8aea6c1e8b8aaf87835aa374b"
+    },
+    {
+      "source": "content/lexemes/modalVerb/en.md",
+      "archive": "lexemes/modalVerb/en.md",
+      "bytes": 100,
+      "sha256": "bd9f1921a4273a7f0aab3c6f214897437e6324ac560c1fea6c1c1365be2f69f5"
+    },
+    {
+      "source": "content/lexemes/modalVerb/ru-transl.md",
+      "archive": "lexemes/modalVerb/ru-transl.md",
+      "bytes": 136,
+      "sha256": "1ab05a8391081b587d69b4a840585fea1552aa72bb2c96d9facc6b549f092b60"
+    },
+    {
+      "source": "content/lexemes/modalVerb/ru.md",
+      "archive": "lexemes/modalVerb/ru.md",
+      "bytes": 177,
+      "sha256": "b4f8ee646e9ef6ea17c34a0568754e82796e860031f37d35d5f475d63f27a7b6"
+    },
+    {
+      "source": "content/lexemes/noun/en-transl.md",
+      "archive": "lexemes/noun/en-transl.md",
+      "bytes": 1868,
+      "sha256": "a2bc25ec61496bf7fdeac92af2e449ce56c2c4c624cbd4b318b099a98ec00311"
+    },
+    {
+      "source": "content/lexemes/noun/en.md",
+      "archive": "lexemes/noun/en.md",
+      "bytes": 1424,
+      "sha256": "cade4fdd60ac0ea7153e42d0c9736f940f4dbccfde8a64d931bcba3a3d61f99c"
+    },
+    {
+      "source": "content/lexemes/noun/ru-transl.md",
+      "archive": "lexemes/noun/ru-transl.md",
+      "bytes": 2410,
+      "sha256": "e6f30fc30ab90398096173d0617e901d9086c79b2bfa591e24459cebd0c7719c"
+    },
+    {
+      "source": "content/lexemes/noun/ru.md",
+      "archive": "lexemes/noun/ru.md",
+      "bytes": 2720,
+      "sha256": "7617ab72f476ba67e46373ebe48bccbe036a7ae040ada20db65395bae7594c02"
+    },
+    {
+      "source": "content/lexemes/numeral/en-transl.md",
+      "archive": "lexemes/numeral/en-transl.md",
+      "bytes": 299,
+      "sha256": "2c2f9782e086547f75bd2f2d7a9572c38af2e72d9fb9a252097f49f9dfea9cc5"
+    },
+    {
+      "source": "content/lexemes/numeral/en.md",
+      "archive": "lexemes/numeral/en.md",
+      "bytes": 256,
+      "sha256": "8c59e74882d1ea1d25f888a5c9a3cafb1b4858757743d14a71003da42f37b25d"
+    },
+    {
+      "source": "content/lexemes/numeral/ru-transl.md",
+      "archive": "lexemes/numeral/ru-transl.md",
+      "bytes": 386,
+      "sha256": "3e2b7a665c0e9f7b67fbc0235bb26e0cf24f9c0cc106ffb3d95a27e2a5351273"
+    },
+    {
+      "source": "content/lexemes/numeral/ru.md",
+      "archive": "lexemes/numeral/ru.md",
+      "bytes": 444,
+      "sha256": "079f671d6ca2564cf80812520f8e912f61fd96b0da929e9ab1959aef68008d33"
+    },
+    {
+      "source": "content/lexemes/preposition/en-transl.md",
+      "archive": "lexemes/preposition/en-transl.md",
+      "bytes": 140,
+      "sha256": "697561087dc55ed372d33f9aad24d0973221927691911d3f5f1c29f8f7963ba5"
+    },
+    {
+      "source": "content/lexemes/preposition/en.md",
+      "archive": "lexemes/preposition/en.md",
+      "bytes": 115,
+      "sha256": "16cdfd9bc440b678db98c793ea1352c514e6b825325cd9de4024df8caae26153"
+    },
+    {
+      "source": "content/lexemes/preposition/ru-transl.md",
+      "archive": "lexemes/preposition/ru-transl.md",
+      "bytes": 169,
+      "sha256": "7ceea25d46f7afb179aa4d874bc7d4933f375c014f5cab412d9a3942b77fc2ca"
+    },
+    {
+      "source": "content/lexemes/preposition/ru.md",
+      "archive": "lexemes/preposition/ru.md",
+      "bytes": 189,
+      "sha256": "ecc76939e4bad185ff80a808019fea69e0cfbb0f17fa8675797b3638bc570ec6"
+    },
+    {
+      "source": "content/lexemes/pronoun/en-transl.md",
+      "archive": "lexemes/pronoun/en-transl.md",
+      "bytes": 614,
+      "sha256": "7207faa02c00c53ed46a0a3e271a28640ef8899bc61133b752e9a4c32e18d718"
+    },
+    {
+      "source": "content/lexemes/pronoun/en.md",
+      "archive": "lexemes/pronoun/en.md",
+      "bytes": 513,
+      "sha256": "c77ecad475b3c837bc0a3c25355dc26ae171dd3e28adeae1c7a3866437fab1e4"
+    },
+    {
+      "source": "content/lexemes/pronoun/ru-transl.md",
+      "archive": "lexemes/pronoun/ru-transl.md",
+      "bytes": 761,
+      "sha256": "a9ab40c74b82f2cdc4e5835eef60c7e2c02050035e40a143b975c3502f72cc72"
+    },
+    {
+      "source": "content/lexemes/pronoun/ru.md",
+      "archive": "lexemes/pronoun/ru.md",
+      "bytes": 871,
+      "sha256": "ddaf342a7b2ad02697bd3043ac4415200d1b746a7643456c715cc6112732f70f"
+    },
+    {
+      "source": "content/lexemes/quantifier/en-transl.md",
+      "archive": "lexemes/quantifier/en-transl.md",
+      "bytes": 31,
+      "sha256": "ed074f2031e72111a434cbb220291438ed4bea955447cbf55e8254f767e2356a"
+    },
+    {
+      "source": "content/lexemes/quantifier/en.md",
+      "archive": "lexemes/quantifier/en.md",
+      "bytes": 25,
+      "sha256": "51beeae1b681f35d10cdcf4ec0d0d97b92bbfb0176e15a356fc918f22b03e298"
+    },
+    {
+      "source": "content/lexemes/quantifier/ru-transl.md",
+      "archive": "lexemes/quantifier/ru-transl.md",
+      "bytes": 37,
+      "sha256": "62733cc6eacf7f119a4ef4c0d88b1b4a9eb586d33ce59f4e50cf083a50485fd8"
+    },
+    {
+      "source": "content/lexemes/quantifier/ru.md",
+      "archive": "lexemes/quantifier/ru.md",
+      "bytes": 46,
+      "sha256": "d06efce46a451f7144494c049cca717084067718978cb69ec38ba232f27e7885"
+    },
+    {
+      "source": "content/lexemes/questionWord/en-transl.md",
+      "archive": "lexemes/questionWord/en-transl.md",
+      "bytes": 101,
+      "sha256": "7495cf4313c5aa54475ae095da4df6265cba1d9556b6c137edfb8ee5e17d499a"
+    },
+    {
+      "source": "content/lexemes/questionWord/en.md",
+      "archive": "lexemes/questionWord/en.md",
+      "bytes": 93,
+      "sha256": "2fbb7e79e531619183fdbb175761308fd2f54e281fd8a72f27aa17df7348bd50"
+    },
+    {
+      "source": "content/lexemes/questionWord/ru-transl.md",
+      "archive": "lexemes/questionWord/ru-transl.md",
+      "bytes": 116,
+      "sha256": "083bcbfb48a1fd149b670a73e7f63a5a9b168f8310ab1f0920c257698ec83223"
+    },
+    {
+      "source": "content/lexemes/questionWord/ru.md",
+      "archive": "lexemes/questionWord/ru.md",
+      "bytes": 138,
+      "sha256": "efd9084551c75da36e4fbf6238fb13578314fee4fef49492f4c39a226f1ddf10"
+    },
+    {
+      "source": "content/lexemes/verb/en-transl.md",
+      "archive": "lexemes/verb/en-transl.md",
+      "bytes": 364,
+      "sha256": "bd871d52f4e21596d6deb4eb2041d554dd56d55fcdb4706e493f23e51f15a8c8"
+    },
+    {
+      "source": "content/lexemes/verb/en.md",
+      "archive": "lexemes/verb/en.md",
+      "bytes": 313,
+      "sha256": "6cc5ed979b640aa78317900a23c6e1c47766a2e7d6ca1ee36a7bd8efd4fec7b0"
+    },
+    {
+      "source": "content/lexemes/verb/ru-transl.md",
+      "archive": "lexemes/verb/ru-transl.md",
+      "bytes": 424,
+      "sha256": "1238c12392eb1b13db05905040a5afa9a640ea10b029b1dd214aa94a042350f5"
+    },
+    {
+      "source": "content/lexemes/verb/ru.md",
+      "archive": "lexemes/verb/ru.md",
+      "bytes": 573,
+      "sha256": "71b5c710595505f75694b77c71e601e9002059e3f18e947c488ed1c1b0b1ebab"
+    },
+    {
+      "source": "content/lexemes/verbBe/en-transl.md",
+      "archive": "lexemes/verbBe/en-transl.md",
+      "bytes": 848,
+      "sha256": "9eacba22b0ddf06eae2fa4078515aae0de5567b1afcc5852398b8d47e1d6b81c"
+    },
+    {
+      "source": "content/lexemes/verbBe/en.md",
+      "archive": "lexemes/verbBe/en.md",
+      "bytes": 698,
+      "sha256": "8fa5e8bc58aa1d80ebd79d04a47dd6345b115eeeceb201088a7cfd3f7e63fbc4"
+    },
+    {
+      "source": "content/lexemes/verbBe/ru-transl.md",
+      "archive": "lexemes/verbBe/ru-transl.md",
+      "bytes": 996,
+      "sha256": "6baad17d7e9ceee3b68ff1efb14d72695d8e870ab8a426c35df258e4459e970d"
+    },
+    {
+      "source": "content/lexemes/verbBe/ru.md",
+      "archive": "lexemes/verbBe/ru.md",
+      "bytes": 1583,
+      "sha256": "81766ba74de3c57422fc8b00b92ed20924d63327657d2b7bec1961b7a2de9834"
+    },
+    {
+      "source": "content/derived/lesson-knowledge/1-to-be.json",
+      "archive": "derived/lesson-knowledge/1-to-be.json",
+      "bytes": 993,
+      "sha256": "a941455c5ce93c74f839d3ff7d881a06828e96378365f08084700b99ddbb599a"
+    },
+    {
+      "source": "content/derived/lesson-knowledge/10-possessives.json",
+      "archive": "derived/lesson-knowledge/10-possessives.json",
+      "bytes": 1902,
+      "sha256": "1b15337e72971ffc081549115dae92dd20be880d7ff658d95a413912baceabff"
+    },
+    {
+      "source": "content/derived/lesson-knowledge/11-have-has.json",
+      "archive": "derived/lesson-knowledge/11-have-has.json",
+      "bytes": 2031,
+      "sha256": "a25a22d2e43a274e8a150d21fa2052b21b5471cbb2b75d8751f127b3e5787a28"
+    },
+    {
+      "source": "content/derived/lesson-knowledge/12-location.json",
+      "archive": "derived/lesson-knowledge/12-location.json",
+      "bytes": 2196,
+      "sha256": "5b9f7e87dcc7eb682a367e2ddfbb335a4411d0b49bb0e6eabc1aa4f3643d12a4"
+    },
+    {
+      "source": "content/derived/lesson-knowledge/13-there-is.json",
+      "archive": "derived/lesson-knowledge/13-there-is.json",
+      "bytes": 2188,
+      "sha256": "bfe14fb8e573c09d8ac874d1075f35077d599e4b5b20cd2501a72ced1c8e8245"
+    },
+    {
+      "source": "content/derived/lesson-knowledge/14-where.json",
+      "archive": "derived/lesson-knowledge/14-where.json",
+      "bytes": 2358,
+      "sha256": "5793516406603c95e5cd117b4e3fdf8488ae0142f14d33625ff6551d50ccc05c"
+    },
+    {
+      "source": "content/derived/lesson-knowledge/15-noun-links.json",
+      "archive": "derived/lesson-knowledge/15-noun-links.json",
+      "bytes": 2538,
+      "sha256": "5daa8ab13a5e89bba3ce2f876b69f9d89bd629514cd616815cf45bf184f87d5c"
+    },
+    {
+      "source": "content/derived/lesson-knowledge/16-what.json",
+      "archive": "derived/lesson-knowledge/16-what.json",
+      "bytes": 2522,
+      "sha256": "76ba0a845f8753721d5868280ae5f9cec7e45a442a554377fdb2516e27d3f713"
+    },
+    {
+      "source": "content/derived/lesson-knowledge/17-comparison.json",
+      "archive": "derived/lesson-knowledge/17-comparison.json",
+      "bytes": 2983,
+      "sha256": "f1d96991e4a6c1022120fd273fef0c2fd21f23282b5eee9776e1161cead08a87"
+    },
+    {
+      "source": "content/derived/lesson-knowledge/18-numbers.json",
+      "archive": "derived/lesson-knowledge/18-numbers.json",
+      "bytes": 2927,
+      "sha256": "36c2992e4ca9c7a2709693b35a40bce818cdb75cef4302a1a78131302fa9151d"
+    },
+    {
+      "source": "content/derived/lesson-knowledge/2-to-be-contracted.json",
+      "archive": "derived/lesson-knowledge/2-to-be-contracted.json",
+      "bytes": 981,
+      "sha256": "6d9a6c69054bef0211345d945126210c763900c35a6046084e6d4a0c26fdcb15"
+    },
+    {
+      "source": "content/derived/lesson-knowledge/3-to-be-question.json",
+      "archive": "derived/lesson-knowledge/3-to-be-question.json",
+      "bytes": 1043,
+      "sha256": "6d44d99218df316ece16abcb40f5a71d9aea45049207e265c82fb62eacf195c0"
+    },
+    {
+      "source": "content/derived/lesson-knowledge/4-to-be-negative.json",
+      "archive": "derived/lesson-knowledge/4-to-be-negative.json",
+      "bytes": 1077,
+      "sha256": "445a22047c75c57c36c2a75ae5325ed2b012e4e93c327a9d2ce4bc37f4abfeb9"
+    },
+    {
+      "source": "content/derived/lesson-knowledge/5-to-be-negative-question.json",
+      "archive": "derived/lesson-knowledge/5-to-be-negative-question.json",
+      "bytes": 1364,
+      "sha256": "794ae58b5acc0312ff9d9ade298c7a4bef0afa387460569b4ae5233118dbb203"
+    },
+    {
+      "source": "content/derived/lesson-knowledge/6-a-an.json",
+      "archive": "derived/lesson-knowledge/6-a-an.json",
+      "bytes": 1413,
+      "sha256": "8f770667f8a1a3d118dff184a244036a6bf258a137219517dd1217ccbe22ecf4"
+    },
+    {
+      "source": "content/derived/lesson-knowledge/7-this-that.json",
+      "archive": "derived/lesson-knowledge/7-this-that.json",
+      "bytes": 1512,
+      "sha256": "c5fb18b3fd1f10460488747842544494d8aa6f7433786bf67870a23c28e9283d"
+    },
+    {
+      "source": "content/derived/lesson-knowledge/8-these-those.json",
+      "archive": "derived/lesson-knowledge/8-these-those.json",
+      "bytes": 1735,
+      "sha256": "4b4da75b0f1b0c8b4378a5ec15dc0687e71d85e99e85bd9965c096e582bf85dc"
+    },
+    {
+      "source": "content/derived/lesson-knowledge/9-the.json",
+      "archive": "derived/lesson-knowledge/9-the.json",
+      "bytes": 1736,
+      "sha256": "bda167875f1f4160778e57a2554c6be4fba1102545f520f00cfc6cb653274152"
+    },
+    {
+      "source": "content/derived/vocabulary/1-to-be.md",
+      "archive": "derived/vocabulary/1-to-be.md",
+      "bytes": 63,
+      "sha256": "83e7f89087237eb5b11d37d4802a65bd9f368f5dee83827e0ebb1197b0fa123c"
+    },
+    {
+      "source": "content/derived/vocabulary/10-possessives.md",
+      "archive": "derived/vocabulary/10-possessives.md",
+      "bytes": 1168,
+      "sha256": "6322be8c599f7550579e5ae8b792df101d1242435019516772f3c8724622e315"
+    },
+    {
+      "source": "content/derived/vocabulary/11-have-has.md",
+      "archive": "derived/vocabulary/11-have-has.md",
+      "bytes": 1306,
+      "sha256": "29a428704bf8cd8da2e81174c1b57b1d878f0cf9d0e61409da0374ef710bb925"
+    },
+    {
+      "source": "content/derived/vocabulary/12-location.md",
+      "archive": "derived/vocabulary/12-location.md",
+      "bytes": 1367,
+      "sha256": "d955298feb3098328916066f9a0bffb894ec49998c83ce87159fc014574aa81a"
+    },
+    {
+      "source": "content/derived/vocabulary/13-there-is.md",
+      "archive": "derived/vocabulary/13-there-is.md",
+      "bytes": 1511,
+      "sha256": "8a9eaa78a1795761f66ba9e7024a81ed23e2c026ccd9f9e4ffe5af020928a775"
+    },
+    {
+      "source": "content/derived/vocabulary/14-where.md",
+      "archive": "derived/vocabulary/14-where.md",
+      "bytes": 1647,
+      "sha256": "40c82db0124405ec1d3bbcacda9f54c2ec0d1da3374477f7883d6af0a970fd6c"
+    },
+    {
+      "source": "content/derived/vocabulary/15-noun-links.md",
+      "archive": "derived/vocabulary/15-noun-links.md",
+      "bytes": 2972,
+      "sha256": "910823c01cea667b728a3652398b6f4ad930e71436aa1f7ec59d483bd618e6e6"
+    },
+    {
+      "source": "content/derived/vocabulary/16-what.md",
+      "archive": "derived/vocabulary/16-what.md",
+      "bytes": 3304,
+      "sha256": "01e9fe54d8e936341a2409a1bb63b3283d6f4f2d04ccd349440ebfd334896a22"
+    },
+    {
+      "source": "content/derived/vocabulary/17-comparison.md",
+      "archive": "derived/vocabulary/17-comparison.md",
+      "bytes": 4361,
+      "sha256": "62ba642ff50dc19484eced330b9baba1b4d0234c022ed1187da52fe88c6a1c0a"
+    },
+    {
+      "source": "content/derived/vocabulary/18-numbers.md",
+      "archive": "derived/vocabulary/18-numbers.md",
+      "bytes": 4416,
+      "sha256": "961e509872880d554e1698ff7ce877ce75672694440d063e23818fbaada2a5ba"
+    },
+    {
+      "source": "content/derived/vocabulary/2-to-be-contracted.md",
+      "archive": "derived/vocabulary/2-to-be-contracted.md",
+      "bytes": 188,
+      "sha256": "7664f17fcde207b1a2c5fd180af2e24b1aedde1535eaf9b604ca2fc3d9f62115"
+    },
+    {
+      "source": "content/derived/vocabulary/3-to-be-question.md",
+      "archive": "derived/vocabulary/3-to-be-question.md",
+      "bytes": 254,
+      "sha256": "859c841cfaec723e5a527481e722ea00612c8439311a80a91cc6103c06c65196"
+    },
+    {
+      "source": "content/derived/vocabulary/4-to-be-negative.md",
+      "archive": "derived/vocabulary/4-to-be-negative.md",
+      "bytes": 338,
+      "sha256": "75a69388a7266af5258f75a18bb8c68c3c0dccbaf6a3ab44b85d76597b34cf04"
+    },
+    {
+      "source": "content/derived/vocabulary/5-to-be-negative-question.md",
+      "archive": "derived/vocabulary/5-to-be-negative-question.md",
+      "bytes": 403,
+      "sha256": "3a0e405c597f86aeb41feec9a8491640daf748c638b91fde40a9d6142495c541"
+    },
+    {
+      "source": "content/derived/vocabulary/6-a-an.md",
+      "archive": "derived/vocabulary/6-a-an.md",
+      "bytes": 482,
+      "sha256": "c41add5f11d340ae369fb2f7d8a989aaa7804d34550493b51d02fe944b1555f3"
+    },
+    {
+      "source": "content/derived/vocabulary/7-this-that.md",
+      "archive": "derived/vocabulary/7-this-that.md",
+      "bytes": 567,
+      "sha256": "6f5363a940fdc3c731625a23e333ed9b6415f1a634f12f3df01787a059930418"
+    },
+    {
+      "source": "content/derived/vocabulary/8-these-those.md",
+      "archive": "derived/vocabulary/8-these-those.md",
+      "bytes": 899,
+      "sha256": "eb39f24b386e65beb6aee4749460166e0fb152224fa4f9388d982c6c103d15dd"
+    },
+    {
+      "source": "content/derived/vocabulary/9-the.md",
+      "archive": "derived/vocabulary/9-the.md",
+      "bytes": 1048,
+      "sha256": "6fd882a69f7bd0b116198f09f62b2edf373b67e50272abcc965a319fbc4bfcd9"
+    },
+    {
+      "source": "content/grammar-labels/adjective.comparative.md",
+      "archive": "grammar-labels/adjective.comparative.md",
+      "bytes": 782,
+      "sha256": "1b6843225691c9618ce0c201f3fec290f7a19374a40db3ed8c211dafc24d62d5"
+    },
+    {
+      "source": "content/grammar-labels/adjective.superlative.md",
+      "archive": "grammar-labels/adjective.superlative.md",
+      "bytes": 780,
+      "sha256": "fdd33fb8a6a5b06c41e436f1459a78d84c160e96abedf481b3c8ea2096381c6c"
+    },
+    {
+      "source": "content/grammar-labels/article.definite.md",
+      "archive": "grammar-labels/article.definite.md",
+      "bytes": 573,
+      "sha256": "680d3046073b29212639f20bb343751697f794a7856d9e946255b4c18d315b0f"
+    },
+    {
+      "source": "content/grammar-labels/article.indefinite.md",
+      "archive": "grammar-labels/article.indefinite.md",
+      "bytes": 581,
+      "sha256": "040d999b24f12a7c5065bd6158cc0a3b9424ccb0b4197ca1032017116f842559"
+    },
+    {
+      "source": "content/grammar-labels/comparison.than.md",
+      "archive": "grammar-labels/comparison.than.md",
+      "bytes": 658,
+      "sha256": "5b7dcb893368ca8203036ec1db4afc875e99ace91faf36178b9728d6fe58a2d6"
+    },
+    {
+      "source": "content/grammar-labels/demonstrative.theseThose.md",
+      "archive": "grammar-labels/demonstrative.theseThose.md",
+      "bytes": 609,
+      "sha256": "cddf8d8072647dcdf98bc3033203edcfc0549bc0e1b438e8e0cc969bfb5cbb45"
+    },
+    {
+      "source": "content/grammar-labels/demonstrative.thisThat.md",
+      "archive": "grammar-labels/demonstrative.thisThat.md",
+      "bytes": 533,
+      "sha256": "a99f8cbfbee377093e0863f36d07124b6396004e5c678d73a08cda9a56ffbca6"
+    },
+    {
+      "source": "content/grammar-labels/existential.thereIs.md",
+      "archive": "grammar-labels/existential.thereIs.md",
+      "bytes": 979,
+      "sha256": "bfd1223b77d546dea7311b2110aade7da8380b201272ccb6500f3a1695571f43"
+    },
+    {
+      "source": "content/grammar-labels/noun.compound.md",
+      "archive": "grammar-labels/noun.compound.md",
+      "bytes": 589,
+      "sha256": "747bf2204fbe9d77c55b67f91ba394690ef1f5e444c5e955e378c6a62d2ea39f"
+    },
+    {
+      "source": "content/grammar-labels/noun.plural.md",
+      "archive": "grammar-labels/noun.plural.md",
+      "bytes": 537,
+      "sha256": "4adb61b76d751c464b8bf1e83a547fcbf8f89c2b2856fff89887fbfa343e4be3"
+    },
+    {
+      "source": "content/grammar-labels/noun.possessivePlural.md",
+      "archive": "grammar-labels/noun.possessivePlural.md",
+      "bytes": 743,
+      "sha256": "5de96bf2f773c63c2c618e6e01fbdd11231af873faaea3549264fe28f1659429"
+    },
+    {
+      "source": "content/grammar-labels/noun.possessiveS.md",
+      "archive": "grammar-labels/noun.possessiveS.md",
+      "bytes": 591,
+      "sha256": "783ef43727501c99f7e962524458abb68eb9667478132271ff44754ca691b3e8"
+    },
+    {
+      "source": "content/grammar-labels/numeral.cardinal.md",
+      "archive": "grammar-labels/numeral.cardinal.md",
+      "bytes": 1836,
+      "sha256": "31ecfa6161f44e52e29c5cd1396aba761b682f49bfd41c8288dc841eb7a5b6b3"
+    },
+    {
+      "source": "content/grammar-labels/preposition.location.md",
+      "archive": "grammar-labels/preposition.location.md",
+      "bytes": 576,
+      "sha256": "e7622535b801b51321f8ee9cd98bb5676199b6381e9a794d11e71e5a9d5fa8f8"
+    },
+    {
+      "source": "content/grammar-labels/pronoun.possessiveAdjective.md",
+      "archive": "grammar-labels/pronoun.possessiveAdjective.md",
+      "bytes": 1317,
+      "sha256": "914ee650f06bb8314231121ab518e63c031bdb1359623fbb4d2719a6d1b7a60e"
+    },
+    {
+      "source": "content/grammar-labels/questionWord.what.md",
+      "archive": "grammar-labels/questionWord.what.md",
+      "bytes": 957,
+      "sha256": "a149891c212bb0709c5818ffe2fb2b29da45f9328a56da1115e18050677e0a1f"
+    },
+    {
+      "source": "content/grammar-labels/questionWord.where.md",
+      "archive": "grammar-labels/questionWord.where.md",
+      "bytes": 774,
+      "sha256": "b05247c67b0b44c13f67a8938f7c3c8497aa0904a283343fdfc8b79641e4ed0a"
+    },
+    {
+      "source": "content/grammar-labels/verb.have.possession.md",
+      "archive": "grammar-labels/verb.have.possession.md",
+      "bytes": 1985,
+      "sha256": "3d1d8bbc9a64c36f0480be367502077680ecf25ac852dc2ab0d377774aacef85"
+    },
+    {
+      "source": "content/grammar-labels/verbBe.present.contracted.md",
+      "archive": "grammar-labels/verbBe.present.contracted.md",
+      "bytes": 615,
+      "sha256": "b1e884544461969250c6604d7d826df5bb25108f14fe47ddf014cee8fb1bcf03"
+    },
+    {
+      "source": "content/grammar-labels/verbBe.present.location.md",
+      "archive": "grammar-labels/verbBe.present.location.md",
+      "bytes": 655,
+      "sha256": "bb47d5e37db3fb9fc75a5214e185a5b6eb3676bf7c1342d0c3e9cdfbde8d7669"
+    },
+    {
+      "source": "content/grammar-labels/verbBe.present.negative.md",
+      "archive": "grammar-labels/verbBe.present.negative.md",
+      "bytes": 547,
+      "sha256": "d22456b0739d1c0122deba3e072376c1c426e2e81a903b9c346a08c7129f18bd"
+    },
+    {
+      "source": "content/grammar-labels/verbBe.present.question.md",
+      "archive": "grammar-labels/verbBe.present.question.md",
+      "bytes": 491,
+      "sha256": "db2550ccfec10dfa6964511d87669ceb60612c1b6fcd0d29f74b558e0c928414"
+    },
+    {
+      "source": "content/grammar-labels/verbBe.present.question.negative.contracted.md",
+      "archive": "grammar-labels/verbBe.present.question.negative.contracted.md",
+      "bytes": 601,
+      "sha256": "172711f6f9389ebb6560dcfd6b71b269e524d993013acedfb488804d77ce6fc5"
+    },
+    {
+      "source": "content/grammar-labels/verbBe.present.question.negative.md",
+      "archive": "grammar-labels/verbBe.present.question.negative.md",
+      "bytes": 567,
+      "sha256": "61e7ab5d0b1fd87b24f5c9575b523214deb1eeb6a769312f232533fae270d2d5"
+    },
+    {
+      "source": "content/grammar-labels/verbBe.present.question.wh.md",
+      "archive": "grammar-labels/verbBe.present.question.wh.md",
+      "bytes": 727,
+      "sha256": "d4f64862e19cfe583effc037fd6982b2367e07b037578c38dd242518176c67c3"
+    },
+    {
+      "source": "content/grammar-labels/verbBe.present.statement.md",
+      "archive": "grammar-labels/verbBe.present.statement.md",
+      "bytes": 535,
+      "sha256": "d8874c72242d755ea4c2d7fa199c7457b8ffe34761a68932b07bb883beb29fef"
+    },
+    {
+      "source": "content/pages/1-course/_en.md",
+      "archive": "course-index/_en.md",
+      "bytes": 608,
+      "sha256": "e5b52fcdbd8dbe6b8a9caee6a4b6fd6df1843dba3ba5bd3d3b1f1cf9e7a8ff66"
+    },
+    {
+      "source": "content/pages/1-course/_ru.md",
+      "archive": "course-index/_ru.md",
+      "bytes": 345,
+      "sha256": "62b89823f35bfbb08a15eba3dd0bf860af35f7923178d6af4f25360b498756f6"
+    },
+    {
+      "source": "content/pages/1-course/image.png",
+      "archive": "course-index/image.png",
+      "bytes": 419185,
+      "sha256": "39d53f642f0cd55223bf9fc2daea7241f6f59f442dd742bca1f49ae9d599adfb"
+    },
+    {
+      "source": "content/pages/1-course/0001-old-lessons/1-to-be/en-transl.md",
+      "archive": "earlier-lessons/1-to-be/en-transl.md",
+      "bytes": 1570,
+      "sha256": "789246190ea182a971eedbfab2eac1d081dc082318cd8701d05c4026a8f0e78f"
+    },
+    {
+      "source": "content/pages/1-course/0001-old-lessons/1-to-be/en.md",
+      "archive": "earlier-lessons/1-to-be/en.md",
+      "bytes": 1360,
+      "sha256": "93a5967eb573776523fc9fae2d6a5891e8aeb98c949a555368a87f7781687c13"
+    },
+    {
+      "source": "content/pages/1-course/0001-old-lessons/1-to-be/ru-transl.md",
+      "archive": "earlier-lessons/1-to-be/ru-transl.md",
+      "bytes": 1942,
+      "sha256": "a255f9a025483e6775e041278d94499206a64d8db096a7683e0c721fce4fb363"
+    },
+    {
+      "source": "content/pages/1-course/0001-old-lessons/1-to-be/ru.md",
+      "archive": "earlier-lessons/1-to-be/ru.md",
+      "bytes": 2883,
+      "sha256": "9caf4fff2713379181473e21105b9e0b5d016fff04e4d9b483b3226845ed670f"
+    },
+    {
+      "source": "content/pages/1-course/0001-old-lessons/10-family/en-transl.md",
+      "archive": "earlier-lessons/10-family/en-transl.md",
+      "bytes": 2746,
+      "sha256": "1d5ccdacd60c46c0ecb674886d51b95548744dc2559119e5f835d324f3295e76"
+    },
+    {
+      "source": "content/pages/1-course/0001-old-lessons/10-family/en.md",
+      "archive": "earlier-lessons/10-family/en.md",
+      "bytes": 2209,
+      "sha256": "9fff111cd0624ea5e9a4f8ca465fb8c637468d5ba9b3c8b5d3c3fac2db948a34"
+    },
+    {
+      "source": "content/pages/1-course/0001-old-lessons/10-family/ru-transl.md",
+      "archive": "earlier-lessons/10-family/ru-transl.md",
+      "bytes": 3572,
+      "sha256": "36a34cee395ac158b302e91f7d20f2959a98459f1dd8fa8105525bbff1cca5f7"
+    },
+    {
+      "source": "content/pages/1-course/0001-old-lessons/10-family/ru.md",
+      "archive": "earlier-lessons/10-family/ru.md",
+      "bytes": 3540,
+      "sha256": "be5b2e5c12b5d634568f7b7763d58efba494e9c6d233191a46b11340c6211c55"
+    },
+    {
+      "source": "content/pages/1-course/0001-old-lessons/11-present-simple/en-transl.md",
+      "archive": "earlier-lessons/11-present-simple/en-transl.md",
+      "bytes": 4712,
+      "sha256": "cd6510641eb6f155bd0e3afb3a420fce9bdfb27b7d7b3abe4c24b8a278a7d011"
+    },
+    {
+      "source": "content/pages/1-course/0001-old-lessons/11-present-simple/en.md",
+      "archive": "earlier-lessons/11-present-simple/en.md",
+      "bytes": 3742,
+      "sha256": "42009d103c01492a920c1a18e2bf0e210b53fe6198be454c67e059ddb9aa15ca"
+    },
+    {
+      "source": "content/pages/1-course/0001-old-lessons/11-present-simple/ru-transl.md",
+      "archive": "earlier-lessons/11-present-simple/ru-transl.md",
+      "bytes": 6445,
+      "sha256": "8a314ee3410ad51d7a821fe720f6f031c10bed68d22d0aedae4dbc4d3ddf5d86"
+    },
+    {
+      "source": "content/pages/1-course/0001-old-lessons/11-present-simple/ru.md",
+      "archive": "earlier-lessons/11-present-simple/ru.md",
+      "bytes": 6230,
+      "sha256": "78ef1a17f2f80861e9a36b30d26e3388bfd49a38371452cdcf92a0c1a9beb2fa"
+    },
+    {
+      "source": "content/pages/1-course/0001-old-lessons/12-present-simple-question/en-transl.md",
+      "archive": "earlier-lessons/12-present-simple-question/en-transl.md",
+      "bytes": 8044,
+      "sha256": "bb720749645205d3d0c7b91ec25052a9797f9c473d7058c12cb76e6438b71a5a"
+    },
+    {
+      "source": "content/pages/1-course/0001-old-lessons/12-present-simple-question/en.md",
+      "archive": "earlier-lessons/12-present-simple-question/en.md",
+      "bytes": 6568,
+      "sha256": "e4235786ad3682a90dd9b023d06e538ac2a38ddb33e6852c36ade0ecac2417ae"
+    },
+    {
+      "source": "content/pages/1-course/0001-old-lessons/12-present-simple-question/ru-transl.md",
+      "archive": "earlier-lessons/12-present-simple-question/ru-transl.md",
+      "bytes": 11077,
+      "sha256": "94796dbd042896f502a6b57f1f33e77d4d6afe31482ee9fe9c8c0c189d7936bc"
+    },
+    {
+      "source": "content/pages/1-course/0001-old-lessons/12-present-simple-question/ru.md",
+      "archive": "earlier-lessons/12-present-simple-question/ru.md",
+      "bytes": 11149,
+      "sha256": "9aeeaaed78dd9f96eaf9ad059e2f486cc243f0525a1fe1410cd252d3b7bb7264"
+    },
+    {
+      "source": "content/pages/1-course/0001-old-lessons/13-present-simple-negative/en-transl.md",
+      "archive": "earlier-lessons/13-present-simple-negative/en-transl.md",
+      "bytes": 4344,
+      "sha256": "bd08a2eab4080071d44933767dee0663b84055a55d773059cb42555435de4ff5"
+    },
+    {
+      "source": "content/pages/1-course/0001-old-lessons/13-present-simple-negative/en.md",
+      "archive": "earlier-lessons/13-present-simple-negative/en.md",
+      "bytes": 3531,
+      "sha256": "1363be41f9b010324ad27e577eca22f40ee2da3758b173ebf84f715fc9f9a02c"
+    },
+    {
+      "source": "content/pages/1-course/0001-old-lessons/13-present-simple-negative/ru-transl.md",
+      "archive": "earlier-lessons/13-present-simple-negative/ru-transl.md",
+      "bytes": 5824,
+      "sha256": "77ee9451aadcb013b8176f4edfb28a998d41aa79a9977b7b519bb09302aebf16"
+    },
+    {
+      "source": "content/pages/1-course/0001-old-lessons/13-present-simple-negative/ru.md",
+      "archive": "earlier-lessons/13-present-simple-negative/ru.md",
+      "bytes": 6011,
+      "sha256": "c85765098d4410c6612c67218c1ce799ddf5df2539fccbb1809111968734730c"
+    },
+    {
+      "source": "content/pages/1-course/0001-old-lessons/14-places/en-transl.md",
+      "archive": "earlier-lessons/14-places/en-transl.md",
+      "bytes": 4418,
+      "sha256": "05092596197215840ef375adbc7fb51174ed3c39dc3e739a1418c22c5ea23dcf"
+    },
+    {
+      "source": "content/pages/1-course/0001-old-lessons/14-places/en.md",
+      "archive": "earlier-lessons/14-places/en.md",
+      "bytes": 3340,
+      "sha256": "711dc8790d68a7d297dbd17679cb67ad1b0f0f7f8c525ff8464fbcd43a21f28a"
+    },
+    {
+      "source": "content/pages/1-course/0001-old-lessons/14-places/ru-transl.md",
+      "archive": "earlier-lessons/14-places/ru-transl.md",
+      "bytes": 5778,
+      "sha256": "4c9811800f9fc680387cb9835f950a79fc588d78bae0e0dcb7287694f51b104a"
+    },
+    {
+      "source": "content/pages/1-course/0001-old-lessons/14-places/ru.md",
+      "archive": "earlier-lessons/14-places/ru.md",
+      "bytes": 5375,
+      "sha256": "f707f0552316336f156670294d03c6f7cd2db6d2452c42266b326ffc6be5c4a9"
+    },
+    {
+      "source": "content/pages/1-course/0001-old-lessons/15-a-an-the-articles/en-transl.md",
+      "archive": "earlier-lessons/15-a-an-the-articles/en-transl.md",
+      "bytes": 3539,
+      "sha256": "ab959815fe544f9eba20befe1bc4722e80d6c42ebc6003a38658ad7b7c9f2229"
+    },
+    {
+      "source": "content/pages/1-course/0001-old-lessons/15-a-an-the-articles/en.md",
+      "archive": "earlier-lessons/15-a-an-the-articles/en.md",
+      "bytes": 2724,
+      "sha256": "3526007287536a52b13fd158f5a4df2b008a79e30a7e06606f30fd3864777e41"
+    },
+    {
+      "source": "content/pages/1-course/0001-old-lessons/15-a-an-the-articles/ru-transl.md",
+      "archive": "earlier-lessons/15-a-an-the-articles/ru-transl.md",
+      "bytes": 4521,
+      "sha256": "5d4bd0b893f758f88e3dd1a5c2c9e808d5505f69916df1c7f0d4205ffdc4cf23"
+    },
+    {
+      "source": "content/pages/1-course/0001-old-lessons/15-a-an-the-articles/ru.md",
+      "archive": "earlier-lessons/15-a-an-the-articles/ru.md",
+      "bytes": 4311,
+      "sha256": "29ab5fa4e62bdc10131c22dbf0bca32d5467312f8718c971d5c2136dc9215791"
+    },
+    {
+      "source": "content/pages/1-course/0001-old-lessons/16-opposites/en-transl.md",
+      "archive": "earlier-lessons/16-opposites/en-transl.md",
+      "bytes": 4320,
+      "sha256": "7c816eddcbfef129d3c549b35078c3e1d23403bacfb168162c3934a5ddf35135"
+    },
+    {
+      "source": "content/pages/1-course/0001-old-lessons/16-opposites/en.md",
+      "archive": "earlier-lessons/16-opposites/en.md",
+      "bytes": 3413,
+      "sha256": "c5bb1879452af0f03b5653035fd6e413f3d4fcaeb5e62aefd751092fc696eee0"
+    },
+    {
+      "source": "content/pages/1-course/0001-old-lessons/16-opposites/ru-transl.md",
+      "archive": "earlier-lessons/16-opposites/ru-transl.md",
+      "bytes": 5678,
+      "sha256": "b2746c81566c3d131fb026329444a20ccbaa86a34b4c28485698eca39a20942e"
+    },
+    {
+      "source": "content/pages/1-course/0001-old-lessons/16-opposites/ru.md",
+      "archive": "earlier-lessons/16-opposites/ru.md",
+      "bytes": 5534,
+      "sha256": "3e459f5424af45c8ec8bd7a561998d6b79d951abe367792456ea9923ff03894a"
+    },
+    {
+      "source": "content/pages/1-course/0001-old-lessons/17-my-morning/en-transl.md",
+      "archive": "earlier-lessons/17-my-morning/en-transl.md",
+      "bytes": 4349,
+      "sha256": "d24f9c5c618357963485b19f5704bc7a0def2b2aa2dbcd9186a739234fc7acd9"
+    },
+    {
+      "source": "content/pages/1-course/0001-old-lessons/17-my-morning/en.md",
+      "archive": "earlier-lessons/17-my-morning/en.md",
+      "bytes": 3361,
+      "sha256": "ddb9be5511d73456ad6f496c7b6dd96cd618cde494f9c621047126f921b329d0"
+    },
+    {
+      "source": "content/pages/1-course/0001-old-lessons/17-my-morning/ru-transl.md",
+      "archive": "earlier-lessons/17-my-morning/ru-transl.md",
+      "bytes": 5796,
+      "sha256": "ac6ca0f602854adab563f9a1470ed43e09db1f5ae57822935ffb9b99a4c931ee"
+    },
+    {
+      "source": "content/pages/1-course/0001-old-lessons/17-my-morning/ru.md",
+      "archive": "earlier-lessons/17-my-morning/ru.md",
+      "bytes": 5241,
+      "sha256": "cdea5b5da410fedb17e3b1282dd8fd5d2d4e50a25bedfa3439690b64ab6c13e0"
+    },
+    {
+      "source": "content/pages/1-course/0001-old-lessons/18-colors/en-transl.md",
+      "archive": "earlier-lessons/18-colors/en-transl.md",
+      "bytes": 4007,
+      "sha256": "a9b1add62284965b76c19529c11b47421c1ae88b3237e05aa630856784e99a84"
+    },
+    {
+      "source": "content/pages/1-course/0001-old-lessons/18-colors/en.md",
+      "archive": "earlier-lessons/18-colors/en.md",
+      "bytes": 3275,
+      "sha256": "a56ab02345d651042af26487517f07c666df51d1b3a55db38cbcba10c5c95640"
+    },
+    {
+      "source": "content/pages/1-course/0001-old-lessons/18-colors/ru-transl.md",
+      "archive": "earlier-lessons/18-colors/ru-transl.md",
+      "bytes": 5354,
+      "sha256": "aeb2087014a104512a1f8d0bd13dbc0c43427bb313b404e2696cfa8498f61157"
+    },
+    {
+      "source": "content/pages/1-course/0001-old-lessons/18-colors/ru.md",
+      "archive": "earlier-lessons/18-colors/ru.md",
+      "bytes": 5912,
+      "sha256": "c3ed2df0e91d68fd198ad5e11ec0f14f4945ce433023d0aaa66d6d3a6b4df973"
+    },
+    {
+      "source": "content/pages/1-course/0001-old-lessons/19-food-and-drinks/en-transl.md",
+      "archive": "earlier-lessons/19-food-and-drinks/en-transl.md",
+      "bytes": 4735,
+      "sha256": "44082d8618c36b0edac562cd1768a84130ee4e5c5b7ed2d0e4b140f1b7b47c62"
+    },
+    {
+      "source": "content/pages/1-course/0001-old-lessons/19-food-and-drinks/en.md",
+      "archive": "earlier-lessons/19-food-and-drinks/en.md",
+      "bytes": 3621,
+      "sha256": "e61057674c640a7d86d83e4bb959e81c4fa8467cec0de322f60e3be94b9ee603"
+    },
+    {
+      "source": "content/pages/1-course/0001-old-lessons/19-food-and-drinks/ru-transl.md",
+      "archive": "earlier-lessons/19-food-and-drinks/ru-transl.md",
+      "bytes": 6373,
+      "sha256": "9a101097892596cec52070a6d43b47ab6673ca3d89665bfc3358cda213751f96"
+    },
+    {
+      "source": "content/pages/1-course/0001-old-lessons/19-food-and-drinks/ru.md",
+      "archive": "earlier-lessons/19-food-and-drinks/ru.md",
+      "bytes": 6415,
+      "sha256": "0ae32f3a5908e5e018c1e240e4a88ab9ddea335e2b15b15feec2375025792c5a"
+    },
+    {
+      "source": "content/pages/1-course/0001-old-lessons/2-to-be-question/en-transl.md",
+      "archive": "earlier-lessons/2-to-be-question/en-transl.md",
+      "bytes": 1947,
+      "sha256": "f0a1c502a6f962794327c8679373bd5ee73c06a0eaee41f514fd7b69e84c7893"
+    },
+    {
+      "source": "content/pages/1-course/0001-old-lessons/2-to-be-question/en.md",
+      "archive": "earlier-lessons/2-to-be-question/en.md",
+      "bytes": 1695,
+      "sha256": "0987a87d1f3ecc17e57b4b97ce7de71a0ba01e6cfa458b28720f5a09604176c7"
+    },
+    {
+      "source": "content/pages/1-course/0001-old-lessons/2-to-be-question/ru-transl.md",
+      "archive": "earlier-lessons/2-to-be-question/ru-transl.md",
+      "bytes": 2474,
+      "sha256": "361b4cbdb6ecc801d64998ea1e78379ca52900475e8fa3b8444e98e0ac3bcee8"
+    },
+    {
+      "source": "content/pages/1-course/0001-old-lessons/2-to-be-question/ru.md",
+      "archive": "earlier-lessons/2-to-be-question/ru.md",
+      "bytes": 2752,
+      "sha256": "6b5dc225ffef0500c4f1b99f60115823b0fdbc323b3285ae373496fe4c019b1f"
+    },
+    {
+      "source": "content/pages/1-course/0001-old-lessons/20-time/en-transl.md",
+      "archive": "earlier-lessons/20-time/en-transl.md",
+      "bytes": 4697,
+      "sha256": "3c836160759f011f318f5bb038415b446c09e9f7e5939af572a18721364f1cc0"
+    },
+    {
+      "source": "content/pages/1-course/0001-old-lessons/20-time/en.md",
+      "archive": "earlier-lessons/20-time/en.md",
+      "bytes": 3635,
+      "sha256": "2eb2dca09188c91bfbef5aae82ee354438c0619b59f9f05a5716d142abf0aeec"
+    },
+    {
+      "source": "content/pages/1-course/0001-old-lessons/20-time/ru-transl.md",
+      "archive": "earlier-lessons/20-time/ru-transl.md",
+      "bytes": 6418,
+      "sha256": "8556bc576664c37c6ad15eeda8716bffd71ea38df8abf88470f4f36e60dbb73a"
+    },
+    {
+      "source": "content/pages/1-course/0001-old-lessons/20-time/ru.md",
+      "archive": "earlier-lessons/20-time/ru.md",
+      "bytes": 6987,
+      "sha256": "84bb3b8b64c93aeb107f8f2b4674b0a5d6aa63ca7bb65e73a02c0da253808b47"
+    },
+    {
+      "source": "content/pages/1-course/0001-old-lessons/21-to-be-vs-to-do/en-transl.md",
+      "archive": "earlier-lessons/21-to-be-vs-to-do/en-transl.md",
+      "bytes": 6294,
+      "sha256": "1f3878fb28b9b360bf60fc45a83da71019f22185db02380e7b0d346eaf9bfe3b"
+    },
+    {
+      "source": "content/pages/1-course/0001-old-lessons/21-to-be-vs-to-do/en.md",
+      "archive": "earlier-lessons/21-to-be-vs-to-do/en.md",
+      "bytes": 4846,
+      "sha256": "e5b1eb9b14374d20d634bbe3489e8ad58f84dcbdeb9c788ede543e91e491f728"
+    },
+    {
+      "source": "content/pages/1-course/0001-old-lessons/21-to-be-vs-to-do/ru-transl.md",
+      "archive": "earlier-lessons/21-to-be-vs-to-do/ru-transl.md",
+      "bytes": 8396,
+      "sha256": "1ad17a32873c59790a58f260ccb29dd1f1a5aafa9106f0ff1ec98cd3f509d8ff"
+    },
+    {
+      "source": "content/pages/1-course/0001-old-lessons/21-to-be-vs-to-do/ru.md",
+      "archive": "earlier-lessons/21-to-be-vs-to-do/ru.md",
+      "bytes": 7901,
+      "sha256": "7206c5922bc49924acf832c2e0a23240c91af173a70bcb6b891f7ace9b1f064f"
+    },
+    {
+      "source": "content/pages/1-course/0001-old-lessons/22-simple-future/en-transl.md",
+      "archive": "earlier-lessons/22-simple-future/en-transl.md",
+      "bytes": 5595,
+      "sha256": "594c2ec98d86476942d634df993ef18f995c068f6a9c13efc2a1b611f2698aad"
+    },
+    {
+      "source": "content/pages/1-course/0001-old-lessons/22-simple-future/en.md",
+      "archive": "earlier-lessons/22-simple-future/en.md",
+      "bytes": 4352,
+      "sha256": "457dea7c57e5818bf64be4d365283608b2795f9797782fe038bf77b4c8701429"
+    },
+    {
+      "source": "content/pages/1-course/0001-old-lessons/22-simple-future/ru-transl.md",
+      "archive": "earlier-lessons/22-simple-future/ru-transl.md",
+      "bytes": 7508,
+      "sha256": "272ebc5c6d6364a72033c5805bd1d70ab3b21286260dd2e172440dbe290e7745"
+    },
+    {
+      "source": "content/pages/1-course/0001-old-lessons/22-simple-future/ru.md",
+      "archive": "earlier-lessons/22-simple-future/ru.md",
+      "bytes": 7891,
+      "sha256": "21c611cc718d576fbcd58d61f4c922f480956e5ff209592013e6ad900077714d"
+    },
+    {
+      "source": "content/pages/1-course/0001-old-lessons/23-big-bigger-bigest/en-transl.md",
+      "archive": "earlier-lessons/23-big-bigger-bigest/en-transl.md",
+      "bytes": 5641,
+      "sha256": "7ba6f2cb556012f96a44700fc5114216aef091314b0ff99f228b7ce827c5d858"
+    },
+    {
+      "source": "content/pages/1-course/0001-old-lessons/23-big-bigger-bigest/en.md",
+      "archive": "earlier-lessons/23-big-bigger-bigest/en.md",
+      "bytes": 4431,
+      "sha256": "36d52cea319d333246939c611c008ec81cdf457d4303b292e4391e30417d50eb"
+    },
+    {
+      "source": "content/pages/1-course/0001-old-lessons/23-big-bigger-bigest/ru-transl.md",
+      "archive": "earlier-lessons/23-big-bigger-bigest/ru-transl.md",
+      "bytes": 7477,
+      "sha256": "95a9b306a063361c5da9ffeb0cb7e27ef001c883ed72ae59294c66bbd97b0fa8"
+    },
+    {
+      "source": "content/pages/1-course/0001-old-lessons/23-big-bigger-bigest/ru.md",
+      "archive": "earlier-lessons/23-big-bigger-bigest/ru.md",
+      "bytes": 7295,
+      "sha256": "ad6ccb0f71e96c0cb5461c7e33be8377cfae703c319f79382cd480ab17619e6a"
+    },
+    {
+      "source": "content/pages/1-course/0001-old-lessons/24-question-words/en-transl.md",
+      "archive": "earlier-lessons/24-question-words/en-transl.md",
+      "bytes": 2779,
+      "sha256": "8e2aa39a943035e4c596bdd8d514184cd65316874dc01cc08b79ca6f84375a1a"
+    },
+    {
+      "source": "content/pages/1-course/0001-old-lessons/24-question-words/en.md",
+      "archive": "earlier-lessons/24-question-words/en.md",
+      "bytes": 2331,
+      "sha256": "8a17b50733b12b8754f9f1f77f10644be2160c5d48e1fbfa2b4d561eb452f827"
+    },
+    {
+      "source": "content/pages/1-course/0001-old-lessons/24-question-words/ru-transl.md",
+      "archive": "earlier-lessons/24-question-words/ru-transl.md",
+      "bytes": 3676,
+      "sha256": "61f54408426ac24f10d743e0462f5160d7ffd3cafc2a34d60ddabf0b78b44d35"
+    },
+    {
+      "source": "content/pages/1-course/0001-old-lessons/24-question-words/ru.md",
+      "archive": "earlier-lessons/24-question-words/ru.md",
+      "bytes": 3792,
+      "sha256": "b301042dfdc865368b948ce9aff5bf810f632d33044139057773834df210adc8"
+    },
+    {
+      "source": "content/pages/1-course/0001-old-lessons/25-prepositions/en-transl.md",
+      "archive": "earlier-lessons/25-prepositions/en-transl.md",
+      "bytes": 5050,
+      "sha256": "6c0843a173d8cc6e8f65467b7feff610ef00127a01b4fe7d4f5b2ed0ca62b620"
+    },
+    {
+      "source": "content/pages/1-course/0001-old-lessons/25-prepositions/en.md",
+      "archive": "earlier-lessons/25-prepositions/en.md",
+      "bytes": 4032,
+      "sha256": "6c40ad1e1e9bcc40895b543404564308f99dfcde939944de756a0c8d41781648"
+    },
+    {
+      "source": "content/pages/1-course/0001-old-lessons/25-prepositions/ru-transl.md",
+      "archive": "earlier-lessons/25-prepositions/ru-transl.md",
+      "bytes": 6619,
+      "sha256": "7d0c1be660bdace0428634accd5817951c1f6c3566d4dda294992ff0756fa9d2"
+    },
+    {
+      "source": "content/pages/1-course/0001-old-lessons/25-prepositions/ru.md",
+      "archive": "earlier-lessons/25-prepositions/ru.md",
+      "bytes": 5898,
+      "sha256": "27e5562fee3b47309239de0dabca926214f745c2d3b7943ed2eb0476d280fe53"
+    },
+    {
+      "source": "content/pages/1-course/0001-old-lessons/26-prepositions-2/en-transl.md",
+      "archive": "earlier-lessons/26-prepositions-2/en-transl.md",
+      "bytes": 4483,
+      "sha256": "645413e0b9122f329d5f246c51f432e7c74f90ec8c5bb731f2076e2a43ac38f5"
+    },
+    {
+      "source": "content/pages/1-course/0001-old-lessons/26-prepositions-2/en.md",
+      "archive": "earlier-lessons/26-prepositions-2/en.md",
+      "bytes": 3462,
+      "sha256": "290e2640211022b24322e1f2556beac438b1c7f8a08dd87007d965756eb964cb"
+    },
+    {
+      "source": "content/pages/1-course/0001-old-lessons/26-prepositions-2/ru-transl.md",
+      "archive": "earlier-lessons/26-prepositions-2/ru-transl.md",
+      "bytes": 5863,
+      "sha256": "47152ff7865d96db562627662413dcc8e3e85f757d7fae3494eb3af25208f3c1"
+    },
+    {
+      "source": "content/pages/1-course/0001-old-lessons/26-prepositions-2/ru.md",
+      "archive": "earlier-lessons/26-prepositions-2/ru.md",
+      "bytes": 4921,
+      "sha256": "7840c1e752d520a36ef55754a3c41533c0e7d19128a528a03af884377c3e3a9d"
+    },
+    {
+      "source": "content/pages/1-course/0001-old-lessons/27-present-continuous/en-transl.md",
+      "archive": "earlier-lessons/27-present-continuous/en-transl.md",
+      "bytes": 6730,
+      "sha256": "180bdd540a17314ec50e19b06df01b72b63294407c83712c6035133a66a8d7a5"
+    },
+    {
+      "source": "content/pages/1-course/0001-old-lessons/27-present-continuous/en.md",
+      "archive": "earlier-lessons/27-present-continuous/en.md",
+      "bytes": 4931,
+      "sha256": "80d8aa612d002c859419db67ed43e8451713bac8ebc4d2553ee9802175f9cad6"
+    },
+    {
+      "source": "content/pages/1-course/0001-old-lessons/27-present-continuous/ru-transl.md",
+      "archive": "earlier-lessons/27-present-continuous/ru-transl.md",
+      "bytes": 8757,
+      "sha256": "49906fd7a00c47436c9989bb05c6f8d81ea06638616021a25b3d4caad1dc2b10"
+    },
+    {
+      "source": "content/pages/1-course/0001-old-lessons/27-present-continuous/ru.md",
+      "archive": "earlier-lessons/27-present-continuous/ru.md",
+      "bytes": 7669,
+      "sha256": "dffd1664c7d0180ae9c85d1ed991dd73555d035f6901d074df7f367319b59b88"
+    },
+    {
+      "source": "content/pages/1-course/0001-old-lessons/28-present-continuous-question/en-transl.md",
+      "archive": "earlier-lessons/28-present-continuous-question/en-transl.md",
+      "bytes": 3834,
+      "sha256": "6c3762891ee7d5a77f9b8581598e6ead7cd0fbb531b97fae35bdb8ec057d23b1"
+    },
+    {
+      "source": "content/pages/1-course/0001-old-lessons/28-present-continuous-question/en.md",
+      "archive": "earlier-lessons/28-present-continuous-question/en.md",
+      "bytes": 3703,
+      "sha256": "f9b2e22e2c7835ee5300f8d8c39ba2830a89627435b3dac5ae3402b2a5d146e1"
+    },
+    {
+      "source": "content/pages/1-course/0001-old-lessons/28-present-continuous-question/ru-transl.md",
+      "archive": "earlier-lessons/28-present-continuous-question/ru-transl.md",
+      "bytes": 5018,
+      "sha256": "d429688d767d937a7c009dfed1ecf2a3747653d679c2c42b90f2ed9fae725ed6"
+    },
+    {
+      "source": "content/pages/1-course/0001-old-lessons/28-present-continuous-question/ru.md",
+      "archive": "earlier-lessons/28-present-continuous-question/ru.md",
+      "bytes": 4425,
+      "sha256": "60c11e72457c0547345c6c9cb2da5da79cf2d0296e6c73497dd66a735c7188f1"
+    },
+    {
+      "source": "content/pages/1-course/0001-old-lessons/29-present-continuous-negative/en-transl.md",
+      "archive": "earlier-lessons/29-present-continuous-negative/en-transl.md",
+      "bytes": 6174,
+      "sha256": "e189d63b14755854a44d3895fe39d2c5f0e35be9290b6a650f59e2c7526619e6"
+    },
+    {
+      "source": "content/pages/1-course/0001-old-lessons/29-present-continuous-negative/en.md",
+      "archive": "earlier-lessons/29-present-continuous-negative/en.md",
+      "bytes": 4500,
+      "sha256": "2a143dc9650e9de47091148336c4b29a87c6fa67b161ddc33d05ed1a6dc8653f"
+    },
+    {
+      "source": "content/pages/1-course/0001-old-lessons/29-present-continuous-negative/ru-transl.md",
+      "archive": "earlier-lessons/29-present-continuous-negative/ru-transl.md",
+      "bytes": 8203,
+      "sha256": "069a40231bb0541167bb0705cf99f58bf2515529c69ce401037218ea523e78e1"
+    },
+    {
+      "source": "content/pages/1-course/0001-old-lessons/29-present-continuous-negative/ru.md",
+      "archive": "earlier-lessons/29-present-continuous-negative/ru.md",
+      "bytes": 7322,
+      "sha256": "3a77861b538fb87dcec1c27a3bb9449677687b68f6de6ba07073cacaa77cb178"
+    },
+    {
+      "source": "content/pages/1-course/0001-old-lessons/3-to-be-negative/en-transl.md",
+      "archive": "earlier-lessons/3-to-be-negative/en-transl.md",
+      "bytes": 3004,
+      "sha256": "833eca4fd9057c7df00bf34e5457fc52bbdebeab1f5dad26b160e6d1808eac23"
+    },
+    {
+      "source": "content/pages/1-course/0001-old-lessons/3-to-be-negative/en.md",
+      "archive": "earlier-lessons/3-to-be-negative/en.md",
+      "bytes": 2433,
+      "sha256": "ece8359992c3722349975deaa18faa1364768cef2f1fafd35eacb1d640c1293c"
+    },
+    {
+      "source": "content/pages/1-course/0001-old-lessons/3-to-be-negative/ru-transl.md",
+      "archive": "earlier-lessons/3-to-be-negative/ru-transl.md",
+      "bytes": 3800,
+      "sha256": "d9fd5185d689bccc73c270bd710dc40ae7cb466755c91c97fc4fba2c46020a3f"
+    },
+    {
+      "source": "content/pages/1-course/0001-old-lessons/3-to-be-negative/ru.md",
+      "archive": "earlier-lessons/3-to-be-negative/ru.md",
+      "bytes": 4045,
+      "sha256": "c8b249d3c5feb6dc4fcbeeae0f975cedcb8935f579c9836d8567b5533dc1e20d"
+    },
+    {
+      "source": "content/pages/1-course/0001-old-lessons/30-present-simple-vs-continuous/en-transl.md",
+      "archive": "earlier-lessons/30-present-simple-vs-continuous/en-transl.md",
+      "bytes": 5825,
+      "sha256": "84469207cf8afb1174728e01b47ca3785e448a2f740afdf81f821f243158aad2"
+    },
+    {
+      "source": "content/pages/1-course/0001-old-lessons/30-present-simple-vs-continuous/en.md",
+      "archive": "earlier-lessons/30-present-simple-vs-continuous/en.md",
+      "bytes": 4305,
+      "sha256": "dd1af10db1e77a7318c7daedb4903e99caee15c0c4945c39f74ee6f636e5c95d"
+    },
+    {
+      "source": "content/pages/1-course/0001-old-lessons/30-present-simple-vs-continuous/ru-transl.md",
+      "archive": "earlier-lessons/30-present-simple-vs-continuous/ru-transl.md",
+      "bytes": 7627,
+      "sha256": "c8b68e9a763eff10af9b5cde88e31fc17585187c7a96a467616af14503558fdf"
+    },
+    {
+      "source": "content/pages/1-course/0001-old-lessons/30-present-simple-vs-continuous/ru.md",
+      "archive": "earlier-lessons/30-present-simple-vs-continuous/ru.md",
+      "bytes": 5939,
+      "sha256": "81590cf8289a5066037c596f126d02f8d95536f64c5b4112521d73acffc46fdf"
+    },
+    {
+      "source": "content/pages/1-course/0001-old-lessons/31-existential-there-is/en-transl.md",
+      "archive": "earlier-lessons/31-existential-there-is/en-transl.md",
+      "bytes": 4692,
+      "sha256": "08a374c7bb9c95c198bc26a67c2827c3932aad7173b5a1b6d7d10f1e2ea01b74"
+    },
+    {
+      "source": "content/pages/1-course/0001-old-lessons/31-existential-there-is/en.md",
+      "archive": "earlier-lessons/31-existential-there-is/en.md",
+      "bytes": 3711,
+      "sha256": "2d35d67c31ae09b6694986603b379157b26a24b300d9cbfdece8bff385959086"
+    },
+    {
+      "source": "content/pages/1-course/0001-old-lessons/31-existential-there-is/ru-transl.md",
+      "archive": "earlier-lessons/31-existential-there-is/ru-transl.md",
+      "bytes": 6258,
+      "sha256": "981bbc0da12069537f8873c25299c4d9b9434b44bb8413190494e9477d41f435"
+    },
+    {
+      "source": "content/pages/1-course/0001-old-lessons/31-existential-there-is/ru.md",
+      "archive": "earlier-lessons/31-existential-there-is/ru.md",
+      "bytes": 4906,
+      "sha256": "632e907ee8f48a57459dd994b8903281faedd7b69cfc2597fe8c2ebeac9837c3"
+    },
+    {
+      "source": "content/pages/1-course/0001-old-lessons/32-much-many-little-few/en-transl.md",
+      "archive": "earlier-lessons/32-much-many-little-few/en-transl.md",
+      "bytes": 3529,
+      "sha256": "2eaa7a994fbc072b257f454e530e0a3359524d5f5e9b61355a7c7cf12c081fe5"
+    },
+    {
+      "source": "content/pages/1-course/0001-old-lessons/32-much-many-little-few/en.md",
+      "archive": "earlier-lessons/32-much-many-little-few/en.md",
+      "bytes": 2771,
+      "sha256": "f7121a3a023c1ff4980842978cdc952dcccbbdcf6e4d5abf1814f4e2bc1071fd"
+    },
+    {
+      "source": "content/pages/1-course/0001-old-lessons/32-much-many-little-few/ru-transl.md",
+      "archive": "earlier-lessons/32-much-many-little-few/ru-transl.md",
+      "bytes": 4618,
+      "sha256": "6b5ddffdc0ff3bbfccefa918e475dcc8da31f17b91a7e395c9df30883fc9a6dc"
+    },
+    {
+      "source": "content/pages/1-course/0001-old-lessons/32-much-many-little-few/ru.md",
+      "archive": "earlier-lessons/32-much-many-little-few/ru.md",
+      "bytes": 3688,
+      "sha256": "0e0779b2a5b0cb3d421a6e763ec7ef435286428fbb41fcfb04e75d0f667f9aee"
+    },
+    {
+      "source": "content/pages/1-course/0001-old-lessons/33-past-simple/en-transl.md",
+      "archive": "earlier-lessons/33-past-simple/en-transl.md",
+      "bytes": 3764,
+      "sha256": "de61bdf851b9fad2540d3c29ac5310a2d40e0a88545f0825a20f0852f7d3721b"
+    },
+    {
+      "source": "content/pages/1-course/0001-old-lessons/33-past-simple/en.md",
+      "archive": "earlier-lessons/33-past-simple/en.md",
+      "bytes": 2846,
+      "sha256": "d49eae4308aea0a68f1e9194fc75a33a12424f2216f17eba25b758260e09e45f"
+    },
+    {
+      "source": "content/pages/1-course/0001-old-lessons/33-past-simple/ru-transl.md",
+      "archive": "earlier-lessons/33-past-simple/ru-transl.md",
+      "bytes": 5108,
+      "sha256": "59abdfcd1f3716654efe7b4feb44dd3b88cea42adf19131be4673309499afe64"
+    },
+    {
+      "source": "content/pages/1-course/0001-old-lessons/33-past-simple/ru.md",
+      "archive": "earlier-lessons/33-past-simple/ru.md",
+      "bytes": 5386,
+      "sha256": "2bb234ee176a975984baf7df1a0799bed7d0a750b5af1585036078763eca857a"
+    },
+    {
+      "source": "content/pages/1-course/0001-old-lessons/34-past-simple-negative/en-transl.md",
+      "archive": "earlier-lessons/34-past-simple-negative/en-transl.md",
+      "bytes": 12098,
+      "sha256": "f7548610366e76bd3547779adc0b6e27620ebb39220bc0a691cc2ecfb71e0b86"
+    },
+    {
+      "source": "content/pages/1-course/0001-old-lessons/34-past-simple-negative/en.md",
+      "archive": "earlier-lessons/34-past-simple-negative/en.md",
+      "bytes": 5648,
+      "sha256": "e06b96ecf63eb4a3b342367be353d6ea673757f5295c4c04a9790b69237fdac6"
+    },
+    {
+      "source": "content/pages/1-course/0001-old-lessons/34-past-simple-negative/ru-transl.md",
+      "archive": "earlier-lessons/34-past-simple-negative/ru-transl.md",
+      "bytes": 16248,
+      "sha256": "708b37b1a130f766e7cd427b503f15f236bfb2e7efbe32be4579d64a1ad96f1a"
+    },
+    {
+      "source": "content/pages/1-course/0001-old-lessons/34-past-simple-negative/ru.md",
+      "archive": "earlier-lessons/34-past-simple-negative/ru.md",
+      "bytes": 14040,
+      "sha256": "a544508569dcc210414e2d7f998a9ee44f1c7998056f2a5269ce6b46c05fd372"
+    },
+    {
+      "source": "content/pages/1-course/0001-old-lessons/35-past-simple-question/en-transl.md",
+      "archive": "earlier-lessons/35-past-simple-question/en-transl.md",
+      "bytes": 5295,
+      "sha256": "a11ae5b3b06f0f56be4469253d5d2fb64d2bbbdd6b5fa0dd61de4cceecfe8b9f"
+    },
+    {
+      "source": "content/pages/1-course/0001-old-lessons/35-past-simple-question/en.md",
+      "archive": "earlier-lessons/35-past-simple-question/en.md",
+      "bytes": 4307,
+      "sha256": "7da28653d7c860651c3b6c4905ca87cf86369c9a1318bc8a212339011f40c18f"
+    },
+    {
+      "source": "content/pages/1-course/0001-old-lessons/35-past-simple-question/ru-transl.md",
+      "archive": "earlier-lessons/35-past-simple-question/ru-transl.md",
+      "bytes": 7109,
+      "sha256": "d0293fafe63083799b4440d950a48935c67832ef80c3dbbdf0f4b02abd9c6c2f"
+    },
+    {
+      "source": "content/pages/1-course/0001-old-lessons/35-past-simple-question/ru.md",
+      "archive": "earlier-lessons/35-past-simple-question/ru.md",
+      "bytes": 7113,
+      "sha256": "37b0b9aa91a638002a819cc522224aa7498a1e0a10d2cc53aa39eed086d3e9b9"
+    },
+    {
+      "source": "content/pages/1-course/0001-old-lessons/36-object-pronouns/en-transl.md",
+      "archive": "earlier-lessons/36-object-pronouns/en-transl.md",
+      "bytes": 2814,
+      "sha256": "ba2bf2e3b58a6d5f55dfe7eaaa4f01df8daacec20efa100bd0daea59ee978295"
+    },
+    {
+      "source": "content/pages/1-course/0001-old-lessons/36-object-pronouns/en.md",
+      "archive": "earlier-lessons/36-object-pronouns/en.md",
+      "bytes": 2306,
+      "sha256": "b9a855529b3cfbd2d89ac475e906d9255f78f7cf6bb0dcaa753ed71068c0584b"
+    },
+    {
+      "source": "content/pages/1-course/0001-old-lessons/36-object-pronouns/ru-transl.md",
+      "archive": "earlier-lessons/36-object-pronouns/ru-transl.md",
+      "bytes": 3734,
+      "sha256": "f267c0cbfa67d74e626e0bd289ffc9033087e1939282b723322b17d47cb28d11"
+    },
+    {
+      "source": "content/pages/1-course/0001-old-lessons/36-object-pronouns/ru.md",
+      "archive": "earlier-lessons/36-object-pronouns/ru.md",
+      "bytes": 3909,
+      "sha256": "722872c86fcd833e236df9913fb404a19ef437f89823f500babf377534ebe272"
+    },
+    {
+      "source": "content/pages/1-course/0001-old-lessons/37-to-be-past/en-transl.md",
+      "archive": "earlier-lessons/37-to-be-past/en-transl.md",
+      "bytes": 4361,
+      "sha256": "0a49e1ff5af638505c8be3c2c6f4f95aa4114365f0edec36630a4c1246ba572a"
+    },
+    {
+      "source": "content/pages/1-course/0001-old-lessons/37-to-be-past/en.md",
+      "archive": "earlier-lessons/37-to-be-past/en.md",
+      "bytes": 3336,
+      "sha256": "a06724d00d5fbfa3cb447aba1e2e93e22f5598f9c10b05c671920a1718d41bd3"
+    },
+    {
+      "source": "content/pages/1-course/0001-old-lessons/37-to-be-past/ru-transl.md",
+      "archive": "earlier-lessons/37-to-be-past/ru-transl.md",
+      "bytes": 5711,
+      "sha256": "891ad3d132a2e43143423dccd5476ac553ed5b80d0397cb87c320d45ae275671"
+    },
+    {
+      "source": "content/pages/1-course/0001-old-lessons/37-to-be-past/ru.md",
+      "archive": "earlier-lessons/37-to-be-past/ru.md",
+      "bytes": 5808,
+      "sha256": "97e35dc317bb76e4484cd90d29aa1db13dba52ff61b7c3d084139083d226fda2"
+    },
+    {
+      "source": "content/pages/1-course/0001-old-lessons/38-past-continuous/en-transl.md",
+      "archive": "earlier-lessons/38-past-continuous/en-transl.md",
+      "bytes": 2776,
+      "sha256": "c5e7e22cb2ca6e6840611dbdb2fee4a74676e0b8f4dd52c125b6886f8f162e0d"
+    },
+    {
+      "source": "content/pages/1-course/0001-old-lessons/38-past-continuous/en.md",
+      "archive": "earlier-lessons/38-past-continuous/en.md",
+      "bytes": 2048,
+      "sha256": "808007812b36db71760efeea7405b651820887fc1cea2e2e4fb160c7e9d0a9fc"
+    },
+    {
+      "source": "content/pages/1-course/0001-old-lessons/38-past-continuous/ru-transl.md",
+      "archive": "earlier-lessons/38-past-continuous/ru-transl.md",
+      "bytes": 3554,
+      "sha256": "1f302e2cbb47baf9bc2a36bce691cdd14f6f9273376e1c50ee8b573dcc3716be"
+    },
+    {
+      "source": "content/pages/1-course/0001-old-lessons/38-past-continuous/ru.md",
+      "archive": "earlier-lessons/38-past-continuous/ru.md",
+      "bytes": 3342,
+      "sha256": "8b980c16da88c1e50e8148729aa8bdfcbf084195ea114c88d77a67d215584f4c"
+    },
+    {
+      "source": "content/pages/1-course/0001-old-lessons/39-modal-verbs/en-transl.md",
+      "archive": "earlier-lessons/39-modal-verbs/en-transl.md",
+      "bytes": 3259,
+      "sha256": "158cf8ce0162c64c6a8ccc3f328f7fb1bed6da2474eea1b62ba412bdd594f683"
+    },
+    {
+      "source": "content/pages/1-course/0001-old-lessons/39-modal-verbs/en.md",
+      "archive": "earlier-lessons/39-modal-verbs/en.md",
+      "bytes": 2563,
+      "sha256": "f81d79760aefb7afb96ae2a9806cb79c21fcc4bdb87b111c52a493df965e6d47"
+    },
+    {
+      "source": "content/pages/1-course/0001-old-lessons/39-modal-verbs/ru-transl.md",
+      "archive": "earlier-lessons/39-modal-verbs/ru-transl.md",
+      "bytes": 4226,
+      "sha256": "0815e7e8b6b37dee9cd5d4507999d69d43844f793f33e8d89024a08566ef517a"
+    },
+    {
+      "source": "content/pages/1-course/0001-old-lessons/39-modal-verbs/ru.md",
+      "archive": "earlier-lessons/39-modal-verbs/ru.md",
+      "bytes": 5204,
+      "sha256": "6adc443f3485a0184537de31035b6a24582255c627c3f399e49c738ec1456107"
+    },
+    {
+      "source": "content/pages/1-course/0001-old-lessons/4-a-an/en-transl.md",
+      "archive": "earlier-lessons/4-a-an/en-transl.md",
+      "bytes": 3627,
+      "sha256": "02825facd42c3638b158f6cb967e8cb0a8bfd00157e9abb497898e2cffe511eb"
+    },
+    {
+      "source": "content/pages/1-course/0001-old-lessons/4-a-an/en.md",
+      "archive": "earlier-lessons/4-a-an/en.md",
+      "bytes": 2741,
+      "sha256": "52e6ddaabe0c2abbf6c4723dce88954ae1745c5854c0bab404f427ce34bc53d8"
+    },
+    {
+      "source": "content/pages/1-course/0001-old-lessons/4-a-an/ru-transl.md",
+      "archive": "earlier-lessons/4-a-an/ru-transl.md",
+      "bytes": 4366,
+      "sha256": "9db0e5bf67acddf9684894576be1515c3343336ebe23daa5b11b75596d47478e"
+    },
+    {
+      "source": "content/pages/1-course/0001-old-lessons/4-a-an/ru.md",
+      "archive": "earlier-lessons/4-a-an/ru.md",
+      "bytes": 3918,
+      "sha256": "e9006d451749c1e553ce6f56c4aed63d903a59ecb9ea182c0d51b387e7395e61"
+    },
+    {
+      "source": "content/pages/1-course/0001-old-lessons/40-going-to/en-transl.md",
+      "archive": "earlier-lessons/40-going-to/en-transl.md",
+      "bytes": 4475,
+      "sha256": "7c2e48100f432f31def4e8565d3f5a4e9d26fd702e585adf34c729aff3b93447"
+    },
+    {
+      "source": "content/pages/1-course/0001-old-lessons/40-going-to/en.md",
+      "archive": "earlier-lessons/40-going-to/en.md",
+      "bytes": 3030,
+      "sha256": "ba744e405d2c89e1177be8e41c61efa827faf2f093dd00c836a2b30c1929d132"
+    },
+    {
+      "source": "content/pages/1-course/0001-old-lessons/40-going-to/ru-transl.md",
+      "archive": "earlier-lessons/40-going-to/ru-transl.md",
+      "bytes": 5651,
+      "sha256": "81d98933dd919914f42832e6eda47e373209e9b48695526052686353d8a0abf9"
+    },
+    {
+      "source": "content/pages/1-course/0001-old-lessons/40-going-to/ru.md",
+      "archive": "earlier-lessons/40-going-to/ru.md",
+      "bytes": 5490,
+      "sha256": "2c54ce63a4ac27e4ac7bbdaf0825dc2a5b5624d79d849e81cf0884a981038750"
+    },
+    {
+      "source": "content/pages/1-course/0001-old-lessons/41-adverbs-of-manner/en-transl.md",
+      "archive": "earlier-lessons/41-adverbs-of-manner/en-transl.md",
+      "bytes": 3451,
+      "sha256": "3f72f707af02ebf2e6597af61f99ad2c0ce9c65ec2301ac4e08c571ede2032e4"
+    },
+    {
+      "source": "content/pages/1-course/0001-old-lessons/41-adverbs-of-manner/en.md",
+      "archive": "earlier-lessons/41-adverbs-of-manner/en.md",
+      "bytes": 2519,
+      "sha256": "7d04a1f05c1fcc06bfd82cfd003b912c95d828ef38bfe754a6f26fb56e6255a2"
+    },
+    {
+      "source": "content/pages/1-course/0001-old-lessons/41-adverbs-of-manner/ru-transl.md",
+      "archive": "earlier-lessons/41-adverbs-of-manner/ru-transl.md",
+      "bytes": 4571,
+      "sha256": "fd37377ff332e3350c2e13459a29ca93178101e41ba958e2a97ffe293959cd8e"
+    },
+    {
+      "source": "content/pages/1-course/0001-old-lessons/41-adverbs-of-manner/ru.md",
+      "archive": "earlier-lessons/41-adverbs-of-manner/ru.md",
+      "bytes": 4861,
+      "sha256": "5c1eccfa951c7b193fc197939aadafd0b2a37f068616fb6ed948915c0cb82708"
+    },
+    {
+      "source": "content/pages/1-course/0001-old-lessons/42-present-perfect/en-transl.md",
+      "archive": "earlier-lessons/42-present-perfect/en-transl.md",
+      "bytes": 3309,
+      "sha256": "94fb4d3dea994776e67492b595a0a337e46304d95343c4a038708d3946eea547"
+    },
+    {
+      "source": "content/pages/1-course/0001-old-lessons/42-present-perfect/en.md",
+      "archive": "earlier-lessons/42-present-perfect/en.md",
+      "bytes": 2561,
+      "sha256": "75ae01bd2302709f64c1364694b18d772291b5deaa9753d9aa200fbf6b40c767"
+    },
+    {
+      "source": "content/pages/1-course/0001-old-lessons/42-present-perfect/ru-transl.md",
+      "archive": "earlier-lessons/42-present-perfect/ru-transl.md",
+      "bytes": 4317,
+      "sha256": "7e1f8c3d652decb050daec6f7daddf120a644248df12c975ca75fa4849e77928"
+    },
+    {
+      "source": "content/pages/1-course/0001-old-lessons/42-present-perfect/ru.md",
+      "archive": "earlier-lessons/42-present-perfect/ru.md",
+      "bytes": 4394,
+      "sha256": "05a6179ec5994217824d05ba25b8d96e5715988624d8131cf3a3482e0c04830d"
+    },
+    {
+      "source": "content/pages/1-course/0001-old-lessons/43-since-for/en-transl.md",
+      "archive": "earlier-lessons/43-since-for/en-transl.md",
+      "bytes": 3427,
+      "sha256": "cbdf413883d51d9bee0bebdddd88b64bcc5822a04f6cadf4eaa7c4c9a96c77a6"
+    },
+    {
+      "source": "content/pages/1-course/0001-old-lessons/43-since-for/en.md",
+      "archive": "earlier-lessons/43-since-for/en.md",
+      "bytes": 2718,
+      "sha256": "021594459ca8b93a4616253f1ad29689da4ad0014afda7a25b765e3350fc3cea"
+    },
+    {
+      "source": "content/pages/1-course/0001-old-lessons/43-since-for/ru-transl.md",
+      "archive": "earlier-lessons/43-since-for/ru-transl.md",
+      "bytes": 4523,
+      "sha256": "2f4de93ddc7b8db464927192302907de9390fb2cd7c13647a349dfbec7f6ff7f"
+    },
+    {
+      "source": "content/pages/1-course/0001-old-lessons/43-since-for/ru.md",
+      "archive": "earlier-lessons/43-since-for/ru.md",
+      "bytes": 3927,
+      "sha256": "90f006445d4d02cb5d16926ce0e2415dff1d8be1829932cc15b72041625c81c0"
+    },
+    {
+      "source": "content/pages/1-course/0001-old-lessons/44-first-conditional/en-transl.md",
+      "archive": "earlier-lessons/44-first-conditional/en-transl.md",
+      "bytes": 4159,
+      "sha256": "ec0205c2dfc79d017fd04ada28b9489d562b867e2d6981a20db7bd9b73740d15"
+    },
+    {
+      "source": "content/pages/1-course/0001-old-lessons/44-first-conditional/en.md",
+      "archive": "earlier-lessons/44-first-conditional/en.md",
+      "bytes": 3186,
+      "sha256": "7e6af0fd2cbd396bd15876fd47d48fd205ead0c0e8930a8d03397a7ff24b158a"
+    },
+    {
+      "source": "content/pages/1-course/0001-old-lessons/44-first-conditional/ru-transl.md",
+      "archive": "earlier-lessons/44-first-conditional/ru-transl.md",
+      "bytes": 5399,
+      "sha256": "d4b0b3add9bbc2c9ea0ac273076c21e6ea49272033b9e28f43c14474ea9bd9fb"
+    },
+    {
+      "source": "content/pages/1-course/0001-old-lessons/44-first-conditional/ru.md",
+      "archive": "earlier-lessons/44-first-conditional/ru.md",
+      "bytes": 5943,
+      "sha256": "6342db76fb3c56a3e93515cc4dc79f4b2a4fc20103755fe8bbbd97cddc5b27bc"
+    },
+    {
+      "source": "content/pages/1-course/0001-old-lessons/45-indefinite-pronouns/en-transl.md",
+      "archive": "earlier-lessons/45-indefinite-pronouns/en-transl.md",
+      "bytes": 3214,
+      "sha256": "e5018b0117f77f86bff1de5da10960e5272696fb234ebe25086a5bdee0d84d93"
+    },
+    {
+      "source": "content/pages/1-course/0001-old-lessons/45-indefinite-pronouns/en.md",
+      "archive": "earlier-lessons/45-indefinite-pronouns/en.md",
+      "bytes": 2359,
+      "sha256": "4de95aa9b0c75376935bf43c401f6d15fa8833a2d79b0a564fcc4e9902409010"
+    },
+    {
+      "source": "content/pages/1-course/0001-old-lessons/45-indefinite-pronouns/ru-transl.md",
+      "archive": "earlier-lessons/45-indefinite-pronouns/ru-transl.md",
+      "bytes": 4134,
+      "sha256": "e50121b23e075be9bce00d7715a4e52020116185b3769ec463bdf7709134f39a"
+    },
+    {
+      "source": "content/pages/1-course/0001-old-lessons/45-indefinite-pronouns/ru.md",
+      "archive": "earlier-lessons/45-indefinite-pronouns/ru.md",
+      "bytes": 4051,
+      "sha256": "89078b44139c2c8735427154d4dc01ed75a2d6bf6496e6913501e03862740313"
+    },
+    {
+      "source": "content/pages/1-course/0001-old-lessons/46-reflexive-pronouns/en-transl.md",
+      "archive": "earlier-lessons/46-reflexive-pronouns/en-transl.md",
+      "bytes": 2650,
+      "sha256": "9c08930f7e73401cd25cd834b80be6c2d0804150d19f2a96847ceb2dd86bf210"
+    },
+    {
+      "source": "content/pages/1-course/0001-old-lessons/46-reflexive-pronouns/en.md",
+      "archive": "earlier-lessons/46-reflexive-pronouns/en.md",
+      "bytes": 1957,
+      "sha256": "3f39c3c8a9fb0b93d5b81951234fae8109750c411b9a9b3aac8c615081e1fed2"
+    },
+    {
+      "source": "content/pages/1-course/0001-old-lessons/46-reflexive-pronouns/ru-transl.md",
+      "archive": "earlier-lessons/46-reflexive-pronouns/ru-transl.md",
+      "bytes": 3424,
+      "sha256": "833398fae64b1a7eb7fb536d080e0dccffb9b27d342ccd7b580cc096b6faa3ad"
+    },
+    {
+      "source": "content/pages/1-course/0001-old-lessons/46-reflexive-pronouns/ru.md",
+      "archive": "earlier-lessons/46-reflexive-pronouns/ru.md",
+      "bytes": 3271,
+      "sha256": "2a0fd40fb1cfda933340d3b1d46e04bf4ef9c90bfb2821180c1418b81d7ace64"
+    },
+    {
+      "source": "content/pages/1-course/0001-old-lessons/47-second-conditional/en-transl.md",
+      "archive": "earlier-lessons/47-second-conditional/en-transl.md",
+      "bytes": 2796,
+      "sha256": "f57858b135b556ddf6003396c3507692a0caeed1e1c2cb9cb58e27e6ca3a749b"
+    },
+    {
+      "source": "content/pages/1-course/0001-old-lessons/47-second-conditional/en.md",
+      "archive": "earlier-lessons/47-second-conditional/en.md",
+      "bytes": 2229,
+      "sha256": "9be22d9d72cad375900c174a3eeecf09774af2833e1cbf56d14cc58e373a5eb3"
+    },
+    {
+      "source": "content/pages/1-course/0001-old-lessons/47-second-conditional/ru-transl.md",
+      "archive": "earlier-lessons/47-second-conditional/ru-transl.md",
+      "bytes": 3616,
+      "sha256": "e0b04ba3b7091730739b1c9c0e45bc6047a3e3b198e19eaf79979a3a06896166"
+    },
+    {
+      "source": "content/pages/1-course/0001-old-lessons/47-second-conditional/ru.md",
+      "archive": "earlier-lessons/47-second-conditional/ru.md",
+      "bytes": 4544,
+      "sha256": "e2b0fdf43bbf746a7954a9f41c832ad0b3b4b398dafaecbf0893ef53e9001c5b"
+    },
+    {
+      "source": "content/pages/1-course/0001-old-lessons/48-relative-clauses/en-transl.md",
+      "archive": "earlier-lessons/48-relative-clauses/en-transl.md",
+      "bytes": 2604,
+      "sha256": "177042b8a22cc9579d9d83d423b208a7f4569826106e38ff746206cef9fa383e"
+    },
+    {
+      "source": "content/pages/1-course/0001-old-lessons/48-relative-clauses/en.md",
+      "archive": "earlier-lessons/48-relative-clauses/en.md",
+      "bytes": 2032,
+      "sha256": "3cbd6bb165b18221203525cfdf90827b8eebe3a18456a1fec83c45672eec73e8"
+    },
+    {
+      "source": "content/pages/1-course/0001-old-lessons/48-relative-clauses/ru-transl.md",
+      "archive": "earlier-lessons/48-relative-clauses/ru-transl.md",
+      "bytes": 3373,
+      "sha256": "90bd50d8a25abc03df0faeb5934ebaf6ed1a443b4514a7d80eb4638240d7d2eb"
+    },
+    {
+      "source": "content/pages/1-course/0001-old-lessons/48-relative-clauses/ru.md",
+      "archive": "earlier-lessons/48-relative-clauses/ru.md",
+      "bytes": 3684,
+      "sha256": "b0bd0fe26f7de4e80a99c4c86d97533fe0d15cf5f46515ea2fc9814c89b1555a"
+    },
+    {
+      "source": "content/pages/1-course/0001-old-lessons/49-body-parts/en-transl.md",
+      "archive": "earlier-lessons/49-body-parts/en-transl.md",
+      "bytes": 1411,
+      "sha256": "55a90eb7c072cd97007aa2437fbb27aae9d1e730c99c07b9b0b7fbc6f2685200"
+    },
+    {
+      "source": "content/pages/1-course/0001-old-lessons/49-body-parts/en.md",
+      "archive": "earlier-lessons/49-body-parts/en.md",
+      "bytes": 1121,
+      "sha256": "0713337ba93cc837403565a51150ac1b223c96a4cd0fe2099630a34a4a27c0c9"
+    },
+    {
+      "source": "content/pages/1-course/0001-old-lessons/49-body-parts/ru.md",
+      "archive": "earlier-lessons/49-body-parts/ru.md",
+      "bytes": 1899,
+      "sha256": "b59b377fdaa6931c36387590be9c757dd3e628c93f8f7835e72460bcd770ecfd"
+    },
+    {
+      "source": "content/pages/1-course/0001-old-lessons/5-this-that-what/en-transl.md",
+      "archive": "earlier-lessons/5-this-that-what/en-transl.md",
+      "bytes": 3714,
+      "sha256": "efc138b56a29a69704ce08acd9da452c4444a0e3e69e1965c9e50e18beda0dea"
+    },
+    {
+      "source": "content/pages/1-course/0001-old-lessons/5-this-that-what/en.md",
+      "archive": "earlier-lessons/5-this-that-what/en.md",
+      "bytes": 2991,
+      "sha256": "fe6e36105da2445b0eec7b718cb19267f4458303c3a174e6ecb7b174d39e5135"
+    },
+    {
+      "source": "content/pages/1-course/0001-old-lessons/5-this-that-what/ru-transl.md",
+      "archive": "earlier-lessons/5-this-that-what/ru-transl.md",
+      "bytes": 4686,
+      "sha256": "e453bed65b41fe335e0f9caeabb7646e8db687e416b2348d5646f7491fa14d4b"
+    },
+    {
+      "source": "content/pages/1-course/0001-old-lessons/5-this-that-what/ru.md",
+      "archive": "earlier-lessons/5-this-that-what/ru.md",
+      "bytes": 4943,
+      "sha256": "752e559d6672b1b88c830d4f48f9aa0165e0f2a4135fbb5abcd52a5f8267ec83"
+    },
+    {
+      "source": "content/pages/1-course/0001-old-lessons/6-countries/en-transl.md",
+      "archive": "earlier-lessons/6-countries/en-transl.md",
+      "bytes": 4956,
+      "sha256": "8ccdecb537fda18db5ec3bc8b5e3c6a8a70c612f86556d3fb821b1c27fd5ca4e"
+    },
+    {
+      "source": "content/pages/1-course/0001-old-lessons/6-countries/en.md",
+      "archive": "earlier-lessons/6-countries/en.md",
+      "bytes": 3885,
+      "sha256": "ab9881dc7ea3fbb52b411c9107825adbbc27422224f2c0e0cb640509880453ac"
+    },
+    {
+      "source": "content/pages/1-course/0001-old-lessons/6-countries/ru-transl.md",
+      "archive": "earlier-lessons/6-countries/ru-transl.md",
+      "bytes": 6334,
+      "sha256": "ad6480fc71882ec0f88eb4312da6ec77914a4dcf87f5e4ddf1134c0400867b1c"
+    },
+    {
+      "source": "content/pages/1-course/0001-old-lessons/6-countries/ru.md",
+      "archive": "earlier-lessons/6-countries/ru.md",
+      "bytes": 5559,
+      "sha256": "6c8f169b98d666060df3a2e4cd8a54b08d064c717c47e13562b725964fa5ec3c"
+    },
+    {
+      "source": "content/pages/1-course/0001-old-lessons/7-possessive-pronouns/en-transl.md",
+      "archive": "earlier-lessons/7-possessive-pronouns/en-transl.md",
+      "bytes": 4098,
+      "sha256": "aafcfcaba009682da4aad391d13a84f373e311f428b7317cd158a07b07a66ca9"
+    },
+    {
+      "source": "content/pages/1-course/0001-old-lessons/7-possessive-pronouns/en.md",
+      "archive": "earlier-lessons/7-possessive-pronouns/en.md",
+      "bytes": 3469,
+      "sha256": "99ccda76caf6bd1d2a5b68014ebc1ceacb777169c2edd8ea921516197f9fe198"
+    },
+    {
+      "source": "content/pages/1-course/0001-old-lessons/7-possessive-pronouns/ru-transl.md",
+      "archive": "earlier-lessons/7-possessive-pronouns/ru-transl.md",
+      "bytes": 5336,
+      "sha256": "e1571ed6b328fa84f1b254868afe9107a39452cde4fb84e3ebbdc4407262f1b5"
+    },
+    {
+      "source": "content/pages/1-course/0001-old-lessons/7-possessive-pronouns/ru.md",
+      "archive": "earlier-lessons/7-possessive-pronouns/ru.md",
+      "bytes": 5795,
+      "sha256": "f5a7d250652ae88354267d55838279860cb077967c9ec2ab3aa1471c13d34391"
+    },
+    {
+      "source": "content/pages/1-course/0001-old-lessons/8-plural-numbers/en-transl.md",
+      "archive": "earlier-lessons/8-plural-numbers/en-transl.md",
+      "bytes": 4690,
+      "sha256": "a22efeb597d673c4359b9a683ac322a619665d52bf6a30df10a944e25742129c"
+    },
+    {
+      "source": "content/pages/1-course/0001-old-lessons/8-plural-numbers/en.md",
+      "archive": "earlier-lessons/8-plural-numbers/en.md",
+      "bytes": 3913,
+      "sha256": "09776b2870e4868b9df57c325c5c2dcdf8d7408df5fd4a1a1c2f0ff791038fff"
+    },
+    {
+      "source": "content/pages/1-course/0001-old-lessons/8-plural-numbers/ru-transl.md",
+      "archive": "earlier-lessons/8-plural-numbers/ru-transl.md",
+      "bytes": 6037,
+      "sha256": "bfcad67b46bd768a8bbd6bba9866b93eb822337e85ced518ac11d00b36185080"
+    },
+    {
+      "source": "content/pages/1-course/0001-old-lessons/8-plural-numbers/ru.md",
+      "archive": "earlier-lessons/8-plural-numbers/ru.md",
+      "bytes": 6822,
+      "sha256": "2b0383cb9f004046e5fa4fa9c1d7a0b0e77a2b5307360cf4bfaa4575b3be11bf"
+    },
+    {
+      "source": "content/pages/1-course/0001-old-lessons/9-to-have/en-transl.md",
+      "archive": "earlier-lessons/9-to-have/en-transl.md",
+      "bytes": 2469,
+      "sha256": "91ff16a472596bdb17a0a73c735985cb3ac0dda22c5e7325da275ced0680d878"
+    },
+    {
+      "source": "content/pages/1-course/0001-old-lessons/9-to-have/en.md",
+      "archive": "earlier-lessons/9-to-have/en.md",
+      "bytes": 2100,
+      "sha256": "d38bc937ffa7d2d337a529e5c689ab72f644cb059d08ab31c81c6b0f18d26dff"
+    },
+    {
+      "source": "content/pages/1-course/0001-old-lessons/9-to-have/ru-transl.md",
+      "archive": "earlier-lessons/9-to-have/ru-transl.md",
+      "bytes": 3271,
+      "sha256": "a5a8e1951a40d436d275b706837cc10379a5f1c716eb18686c01ce606d24141b"
+    },
+    {
+      "source": "content/pages/1-course/0001-old-lessons/9-to-have/ru.md",
+      "archive": "earlier-lessons/9-to-have/ru.md",
+      "bytes": 4331,
+      "sha256": "16ecf62f77059ed53b60a3f746df14c39959a1e9f0ad64eb53c4558df82636e9"
+    },
+    {
+      "source": "content/pages/1-course/0001-old-lessons/_en.md",
+      "archive": "earlier-lessons/_en.md",
+      "bytes": 376,
+      "sha256": "85aa33f334dcea16a31368c576d3892f8c06458ad236ecbae3f5ca3d68dd4594"
+    },
+    {
+      "source": "content/pages/1-course/0001-old-lessons/_ru.md",
+      "archive": "earlier-lessons/_ru.md",
+      "bytes": 185,
+      "sha256": "9b40b7507c70b4142b03af29fa6d8aab818d70dedadf61fd90d10c1a1b3cf46f"
+    },
+    {
+      "source": "content/pages/1-course/0001-old-lessons/image.png",
+      "archive": "earlier-lessons/image.png",
+      "bytes": 400215,
+      "sha256": "1bcb8e0323b049fe13f2e854289f151a09dffc39d0cead2e32f0c4ac69e68abd"
+    }
+  ]
+}

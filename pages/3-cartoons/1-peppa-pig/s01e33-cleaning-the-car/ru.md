@@ -1,5 +1,5 @@
 ---
-title: "Моем машину. (s01e33)"
+title: "Моем машину."
 description: "Семья собирается поехать на прогулку, но машина совсем грязная.\n"
 mediaLink: "https://archive.org/download/peppa-pig-all-episodes/s01e33-cleaning-the-car.mp4"
 ---

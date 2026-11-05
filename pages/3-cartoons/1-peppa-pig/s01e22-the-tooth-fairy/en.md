@@ -1,6 +1,6 @@
 ---
 type: richVideo
-title: The Tooth Fairy (s01e22)
+title: 1.22. The Tooth Fairy
 description: 'Peppa loses a tooth, this means a visit from the Tooth Fairy.'
 mediaLink: 'https://archive.org/download/peppa-pig-all-episodes/s01e22-the-tooth-fairy.mp4'
 peaksLink: >-

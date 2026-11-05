@@ -1,6 +1,6 @@
 ---
 type: richVideo
-title: The End of the Holiday (s04e39)
+title: 4.39. The End of the Holiday
 mediaLink: >-
   https://archive.org/download/peppa-pig-all-episodes/s04e39-the-end-of-the-holiday.mp4
 peaksLink: >-

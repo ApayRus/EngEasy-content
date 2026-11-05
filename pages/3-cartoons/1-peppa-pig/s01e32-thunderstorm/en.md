@@ -1,5 +1,5 @@
 ---
-title: "Thunderstorm (s01e32)"
+title: "1.32. Thunderstorm"
 description: "Peppa and George learn about thunderstorms."
 mediaLink: "https://archive.org/download/peppa-pig-all-episodes/s01e32-thunderstorm.mp4"
 peaksLink: "https://archive.org/download/peppa-pig-all-episodes/s01e32-thunderstorm.json"

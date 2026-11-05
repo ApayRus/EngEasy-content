@@ -1,5 +1,5 @@
 ---
-title: Windy Autumn Day (s02e08)
+title: 2.8. Windy Autumn Day
 description: ''
 type: richVideo
 mediaLink: >-

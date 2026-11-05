@@ -1,6 +1,6 @@
 ---
 type: richVideo
-title: International Day (s04e08)
+title: 4.8. International Day
 mediaLink: >-
   https://archive.org/download/peppa-pig-all-episodes/s04e08-international-day.mp4
 peaksLink: >-

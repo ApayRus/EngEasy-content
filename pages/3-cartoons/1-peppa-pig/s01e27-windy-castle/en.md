@@ -1,6 +1,6 @@
 ---
 type: richVideo
-title: Windy Castle (s01e27)
+title: 1.27. Windy Castle
 description: >-
   The family go to Windy Castle and see Granny and Grandpa Pig's house. On the
   way, they play the I spy game.

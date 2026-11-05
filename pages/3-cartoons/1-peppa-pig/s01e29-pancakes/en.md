@@ -1,6 +1,6 @@
 ---
 type: richVideo
-title: Pancakes (s01e29)
+title: 1.29. Pancakes
 description: >-
   The family have pancakes for breakfast. Daddy Pig flips his all the way to the
   kitchen ceiling and it gets stuck.

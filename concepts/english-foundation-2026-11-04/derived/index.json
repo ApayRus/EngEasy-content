@@ -1,0 +1,793 @@
+{
+  "sourceFile": "plan.json",
+  "sha256": "a98c2932c04c7e97df86ea13223c4e334a358939cbaaea1dbb7908b8b6544ff7",
+  "dictionarySha256": "d58050459170038aabe6f4b1eb9c5d67d7899dfca74a0821ef30e72d9f420b56",
+  "title": "EngEasy: основы английского",
+  "status": "Новая редакция для согласования. Не заменяет рабочие уроки.",
+  "lessons": [
+    {
+      "number": 1,
+      "id": "be",
+      "title": "I am big: называем признак",
+      "counts": {
+        "words": 10,
+        "formEntries": 3,
+        "novelFormSpellings": 3,
+        "contractions": 0
+      },
+      "source": "plan.json",
+      "knowledgeFile": "derived/lesson-knowledge/01-be.json",
+      "vocabularyFile": "derived/vocabulary/01-be.json"
+    },
+    {
+      "number": 2,
+      "id": "be-questions",
+      "title": "Are you ready? I am not ready",
+      "counts": {
+        "words": 11,
+        "formEntries": 0,
+        "novelFormSpellings": 0,
+        "contractions": 0
+      },
+      "source": "plan.json",
+      "knowledgeFile": "derived/lesson-knowledge/02-be-questions.json",
+      "vocabularyFile": "derived/vocabulary/02-be-questions.json"
+    },
+    {
+      "number": 3,
+      "id": "be-contractions",
+      "title": "I'm / you're / isn't / aren't",
+      "counts": {
+        "words": 6,
+        "formEntries": 0,
+        "novelFormSpellings": 0,
+        "contractions": 9
+      },
+      "source": "plan.json",
+      "knowledgeFile": "derived/lesson-knowledge/03-be-contractions.json",
+      "vocabularyFile": "derived/vocabulary/03-be-contractions.json"
+    },
+    {
+      "number": 4,
+      "id": "articles",
+      "title": "A book / the book: называем предмет",
+      "counts": {
+        "words": 12,
+        "formEntries": 0,
+        "novelFormSpellings": 0,
+        "contractions": 0
+      },
+      "source": "plan.json",
+      "knowledgeFile": "derived/lesson-knowledge/04-articles.json",
+      "vocabularyFile": "derived/vocabulary/04-articles.json"
+    },
+    {
+      "number": 5,
+      "id": "plural-regular",
+      "title": "Books / boxes / batteries / shelves",
+      "counts": {
+        "words": 11,
+        "formEntries": 0,
+        "novelFormSpellings": 0,
+        "contractions": 0
+      },
+      "source": "plan.json",
+      "knowledgeFile": "derived/lesson-knowledge/05-plural-regular.json",
+      "vocabularyFile": "derived/vocabulary/05-plural-regular.json"
+    },
+    {
+      "number": 6,
+      "id": "plural-irregular",
+      "title": "Children / people / men / women",
+      "counts": {
+        "words": 7,
+        "formEntries": 7,
+        "novelFormSpellings": 5,
+        "contractions": 0
+      },
+      "source": "plan.json",
+      "knowledgeFile": "derived/lesson-knowledge/06-plural-irregular.json",
+      "vocabularyFile": "derived/vocabulary/06-plural-irregular.json"
+    },
+    {
+      "number": 7,
+      "id": "demonstratives",
+      "title": "This / that / these / those",
+      "counts": {
+        "words": 9,
+        "formEntries": 2,
+        "novelFormSpellings": 2,
+        "contractions": 1
+      },
+      "source": "plan.json",
+      "knowledgeFile": "derived/lesson-knowledge/07-demonstratives.json",
+      "vocabularyFile": "derived/vocabulary/07-demonstratives.json"
+    },
+    {
+      "number": 8,
+      "id": "possessives",
+      "title": "My / your / his / her / its / our / their",
+      "counts": {
+        "words": 5,
+        "formEntries": 7,
+        "novelFormSpellings": 7,
+        "contractions": 0
+      },
+      "source": "plan.json",
+      "knowledgeFile": "derived/lesson-knowledge/08-possessives.json",
+      "vocabularyFile": "derived/vocabulary/08-possessives.json"
+    },
+    {
+      "number": 9,
+      "id": "numbers",
+      "title": "Zero — ten: количество",
+      "counts": {
+        "words": 11,
+        "formEntries": 0,
+        "novelFormSpellings": 0,
+        "contractions": 0
+      },
+      "source": "plan.json",
+      "knowledgeFile": "derived/lesson-knowledge/09-numbers.json",
+      "vocabularyFile": "derived/vocabulary/09-numbers.json"
+    },
+    {
+      "number": 10,
+      "id": "connections",
+      "title": "And / but / or / so: соединяем мысли",
+      "counts": {
+        "words": 11,
+        "formEntries": 0,
+        "novelFormSpellings": 0,
+        "contractions": 0
+      },
+      "source": "plan.json",
+      "knowledgeFile": "derived/lesson-knowledge/10-connections.json",
+      "vocabularyFile": "derived/vocabulary/10-connections.json"
+    },
+    {
+      "number": 11,
+      "id": "place",
+      "title": "Where is it? In / on / under / near / at",
+      "counts": {
+        "words": 11,
+        "formEntries": 0,
+        "novelFormSpellings": 0,
+        "contractions": 0
+      },
+      "source": "plan.json",
+      "knowledgeFile": "derived/lesson-knowledge/11-place.json",
+      "vocabularyFile": "derived/vocabulary/11-place.json"
+    },
+    {
+      "number": 12,
+      "id": "present",
+      "title": "I work. She works: обычные действия",
+      "counts": {
+        "words": 12,
+        "formEntries": 0,
+        "novelFormSpellings": 0,
+        "contractions": 0
+      },
+      "source": "plan.json",
+      "knowledgeFile": "derived/lesson-knowledge/12-present.json",
+      "vocabularyFile": "derived/vocabulary/12-present.json"
+    },
+    {
+      "number": 13,
+      "id": "present-do",
+      "title": "Do / does; don't / doesn't",
+      "counts": {
+        "words": 9,
+        "formEntries": 1,
+        "novelFormSpellings": 1,
+        "contractions": 2
+      },
+      "source": "plan.json",
+      "knowledgeFile": "derived/lesson-knowledge/13-present-do.json",
+      "vocabularyFile": "derived/vocabulary/13-present-do.json"
+    },
+    {
+      "number": 14,
+      "id": "continuous",
+      "title": "I'm reading: действие сейчас",
+      "counts": {
+        "words": 11,
+        "formEntries": 0,
+        "novelFormSpellings": 0,
+        "contractions": 0
+      },
+      "source": "plan.json",
+      "knowledgeFile": "derived/lesson-knowledge/14-continuous.json",
+      "vocabularyFile": "derived/vocabulary/14-continuous.json"
+    },
+    {
+      "number": 15,
+      "id": "wh",
+      "title": "What / who / when / why / how / which / whose",
+      "counts": {
+        "words": 10,
+        "formEntries": 0,
+        "novelFormSpellings": 0,
+        "contractions": 3
+      },
+      "source": "plan.json",
+      "knowledgeFile": "derived/lesson-knowledge/15-wh.json",
+      "vocabularyFile": "derived/vocabulary/15-wh.json"
+    },
+    {
+      "number": 16,
+      "id": "there",
+      "title": "There is / there are: что где-то есть",
+      "counts": {
+        "words": 10,
+        "formEntries": 0,
+        "novelFormSpellings": 0,
+        "contractions": 1
+      },
+      "source": "plan.json",
+      "knowledgeFile": "derived/lesson-knowledge/16-there.json",
+      "vocabularyFile": "derived/vocabulary/16-there.json"
+    },
+    {
+      "number": 17,
+      "id": "indefinite-pronouns",
+      "title": "Someone / anything / nobody: семьи слов",
+      "counts": {
+        "words": 10,
+        "formEntries": 0,
+        "novelFormSpellings": 0,
+        "contractions": 0
+      },
+      "source": "plan.json",
+      "knowledgeFile": "derived/lesson-knowledge/17-indefinite-pronouns.json",
+      "vocabularyFile": "derived/vocabulary/17-indefinite-pronouns.json"
+    },
+    {
+      "number": 18,
+      "id": "object-pronouns",
+      "title": "Me / you / him / her / it / us / them",
+      "counts": {
+        "words": 3,
+        "formEntries": 7,
+        "novelFormSpellings": 4,
+        "contractions": 0
+      },
+      "source": "plan.json",
+      "knowledgeFile": "derived/lesson-knowledge/18-object-pronouns.json",
+      "vocabularyFile": "derived/vocabulary/18-object-pronouns.json"
+    },
+    {
+      "number": 19,
+      "id": "have",
+      "title": "Have / has: у кого что есть",
+      "counts": {
+        "words": 10,
+        "formEntries": 1,
+        "novelFormSpellings": 1,
+        "contractions": 0
+      },
+      "source": "plan.json",
+      "knowledgeFile": "derived/lesson-knowledge/19-have.json",
+      "vocabularyFile": "derived/vocabulary/19-have.json"
+    },
+    {
+      "number": 20,
+      "id": "have-got",
+      "title": "I've got / she's got: другой способ сказать «есть»",
+      "counts": {
+        "words": 6,
+        "formEntries": 0,
+        "novelFormSpellings": 0,
+        "contractions": 9
+      },
+      "source": "plan.json",
+      "knowledgeFile": "derived/lesson-knowledge/20-have-got.json",
+      "vocabularyFile": "derived/vocabulary/20-have-got.json"
+    },
+    {
+      "number": 21,
+      "id": "imperative",
+      "title": "Open it. Give me the book. Let's go",
+      "counts": {
+        "words": 11,
+        "formEntries": 0,
+        "novelFormSpellings": 0,
+        "contractions": 1
+      },
+      "source": "plan.json",
+      "knowledgeFile": "derived/lesson-knowledge/21-imperative.json",
+      "vocabularyFile": "derived/vocabulary/21-imperative.json"
+    },
+    {
+      "number": 22,
+      "id": "infinitive",
+      "title": "Want to go / want him to go",
+      "counts": {
+        "words": 11,
+        "formEntries": 0,
+        "novelFormSpellings": 0,
+        "contractions": 0
+      },
+      "source": "plan.json",
+      "knowledgeFile": "derived/lesson-knowledge/22-infinitive.json",
+      "vocabularyFile": "derived/vocabulary/22-infinitive.json"
+    },
+    {
+      "number": 23,
+      "id": "ing-activity",
+      "title": "Like reading / enjoy playing",
+      "counts": {
+        "words": 10,
+        "formEntries": 0,
+        "novelFormSpellings": 0,
+        "contractions": 0
+      },
+      "source": "plan.json",
+      "knowledgeFile": "derived/lesson-knowledge/23-ing-activity.json",
+      "vocabularyFile": "derived/vocabulary/23-ing-activity.json"
+    },
+    {
+      "number": 24,
+      "id": "can",
+      "title": "Can / could: могу и вежливая просьба",
+      "counts": {
+        "words": 10,
+        "formEntries": 1,
+        "novelFormSpellings": 1,
+        "contractions": 2
+      },
+      "source": "plan.json",
+      "knowledgeFile": "derived/lesson-knowledge/24-can.json",
+      "vocabularyFile": "derived/vocabulary/24-can.json"
+    },
+    {
+      "number": 25,
+      "id": "will",
+      "title": "Will / would: будущее и мягкая просьба",
+      "counts": {
+        "words": 7,
+        "formEntries": 0,
+        "novelFormSpellings": 0,
+        "contractions": 9
+      },
+      "source": "plan.json",
+      "knowledgeFile": "derived/lesson-knowledge/25-will.json",
+      "vocabularyFile": "derived/vocabulary/25-will.json"
+    },
+    {
+      "number": 26,
+      "id": "modal-family",
+      "title": "Should / must / may / might",
+      "counts": {
+        "words": 10,
+        "formEntries": 0,
+        "novelFormSpellings": 0,
+        "contractions": 2
+      },
+      "source": "plan.json",
+      "knowledgeFile": "derived/lesson-knowledge/26-modal-family.json",
+      "vocabularyFile": "derived/vocabulary/26-modal-family.json"
+    },
+    {
+      "number": 27,
+      "id": "have-to",
+      "title": "Have to / don't have to",
+      "counts": {
+        "words": 10,
+        "formEntries": 0,
+        "novelFormSpellings": 0,
+        "contractions": 0
+      },
+      "source": "plan.json",
+      "knowledgeFile": "derived/lesson-knowledge/27-have-to.json",
+      "vocabularyFile": "derived/vocabulary/27-have-to.json"
+    },
+    {
+      "number": 28,
+      "id": "past-regular",
+      "title": "Worked / played: обычное прошедшее",
+      "counts": {
+        "words": 10,
+        "formEntries": 0,
+        "novelFormSpellings": 0,
+        "contractions": 0
+      },
+      "source": "plan.json",
+      "knowledgeFile": "derived/lesson-knowledge/28-past-regular.json",
+      "vocabularyFile": "derived/vocabulary/28-past-regular.json"
+    },
+    {
+      "number": 29,
+      "id": "past-irregular",
+      "title": "Was / were; went / came / had",
+      "counts": {
+        "words": 0,
+        "formEntries": 10,
+        "novelFormSpellings": 10,
+        "contractions": 0
+      },
+      "source": "plan.json",
+      "knowledgeFile": "derived/lesson-knowledge/29-past-irregular.json",
+      "vocabularyFile": "derived/vocabulary/29-past-irregular.json"
+    },
+    {
+      "number": 30,
+      "id": "past-do",
+      "title": "Did / didn't; was / wasn't",
+      "counts": {
+        "words": 4,
+        "formEntries": 4,
+        "novelFormSpellings": 4,
+        "contractions": 3
+      },
+      "source": "plan.json",
+      "knowledgeFile": "derived/lesson-knowledge/30-past-do.json",
+      "vocabularyFile": "derived/vocabulary/30-past-do.json"
+    },
+    {
+      "number": 31,
+      "id": "past-continuous",
+      "title": "I was reading when she came",
+      "counts": {
+        "words": 9,
+        "formEntries": 2,
+        "novelFormSpellings": 0,
+        "contractions": 0
+      },
+      "source": "plan.json",
+      "knowledgeFile": "derived/lesson-knowledge/31-past-continuous.json",
+      "vocabularyFile": "derived/vocabulary/31-past-continuous.json"
+    },
+    {
+      "number": 32,
+      "id": "going-to",
+      "title": "Be going to: намерение и видимый прогноз",
+      "counts": {
+        "words": 10,
+        "formEntries": 0,
+        "novelFormSpellings": 0,
+        "contractions": 0
+      },
+      "source": "plan.json",
+      "knowledgeFile": "derived/lesson-knowledge/32-going-to.json",
+      "vocabularyFile": "derived/vocabulary/32-going-to.json"
+    },
+    {
+      "number": 33,
+      "id": "if-time",
+      "title": "If / when / until / while: условие и время",
+      "counts": {
+        "words": 10,
+        "formEntries": 0,
+        "novelFormSpellings": 0,
+        "contractions": 0
+      },
+      "source": "plan.json",
+      "knowledgeFile": "derived/lesson-knowledge/33-if-time.json",
+      "vocabularyFile": "derived/vocabulary/33-if-time.json"
+    },
+    {
+      "number": 34,
+      "id": "teens",
+      "title": "Eleven — twenty; возраст",
+      "counts": {
+        "words": 10,
+        "formEntries": 0,
+        "novelFormSpellings": 0,
+        "contractions": 0
+      },
+      "source": "plan.json",
+      "knowledgeFile": "derived/lesson-knowledge/34-teens.json",
+      "vocabularyFile": "derived/vocabulary/34-teens.json"
+    },
+    {
+      "number": 35,
+      "id": "large-numbers",
+      "title": "Thirty-five / two hundred / three million",
+      "counts": {
+        "words": 10,
+        "formEntries": 0,
+        "novelFormSpellings": 0,
+        "contractions": 0
+      },
+      "source": "plan.json",
+      "knowledgeFile": "derived/lesson-knowledge/35-large-numbers.json",
+      "vocabularyFile": "derived/vocabulary/35-large-numbers.json"
+    },
+    {
+      "number": 36,
+      "id": "comparison",
+      "title": "Bigger / biggest; more / most interesting",
+      "counts": {
+        "words": 11,
+        "formEntries": 0,
+        "novelFormSpellings": 0,
+        "contractions": 0
+      },
+      "source": "plan.json",
+      "knowledgeFile": "derived/lesson-knowledge/36-comparison.json",
+      "vocabularyFile": "derived/vocabulary/36-comparison.json"
+    },
+    {
+      "number": 37,
+      "id": "comparison-exceptions",
+      "title": "Better / best; worse / worst; less / least",
+      "counts": {
+        "words": 4,
+        "formEntries": 10,
+        "novelFormSpellings": 6,
+        "contractions": 0
+      },
+      "source": "plan.json",
+      "knowledgeFile": "derived/lesson-knowledge/37-comparison-exceptions.json",
+      "vocabularyFile": "derived/vocabulary/37-comparison-exceptions.json"
+    },
+    {
+      "number": 38,
+      "id": "adverbs",
+      "title": "Slowly / carefully; fast / hard; good / well",
+      "counts": {
+        "words": 10,
+        "formEntries": 0,
+        "novelFormSpellings": 0,
+        "contractions": 0
+      },
+      "source": "plan.json",
+      "knowledgeFile": "derived/lesson-knowledge/38-adverbs.json",
+      "vocabularyFile": "derived/vocabulary/38-adverbs.json"
+    },
+    {
+      "number": 39,
+      "id": "noun-compounds",
+      "title": "Car door / school bag: два существительных",
+      "counts": {
+        "words": 10,
+        "formEntries": 0,
+        "novelFormSpellings": 0,
+        "contractions": 0
+      },
+      "source": "plan.json",
+      "knowledgeFile": "derived/lesson-knowledge/39-noun-compounds.json",
+      "vocabularyFile": "derived/vocabulary/39-noun-compounds.json"
+    },
+    {
+      "number": 40,
+      "id": "possessive-s",
+      "title": "Mother's phone / teachers' room",
+      "counts": {
+        "words": 10,
+        "formEntries": 0,
+        "novelFormSpellings": 0,
+        "contractions": 0
+      },
+      "source": "plan.json",
+      "knowledgeFile": "derived/lesson-knowledge/40-possessive-s.json",
+      "vocabularyFile": "derived/vocabulary/40-possessive-s.json"
+    },
+    {
+      "number": 41,
+      "id": "passive",
+      "title": "Is made / was made: третья форма и пассив",
+      "counts": {
+        "words": 6,
+        "formEntries": 4,
+        "novelFormSpellings": 4,
+        "contractions": 0
+      },
+      "source": "plan.json",
+      "knowledgeFile": "derived/lesson-knowledge/41-passive.json",
+      "vocabularyFile": "derived/vocabulary/41-passive.json"
+    },
+    {
+      "number": 42,
+      "id": "perfect",
+      "title": "Have / has + третья форма: связь с настоящим",
+      "counts": {
+        "words": 5,
+        "formEntries": 5,
+        "novelFormSpellings": 5,
+        "contractions": 0
+      },
+      "source": "plan.json",
+      "knowledgeFile": "derived/lesson-knowledge/42-perfect.json",
+      "vocabularyFile": "derived/vocabulary/42-perfect.json"
+    },
+    {
+      "number": 43,
+      "id": "duration",
+      "title": "For / since: длительность и начало",
+      "counts": {
+        "words": 7,
+        "formEntries": 3,
+        "novelFormSpellings": 1,
+        "contractions": 0
+      },
+      "source": "plan.json",
+      "knowledgeFile": "derived/lesson-knowledge/43-duration.json",
+      "vocabularyFile": "derived/vocabulary/43-duration.json"
+    },
+    {
+      "number": 44,
+      "id": "quantity",
+      "title": "Many / much / a few / a little / a lot of",
+      "counts": {
+        "words": 10,
+        "formEntries": 0,
+        "novelFormSpellings": 0,
+        "contractions": 0
+      },
+      "source": "plan.json",
+      "knowledgeFile": "derived/lesson-knowledge/44-quantity.json",
+      "vocabularyFile": "derived/vocabulary/44-quantity.json"
+    },
+    {
+      "number": 45,
+      "id": "degree",
+      "title": "Too / enough: слишком и достаточно",
+      "counts": {
+        "words": 10,
+        "formEntries": 0,
+        "novelFormSpellings": 0,
+        "contractions": 0
+      },
+      "source": "plan.json",
+      "knowledgeFile": "derived/lesson-knowledge/45-degree.json",
+      "vocabularyFile": "derived/vocabulary/45-degree.json"
+    },
+    {
+      "number": 46,
+      "id": "likeness",
+      "title": "As ... as / like: степень и сходство",
+      "counts": {
+        "words": 10,
+        "formEntries": 0,
+        "novelFormSpellings": 0,
+        "contractions": 0
+      },
+      "source": "plan.json",
+      "knowledgeFile": "derived/lesson-knowledge/46-likeness.json",
+      "vocabularyFile": "derived/vocabulary/46-likeness.json"
+    },
+    {
+      "number": 47,
+      "id": "ordinals",
+      "title": "First / third / twenty-first",
+      "counts": {
+        "words": 10,
+        "formEntries": 0,
+        "novelFormSpellings": 0,
+        "contractions": 0
+      },
+      "source": "plan.json",
+      "knowledgeFile": "derived/lesson-knowledge/47-ordinals.json",
+      "vocabularyFile": "derived/vocabulary/47-ordinals.json"
+    },
+    {
+      "number": 48,
+      "id": "time-prepositions",
+      "title": "At / on / in; before / after",
+      "counts": {
+        "words": 10,
+        "formEntries": 0,
+        "novelFormSpellings": 0,
+        "contractions": 0
+      },
+      "source": "plan.json",
+      "knowledgeFile": "derived/lesson-knowledge/48-time-prepositions.json",
+      "vocabularyFile": "derived/vocabulary/48-time-prepositions.json"
+    },
+    {
+      "number": 49,
+      "id": "embedded",
+      "title": "I know where he is: порядок внутри вопроса",
+      "counts": {
+        "words": 10,
+        "formEntries": 0,
+        "novelFormSpellings": 0,
+        "contractions": 0
+      },
+      "source": "plan.json",
+      "knowledgeFile": "derived/lesson-knowledge/49-embedded.json",
+      "vocabularyFile": "derived/vocabulary/49-embedded.json"
+    },
+    {
+      "number": 50,
+      "id": "relative",
+      "title": "The person who ... / the book that ...",
+      "counts": {
+        "words": 10,
+        "formEntries": 0,
+        "novelFormSpellings": 0,
+        "contractions": 0
+      },
+      "source": "plan.json",
+      "knowledgeFile": "derived/lesson-knowledge/50-relative.json",
+      "vocabularyFile": "derived/vocabulary/50-relative.json"
+    },
+    {
+      "number": 51,
+      "id": "independent-possessives",
+      "title": "Mine / yours / hers / ours / theirs",
+      "counts": {
+        "words": 5,
+        "formEntries": 6,
+        "novelFormSpellings": 5,
+        "contractions": 0
+      },
+      "source": "plan.json",
+      "knowledgeFile": "derived/lesson-knowledge/51-independent-possessives.json",
+      "vocabularyFile": "derived/vocabulary/51-independent-possessives.json"
+    },
+    {
+      "number": 52,
+      "id": "one-substitute",
+      "title": "The red one / the small ones",
+      "counts": {
+        "words": 9,
+        "formEntries": 1,
+        "novelFormSpellings": 1,
+        "contractions": 0
+      },
+      "source": "plan.json",
+      "knowledgeFile": "derived/lesson-knowledge/52-one-substitute.json",
+      "vocabularyFile": "derived/vocabulary/52-one-substitute.json"
+    },
+    {
+      "number": 53,
+      "id": "reflexives",
+      "title": "Myself / yourself / himself: на себя и самостоятельно",
+      "counts": {
+        "words": 2,
+        "formEntries": 8,
+        "novelFormSpellings": 8,
+        "contractions": 0
+      },
+      "source": "plan.json",
+      "knowledgeFile": "derived/lesson-knowledge/53-reflexives.json",
+      "vocabularyFile": "derived/vocabulary/53-reflexives.json"
+    },
+    {
+      "number": 54,
+      "id": "negative-questions",
+      "title": "Isn't she ready? Don't you know?",
+      "counts": {
+        "words": 10,
+        "formEntries": 0,
+        "novelFormSpellings": 0,
+        "contractions": 0
+      },
+      "source": "plan.json",
+      "knowledgeFile": "derived/lesson-knowledge/54-negative-questions.json",
+      "vocabularyFile": "derived/vocabulary/54-negative-questions.json"
+    },
+    {
+      "number": 55,
+      "id": "tags",
+      "title": "She's ready, isn't she?",
+      "counts": {
+        "words": 5,
+        "formEntries": 5,
+        "novelFormSpellings": 5,
+        "contractions": 0
+      },
+      "source": "plan.json",
+      "knowledgeFile": "derived/lesson-knowledge/55-tags.json",
+      "vocabularyFile": "derived/vocabulary/55-tags.json"
+    },
+    {
+      "number": 56,
+      "id": "agreement",
+      "title": "So do I / neither do I / me too",
+      "counts": {
+        "words": 10,
+        "formEntries": 0,
+        "novelFormSpellings": 0,
+        "contractions": 0
+      },
+      "source": "plan.json",
+      "knowledgeFile": "derived/lesson-knowledge/56-agreement.json",
+      "vocabularyFile": "derived/vocabulary/56-agreement.json"
+    }
+  ]
+}

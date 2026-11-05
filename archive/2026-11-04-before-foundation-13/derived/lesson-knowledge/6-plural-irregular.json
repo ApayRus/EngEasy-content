@@ -1,0 +1,64 @@
+{
+  "generatedAt": "2026-11-02T10:19:34.021Z",
+  "lesson": 6,
+  "slug": "6-plural-irregular",
+  "path": [
+    "course",
+    "plural-irregular"
+  ],
+  "sourceFile": "content/pages/1-course/6-plural-irregular/en.md",
+  "grammarIntroductions": {
+    "be.present.statement": 1,
+    "be.present.question": 2,
+    "be.present.negative": 2,
+    "answer.be": 2,
+    "be.present.contraction": 3,
+    "article.indefinite": 4,
+    "noun.singular": 4,
+    "adjective.beforeNoun": 4,
+    "noun.plural.regular": 5,
+    "noun.plural.irregular": 6,
+    "noun.pluralOnly": 6
+  },
+  "sentenceCount": 71,
+  "knowledge": {
+    "added": {
+      "grammar": [
+        "noun.plural.irregular",
+        "noun.pluralOnly"
+      ],
+      "morphology": []
+    },
+    "cumulative": {
+      "grammar": [
+        "be.present.statement",
+        "be.present.question",
+        "be.present.negative",
+        "answer.be",
+        "be.present.contraction",
+        "article.indefinite",
+        "noun.singular",
+        "adjective.beforeNoun",
+        "noun.plural.regular",
+        "noun.plural.irregular",
+        "noun.pluralOnly"
+      ],
+      "morphology": [
+        "verbBe.base",
+        "verbBe.present.singular.first",
+        "verbBe.present.singular.second",
+        "verbBe.present.singular.third",
+        "verbBe.present.plural",
+        "pronoun.subject",
+        "adjective.base",
+        "interjection.base",
+        "adverb.base",
+        "contraction.short",
+        "contraction.full",
+        "article.indefinite",
+        "noun.singular",
+        "noun.plural"
+      ]
+    }
+  }
+}
