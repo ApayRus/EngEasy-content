@@ -1,4 +1,6 @@
 ---
+sectionLayout: catalog
+richVideoStats: true
 title: Cartoons
 description: Parallel subtitles. Each phrase can be played separately. Large cartoons are divided into scenes for easy navigation
 descriptionSEO: same

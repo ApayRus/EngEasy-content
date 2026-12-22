@@ -5,8 +5,8 @@ description: >-
   Peppa and George are fascinated by all the creatures in Granny and Grandpa's
   garden.
 mediaLink: >-
-  https://archive.org/download/peppa-pig-all-episodes/s01e17-frogs-and-worms-and-butterflies.mp4
+  https://firebasestorage.googleapis.com/v0/b/svinkap-b2b17.firebasestorage.app/o/peppa-pig%2Fs01e17-frogs-and-worms-and-butterflies.mp4?alt=media
 peaksLink: >-
-  https://archive.org/download/peppa-pig-all-episodes/s01e17-frogs-and-worms-and-butterflies.json
+  https://firebasestorage.googleapis.com/v0/b/svinkap-b2b17.firebasestorage.app/o/peppa-pig%2Fs01e17-frogs-and-worms-and-butterflies.json?alt=media
 ---
 

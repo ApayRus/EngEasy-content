@@ -1,0 +1,4605 @@
+{
+  "title": "EngEasy: последовательный английский для осмысленной речи",
+  "date": "2026-11-05",
+  "status": "new-plan-awaiting-lesson-authoring",
+  "principles": [
+    "Порядок определяется речевыми задачами и доступными опорами, а не сохранением числа 56 или 63.",
+    "Ориентир около 10 обычных новых слов; новые сокращения учитываются с весом 0,5. Предсказуемые формы, производные, новые роли и алгоритмы показываются отдельно и оцениваются по контексту, не складываются с одинаковым весом.",
+    "Родственные семейства разбираются как самостоятельные смысловые задачи; не добавлять посторонние слова ради заполнения бюджета.",
+    "Примеры каждого урока используют только накопленный словарь, разрешённые формы и явно объяснённые конструкции.",
+    "Непредсказуемые Past и PP открываются по отдельности. Taken и остальные непредусмотренные формы закрыты.",
+    "Повторение строится на связных минидиалогах, а не полном переборе таблиц. Переход к следующей теме предполагает освоение всех предыдущих."
+  ],
+  "lessons": [
+    {
+      "id": "be-start",
+      "title": "I am big. She is small: кто и какой",
+      "focus": "Все subject pronouns и три формы be в одной системе.",
+      "summary": "I/you/he/she/it/we/they называют исполнителя или предмет. Между subject и признаком в английском стоит be: am с I, is с he/she/it, are с you/we/they. Все три формы показываем вместе, не делим систему по лицам. Начинаем с двух знакомых по смыслу признаков big/small и полных утверждений. It пока предмет/животное, не погодное формальное подлежащее; вопросы, not и сокращения — следующие речевые задачи.",
+      "requires": [],
+      "covers": [
+        "be"
+      ],
+      "rules": [
+        {
+          "id": "be-start.stage-1",
+          "explanation": "I/you/he/she/it/we/they называют исполнителя или предмет. Между subject и признаком в английском стоит be: am с I, is с he/she/it, are с you/we/they. Все три формы показываем вместе, не делим систему по лицам."
+        },
+        {
+          "id": "be-start.stage-2",
+          "explanation": "Начинаем с двух знакомых по смыслу признаков big/small и полных утверждений. It пока предмет/животное, не погодное формальное подлежащее; вопросы, not и сокращения — следующие речевые задачи."
+        }
+      ],
+      "words": [
+        "pronoun:I",
+        "pronoun:you",
+        "verbBe:be",
+        "adjective:big",
+        "adjective:small",
+        "pronoun:he",
+        "pronoun:she",
+        "pronoun:it",
+        "pronoun:we",
+        "pronoun:they"
+      ],
+      "forms": [
+        [
+          "verbBe:be",
+          "present.singular.first",
+          "am"
+        ],
+        [
+          "verbBe:be",
+          "present.plural",
+          "are"
+        ],
+        [
+          "verbBe:be",
+          "present.singular.third",
+          "is"
+        ]
+      ],
+      "contractions": [],
+      "senses": [],
+      "derived": [],
+      "unlocks": [],
+      "expressions": [],
+      "examples": [
+        "I am big.",
+        "You are small.",
+        "She is small.",
+        "He is big.",
+        "It is small.",
+        "We are big.",
+        "They are small."
+      ],
+      "practiceGoal": "Описать себя, собеседника, другого человека и группу; выбрать am/is/are из одной видимой системы без семи изолированных правил.",
+      "review": []
+    },
+    {
+      "id": "be-questions",
+      "title": "Are you ready? No, I am not: вопрос и отрицание",
+      "focus": "Вопрос, отрицание и ответ о готовности/состоянии.",
+      "summary": "Для вопроса be ставим перед subject, not для отрицания — после be. Порядок am/is/are выбирается по уже известной системе, а не вводится заново. Короткий ответ согласуем с говорящим: Are you ready? Yes, I am. Готовность, настроение и простая оценка good/bad дают понятные причины разных ответов; полные формы пока сохраняем.",
+      "requires": [
+        "be-start"
+      ],
+      "covers": [
+        "be-questions"
+      ],
+      "rules": [
+        {
+          "id": "be-questions.stage-1",
+          "explanation": "Для вопроса be ставим перед subject, not для отрицания — после be. Порядок am/is/are выбирается по уже известной системе, а не вводится заново."
+        },
+        {
+          "id": "be-questions.stage-2",
+          "explanation": "Короткий ответ согласуем с говорящим: Are you ready? Yes, I am. Готовность, настроение и простая оценка good/bad дают понятные причины разных ответов; полные формы пока сохраняем."
+        }
+      ],
+      "words": [
+        "interjection:yes",
+        "interjection:no",
+        "interjection:please",
+        "interjection:hello",
+        "interjection:bye",
+        "adverb:not",
+        "adjective:ready",
+        "adjective:happy",
+        "adjective:good",
+        "adjective:bad"
+      ],
+      "forms": [],
+      "contractions": [],
+      "senses": [],
+      "derived": [],
+      "unlocks": [],
+      "expressions": [],
+      "examples": [
+        "Hello!",
+        "Are you ready?",
+        "No, I am not ready.",
+        "Is she happy?",
+        "Yes, she is.",
+        "Are they good?",
+        "No, they are not.",
+        "Bye!"
+      ],
+      "practiceGoal": "Узнать готовность/состояние, подтвердить или отрицать факт, обратиться и попрощаться без обычных глаголов и do.",
+      "review": [
+        "be-start"
+      ]
+    },
+    {
+      "id": "be-short",
+      "title": "I'm tired. She isn't angry: сокращаем знакомые фразы",
+      "focus": "Полные и сокращённые be-фразы в разговоре о состоянии.",
+      "summary": "I'm/you're/he's/she's/it's/we're/they're соединяют знакомые pronoun+be; isn't/aren't заменяют is not/are not. Обе группы сокращений видны как одна система знакомых утверждений и отрицаний. В конечном утвердительном коротком ответе остаётся полная форма: Yes, she is. I'm not возможно, Yes, I'm — нет; full и contracted ответы должны сохранять один смысл. Tired/busy/hungry/kind/angry/sad дают контекст состояния, а не новую пачку цветов.",
+      "requires": [
+        "be-questions"
+      ],
+      "covers": [
+        "be-contractions"
+      ],
+      "rules": [
+        {
+          "id": "be-short.stage-1",
+          "explanation": "I'm/you're/he's/she's/it's/we're/they're соединяют знакомые pronoun+be; isn't/aren't заменяют is not/are not. Обе группы сокращений видны как одна система знакомых утверждений и отрицаний."
+        },
+        {
+          "id": "be-short.stage-2",
+          "explanation": "В конечном утвердительном коротком ответе остаётся полная форма: Yes, she is. I'm not возможно, Yes, I'm — нет; full и contracted ответы должны сохранять один смысл. Tired/busy/hungry/kind/angry/sad дают контекст состояния, а не новую пачку цветов."
+        }
+      ],
+      "words": [
+        "adjective:kind",
+        "adjective:angry",
+        "adjective:sad",
+        "adjective:tired",
+        "adjective:busy",
+        "adjective:hungry"
+      ],
+      "forms": [],
+      "contractions": [
+        [
+          "I'm",
+          "I am"
+        ],
+        [
+          "you're",
+          "you are"
+        ],
+        [
+          "he's",
+          "he is"
+        ],
+        [
+          "she's",
+          "she is"
+        ],
+        [
+          "it's",
+          "it is"
+        ],
+        [
+          "we're",
+          "we are"
+        ],
+        [
+          "they're",
+          "they are"
+        ],
+        [
+          "isn't",
+          "is not"
+        ],
+        [
+          "aren't",
+          "are not"
+        ]
+      ],
+      "senses": [],
+      "derived": [],
+      "unlocks": [],
+      "expressions": [],
+      "examples": [
+        "I'm tired.",
+        "Are you hungry?",
+        "No, I'm not. I'm busy.",
+        "Is she angry?",
+        "No, she isn't. She's sad.",
+        "Are they kind?",
+        "Yes, they are."
+      ],
+      "practiceGoal": "Сказать о состоянии собеседника и ответить, переходя между полными и сокращёнными формами без смены смысла.",
+      "review": [
+        "be-questions"
+      ],
+      "note": "6 знакомых по смысловой группе состояний и 9 пар сокращений: W + 0,5C = 10,5. Все сокращения показывают уже изученные be-конструкции; отрицательные и утвердительные короткие ответы различаются явно."
+    },
+    {
+      "id": "articles-first",
+      "title": "It is a book. The book is old: впервые и повторно",
+      "focus": "A/an–the как один основной контраст, adjective перед noun.",
+      "summary": "Перед одним неопределённым countable noun используем a/an; an выбираем по следующему звуку. Прилагательное ставится перед noun: a nice book, an old book. The указывает на уже понятный предмет. В It is a book / The book is old говорим об одном и том же предмете: сначала вводим, затем описываем. Не делаем the отдельной новой системой и не перечисляем географические исключения.",
+      "requires": [
+        "be-short"
+      ],
+      "covers": [
+        "articles"
+      ],
+      "rules": [
+        {
+          "id": "articles-first.stage-1",
+          "explanation": "Перед одним неопределённым countable noun используем a/an; an выбираем по следующему звуку. Прилагательное ставится перед noun: a nice book, an old book."
+        },
+        {
+          "id": "articles-first.stage-2",
+          "explanation": "The указывает на уже понятный предмет. В It is a book / The book is old говорим об одном и том же предмете: сначала вводим, затем описываем. Не делаем the отдельной новой системой и не перечисляем географические исключения."
+        }
+      ],
+      "words": [
+        "article:a",
+        "article:an",
+        "noun:book",
+        "noun:apple",
+        "noun:teacher",
+        "noun:room",
+        "noun:friend",
+        "adjective:nice",
+        "adjective:old",
+        "article:the"
+      ],
+      "forms": [],
+      "contractions": [],
+      "senses": [],
+      "derived": [],
+      "unlocks": [],
+      "expressions": [],
+      "examples": [
+        "It is a book.",
+        "The book is old.",
+        "Is it a nice book?",
+        "Yes, it is.",
+        "It is an apple.",
+        "The apple is small.",
+        "Is she a teacher?",
+        "Yes, she is."
+      ],
+      "practiceGoal": "Назвать предмет/человека впервые и затем уточнить его качество; выбрать a/an по звуку и the по понятности, не заучивая два несвязанных списка артиклей.",
+      "review": [
+        "be-short"
+      ]
+    },
+    {
+      "id": "objects-and-colours",
+      "title": "A red bag? No, a blue bag: выбираем вещь по цвету",
+      "focus": "Распознать и уточнить нужный предмет по цвету на знакомых be-моделях.",
+      "summary": "Цвет — знакомая позиция adjective: The bag is blue / a blue bag. Ограниченный набор bag/key/box нужен для распознавания и передачи выбора; новых question words, предлогов или глаголов не вводим. В короткой просьбе noun phrase с please достаточно: A red bag, please. Собеседник уточняет известным be-вопросом или повтором сочетания, а не новой грамматической моделью.",
+      "requires": [
+        "articles-first"
+      ],
+      "covers": [
+        "articles",
+        "be-contractions",
+        "demonstratives"
+      ],
+      "rules": [
+        {
+          "id": "objects-and-colours.stage-1",
+          "explanation": "Цвет — знакомая позиция adjective: The bag is blue / a blue bag. Ограниченный набор bag/key/box нужен для распознавания и передачи выбора; новых question words, предлогов или глаголов не вводим."
+        },
+        {
+          "id": "objects-and-colours.stage-2",
+          "explanation": "В короткой просьбе noun phrase с please достаточно: A red bag, please. Собеседник уточняет известным be-вопросом или повтором сочетания, а не новой грамматической моделью."
+        }
+      ],
+      "words": [
+        "noun:bag",
+        "noun:key",
+        "noun:box",
+        "adjective:green",
+        "adjective:blue",
+        "adjective:yellow",
+        "adjective:red",
+        "adjective:black",
+        "adjective:white",
+        "adjective:brown"
+      ],
+      "forms": [],
+      "contractions": [],
+      "senses": [],
+      "derived": [],
+      "unlocks": [],
+      "expressions": [],
+      "examples": [
+        "A blue bag, please.",
+        "A black bag?",
+        "No, a blue bag, please.",
+        "Is the blue bag big?",
+        "Yes, it is.",
+        "A small red box, please.",
+        "Is the box red?",
+        "Yes, it is."
+      ],
+      "practiceGoal": "Выбрать нужную сумку/ключ/коробку по цвету и исправить ошибочное понимание; освоить цвета внутри реального различения вещей, не выгрузкой остатков словаря.",
+      "review": [
+        "articles-first",
+        "be-questions"
+      ]
+    },
+    {
+      "id": "plural-patterns",
+      "title": "Books, boxes, batteries: несколько предметов",
+      "focus": "Общий plural-алгоритм и две явные f/v-пары.",
+      "summary": "Обычно plural получает -s, нужные окончания — -es; consonant+y заменяется на -ies. A/an во множественном числе нет, is меняется на are. Shelf/knife дают shelves/knives как две отдельно показанные пары. Это не универсальная замена f на v; основы и все примеры доступны в этом же шаге.",
+      "requires": [
+        "objects-and-colours"
+      ],
+      "covers": [
+        "plural-regular"
+      ],
+      "rules": [
+        {
+          "id": "plural-patterns.stage-1",
+          "explanation": "Обычно plural получает -s, нужные окончания — -es; consonant+y заменяется на -ies. A/an во множественном числе нет, is меняется на are."
+        },
+        {
+          "id": "plural-patterns.stage-2",
+          "explanation": "Shelf/knife дают shelves/knives как две отдельно показанные пары. Это не универсальная замена f на v; основы и все примеры доступны в этом же шаге."
+        }
+      ],
+      "words": [
+        "noun:bus",
+        "noun:window",
+        "noun:shelf",
+        "noun:knife",
+        "noun:battery"
+      ],
+      "forms": [
+        [
+          "noun:shelf",
+          "plural",
+          "shelves"
+        ],
+        [
+          "noun:knife",
+          "plural",
+          "knives"
+        ]
+      ],
+      "contractions": [],
+      "senses": [],
+      "derived": [],
+      "unlocks": [
+        "noun.plural"
+      ],
+      "expressions": [],
+      "examples": [
+        "It is a box. They are boxes.",
+        "Are the bags red?",
+        "Yes, they are.",
+        "The battery is old. The batteries are old.",
+        "The shelf is small. The shelves are small.",
+        "The knife is small. The knives are small."
+      ],
+      "practiceGoal": "Назвать один предмет и несколько по одному алгоритму, услышать окончания и отдельно воспроизвести shelves/knives.",
+      "review": [
+        "articles-first",
+        "objects-and-colours"
+      ]
+    },
+    {
+      "id": "family-ownership",
+      "title": "My sister is a teacher: чей предмет",
+      "focus": "Все притяжательные формы перед noun, its не равно it's.",
+      "summary": "My/your/his/her/its/our/their ставятся перед noun вместо артикля. Форму выбираем по владельцу, не по числу предметов. Its означает принадлежность, it's — it is; самостоятельных mine/yours пока нет.",
+      "requires": [
+        "plural-patterns"
+      ],
+      "covers": [
+        "possessives"
+      ],
+      "rules": [
+        {
+          "id": "family-ownership.model",
+          "explanation": "My/your/his/her/its/our/their ставятся перед noun вместо артикля. Форму выбираем по владельцу, не по числу предметов. Its означает принадлежность, it's — it is; самостоятельных mine/yours пока нет."
+        }
+      ],
+      "words": [
+        "noun:mother",
+        "noun:father",
+        "noun:brother",
+        "noun:sister",
+        "noun:family",
+        "noun:watch",
+        "adjective:new"
+      ],
+      "forms": [
+        [
+          "pronoun:I",
+          "possessiveAdjective",
+          "my"
+        ],
+        [
+          "pronoun:you",
+          "possessiveAdjective",
+          "your"
+        ],
+        [
+          "pronoun:he",
+          "possessiveAdjective",
+          "his"
+        ],
+        [
+          "pronoun:she",
+          "possessiveAdjective",
+          "her"
+        ],
+        [
+          "pronoun:it",
+          "possessiveAdjective",
+          "its"
+        ],
+        [
+          "pronoun:we",
+          "possessiveAdjective",
+          "our"
+        ],
+        [
+          "pronoun:they",
+          "possessiveAdjective",
+          "their"
+        ]
+      ],
+      "contractions": [],
+      "senses": [],
+      "derived": [],
+      "unlocks": [],
+      "expressions": [],
+      "examples": [
+        "My sister is a teacher.",
+        "Her books are new.",
+        "Is it your book?",
+        "Yes, it is.",
+        "It's a new watch.",
+        "Its battery is good."
+      ],
+      "practiceGoal": "Связать предметы с членами семьи, выбрать форму владельца и различить its/it's.",
+      "review": [
+        "be-short",
+        "plural-patterns"
+      ]
+    },
+    {
+      "id": "pointing",
+      "title": "This book. Those books: близкое и далёкое",
+      "focus": "This/that и these/those отдельно и перед noun.",
+      "summary": "This/that указывают на один близкий/далёкий предмет; these/those — на несколько. Возможны отдельное указание This is… и определитель This book…; that's раскрывается только как that is.",
+      "requires": [
+        "family-ownership"
+      ],
+      "covers": [
+        "demonstratives"
+      ],
+      "rules": [
+        {
+          "id": "pointing.model",
+          "explanation": "This/that указывают на один близкий/далёкий предмет; these/those — на несколько. Возможны отдельное указание This is… и определитель This book…; that's раскрывается только как that is."
+        }
+      ],
+      "words": [
+        "demonstrative:this",
+        "demonstrative:that",
+        "adjective:hot",
+        "adjective:cold",
+        "noun:cup",
+        "noun:chair",
+        "noun:table",
+        "adjective:orange",
+        "adjective:pink"
+      ],
+      "forms": [
+        [
+          "demonstrative:this",
+          "plural",
+          "these"
+        ],
+        [
+          "demonstrative:that",
+          "plural",
+          "those"
+        ]
+      ],
+      "contractions": [
+        [
+          "that's",
+          "that is"
+        ]
+      ],
+      "senses": [],
+      "derived": [],
+      "unlocks": [],
+      "expressions": [],
+      "examples": [
+        "This is my book.",
+        "Those are her books.",
+        "Is that your cup?",
+        "Yes, it is.",
+        "Are these chairs old?",
+        "No, they're new."
+      ],
+      "practiceGoal": "Показать свои и чужие предметы, различить расстояние и число, попросить выбранный предмет знакомым фрагментом с please.",
+      "review": [
+        "family-ownership",
+        "plural-patterns"
+      ]
+    },
+    {
+      "id": "connecting",
+      "title": "It's old, but it's good: соединяем мысли",
+      "focus": "And/but/or/so; усиление и добавление also/too.",
+      "summary": "And добавляет, but противопоставляет, or предлагает выбор, so вводит следствие. Very/really усиливают признак; also/too добавляют похожий факт. So пока не означает «я тоже».",
+      "requires": [
+        "pointing"
+      ],
+      "covers": [
+        "connections"
+      ],
+      "rules": [
+        {
+          "id": "connecting.model",
+          "explanation": "And добавляет, but противопоставляет, or предлагает выбор, so вводит следствие. Very/really усиливают признак; also/too добавляют похожий факт. So пока не означает «я тоже»."
+        }
+      ],
+      "words": [
+        "conjunction:and",
+        "conjunction:but",
+        "conjunction:or",
+        "conjunction:so",
+        "adverb:very",
+        "adverb:really",
+        "adverb:also",
+        "adverb:too",
+        "interjection:thanks",
+        "interjection:okay"
+      ],
+      "forms": [],
+      "contractions": [],
+      "senses": [],
+      "derived": [],
+      "unlocks": [],
+      "expressions": [],
+      "examples": [
+        "This book is old, but it's good.",
+        "Is the bag black or brown?",
+        "It's brown.",
+        "My brother is hungry, so he's sad.",
+        "I'm ready too.",
+        "Okay, thanks!"
+      ],
+      "practiceGoal": "Выбрать цвет/предмет, связать две оценки и простую причину-следствие без because/content clauses.",
+      "review": [
+        "pointing",
+        "be-short"
+      ]
+    },
+    {
+      "id": "where-things-are",
+      "title": "Where is the key? In my bag: место",
+      "focus": "Where, базовое положение предметов и here/there.",
+      "summary": "Where спрашивает о месте; be соединяет предмет с in/on/under/near/at. Here/there означают здесь/там. Это пространственные значения; временные at/on/in вводятся явно в задачах распорядка и календаря, from — в маршруте.",
+      "requires": [
+        "connecting"
+      ],
+      "covers": [
+        "place"
+      ],
+      "rules": [
+        {
+          "id": "where-things-are.location",
+          "explanation": "Where спрашивает о месте; be соединяет предмет с in/on/under/near/at. Here/there означают здесь/там. Это пространственные значения; временные at/on/in вводятся явно в задачах распорядка и календаря, from — в маршруте."
+        }
+      ],
+      "words": [
+        "questionWord:where",
+        "preposition:in",
+        "preposition:on",
+        "preposition:under",
+        "preposition:near",
+        "preposition:at",
+        "fixedAdverb:here",
+        "fixedAdverb:there",
+        "noun:home",
+        "noun:school"
+      ],
+      "forms": [],
+      "contractions": [],
+      "senses": [],
+      "derived": [],
+      "unlocks": [],
+      "expressions": [],
+      "examples": [
+        "Where is the key?",
+        "It's in my bag.",
+        "Where are the books?",
+        "They're on the table.",
+        "Is your mother at home?",
+        "No, she's at school."
+      ],
+      "practiceGoal": "Найти предмет и человека, уточнить контейнер/поверхность/место; не тренировать временное at/on/in раньше своего ввода.",
+      "review": [
+        "family-ownership",
+        "connecting"
+      ]
+    },
+    {
+      "id": "present-habits",
+      "title": "I work. She works: обычные действия",
+      "focus": "Present Simple в утверждениях и позиция always/sometimes.",
+      "summary": "Для обычного действия используем base verb, с he/she/it — -s/-es. Не ставим be перед work/like; always/sometimes перед обычным глаголом, но после be. Вопросы обычным глаголам появятся следующим шагом.",
+      "requires": [
+        "where-things-are"
+      ],
+      "covers": [
+        "present"
+      ],
+      "rules": [
+        {
+          "id": "present-habits.model",
+          "explanation": "Для обычного действия используем base verb, с he/she/it — -s/-es. Не ставим be перед work/like; always/sometimes перед обычным глаголом, но после be. Вопросы обычным глаголам появятся следующим шагом."
+        }
+      ],
+      "words": [
+        "verb:like",
+        "verb:want",
+        "verb:need",
+        "verb:live",
+        "verb:work",
+        "verb:play",
+        "adverb:always",
+        "adverb:sometimes",
+        "fixedAdverb:today",
+        "verb:write"
+      ],
+      "forms": [],
+      "contractions": [],
+      "senses": [],
+      "derived": [],
+      "unlocks": [
+        "verb.present.singular.third"
+      ],
+      "expressions": [],
+      "examples": [
+        "I work at home.",
+        "My sister works at school.",
+        "She likes her teacher.",
+        "We sometimes play here.",
+        "Our father is always busy.",
+        "He needs a new key."
+      ],
+      "practiceGoal": "Сообщить о привычках и желаниях знакомых людей, согласовать verb и поставить наречие частотности.",
+      "review": [
+        "where-things-are",
+        "family-ownership"
+      ]
+    },
+    {
+      "id": "present-questions",
+      "title": "Do you know this word? Yes, I do: спрашиваем о действиях",
+      "focus": "Do/does, not и основная форма глагола; короткий ответ.",
+      "summary": "Do/does помогают задать вопрос или отрицание обычному действию; после does/doesn't main verb без -s. В ответе сохраняем do/does, с be его не добавляем. Do также может быть основным глаголом «делать», но не заменяет любое действие без контекста.",
+      "requires": [
+        "present-habits"
+      ],
+      "covers": [
+        "present-do"
+      ],
+      "rules": [
+        {
+          "id": "present-questions.model",
+          "explanation": "Do/does помогают задать вопрос или отрицание обычному действию; после does/doesn't main verb без -s. В ответе сохраняем do/does, с be его не добавляем. Do также может быть основным глаголом «делать», но не заменяет любое действие без контекста."
+        }
+      ],
+      "words": [
+        "verb:do",
+        "verb:know",
+        "verb:see",
+        "verb:understand",
+        "noun:English",
+        "noun:word",
+        "adjective:easy",
+        "adjective:hard"
+      ],
+      "forms": [
+        [
+          "verb:do",
+          "present.singular.third",
+          "does"
+        ]
+      ],
+      "contractions": [
+        [
+          "don't",
+          "do not"
+        ],
+        [
+          "doesn't",
+          "does not"
+        ]
+      ],
+      "senses": [],
+      "derived": [],
+      "unlocks": [],
+      "expressions": [],
+      "examples": [
+        "Do you know this word?",
+        "No, I don't.",
+        "Does your sister understand English?",
+        "Yes, she does.",
+        "Where does she work?",
+        "She works at school."
+      ],
+      "practiceGoal": "Расспросить о работе/знании слова и сопоставить be-вопрос с do-вопросом; закрепить don't/doesn't на известных действиях.",
+      "review": [
+        "present-habits",
+        "where-things-are"
+      ]
+    },
+    {
+      "id": "object-people",
+      "title": "She helps me. I help her: участники действия",
+      "focus": "Object pronouns после глагола и предлогов with/for.",
+      "summary": "Me/you/him/her/it/us/them обозначают получателя действия и стоят после предлога. Показываем все семь пар с subject, даже при одинаковом написании. For здесь получатель пользы, with — совместность; noun help пока не открыт.",
+      "requires": [
+        "present-questions"
+      ],
+      "covers": [
+        "object-pronouns"
+      ],
+      "rules": [
+        {
+          "id": "object-people.model",
+          "explanation": "Me/you/him/her/it/us/them обозначают получателя действия и стоят после предлога. Показываем все семь пар с subject, даже при одинаковом написании. For здесь получатель пользы, with — совместность; noun help пока не открыт."
+        }
+      ],
+      "words": [
+        "verb:help",
+        "preposition:with",
+        "preposition:for"
+      ],
+      "forms": [
+        [
+          "pronoun:I",
+          "object",
+          "me"
+        ],
+        [
+          "pronoun:you",
+          "object",
+          "you"
+        ],
+        [
+          "pronoun:he",
+          "object",
+          "him"
+        ],
+        [
+          "pronoun:she",
+          "object",
+          "her"
+        ],
+        [
+          "pronoun:it",
+          "object",
+          "it"
+        ],
+        [
+          "pronoun:we",
+          "object",
+          "us"
+        ],
+        [
+          "pronoun:they",
+          "object",
+          "them"
+        ]
+      ],
+      "contractions": [],
+      "senses": [],
+      "derived": [],
+      "unlocks": [],
+      "expressions": [],
+      "examples": [
+        "My teacher helps me.",
+        "I help her too.",
+        "Do you know him?",
+        "Yes, I work with him.",
+        "Is this book for us?",
+        "No, it's for them."
+      ],
+      "practiceGoal": "Назвать исполнителя и получателя в связной ситуации помощи, использовать pronoun вместо повторяющегося имени/предмета.",
+      "review": [
+        "present-questions",
+        "family-ownership"
+      ]
+    },
+    {
+      "id": "having-things",
+      "title": "She has a phone: у кого что есть",
+      "focus": "Have/has с обычными вопросами do/does; possession.",
+      "summary": "Have/has выражают possession, в вопросе/отрицании нужны do/does и have без -s. Has запоминается явно. Have a party/meal и receive-смысл не подразумеваются; time/money — неисчисляемые понятия. Get здесь получить/взять предмет: get a book at school; не становиться и не транспортное take.",
+      "requires": [
+        "object-people"
+      ],
+      "covers": [
+        "have"
+      ],
+      "rules": [
+        {
+          "id": "having-things.model",
+          "explanation": "Have/has выражают possession, в вопросе/отрицании нужны do/does и have без -s. Has запоминается явно. Have a party/meal и receive-смысл не подразумеваются; time/money — неисчисляемые понятия. Get здесь получить/взять предмет: get a book at school; не становиться и не транспортное take."
+        }
+      ],
+      "words": [
+        "verb:have",
+        "noun:car",
+        "noun:dog",
+        "noun:cat",
+        "noun:phone",
+        "noun:computer",
+        "noun:time",
+        "noun:money",
+        "verb:get",
+        "adjective:expensive"
+      ],
+      "forms": [
+        [
+          "verb:have",
+          "present.singular.third",
+          "has"
+        ]
+      ],
+      "contractions": [],
+      "senses": [],
+      "derived": [],
+      "unlocks": [],
+      "expressions": [],
+      "examples": [
+        "My sister has a dog.",
+        "Do you have a cat?",
+        "No, I don't. I have a dog too.",
+        "Does she have your phone?",
+        "Yes, she does.",
+        "I get books at our school."
+      ],
+      "practiceGoal": "Обсудить вещи и животных семьи, наличие времени/денег; строить обычные вопросы с have, не вводя have got заранее.",
+      "review": [
+        "present-questions",
+        "object-people"
+      ]
+    },
+    {
+      "id": "have-got",
+      "title": "Have you got a bike? No, I haven't: ещё раз о наличии",
+      "focus": "Have got/has got, их вопросы и отрицания; готовое сочетание.",
+      "summary": "Have got/has got выражают possession как готовое сочетание. Вопрос начинается с have/has, not присоединяется к ним, не к do. Got здесь не свободная Past/PP-форма get; he's got раскрывается как he has got.",
+      "requires": [
+        "having-things"
+      ],
+      "covers": [
+        "have-got"
+      ],
+      "rules": [
+        {
+          "id": "have-got.model",
+          "explanation": "Have got/has got выражают possession как готовое сочетание. Вопрос начинается с have/has, not присоединяется к ним, не к do. Got здесь не свободная Past/PP-форма get; he's got раскрывается как he has got."
+        }
+      ],
+      "words": [
+        "noun:tea",
+        "noun:bike",
+        "noun:picture",
+        "noun:toy"
+      ],
+      "forms": [],
+      "contractions": [
+        [
+          "I've",
+          "I have"
+        ],
+        [
+          "you've",
+          "you have"
+        ],
+        [
+          "we've",
+          "we have"
+        ],
+        [
+          "they've",
+          "they have"
+        ],
+        [
+          "haven't",
+          "have not"
+        ],
+        [
+          "hasn't",
+          "has not"
+        ],
+        [
+          "he's",
+          "he has"
+        ],
+        [
+          "she's",
+          "she has"
+        ],
+        [
+          "it's",
+          "it has"
+        ]
+      ],
+      "senses": [],
+      "derived": [],
+      "unlocks": [],
+      "expressions": [
+        [
+          "have got",
+          "наличие"
+        ],
+        [
+          "has got",
+          "наличие"
+        ],
+        [
+          "have you got",
+          "вопрос о наличии"
+        ],
+        [
+          "have not got",
+          "отрицание наличия"
+        ],
+        [
+          "has not got",
+          "отрицание наличия"
+        ]
+      ],
+      "examples": [
+        "I've got a bike.",
+        "Has your sister got a bike too?",
+        "No, she hasn't. She's got a toy.",
+        "Have you got my book?",
+        "Yes, I have.",
+        "I've got it in my bag."
+      ],
+      "practiceGoal": "Напрямую сопоставить have и have got в разговоре о знакомых вещах, распознать I've/he's и не переносить got на любые прошедшие контексты.",
+      "review": [
+        "having-things",
+        "be-short"
+      ]
+    },
+    {
+      "id": "small-numbers",
+      "title": "Three books, please: количество от нуля до десяти",
+      "focus": "Cardinal numbers и число существительного после количества.",
+      "summary": "Zero–ten обозначают количество; one требует singular, zero/two и далее — plural. Число владельцев не следует из числа предметов; нулевое количество показываем как короткую запись/результат подсчёта.",
+      "requires": [
+        "have-got"
+      ],
+      "covers": [
+        "numbers"
+      ],
+      "rules": [
+        {
+          "id": "small-numbers.model",
+          "explanation": "Zero–ten обозначают количество; one требует singular, zero/two и далее — plural. Число владельцев не следует из числа предметов; нулевое количество показываем как короткую запись/результат подсчёта."
+        }
+      ],
+      "words": [
+        "numeral:zero",
+        "numeral:one",
+        "numeral:two",
+        "numeral:three",
+        "numeral:four",
+        "numeral:five",
+        "numeral:six",
+        "numeral:seven",
+        "numeral:eight",
+        "numeral:nine",
+        "numeral:ten"
+      ],
+      "forms": [],
+      "contractions": [],
+      "senses": [],
+      "derived": [],
+      "unlocks": [],
+      "expressions": [],
+      "examples": [
+        "One book. Two books. Zero books.",
+        "Are these three books?",
+        "Yes, they are.",
+        "Four apples, please.",
+        "Five red apples?",
+        "No, six green apples, please."
+      ],
+      "practiceGoal": "Посчитать предметы и уточнить заказ от zero до ten, а не только повторить список чисел.",
+      "review": [
+        "pointing",
+        "plural-patterns"
+      ],
+      "note": "11 W образуют полный связанный ряд zero–ten. Это одна система количества; новых предметных слов, сокращений или грамматических семейств сверху нет."
+    },
+    {
+      "id": "teens-and-age",
+      "title": "She is eighteen years old: числа и возраст",
+      "focus": "11–20, предсказуемые teen-формы и возраст после be.",
+      "summary": "Eleven/twelve/thirteen/fifteen/eighteen/twenty запоминаются явно; fourteen/sixteen/seventeen/nineteen выводятся по знакомой основе и -teen. Be + число называет возраст; years old можно добавить, one year old — singular. Ago и прошлое пока не нужны.",
+      "requires": [
+        "small-numbers"
+      ],
+      "covers": [
+        "teens"
+      ],
+      "rules": [
+        {
+          "id": "teens-and-age.model",
+          "explanation": "Eleven/twelve/thirteen/fifteen/eighteen/twenty запоминаются явно; fourteen/sixteen/seventeen/nineteen выводятся по знакомой основе и -teen. Be + число называет возраст; years old можно добавить, one year old — singular. Ago и прошлое пока не нужны."
+        }
+      ],
+      "words": [
+        "numeral:eleven",
+        "numeral:twelve",
+        "numeral:thirteen",
+        "numeral:fifteen",
+        "numeral:eighteen",
+        "numeral:twenty",
+        "noun:year",
+        "noun:age",
+        "adjective:young"
+      ],
+      "forms": [],
+      "contractions": [],
+      "senses": [],
+      "derived": [
+        [
+          "numeral:four",
+          "fourteen"
+        ],
+        [
+          "numeral:six",
+          "sixteen"
+        ],
+        [
+          "numeral:seven",
+          "seventeen"
+        ],
+        [
+          "numeral:nine",
+          "nineteen"
+        ]
+      ],
+      "unlocks": [],
+      "expressions": [],
+      "examples": [
+        "Is your sister eighteen?",
+        "No, she's nineteen years old.",
+        "Are you nineteen too?",
+        "No, I'm twenty.",
+        "Your brother is eleven.",
+        "Yes, he's eleven years old."
+      ],
+      "practiceGoal": "Спросить возраст и назвать количество 11–20 без нового времени; связать teen-формы с базовыми числами, слышать ударение.",
+      "review": [
+        "small-numbers",
+        "having-things"
+      ]
+    },
+    {
+      "id": "tens-and-money",
+      "title": "Thirty-five pounds, two hundred books: числа и количество",
+      "focus": "Десятки, бытовые цены и разряды как одна позиционная система.",
+      "summary": "Сначала сопоставляем единицу, teen и десяток: six/sixteen/sixty, seven/seventeen/seventy, nine/nineteen/ninety; -ty и знакомые особые основы thirty/fifty/eighty, отдельно forty. Twenty уже известно; tens и units соединяются дефисом. Затем называем бытовую цену/номер, используя известные have/do/be без can, imperative и будущего. Number, dollar, pound нужны задаче цены/количества, не отдельному словарному уроку. После этого собираем число от больших разрядов к меньшим: hundred/thousand/million/billion после точного количества без -s. Образцы без and; большие масштабы объясняют принцип, не становятся центром длинного перебора. Внутренние этапы практики: 21–99 и цена → сотни/тысячи и количество предметов → один-два больших разряда. Производные десятки перечислены отдельно и не считаются шестью несвязанными корнями.",
+      "requires": [
+        "teens-and-age"
+      ],
+      "covers": [
+        "large-numbers"
+      ],
+      "rules": [
+        {
+          "id": "tens-and-money.stage-1",
+          "explanation": "Сначала сопоставляем единицу, teen и десяток: six/sixteen/sixty, seven/seventeen/seventy, nine/nineteen/ninety; -ty и знакомые особые основы thirty/fifty/eighty, отдельно forty. Twenty уже известно; tens и units соединяются дефисом."
+        },
+        {
+          "id": "tens-and-money.stage-2",
+          "explanation": "Затем называем бытовую цену/номер, используя известные have/do/be без can, imperative и будущего. Number, dollar, pound нужны задаче цены/количества, не отдельному словарному уроку."
+        },
+        {
+          "id": "tens-and-money.stage-3",
+          "explanation": "После этого собираем число от больших разрядов к меньшим: hundred/thousand/million/billion после точного количества без -s. Образцы без and; большие масштабы объясняют принцип, не становятся центром длинного перебора."
+        },
+        {
+          "id": "tens-and-money.stage-4",
+          "explanation": "Внутренние этапы практики: 21–99 и цена → сотни/тысячи и количество предметов → один-два больших разряда. Производные десятки перечислены отдельно и не считаются шестью несвязанными корнями."
+        }
+      ],
+      "words": [
+        "numeral:forty",
+        "noun:dollar",
+        "noun:pound",
+        "noun:number",
+        "numeral:hundred",
+        "numeral:thousand",
+        "numeral:million",
+        "numeral:billion"
+      ],
+      "forms": [],
+      "contractions": [],
+      "senses": [],
+      "derived": [
+        [
+          "numeral:thirteen",
+          "thirty"
+        ],
+        [
+          "numeral:fifteen",
+          "fifty"
+        ],
+        [
+          "numeral:six",
+          "sixty"
+        ],
+        [
+          "numeral:seven",
+          "seventy"
+        ],
+        [
+          "numeral:eighteen",
+          "eighty"
+        ],
+        [
+          "numeral:nine",
+          "ninety"
+        ]
+      ],
+      "unlocks": [],
+      "expressions": [],
+      "examples": [
+        "Is the watch forty pounds?",
+        "No, it's fifty pounds.",
+        "Do you have fifty pounds?",
+        "Yes, I do.",
+        "Is your father forty?",
+        "No, he's forty-five.",
+        "My father has two hundred books.",
+        "I have two hundred thirty-five books.",
+        "Is the number two million or two billion?",
+        "It's two billion."
+      ],
+      "practiceGoal": "Назвать цену, возраст старше двадцати и количество предметов на знакомых моделях; понять позиционную сборку и не ждать поздней части курса для обычных чисел.",
+      "review": [
+        "small-numbers",
+        "teens-and-age",
+        "having-things",
+        "present-questions"
+      ]
+    },
+    {
+      "id": "plural-people",
+      "title": "One child, two children: особые формы множественного",
+      "focus": "Особые plural-формы людей/животных и plural-only clothes в одной системе.",
+      "summary": "Сначала сопоставляем man–men, woman–women, person–people, child–children на людях, которых уже можем описать через have/help. Это формы тех же nouns, не самостоятельные грамматические темы. Затем mouse–mice и fish/sheep без изменения написания: число видно по количеству, контексту и be. Clothes согласуется как plural и не даёт a clothe. Регулярный plural уже известен, поэтому контраст не распадается на два изолированных каталога.",
+      "requires": [
+        "tens-and-money"
+      ],
+      "covers": [
+        "plural-irregular"
+      ],
+      "rules": [
+        {
+          "id": "plural-people.stage-1",
+          "explanation": "Сначала сопоставляем man–men, woman–women, person–people, child–children на людях, которых уже можем описать через have/help. Это формы тех же nouns, не самостоятельные грамматические темы."
+        },
+        {
+          "id": "plural-people.stage-2",
+          "explanation": "Затем mouse–mice и fish/sheep без изменения написания: число видно по количеству, контексту и be. Clothes согласуется как plural и не даёт a clothe. Регулярный plural уже известен, поэтому контраст не распадается на два изолированных каталога."
+        }
+      ],
+      "words": [
+        "noun:man",
+        "noun:woman",
+        "noun:person",
+        "noun:child",
+        "noun:mouse",
+        "noun:fish",
+        "noun:sheep",
+        "noun:clothes"
+      ],
+      "forms": [
+        [
+          "noun:child",
+          "plural",
+          "children"
+        ],
+        [
+          "noun:person",
+          "plural",
+          "people"
+        ],
+        [
+          "noun:man",
+          "plural",
+          "men"
+        ],
+        [
+          "noun:woman",
+          "plural",
+          "women"
+        ],
+        [
+          "noun:mouse",
+          "plural",
+          "mice"
+        ],
+        [
+          "noun:fish",
+          "plural",
+          "fish"
+        ],
+        [
+          "noun:sheep",
+          "plural",
+          "sheep"
+        ]
+      ],
+      "contractions": [],
+      "senses": [],
+      "derived": [],
+      "unlocks": [],
+      "expressions": [],
+      "examples": [
+        "Is that woman your sister?",
+        "Yes, she is.",
+        "Does she have children?",
+        "Yes, she has two children.",
+        "Are the children at school?",
+        "Yes, they are.",
+        "Does your brother have mice?",
+        "No, he has two fish.",
+        "Are the clothes new?",
+        "Yes, they are."
+      ],
+      "practiceGoal": "Описать семью и животных, применить особые формы внутри вопросов/ответов о знакомых людях, а не только повторить семь пар.",
+      "review": [
+        "having-things",
+        "small-numbers",
+        "plural-patterns"
+      ]
+    },
+    {
+      "id": "reading-messages",
+      "title": "Do you remember this story: читаем и помним",
+      "focus": "Чтение коротких/длинных сообщений, язык и память.",
+      "summary": "Read/ask about описывают чтение и обращение за пояснением; long/short различают тексты. Story/language/world дают содержимое чтения, а не отвлечённый наполнитель к инфинитиву. Remember/forget называют память о знакомом слове/сообщении в Present Simple. Неправильное forgot ещё не открывается; think с content clause будет введён в теме мнений. Здесь не требуется новая синтаксическая схема мысли.",
+      "requires": [
+        "plural-people"
+      ],
+      "covers": [
+        "present-do",
+        "infinitive"
+      ],
+      "rules": [
+        {
+          "id": "reading-messages.stage-1",
+          "explanation": "Read/ask about описывают чтение и обращение за пояснением; long/short различают тексты. Story/language/world дают содержимое чтения, а не отвлечённый наполнитель к инфинитиву."
+        },
+        {
+          "id": "reading-messages.stage-2",
+          "explanation": "Remember/forget называют память о знакомом слове/сообщении в Present Simple. Неправильное forgot ещё не открывается; think с content clause будет введён в теме мнений. Здесь не требуется новая синтаксическая схема мысли."
+        }
+      ],
+      "words": [
+        "verb:read",
+        "verb:ask",
+        "noun:message",
+        "preposition:about",
+        "noun:world",
+        "noun:story",
+        "noun:language",
+        "verb:remember",
+        "verb:forget",
+        "adjective:long",
+        "adjective:short"
+      ],
+      "forms": [],
+      "contractions": [],
+      "senses": [],
+      "derived": [],
+      "unlocks": [],
+      "expressions": [],
+      "examples": [
+        "I read stories about our world.",
+        "Is this story long?",
+        "No, it's short.",
+        "Do you remember this message?",
+        "Yes, I remember it.",
+        "Do you forget these words?",
+        "Yes, I sometimes forget them. I ask my teacher about them."
+      ],
+      "practiceGoal": "Прочитать/описать сообщение, сказать, что помнишь или забываешь, и спросить об известном слове; все новые слова служат чтению и памяти.",
+      "review": [
+        "present-questions",
+        "object-people",
+        "having-things"
+      ],
+      "note": "11 W связаны чтением и памятью: прочитать короткое/длинное сообщение, помнить/забывать слова, читать истории о мире и языке. Think и write вынесены в другие осмысленные темы; новых clause-моделей здесь нет."
+    },
+    {
+      "id": "what-and-who",
+      "title": "What is this? Who works here: что, кто и как",
+      "focus": "What/how, вопрос к subject с who и сокращённые вопросы.",
+      "summary": "What/how выносятся перед знакомой вопросительной моделью, what colour спрашивает о признаке. Когда who само называет неизвестного исполнителя, do не нужен: Who works here? What's/where's/who's раскрываются через is, не has.",
+      "requires": [
+        "reading-messages"
+      ],
+      "covers": [
+        "wh"
+      ],
+      "rules": [
+        {
+          "id": "what-and-who.model",
+          "explanation": "What/how выносятся перед знакомой вопросительной моделью, what colour спрашивает о признаке. Когда who само называет неизвестного исполнителя, do не нужен: Who works here? What's/where's/who's раскрываются через is, не has."
+        }
+      ],
+      "words": [
+        "questionWord:what",
+        "questionWord:who",
+        "questionWord:how",
+        "noun:name",
+        "noun:colour",
+        "noun:question",
+        "noun:answer"
+      ],
+      "forms": [],
+      "contractions": [
+        [
+          "what's",
+          "what is"
+        ],
+        [
+          "where's",
+          "where is"
+        ],
+        [
+          "who's",
+          "who is"
+        ]
+      ],
+      "senses": [],
+      "derived": [],
+      "unlocks": [],
+      "expressions": [],
+      "examples": [
+        "What colour is your bag?",
+        "It's black.",
+        "Who works at your school?",
+        "My mother does.",
+        "How are you?",
+        "I'm good, thanks."
+      ],
+      "practiceGoal": "Узнать предмет, цвет и исполнителя, отличить who-subject от обычного what-вопроса без сложных вложенных фраз.",
+      "review": [
+        "present-questions",
+        "reading-messages"
+      ]
+    },
+    {
+      "id": "choice-and-owner",
+      "title": "Whose shirt is this? Mine: выбираем и называем владельца",
+      "focus": "Which/whose и ответы с noun или самостоятельным possessive.",
+      "summary": "Which выбирает предмет из понятного набора; whose спрашивает о владельце. Вопросы строятся на знакомых be/do, в ответе возможны my shirt/her pen. Mine/yours/hers/ours/theirs/his заменяют possessive+noun, когда предмет понятен; noun после них не ставим. His совпадает по написанию, но новая самостоятельная функция видна явно. Согласование определяется предметом, а не владельцем. My own book подчёркивает принадлежность, но own не заменяет noun сам по себе. Практика сначала выбирает вещь, затем выясняет владельца и сопоставляет полный и короткий ответ.",
+      "requires": [
+        "what-and-who"
+      ],
+      "covers": [
+        "wh",
+        "independent-possessives"
+      ],
+      "rules": [
+        {
+          "id": "choice-and-owner.stage-1",
+          "explanation": "Which выбирает предмет из понятного набора; whose спрашивает о владельце. Вопросы строятся на знакомых be/do, в ответе возможны my shirt/her pen."
+        },
+        {
+          "id": "choice-and-owner.stage-2",
+          "explanation": "Mine/yours/hers/ours/theirs/his заменяют possessive+noun, когда предмет понятен; noun после них не ставим. His совпадает по написанию, но новая самостоятельная функция видна явно. Согласование определяется предметом, а не владельцем."
+        },
+        {
+          "id": "choice-and-owner.stage-3",
+          "explanation": "My own book подчёркивает принадлежность, но own не заменяет noun сам по себе. Практика сначала выбирает вещь, затем выясняет владельца и сопоставляет полный и короткий ответ."
+        }
+      ],
+      "words": [
+        "questionWord:which",
+        "questionWord:whose",
+        "noun:shirt",
+        "noun:dress",
+        "noun:pen",
+        "noun:hat",
+        "noun:shoe",
+        "noun:jacket",
+        "adjective:own"
+      ],
+      "forms": [
+        [
+          "pronoun:I",
+          "possessivePronoun",
+          "mine"
+        ],
+        [
+          "pronoun:you",
+          "possessivePronoun",
+          "yours"
+        ],
+        [
+          "pronoun:she",
+          "possessivePronoun",
+          "hers"
+        ],
+        [
+          "pronoun:we",
+          "possessivePronoun",
+          "ours"
+        ],
+        [
+          "pronoun:they",
+          "possessivePronoun",
+          "theirs"
+        ],
+        [
+          "pronoun:he",
+          "possessivePronoun",
+          "his"
+        ]
+      ],
+      "contractions": [],
+      "senses": [],
+      "derived": [],
+      "unlocks": [],
+      "expressions": [],
+      "examples": [
+        "Which shirt do you want?",
+        "I want the blue shirt.",
+        "Whose shirt is it?",
+        "It is mine.",
+        "Is that jacket yours too?",
+        "No, it's hers. My jacket is black.",
+        "Are these pens yours?",
+        "Yes, they are.",
+        "My brother and I have a room.",
+        "I want my own room."
+      ],
+      "practiceGoal": "Выбрать одежду/вещь и естественно ответить, чья она, не откладывая mine/yours после уже освоенного whose.",
+      "review": [
+        "what-and-who",
+        "family-ownership",
+        "having-things"
+      ]
+    },
+    {
+      "id": "reasons-health",
+      "title": "Why is she at home? Because she is sick: причина",
+      "focus": "Why/because и понятные причины в контексте здоровья и работы.",
+      "summary": "Why спрашивает причину, because вводит её с subject+verb. Job/hospital и healthy/sick дают понятный контекст работы и состояния; body/life вынесены в задачи тела и рассказа о жизни. Embedded why не вводим.",
+      "requires": [
+        "choice-and-owner"
+      ],
+      "covers": [
+        "wh",
+        "have-to",
+        "indefinite-pronouns"
+      ],
+      "rules": [
+        {
+          "id": "reasons-health.cause",
+          "explanation": "Why спрашивает причину, because вводит её с subject+verb. Job/hospital и healthy/sick дают понятный контекст работы и состояния; body/life вынесены в задачи тела и рассказа о жизни. Embedded why не вводим."
+        }
+      ],
+      "words": [
+        "questionWord:why",
+        "conjunction:because",
+        "noun:reason",
+        "noun:problem",
+        "noun:job",
+        "noun:hospital",
+        "adjective:healthy",
+        "adjective:sick"
+      ],
+      "forms": [],
+      "contractions": [],
+      "senses": [],
+      "derived": [],
+      "unlocks": [],
+      "expressions": [],
+      "examples": [
+        "Why is your sister at home?",
+        "Because she's sick.",
+        "Does she need you?",
+        "Yes, she does.",
+        "Why do you work at the hospital?",
+        "Because I like my job."
+      ],
+      "practiceGoal": "Объяснить знакомыми фактами, почему человек занят/дома или нуждается в помощи; не добавлять придаточные содержания мысли.",
+      "review": [
+        "what-and-who",
+        "present-habits"
+      ]
+    },
+    {
+      "id": "daily-time",
+      "title": "When do you work? In the morning: распорядок и часы",
+      "focus": "When, часы, части дня; часто и обычно в привычных действиях.",
+      "summary": "When ставится перед знакомым вопросом. At обозначает час и at night, in — часть дня: in the morning/evening. Often/usually — частотность перед обычным verb и после be; o'clock только с целым часом, без новой системы минут.",
+      "requires": [
+        "reasons-health"
+      ],
+      "covers": [
+        "wh",
+        "time-prepositions",
+        "adverbs"
+      ],
+      "rules": [
+        {
+          "id": "daily-time.model",
+          "explanation": "When ставится перед знакомым вопросом. At обозначает час и at night, in — часть дня: in the morning/evening. Often/usually — частотность перед обычным verb и после be; o'clock только с целым часом, без новой системы минут."
+        }
+      ],
+      "words": [
+        "questionWord:when",
+        "noun:morning",
+        "noun:evening",
+        "noun:night",
+        "noun:day",
+        "fixedAdverb:now",
+        "fixedAdverb:o'clock",
+        "adverb:often",
+        "adverb:usually"
+      ],
+      "forms": [],
+      "contractions": [],
+      "senses": [
+        [
+          "preposition:at",
+          "точка во времени и at night; отдельно от места"
+        ],
+        [
+          "preposition:in",
+          "часть дня как период: in the morning/evening; отдельно от места"
+        ]
+      ],
+      "derived": [],
+      "unlocks": [],
+      "expressions": [],
+      "examples": [
+        "When do you work?",
+        "I usually work in the morning.",
+        "Do you work at night?",
+        "No, I don't.",
+        "Is your mother at home at five o'clock?",
+        "Yes, she is."
+      ],
+      "practiceGoal": "Сообщить обычное время работы и задать вопрос о часе; сочетать often/usually с уже знакомыми always/sometimes.",
+      "review": [
+        "present-questions",
+        "where-things-are"
+      ]
+    },
+    {
+      "id": "calendar-week",
+      "title": "On Monday at five: день и час",
+      "focus": "Дни недели и календарные периоды; on для дня в сравнении с at и in.",
+      "summary": "On вводит день недели, at — час, in — часть дня. Week — семь дней, month — более широкий календарный период, weekend — конец недели. В этом шаге только обычный распорядок и be о наличии; будущие намерения не требуют раннего нового времени.",
+      "requires": [
+        "daily-time"
+      ],
+      "covers": [
+        "time-prepositions",
+        "large-numbers"
+      ],
+      "rules": [
+        {
+          "id": "calendar-week.model",
+          "explanation": "On вводит день недели, at — час, in — часть дня. Week — семь дней, month — более широкий календарный период, weekend — конец недели. В этом шаге только обычный распорядок и be о наличии; будущие намерения не требуют раннего нового времени."
+        }
+      ],
+      "words": [
+        "noun:Monday",
+        "noun:Tuesday",
+        "noun:Wednesday",
+        "noun:Thursday",
+        "noun:Friday",
+        "noun:Saturday",
+        "noun:Sunday",
+        "noun:week",
+        "noun:month",
+        "noun:weekend"
+      ],
+      "forms": [],
+      "contractions": [],
+      "senses": [
+        [
+          "preposition:on",
+          "день недели или названный день: on Monday; отдельно от поверхности"
+        ]
+      ],
+      "derived": [],
+      "unlocks": [],
+      "expressions": [],
+      "examples": [
+        "Do you work on Monday?",
+        "Yes, I work on Monday and Tuesday.",
+        "Do you work on Saturday and Sunday?",
+        "No, I'm at home on Saturday and Sunday.",
+        "Is your sister at school on Friday morning?",
+        "Yes, she is."
+      ],
+      "practiceGoal": "Обсудить рабочие дни и время, соединить on Friday morning и at five; различить название дня и период week/month без перечисления всех исключений.",
+      "review": [
+        "daily-time",
+        "small-numbers"
+      ]
+    },
+    {
+      "id": "movement",
+      "title": "I go home. She walks to school: направление",
+      "focus": "Go/come/walk/run, to перед местом, home без предлога.",
+      "summary": "Go/come задают движение относительно ориентира, walk/run — способ; meet — встречать человека, leave — уходить. To/from обозначают направление и источник; home без to, out/up/down — направление движения. Сначала сообщаем о маршруте в Present Simple, команды будут следующей задачей.",
+      "requires": [
+        "calendar-week"
+      ],
+      "covers": [
+        "present",
+        "imperative"
+      ],
+      "rules": [
+        {
+          "id": "movement.routes",
+          "explanation": "Go/come задают движение относительно ориентира, walk/run — способ; meet — встречать человека, leave — уходить. To/from обозначают направление и источник; home без to, out/up/down — направление движения. Сначала сообщаем о маршруте в Present Simple, команды будут следующей задачей."
+        }
+      ],
+      "words": [
+        "verb:go",
+        "verb:come",
+        "verb:walk",
+        "verb:run",
+        "preposition:to",
+        "adverb:out",
+        "verb:meet",
+        "verb:leave",
+        "adverb:up",
+        "adverb:down",
+        "preposition:from"
+      ],
+      "forms": [],
+      "contractions": [],
+      "senses": [
+        [
+          "adverb:home",
+          "домой без предлога: go home"
+        ]
+      ],
+      "derived": [],
+      "unlocks": [],
+      "expressions": [],
+      "examples": [
+        "Where do you go?",
+        "I go home.",
+        "Do you meet your sister at school?",
+        "Yes, I meet her there.",
+        "She leaves home in the morning.",
+        "Does your sister walk to school?",
+        "Yes, she walks to school with me."
+      ],
+      "practiceGoal": "Описать знакомый маршрут и возвращение домой, различить home и to school и не требовать транспортного смысла take.",
+      "review": [
+        "daily-time",
+        "present-habits"
+      ],
+      "note": "11 W объединены маршрутом и встречей: go/come/walk/run/meet/leave, to/from, out/up/down. Предлоги и направления нужны для одного связного маршрута; новая временная форма не добавляется."
+    },
+    {
+      "id": "commands-and-giving",
+      "title": "Give me the book. Let's go: просьбы и совместное действие",
+      "focus": "Imperative, don't, let's; два порядка получателя и предмета.",
+      "summary": "Imperative использует base verb без subject, negative — don't; let's предлагает совместное действие. Give me the book / Give the book to me показывают два порядка предмета и получателя. Find/lose дают понятную задачу поиска; get и направления уже знакомы, их не объявляем заново.",
+      "requires": [
+        "movement"
+      ],
+      "covers": [
+        "imperative",
+        "have"
+      ],
+      "rules": [
+        {
+          "id": "commands-and-giving.requests",
+          "explanation": "Imperative использует base verb без subject, negative — don't; let's предлагает совместное действие. Give me the book / Give the book to me показывают два порядка предмета и получателя. Find/lose дают понятную задачу поиска; get и направления уже знакомы, их не объявляем заново."
+        }
+      ],
+      "words": [
+        "verb:open",
+        "verb:close",
+        "verb:wait",
+        "verb:give",
+        "verb:put",
+        "verb:sit",
+        "verb:let",
+        "verb:lose",
+        "verb:find"
+      ],
+      "forms": [],
+      "contractions": [
+        [
+          "let's",
+          "let us"
+        ]
+      ],
+      "senses": [],
+      "derived": [],
+      "unlocks": [],
+      "expressions": [],
+      "examples": [
+        "Find my keys, please.",
+        "Where are they?",
+        "I don't know. I sometimes lose them.",
+        "Open the box. Are the keys in it?",
+        "Yes, they're here.",
+        "Give them to me, please.",
+        "Okay, let's put them on the table."
+      ],
+      "practiceGoal": "Вместе разместить вещи и передать предмет; повторить object pronouns, направление и sit down/look up как понятные команды.",
+      "review": [
+        "object-people",
+        "movement"
+      ]
+    },
+    {
+      "id": "actions-now",
+      "title": "I'm reading. Are you cooking: действие сейчас",
+      "focus": "Present Continuous, -ing, вопросы и отрицания через be.",
+      "summary": "Am/is/are + -ing обозначают процесс сейчас; question/negative строятся через be. Для -ing показываем -e dropping и consonant doubling; не включаем Present Perfect Continuous и не используем обычно статичные know/want как случайные процессы.",
+      "requires": [
+        "commands-and-giving"
+      ],
+      "covers": [
+        "continuous"
+      ],
+      "rules": [
+        {
+          "id": "actions-now.model",
+          "explanation": "Am/is/are + -ing обозначают процесс сейчас; question/negative строятся через be. Для -ing показываем -e dropping и consonant doubling; не включаем Present Perfect Continuous и не используем обычно статичные know/want как случайные процессы."
+        }
+      ],
+      "words": [
+        "verb:wash",
+        "verb:clean",
+        "verb:cook",
+        "verb:eat",
+        "verb:drink",
+        "verb:carry",
+        "verb:sleep",
+        "verb:swim",
+        "verb:look",
+        "noun:bed"
+      ],
+      "forms": [],
+      "contractions": [],
+      "senses": [],
+      "derived": [],
+      "unlocks": [
+        "verb.participle.present"
+      ],
+      "expressions": [],
+      "examples": [
+        "Are you cooking now?",
+        "No, I'm washing the apples.",
+        "Who's carrying the box?",
+        "My father is carrying it.",
+        "The children eat at school.",
+        "They're eating at home now."
+      ],
+      "practiceGoal": "Уточнить происходящее сейчас, отличить от привычного действия; описание картинки/ситуации строится на знакомых предметах.",
+      "review": [
+        "be-questions",
+        "present-habits",
+        "commands-and-giving"
+      ]
+    },
+    {
+      "id": "there-and-amounts",
+      "title": "There's some water: что есть в наличии",
+      "focus": "There is/are, mass nouns и базовый some/any.",
+      "summary": "There is/are сообщает о наличии, не о направлении «там». Для вопроса/отрицания меняется be; some в нейтральном утверждении, any в вопросе/отрицании. Вода/молоко/еда/хлеб — mass nouns; a cup of связывает ёмкость и содержимое.",
+      "requires": [
+        "actions-now"
+      ],
+      "covers": [
+        "there"
+      ],
+      "rules": [
+        {
+          "id": "there-and-amounts.model",
+          "explanation": "There is/are сообщает о наличии, не о направлении «там». Для вопроса/отрицания меняется be; some в нейтральном утверждении, any в вопросе/отрицании. Вода/молоко/еда/хлеб — mass nouns; a cup of связывает ёмкость и содержимое."
+        }
+      ],
+      "words": [
+        "quantifier:some",
+        "quantifier:any",
+        "preposition:of",
+        "noun:water",
+        "noun:milk",
+        "noun:food",
+        "noun:bread"
+      ],
+      "forms": [],
+      "contractions": [
+        [
+          "there's",
+          "there is"
+        ]
+      ],
+      "senses": [],
+      "derived": [],
+      "unlocks": [],
+      "expressions": [],
+      "examples": [
+        "There's some milk on the table.",
+        "Is there any water?",
+        "Yes, there's a cup of water.",
+        "Are there any apples?",
+        "No, there aren't.",
+        "There's some bread here."
+      ],
+      "practiceGoal": "Описать содержимое комнаты/стола, спросить о наличии и ответить, различая countable plural и массу.",
+      "review": [
+        "where-things-are",
+        "small-numbers",
+        "having-things"
+      ]
+    },
+    {
+      "id": "ability",
+      "title": "Can you speak English? Yes, I can: умение и возможность",
+      "focus": "Can/cannot, вопросы/ответы; good/well и fast в действии.",
+      "summary": "Can + base verb выражает умение/возможность; question выносит can вперёд, negative — cannot/can't. Нет to и -s после can. Good — качество предмета, well — способ действия; fast может описывать и предмет, и действие. Could/couldn't пока не подразумеваются.",
+      "requires": [
+        "there-and-amounts"
+      ],
+      "covers": [
+        "can"
+      ],
+      "rules": [
+        {
+          "id": "ability.model",
+          "explanation": "Can + base verb выражает умение/возможность; question выносит can вперёд, negative — cannot/can't. Нет to и -s после can. Good — качество предмета, well — способ действия; fast может описывать и предмет, и действие. Could/couldn't пока не подразумеваются."
+        }
+      ],
+      "words": [
+        "modalVerb:can",
+        "adjective:sorry",
+        "adjective:fast",
+        "adjective:slow",
+        "verb:speak",
+        "verb:learn",
+        "noun:music",
+        "noun:game",
+        "adverb:well",
+        "adjective:heavy"
+      ],
+      "forms": [
+        [
+          "modalVerb:can",
+          "negative",
+          "cannot"
+        ]
+      ],
+      "contractions": [
+        [
+          "can't",
+          "cannot"
+        ]
+      ],
+      "senses": [
+        [
+          "adverb:fast",
+          "быстро"
+        ]
+      ],
+      "derived": [],
+      "unlocks": [],
+      "expressions": [],
+      "examples": [
+        "Can you speak English?",
+        "Yes, I can, but I can't write well.",
+        "Can your brother swim?",
+        "Yes, he can swim well.",
+        "This car is fast.",
+        "It can go fast.",
+        "I can't carry this heavy box.",
+        "Our teacher can help us."
+      ],
+      "practiceGoal": "Обсудить умение и реальную возможность, ответить сильной формой can и использовать well/fast без ошибочного good вместо наречия.",
+      "review": [
+        "present-questions",
+        "actions-now",
+        "object-people"
+      ],
+      "note": "10 W поддерживают задачу умения/возможности: can, речь/обучение, good–well и fast–slow, музыка/игра и перенос тяжёлого предмета. Единственное новое сокращение can't даёт W + 0,5C = 10,5; cannot и новая роль fast видны отдельно."
+    },
+    {
+      "id": "infinitive-own",
+      "title": "I want to read. I want her to read: второе действие",
+      "focus": "To-инфинитив с тем же или явно названным другим исполнителем.",
+      "summary": "Want/need/try/hope требуют to + base verb для второго действия. Сначала I want to read / I need to go: исполнитель второго действия тот же. To перед действием отличается от направления to school. Если исполнитель другой, называем object перед to: I want her to read; I need you to help; ask him to wait. Hope to допустимо, hope him to — нет. Help someone to… показываем с to, bare help пока не нужен. Answer явно получает verb-роль «отвечать», help — noun-роль «помощь». Talk/listen закрепляются в понятных сочетаниях to/about. Эти значения не возникают автоматически из знакомого написания. Этапы практики: своя цель/попытка → просьба другому → выбор исполнителя в одном диалоге. Something to read и nowhere to sit — другие определительные конструкции; этот урок их молча не разрешает.",
+      "requires": [
+        "ability"
+      ],
+      "covers": [
+        "infinitive",
+        "agreement"
+      ],
+      "rules": [
+        {
+          "id": "infinitive-own.stage-1",
+          "explanation": "Want/need/try/hope требуют to + base verb для второго действия. Сначала I want to read / I need to go: исполнитель второго действия тот же. To перед действием отличается от направления to school."
+        },
+        {
+          "id": "infinitive-own.stage-2",
+          "explanation": "Если исполнитель другой, называем object перед to: I want her to read; I need you to help; ask him to wait. Hope to допустимо, hope him to — нет. Help someone to… показываем с to, bare help пока не нужен."
+        },
+        {
+          "id": "infinitive-own.stage-3",
+          "explanation": "Answer явно получает verb-роль «отвечать», help — noun-роль «помощь». Talk/listen закрепляются в понятных сочетаниях to/about. Эти значения не возникают автоматически из знакомого написания."
+        },
+        {
+          "id": "infinitive-own.stage-4",
+          "explanation": "Этапы практики: своя цель/попытка → просьба другому → выбор исполнителя в одном диалоге. Something to read и nowhere to sit — другие определительные конструкции; этот урок их молча не разрешает."
+        }
+      ],
+      "words": [
+        "verb:try",
+        "verb:talk",
+        "verb:listen",
+        "verb:hope",
+        "adverb:again",
+        "adverb:together",
+        "noun:idea"
+      ],
+      "forms": [],
+      "contractions": [],
+      "senses": [
+        [
+          "noun:help",
+          "помощь как неисчисляемое существительное; знакомое help ранее глагол"
+        ],
+        [
+          "verb:answer",
+          "отвечать на вопрос; знакомое answer ранее существительное"
+        ]
+      ],
+      "derived": [],
+      "unlocks": [],
+      "expressions": [],
+      "examples": [
+        "I want to read this book.",
+        "Do you want me to read it?",
+        "Yes, I need your help.",
+        "Do you want me to answer this question?",
+        "Yes, please. Try to answer it again.",
+        "We need her to listen to this message.",
+        "I hope to understand it."
+      ],
+      "practiceGoal": "Выразить свою цель и попросить другого о действии в одной видимой системе, правильно назвать исполнителя и не универсализировать управление после любого verb.",
+      "review": [
+        "object-people",
+        "reading-messages",
+        "commands-and-giving",
+        "ability"
+      ]
+    },
+    {
+      "id": "people-indefinite",
+      "title": "Is anyone here? Nobody is here: кто-то и никто",
+      "focus": "Some/any/no для людей, singular agreement и отрицание без двойного not.",
+      "summary": "Someone/somebody называют неопределённого человека; anyone/anybody в нейтральном вопросе и отрицании; no one/nobody дают отрицательное значение без not. Все требуют singular verb: Someone is/knows. Нельзя считать no one «нулём людей» с plural verb; -one и -body здесь синонимы, не пол/возраст.",
+      "requires": [
+        "infinitive-own"
+      ],
+      "covers": [
+        "indefinite-pronouns"
+      ],
+      "rules": [
+        {
+          "id": "people-indefinite.model",
+          "explanation": "Someone/somebody называют неопределённого человека; anyone/anybody в нейтральном вопросе и отрицании; no one/nobody дают отрицательное значение без not. Все требуют singular verb: Someone is/knows. Нельзя считать no one «нулём людей» с plural verb; -one и -body здесь синонимы, не пол/возраст."
+        }
+      ],
+      "words": [
+        "pronoun:no one"
+      ],
+      "forms": [],
+      "contractions": [],
+      "senses": [
+        [
+          "quantifier:no",
+          "никакой / ни одного; основа nobody, nothing, nowhere"
+        ]
+      ],
+      "derived": [
+        [
+          "quantifier:some",
+          "someone"
+        ],
+        [
+          "quantifier:some",
+          "somebody"
+        ],
+        [
+          "quantifier:any",
+          "anyone"
+        ],
+        [
+          "quantifier:any",
+          "anybody"
+        ],
+        [
+          "quantifier:no",
+          "nobody"
+        ]
+      ],
+      "unlocks": [],
+      "expressions": [],
+      "examples": [
+        "Can anybody help me with this word?",
+        "Yes, somebody can help you. Ask our teacher.",
+        "Is anyone in that room?",
+        "No, nobody is there.",
+        "I don't know anybody here.",
+        "I know nobody here.",
+        "No one is working in that room.",
+        "Someone wants to help us."
+      ],
+      "practiceGoal": "Найти человека и спросить о знании/действии; сопоставить I know nobody here и I don't know anybody here в одинаковой ситуации. Каждая форма имеет отдельную строку и слышимый пример, без новых посторонних nouns.",
+      "review": [
+        "there-and-amounts",
+        "ability",
+        "infinitive-own",
+        "present-questions",
+        "object-people"
+      ]
+    },
+    {
+      "id": "things-indefinite",
+      "title": "Something in my bag, somewhere in this room: вещи и места",
+      "focus": "Some/any/no для вещей и мест с ясным различием pronoun и adverb.",
+      "summary": "Something/anything/nothing обозначают вещь без имени и требуют singular verb. Something else означает другое/дополнительное; not…anything и nothing выражают отрицание без двойного not. Somewhere/anywhere/nowhere обозначают неопределённое место или направление, без to перед ними. Они не заменяют noun, как something; nowhere уже отрицательно. Дом/улица и full/empty не добавляются поверх семейства. Этапы: узнать содержимое → найти его место → уточнить дополнительную потребность и направление. Сопоставляем две понятные ветви some/any/no, не перебираем полную таблицу всех местоимений. Определительный инфинитив пока не вводим.",
+      "requires": [
+        "people-indefinite"
+      ],
+      "covers": [
+        "indefinite-pronouns",
+        "noun-compounds"
+      ],
+      "rules": [
+        {
+          "id": "things-indefinite.stage-1",
+          "explanation": "Something/anything/nothing обозначают вещь без имени и требуют singular verb. Something else означает другое/дополнительное; not…anything и nothing выражают отрицание без двойного not."
+        },
+        {
+          "id": "things-indefinite.stage-2",
+          "explanation": "Somewhere/anywhere/nowhere обозначают неопределённое место или направление, без to перед ними. Они не заменяют noun, как something; nowhere уже отрицательно. Дом/улица и full/empty не добавляются поверх семейства."
+        },
+        {
+          "id": "things-indefinite.stage-3",
+          "explanation": "Этапы: узнать содержимое → найти его место → уточнить дополнительную потребность и направление. Сопоставляем две понятные ветви some/any/no, не перебираем полную таблицу всех местоимений. Определительный инфинитив пока не вводим."
+        }
+      ],
+      "words": [
+        "noun:thing",
+        "adverb:else"
+      ],
+      "forms": [],
+      "contractions": [],
+      "senses": [],
+      "derived": [
+        [
+          "quantifier:some",
+          "something"
+        ],
+        [
+          "quantifier:any",
+          "anything"
+        ],
+        [
+          "quantifier:no",
+          "nothing"
+        ],
+        [
+          "quantifier:some",
+          "somewhere"
+        ],
+        [
+          "quantifier:any",
+          "anywhere"
+        ],
+        [
+          "quantifier:no",
+          "nowhere"
+        ]
+      ],
+      "unlocks": [],
+      "expressions": [],
+      "examples": [
+        "I need something from my bag.",
+        "Is there anything in it?",
+        "Yes, there's a book.",
+        "Is your bag somewhere in this room?",
+        "Yes, it's under the table.",
+        "Are you going anywhere?",
+        "No, I'm not going anywhere.",
+        "There's nothing else in the bag.",
+        "Where are you going?",
+        "Nowhere. I'm working at home."
+      ],
+      "practiceGoal": "Уточнить вещь и место в одной ситуации поиска/выбора, различить положительное сообщение, нейтральный вопрос и два отрицательных способа без посторонних пяти слов.",
+      "review": [
+        "there-and-amounts",
+        "people-indefinite",
+        "movement",
+        "infinitive-own"
+      ]
+    },
+    {
+      "id": "every-and-both",
+      "title": "Every child is ready. Both children are ready: охват группы",
+      "focus": "Every-family и различие every/each/both/all без постороннего набора слов.",
+      "summary": "Every + singular noun охватывает группу по каждому участнику, everyone/everybody/everything требуют singular verb; everywhere — наречие места. All с plural noun охватывает весь набор, each выделяет участников по отдельности, both — ровно двоих. Не вводим every как универсальную замену all.",
+      "requires": [
+        "things-indefinite"
+      ],
+      "covers": [
+        "indefinite-pronouns",
+        "quantity"
+      ],
+      "rules": [
+        {
+          "id": "every-and-both.model",
+          "explanation": "Every + singular noun охватывает группу по каждому участнику, everyone/everybody/everything требуют singular verb; everywhere — наречие места. All с plural noun охватывает весь набор, each выделяет участников по отдельности, both — ровно двоих. Не вводим every как универсальную замену all."
+        }
+      ],
+      "words": [
+        "quantifier:every",
+        "quantifier:each",
+        "quantifier:both",
+        "quantifier:all",
+        "noun:team",
+        "noun:group"
+      ],
+      "forms": [],
+      "contractions": [],
+      "senses": [],
+      "derived": [
+        [
+          "quantifier:every",
+          "everyone"
+        ],
+        [
+          "quantifier:every",
+          "everybody"
+        ],
+        [
+          "quantifier:every",
+          "everything"
+        ],
+        [
+          "quantifier:every",
+          "everywhere"
+        ]
+      ],
+      "unlocks": [],
+      "expressions": [],
+      "examples": [
+        "Is everyone here?",
+        "Yes, everybody is here. Both teachers are here too.",
+        "Every child needs a book.",
+        "Does each child have a book?",
+        "Yes, all the children have books.",
+        "Where are the bags?",
+        "They're everywhere. Let's put them under the table.",
+        "Is everything ready?",
+        "Yes, everything is ready."
+      ],
+      "practiceGoal": "Собрать группу everyone/everything/everywhere, распределить предметы каждому и сопоставить all/each/both на понятных team/group; own, body/life/world сюда не добавляются.",
+      "review": [
+        "people-indefinite",
+        "things-indefinite",
+        "small-numbers"
+      ]
+    },
+    {
+      "id": "activities",
+      "title": "I enjoy drawing: действие как занятие",
+      "focus": "Gerund как название занятия, после enjoy/like и предлога.",
+      "summary": "Форма -ing уже знакома как часть Continuous, теперь она называет занятие: swimming/enjoy reading. После предлога тоже -ing: for reading/about driving. Like reading и like to read близки, но не дают разрешения enjoy to read; watch здесь новый verb, ранее часы.",
+      "requires": [
+        "every-and-both"
+      ],
+      "covers": [
+        "ing-activity"
+      ],
+      "rules": [
+        {
+          "id": "activities.model",
+          "explanation": "Форма -ing уже знакома как часть Continuous, теперь она называет занятие: swimming/enjoy reading. После предлога тоже -ing: for reading/about driving. Like reading и like to read близки, но не дают разрешения enjoy to read; watch здесь новый verb, ранее часы."
+        }
+      ],
+      "words": [
+        "verb:enjoy",
+        "verb:love",
+        "verb:sing",
+        "verb:dance",
+        "verb:draw",
+        "verb:drive",
+        "verb:paint",
+        "noun:fun",
+        "noun:film",
+        "adjective:interesting",
+        "adjective:favourite"
+      ],
+      "forms": [],
+      "contractions": [],
+      "senses": [
+        [
+          "verb:watch",
+          "смотреть; ранее watch — часы"
+        ]
+      ],
+      "derived": [],
+      "unlocks": [],
+      "expressions": [],
+      "examples": [
+        "What do you enjoy doing?",
+        "I enjoy drawing.",
+        "Does your sister like painting?",
+        "Yes, she loves painting.",
+        "Thanks for helping me.",
+        "This room is for reading.",
+        "What's your favourite film?",
+        "This film about music is my favourite film.",
+        "It's interesting."
+      ],
+      "practiceGoal": "Обсудить любимые занятия и назначение места, сопоставить процесс I'm drawing и занятие I enjoy drawing, повторить благодарность за действие.",
+      "review": [
+        "actions-now",
+        "infinitive-own"
+      ],
+      "note": "11 W описывают занятия и предпочтения: семь глаголов занятий, fun/film и оценки favourite/interesting. Новой формы -ing нет, вводится её функция; fix перенесён в практические действия."
+    },
+    {
+      "id": "polite-requests",
+      "title": "Could you help me? I'd like some water: вежливые просьбы",
+      "focus": "Could/would для просьбы и would like для желания сейчас.",
+      "summary": "Could you…?/Would you…? смягчают просьбу сейчас и требуют base verb. Would like + noun/to-infinitive выражает желание, I'd раскрывается как I would. Здесь could не past ability и не условное could have; просьба остаётся положительным вопросом, а не добавленным not.",
+      "requires": [
+        "activities"
+      ],
+      "covers": [
+        "can",
+        "will"
+      ],
+      "rules": [
+        {
+          "id": "polite-requests.model",
+          "explanation": "Could you…?/Would you…? смягчают просьбу сейчас и требуют base verb. Would like + noun/to-infinitive выражает желание, I'd раскрывается как I would. Здесь could не past ability и не условное could have; просьба остаётся положительным вопросом, а не добавленным not."
+        }
+      ],
+      "words": [
+        "modalVerb:could",
+        "modalVerb:would",
+        "adjective:polite"
+      ],
+      "forms": [],
+      "contractions": [
+        [
+          "I'd",
+          "I would"
+        ]
+      ],
+      "senses": [],
+      "derived": [],
+      "unlocks": [],
+      "expressions": [],
+      "examples": [
+        "Could you open the window, please?",
+        "Okay.",
+        "Would you give me the book?",
+        "Yes, here it is.",
+        "I'd like some water.",
+        "Would you like to read this story? Yes, I'd like to read it.",
+        "Could somebody help me with this box?",
+        "Sorry, I can't carry it. Ask our teacher."
+      ],
+      "practiceGoal": "Попросить действие/предмет и предложить занятие, ответить естественным согласием или can't с причиной на известных словах; не тренировать couldn't без past-контекста.",
+      "review": [
+        "ability",
+        "commands-and-giving",
+        "infinitive-own",
+        "people-indefinite"
+      ]
+    },
+    {
+      "id": "future-will",
+      "title": "I'll help you tomorrow: решение и будущее",
+      "focus": "Will, вопросы/отрицания и разговорные сокращения.",
+      "summary": "Will + base verb выражает решение, обещание и сообщение о будущем; question переносит will вперёд, won't — will not. Семь subject-contractions показываются одним знакомым алгоритмом, но все пары перечислены явно. Would не выдаём за прошедшее будущее.",
+      "requires": [
+        "polite-requests"
+      ],
+      "covers": [
+        "will"
+      ],
+      "rules": [
+        {
+          "id": "future-will.model",
+          "explanation": "Will + base verb выражает решение, обещание и сообщение о будущем; question переносит will вперёд, won't — will not. Семь subject-contractions показываются одним знакомым алгоритмом, но все пары перечислены явно. Would не выдаём за прошедшее будущее."
+        }
+      ],
+      "words": [
+        "modalVerb:will",
+        "fixedAdverb:tomorrow",
+        "fixedAdverb:tonight",
+        "adjective:next",
+        "adverb:soon"
+      ],
+      "forms": [],
+      "contractions": [
+        [
+          "I'll",
+          "I will"
+        ],
+        [
+          "you'll",
+          "you will"
+        ],
+        [
+          "he'll",
+          "he will"
+        ],
+        [
+          "she'll",
+          "she will"
+        ],
+        [
+          "it'll",
+          "it will"
+        ],
+        [
+          "we'll",
+          "we will"
+        ],
+        [
+          "they'll",
+          "they will"
+        ],
+        [
+          "won't",
+          "will not"
+        ]
+      ],
+      "senses": [],
+      "derived": [],
+      "unlocks": [],
+      "expressions": [],
+      "examples": [
+        "I'll help you tomorrow.",
+        "Will your sister come too?",
+        "Yes, she'll come tomorrow evening.",
+        "Who will carry the bags?",
+        "We will. We'll get the food too.",
+        "Thanks!"
+      ],
+      "practiceGoal": "Сообщить планируемый факт и принять решение помочь в минидиалоге; повторить все лица сокращений в разных контекстах, не в таблице бессмысленных обещаний.",
+      "review": [
+        "polite-requests",
+        "daily-time",
+        "every-and-both"
+      ]
+    },
+    {
+      "id": "future-plans",
+      "title": "I'm going to call her: план и видимый прогноз",
+      "focus": "Be going to с исходным глаголом; намерение и прогноз, не движение.",
+      "summary": "Be going to + base verb обозначает намерение или прогноз по видимому признаку. Вопрос/отрицание строятся через be; I'm going to school — движение, I'm going to read — намерение с verb; I'm going to work без продолжения может быть двусмысленно. Сравниваем с решением I'll help, не вводим Future Continuous.",
+      "requires": [
+        "future-will"
+      ],
+      "covers": [
+        "going-to"
+      ],
+      "rules": [
+        {
+          "id": "future-plans.model",
+          "explanation": "Be going to + base verb обозначает намерение или прогноз по видимому признаку. Вопрос/отрицание строятся через be; I'm going to school — движение, I'm going to read — намерение с verb; I'm going to work без продолжения может быть двусмысленно. Сравниваем с решением I'll help, не вводим Future Continuous."
+        }
+      ],
+      "words": [
+        "noun:plan",
+        "noun:party",
+        "noun:trip",
+        "verb:prepare",
+        "verb:invite",
+        "verb:fall",
+        "verb:send",
+        "verb:call",
+        "verb:travel",
+        "adverb:back"
+      ],
+      "forms": [],
+      "contractions": [],
+      "senses": [],
+      "derived": [],
+      "unlocks": [],
+      "expressions": [],
+      "examples": [
+        "Are you going to invite your friends?",
+        "Yes, there's going to be a party.",
+        "Who's going to prepare the food?",
+        "My mother is going to help me.",
+        "Look at the cup. It's going to fall.",
+        "I'll put it on the table."
+      ],
+      "practiceGoal": "Обсудить поездку/праздник и предотвратить падение предмета; не использовать have a party или закрытые fell/sent.",
+      "review": [
+        "future-will",
+        "actions-now",
+        "polite-requests"
+      ]
+    },
+    {
+      "id": "advice-and-rules",
+      "title": "You should wait. You mustn't run: совет и запрет",
+      "focus": "Should, must и mustn't с исходным глаголом, не modal perfect.",
+      "summary": "Should советует, must выражает необходимость, mustn't — запрет. После каждого base verb без to, вопросы строятся модальным глаголом; shouldn't не равно запрету mustn't. Don't have to пока не вводится как незнакомый английский анонс.",
+      "requires": [
+        "future-plans"
+      ],
+      "covers": [
+        "modal-family"
+      ],
+      "rules": [
+        {
+          "id": "advice-and-rules.model",
+          "explanation": "Should советует, must выражает необходимость, mustn't — запрет. После каждого base verb без to, вопросы строятся модальным глаголом; shouldn't не равно запрету mustn't. Don't have to пока не вводится как незнакомый английский анонс."
+        }
+      ],
+      "words": [
+        "modalVerb:should",
+        "modalVerb:must",
+        "adjective:safe",
+        "adjective:dangerous",
+        "adjective:important",
+        "adjective:useful",
+        "noun:rule",
+        "verb:check",
+        "verb:stand"
+      ],
+      "forms": [],
+      "contractions": [
+        [
+          "shouldn't",
+          "should not"
+        ],
+        [
+          "mustn't",
+          "must not"
+        ]
+      ],
+      "senses": [],
+      "derived": [],
+      "unlocks": [],
+      "expressions": [],
+      "examples": [
+        "You should read this message.",
+        "Is it important?",
+        "Yes, you must read it.",
+        "Can I sit here?",
+        "You mustn't sit on the table.",
+        "You can sit on this chair.",
+        "Is anyone near that car?",
+        "No, nobody is there. You mustn't run near it."
+      ],
+      "practiceGoal": "Дать совет и объяснить безопасное/опасное действие; различить слабую рекомендацию и запрет, используя контекст, а не перевод каждой реплики словом «надо».",
+      "review": [
+        "ability",
+        "polite-requests",
+        "commands-and-giving",
+        "people-indefinite"
+      ]
+    },
+    {
+      "id": "possibility",
+      "title": "It might rain. May I sit here: вероятность и разрешение",
+      "focus": "May/might для возможности, May I для разрешения.",
+      "summary": "May/might + base verb обозначают возможность без уверенного обещания; May I…? спрашивает разрешение. Maybe — отдельное наречие. Rain здесь verb, snow noun, warm/wet признаки; не добавляем it is snowing или the rain без новых ролей. В It rains/It might rain it — формальное подлежащее погодной фразы, не ссылка на предмет; в английском его не опускаем.",
+      "requires": [
+        "advice-and-rules"
+      ],
+      "covers": [
+        "modal-family",
+        "if-time"
+      ],
+      "rules": [
+        {
+          "id": "possibility.model",
+          "explanation": "May/might + base verb обозначают возможность без уверенного обещания; May I…? спрашивает разрешение. Maybe — отдельное наречие. Rain здесь verb, snow noun, warm/wet признаки; не добавляем it is snowing или the rain без новых ролей. В It rains/It might rain it — формальное подлежащее погодной фразы, не ссылка на предмет; в английском его не опускаем."
+        }
+      ],
+      "words": [
+        "modalVerb:may",
+        "modalVerb:might",
+        "adverb:maybe",
+        "adjective:possible",
+        "adjective:warm",
+        "adjective:wet",
+        "noun:weather",
+        "noun:snow",
+        "verb:rain",
+        "adverb:probably"
+      ],
+      "forms": [],
+      "contractions": [],
+      "senses": [],
+      "derived": [],
+      "unlocks": [],
+      "expressions": [],
+      "examples": [
+        "Will it rain tonight?",
+        "It might rain. The weather is cold.",
+        "May I sit here?",
+        "Yes, you may.",
+        "Can we go out?",
+        "Maybe. There's some snow near the school.",
+        "Is there anything in that cup?",
+        "There may be some milk in it. Don't drink it."
+      ],
+      "practiceGoal": "Предсказать погоду с понятной степенью уверенности и спросить разрешение, не смешивая may permission с can ability.",
+      "review": [
+        "future-will",
+        "future-plans",
+        "advice-and-rules",
+        "things-indefinite"
+      ]
+    },
+    {
+      "id": "necessity",
+      "title": "Do you have to work? You don't have to wait: необходимость",
+      "focus": "Have to с do/does; отсутствие необходимости против mustn't.",
+      "summary": "Have to/has to выражают необходимость, question/negative используют do/does. Don't have to означает необязательность, mustn't — запрет. Work теперь noun в go to work/at work; job остаётся countable, работа как занятие не становится a work.",
+      "requires": [
+        "possibility"
+      ],
+      "covers": [
+        "have-to"
+      ],
+      "rules": [
+        {
+          "id": "necessity.model",
+          "explanation": "Have to/has to выражают необходимость, question/negative используют do/does. Don't have to означает необязательность, mustn't — запрет. Work теперь noun в go to work/at work; job остаётся countable, работа как занятие не становится a work."
+        }
+      ],
+      "words": [
+        "noun:worker",
+        "noun:doctor",
+        "noun:student",
+        "noun:driver",
+        "noun:choice"
+      ],
+      "forms": [],
+      "contractions": [],
+      "senses": [
+        [
+          "noun:work",
+          "работа как занятие; существительное в go to work/at work, не новый глагол"
+        ]
+      ],
+      "derived": [],
+      "unlocks": [],
+      "expressions": [],
+      "examples": [
+        "Do you have to work tonight?",
+        "No, I don't. I have a choice.",
+        "You don't have to stand. You can sit here.",
+        "Can I sit on the table?",
+        "No, you mustn't.",
+        "The doctor has to go to work in the morning."
+      ],
+      "practiceGoal": "Обсудить обязанность и выбор в рабочей/домашней ситуации, сохранить разные значения двух отрицаний и корректно использовать noun work.",
+      "review": [
+        "having-things",
+        "present-questions",
+        "advice-and-rules"
+      ]
+    },
+    {
+      "id": "past-be-and-can",
+      "title": "I was at home. I couldn't swim: состояние и умение в прошлом",
+      "focus": "Was/were и could/couldn't; be questions/negative без did.",
+      "summary": "Was/were описывают состояние/место в прошлом, question/negative строятся через be без did. Could теперь общее умение в прошлом, couldn't его отрицание; в просьбе Could you…? значение остаётся настоящим. Не открываем ещё past-формы обычных irregular verbs.",
+      "requires": [
+        "necessity"
+      ],
+      "covers": [
+        "past-irregular",
+        "past-do"
+      ],
+      "rules": [
+        {
+          "id": "past-be-and-can.model",
+          "explanation": "Was/were описывают состояние/место в прошлом, question/negative строятся через be без did. Could теперь общее умение в прошлом, couldn't его отрицание; в просьбе Could you…? значение остаётся настоящим. Не открываем ещё past-формы обычных irregular verbs."
+        }
+      ],
+      "words": [
+        "fixedAdverb:yesterday",
+        "adjective:last",
+        "noun:life",
+        "adjective:different"
+      ],
+      "forms": [
+        [
+          "verbBe:be",
+          "past.singular.firstThird",
+          "was"
+        ],
+        [
+          "verbBe:be",
+          "past.plural",
+          "were"
+        ]
+      ],
+      "contractions": [
+        [
+          "wasn't",
+          "was not"
+        ],
+        [
+          "weren't",
+          "were not"
+        ],
+        [
+          "couldn't",
+          "could not"
+        ]
+      ],
+      "senses": [
+        [
+          "modalVerb:could",
+          "общее умение в прошлом; не только вежливая просьба"
+        ]
+      ],
+      "derived": [],
+      "unlocks": [],
+      "expressions": [],
+      "examples": [
+        "Were you at home yesterday?",
+        "No, I wasn't. I was at school.",
+        "Was your sister with you?",
+        "Yes, she was.",
+        "I was a child. I couldn't swim.",
+        "My brother could swim well.",
+        "My life was different last year. I was sick.",
+        "Now I'm healthy."
+      ],
+      "practiceGoal": "Расспросить о вчерашнем состоянии и сравнить прежнее умение с нынешним, естественно закрепить couldn't, а не хранить только пару в словаре.",
+      "review": [
+        "be-questions",
+        "polite-requests",
+        "ability"
+      ]
+    },
+    {
+      "id": "past-regular",
+      "title": "Did you work yesterday? No, I didn't: обычное действие в прошлом",
+      "focus": "Полная Past Simple-модель на regular verbs: сообщение, вопрос, отрицание.",
+      "summary": "Завершённое событие получает regular -ed. Показываем spelling liked/carried/stopped и три звучания /t/, /d/, /ɪd/ на знакомых действиях; did — явно открываемая Past-форма do. Сразу сопоставляем I worked / Did you work? / I did not work: did/didn't несёт прошлое, main verb после него — base. С was/were действует уже известная отдельная be-модель, не did be. Практика строит рассказ и уточняющий разговор о нём, не запрещает вопросы до изучения всех irregular verbs. Before/after и новый каталог Past-пар здесь не добавляются.",
+      "requires": [
+        "past-be-and-can"
+      ],
+      "covers": [
+        "past-regular",
+        "time-prepositions"
+      ],
+      "rules": [
+        {
+          "id": "past-regular.stage-1",
+          "explanation": "Завершённое событие получает regular -ed. Показываем spelling liked/carried/stopped и три звучания /t/, /d/, /ɪd/ на знакомых действиях; did — явно открываемая Past-форма do."
+        },
+        {
+          "id": "past-regular.stage-2",
+          "explanation": "Сразу сопоставляем I worked / Did you work? / I did not work: did/didn't несёт прошлое, main verb после него — base. С was/were действует уже известная отдельная be-модель, не did be."
+        },
+        {
+          "id": "past-regular.stage-3",
+          "explanation": "Практика строит рассказ и уточняющий разговор о нём, не запрещает вопросы до изучения всех irregular verbs. Before/after и новый каталог Past-пар здесь не добавляются."
+        }
+      ],
+      "words": [
+        "verb:start",
+        "verb:finish",
+        "verb:use",
+        "verb:stop",
+        "verb:visit",
+        "verb:fix"
+      ],
+      "forms": [
+        [
+          "verb:do",
+          "past",
+          "did"
+        ]
+      ],
+      "contractions": [
+        [
+          "didn't",
+          "did not"
+        ]
+      ],
+      "senses": [],
+      "derived": [],
+      "unlocks": [
+        "verb.past.regular"
+      ],
+      "expressions": [],
+      "examples": [
+        "Did you work at home yesterday?",
+        "Yes, I worked at home.",
+        "Did your sister clean the table?",
+        "No, she didn't clean it. I cleaned it.",
+        "Did your father fix the car?",
+        "Yes, he fixed it. He didn't use my computer."
+      ],
+      "practiceGoal": "Рассказать о вчерашних действиях и сразу уточнить/отрицать событие на той же модели; отработать -ed и возврат к base после did.",
+      "review": [
+        "past-be-and-can",
+        "present-questions",
+        "actions-now"
+      ]
+    },
+    {
+      "id": "past-irregular",
+      "title": "Did she give you a book? Yes, she gave me a book: особые формы прошлого",
+      "focus": "Irregular Past в уже знакомой схеме утверждения, вопроса и отрицания.",
+      "summary": "Went/came/had/saw/gave/ate/drank — явно заданные Past знакомых verbs. Put совпадает с base, read пишется так же, но произносится /red/. Did уже введён в регулярном Past и не изучается повторно как новая грамматика. Только утвердительный main verb требует особой формы; Did she give? She didn't give используют base. Соединяем формы в рассказе о школе и возвращении домой; PP не открываются по совпадению написания.",
+      "requires": [
+        "past-regular"
+      ],
+      "covers": [
+        "past-irregular",
+        "past-continuous"
+      ],
+      "rules": [
+        {
+          "id": "past-irregular.stage-1",
+          "explanation": "Went/came/had/saw/gave/ate/drank — явно заданные Past знакомых verbs. Put совпадает с base, read пишется так же, но произносится /red/. Did уже введён в регулярном Past и не изучается повторно как новая грамматика."
+        },
+        {
+          "id": "past-irregular.stage-2",
+          "explanation": "Только утвердительный main verb требует особой формы; Did she give? She didn't give используют base. Соединяем формы в рассказе о школе и возвращении домой; PP не открываются по совпадению написания."
+        }
+      ],
+      "words": [],
+      "forms": [
+        [
+          "verb:go",
+          "past",
+          "went"
+        ],
+        [
+          "verb:come",
+          "past",
+          "came"
+        ],
+        [
+          "verb:have",
+          "past",
+          "had"
+        ],
+        [
+          "verb:see",
+          "past",
+          "saw"
+        ],
+        [
+          "verb:give",
+          "past",
+          "gave"
+        ],
+        [
+          "verb:eat",
+          "past",
+          "ate"
+        ],
+        [
+          "verb:drink",
+          "past",
+          "drank"
+        ],
+        [
+          "verb:put",
+          "past",
+          "put"
+        ],
+        [
+          "verb:read",
+          "past",
+          "read"
+        ]
+      ],
+      "contractions": [],
+      "senses": [],
+      "derived": [],
+      "unlocks": [],
+      "expressions": [],
+      "examples": [
+        "Where did you go yesterday?",
+        "We went to school. Our teacher came there too.",
+        "Did she give you a book?",
+        "Yes, she gave us a book.",
+        "Did you read it?",
+        "Yes, I read it. I saw the pictures and put the book in my bag.",
+        "Did you have a question?",
+        "Yes, we had a question about the pictures.",
+        "Did you eat at home?",
+        "Yes, we ate at home. Our mother drank tea."
+      ],
+      "practiceGoal": "Продолжить тот же разговор о прошлом с особыми утвердительными формами, сохранив обычный base в вопросах и отрицаниях.",
+      "review": [
+        "past-regular",
+        "reading-messages",
+        "having-things"
+      ]
+    },
+    {
+      "id": "past-questions",
+      "title": "I bought some bread. Did you bring it? — покупки и поручения",
+      "focus": "Покупка, перенос предмета и получение сообщения на уже знакомом Past.",
+      "summary": "Buy/bring/take/get получают явно открытые bought/brought/took/got. Здесь take — взять вещь, не take the bus; get — получить/взять. Remember уже знаком из чтения, remembered образуется по regular rule. Задача — выяснить, что купили, принесли, взяли и получили. Did/didn't и was/were не вводятся заново; вопросы помогают восстановить предмет и результат поручения, не образуют отдельный обзор времени.",
+      "requires": [
+        "past-irregular"
+      ],
+      "covers": [
+        "past-do"
+      ],
+      "rules": [
+        {
+          "id": "past-questions.stage-1",
+          "explanation": "Buy/bring/take/get получают явно открытые bought/brought/took/got. Здесь take — взять вещь, не take the bus; get — получить/взять. Remember уже знаком из чтения, remembered образуется по regular rule."
+        },
+        {
+          "id": "past-questions.stage-2",
+          "explanation": "Задача — выяснить, что купили, принесли, взяли и получили. Did/didn't и was/were не вводятся заново; вопросы помогают восстановить предмет и результат поручения, не образуют отдельный обзор времени."
+        }
+      ],
+      "words": [
+        "verb:buy",
+        "verb:bring",
+        "verb:take"
+      ],
+      "forms": [
+        [
+          "verb:buy",
+          "past",
+          "bought"
+        ],
+        [
+          "verb:bring",
+          "past",
+          "brought"
+        ],
+        [
+          "verb:take",
+          "past",
+          "took"
+        ],
+        [
+          "verb:get",
+          "past",
+          "got"
+        ]
+      ],
+      "contractions": [],
+      "senses": [],
+      "derived": [],
+      "unlocks": [],
+      "expressions": [],
+      "examples": [
+        "Did you buy any milk?",
+        "No, I didn't. I bought some bread.",
+        "Did you bring the bread here?",
+        "Yes, I brought it in this bag.",
+        "Did you take my keys?",
+        "Yes, I took them. I needed them for the car.",
+        "Did you get my message?",
+        "Yes, I got it. I remembered your question."
+      ],
+      "practiceGoal": "Восстановить последовательность покупки/поручения и уточнить получателя, используя известную Past-систему и четыре новые особые формы.",
+      "review": [
+        "past-regular",
+        "past-irregular",
+        "commands-and-giving",
+        "reading-messages"
+      ]
+    },
+    {
+      "id": "past-in-progress",
+      "title": "I was reading when she came: процесс и событие",
+      "focus": "Past Continuous и when как conjunction; позиция и движение предмета.",
+      "summary": "Was/were + -ing — процесс в прошлом. When теперь союз, соединяющий процесс и событие: I was reading when she came. Вопрос/отрицание строятся через be; early/late — наречия, behind/between задают место.",
+      "requires": [
+        "past-questions"
+      ],
+      "covers": [
+        "past-continuous"
+      ],
+      "rules": [
+        {
+          "id": "past-in-progress.model",
+          "explanation": "Was/were + -ing — процесс в прошлом. When теперь союз, соединяющий процесс и событие: I was reading when she came. Вопрос/отрицание строятся через be; early/late — наречия, behind/between задают место."
+        }
+      ],
+      "words": [
+        "verb:drop",
+        "verb:push",
+        "verb:pull",
+        "verb:press",
+        "noun:button",
+        "adverb:early",
+        "adverb:late",
+        "preposition:behind",
+        "preposition:between"
+      ],
+      "forms": [],
+      "contractions": [],
+      "senses": [
+        [
+          "conjunction:when",
+          "когда: связывает прошлое событие с процессом"
+        ]
+      ],
+      "derived": [],
+      "unlocks": [],
+      "expressions": [],
+      "examples": [
+        "What were you doing?",
+        "I was reading when my sister came.",
+        "Was she carrying a bag?",
+        "Yes, she was.",
+        "I put my book on the table.",
+        "I helped her with the bag."
+      ],
+      "practiceGoal": "Рассказать о событии на фоне процесса и описать действия с предметом, сохраняя открытые формы read/put и не добавляя heard/fell.",
+      "review": [
+        "past-irregular",
+        "actions-now",
+        "past-questions"
+      ]
+    },
+    {
+      "id": "elapsed-time",
+      "title": "I left home an hour ago: когда и как долго",
+      "focus": "Давность, длительность и порядок в истории о встрече и поиске вещи.",
+      "summary": "Ago отсчитывает назад от сейчас с Past; for называет длительность, но само по себе не выбирает время. Hour/minute/moment — единицы времени; Present Perfect продолжающегося периода будет отдельной задачей. Before/after + noun или -ing задают порядок известных действий. Существующие forget/meet/leave/lose/find получают только Past forgot/met/left/lost/found; PP forgotten/met/left/lost/found остаются закрыты. В одном рассказе уходим из дома, встречаем человека, вспоминаем забытый телефон и находим потерянный ключ; вопросы when/how long связывают формы с реальным временем, а не с tag-вспомогательным.",
+      "requires": [
+        "past-in-progress"
+      ],
+      "covers": [
+        "teens",
+        "duration"
+      ],
+      "rules": [
+        {
+          "id": "elapsed-time.stage-1",
+          "explanation": "Ago отсчитывает назад от сейчас с Past; for называет длительность, но само по себе не выбирает время. Hour/minute/moment — единицы времени; Present Perfect продолжающегося периода будет отдельной задачей."
+        },
+        {
+          "id": "elapsed-time.stage-2",
+          "explanation": "Before/after + noun или -ing задают порядок известных действий. Существующие forget/meet/leave/lose/find получают только Past forgot/met/left/lost/found; PP forgotten/met/left/lost/found остаются закрыты."
+        },
+        {
+          "id": "elapsed-time.stage-3",
+          "explanation": "В одном рассказе уходим из дома, встречаем человека, вспоминаем забытый телефон и находим потерянный ключ; вопросы when/how long связывают формы с реальным временем, а не с tag-вспомогательным."
+        }
+      ],
+      "words": [
+        "fixedAdverb:ago",
+        "noun:hour",
+        "noun:minute",
+        "noun:moment",
+        "preposition:before",
+        "preposition:after"
+      ],
+      "forms": [
+        [
+          "verb:forget",
+          "past",
+          "forgot"
+        ],
+        [
+          "verb:meet",
+          "past",
+          "met"
+        ],
+        [
+          "verb:leave",
+          "past",
+          "left"
+        ],
+        [
+          "verb:lose",
+          "past",
+          "lost"
+        ],
+        [
+          "verb:find",
+          "past",
+          "found"
+        ]
+      ],
+      "contractions": [],
+      "senses": [
+        [
+          "preposition:for",
+          "длительность, а не получатель"
+        ]
+      ],
+      "derived": [],
+      "unlocks": [],
+      "expressions": [],
+      "examples": [
+        "When did you leave home?",
+        "I left home an hour ago.",
+        "Did you take your phone?",
+        "No, I forgot it. It's at home.",
+        "When did you meet your brother?",
+        "I met him twenty minutes ago.",
+        "Did you lose your key?",
+        "Yes, I lost it before going to school.",
+        "Did you find it?",
+        "Yes, I found it after talking to my brother.",
+        "How long did you wait for him?",
+        "I waited for ten minutes."
+      ],
+      "practiceGoal": "Рассказать когда, как долго и в каком порядке произошли события; закрепить пять Past-форм в осмысленной истории задолго до tags.",
+      "review": [
+        "past-questions",
+        "movement",
+        "commands-and-giving",
+        "reading-messages",
+        "teens-and-age",
+        "activities"
+      ]
+    },
+    {
+      "id": "conditions-and-time",
+      "title": "If it rains, I'll stay here: условие и время",
+      "focus": "Present после if/when/until/while о будущем; не unreal conditionals.",
+      "summary": "В реальном условии о будущем после if ставим Present, основная часть может иметь will/can/imperative. После when/until/while о будущем тоже Present; until — граница, while — одновременно. Это не правило «после любого if всегда Present» и не unreal would.",
+      "requires": [
+        "elapsed-time"
+      ],
+      "covers": [
+        "if-time"
+      ],
+      "rules": [
+        {
+          "id": "conditions-and-time.model",
+          "explanation": "В реальном условии о будущем после if ставим Present, основная часть может иметь will/can/imperative. После when/until/while о будущем тоже Present; until — граница, while — одновременно. Это не правило «после любого if всегда Present» и не unreal would."
+        }
+      ],
+      "words": [
+        "conjunction:if",
+        "conjunction:until",
+        "conjunction:while",
+        "adverb:then",
+        "verb:stay"
+      ],
+      "forms": [],
+      "contractions": [],
+      "senses": [],
+      "derived": [],
+      "unlocks": [],
+      "expressions": [],
+      "examples": [
+        "If it rains tomorrow, we'll stay at home.",
+        "Will your sister come?",
+        "Yes, she'll come when she finishes.",
+        "Do we have to wait until your brother comes?",
+        "No, we can start now.",
+        "I'll clean the table while you cook.",
+        "Are you going anywhere tomorrow?",
+        "No, we'll stay at home if it rains.",
+        "Everything is in the bag. We can go now."
+      ],
+      "practiceGoal": "Согласовать действия по условию и времени, переставлять придаточную часть без изменения смысла; не добавлять гипотетические условия и embedded if/whether.",
+      "review": [
+        "future-will",
+        "past-in-progress",
+        "possibility",
+        "things-indefinite",
+        "every-and-both"
+      ]
+    },
+    {
+      "id": "quantities",
+      "title": "A few apples and a little rice: много, мало, немного",
+      "focus": "Many/much/few/little, a few/a little и a lot of с count/mass.",
+      "summary": "Many/few/a few относятся к countable plural, much/little/a little — к mass. Bare few/little подчёркивают нехватку, a few/a little — имеющееся небольшое количество; a lot of подходит обоим типам. Some само по себе не означает мало.",
+      "requires": [
+        "conditions-and-time"
+      ],
+      "covers": [
+        "quantity",
+        "comparison-exceptions"
+      ],
+      "rules": [
+        {
+          "id": "quantities.model",
+          "explanation": "Many/few/a few относятся к countable plural, much/little/a little — к mass. Bare few/little подчёркивают нехватку, a few/a little — имеющееся небольшое количество; a lot of подходит обоим типам. Some само по себе не означает мало."
+        }
+      ],
+      "words": [
+        "quantifier:much",
+        "quantifier:many",
+        "quantifier:little",
+        "quantifier:few",
+        "noun:lot",
+        "noun:rice",
+        "noun:cheese",
+        "noun:meat",
+        "noun:fruit",
+        "adjective:cheap"
+      ],
+      "forms": [],
+      "contractions": [],
+      "senses": [],
+      "derived": [],
+      "unlocks": [],
+      "expressions": [],
+      "examples": [
+        "Do we have much rice?",
+        "No, we have little rice.",
+        "We have a few apples and a little cheese.",
+        "Is there a lot of meat?",
+        "No, there isn't, but we have some fruit.",
+        "We can buy some rice. It's cheap."
+      ],
+      "practiceGoal": "Оценить продукты для людей и принять решение о покупке; на одинаковом контексте сравнить few/a few и little/a little, а не только выучить списки веществ.",
+      "review": [
+        "there-and-amounts",
+        "every-and-both",
+        "tens-and-money"
+      ]
+    },
+    {
+      "id": "portions-and-material",
+      "title": "A piece of paper: части, пары и материалы",
+      "focus": "Bit/piece/pair с of; знакомое количество и новые вещества.",
+      "summary": "Bit/piece/pair с of выделяют небольшую часть, кусок/лист или пару. Pair — две соотнесённые вещи; piece сочетается с массой без превращения mass noun в обычный plural. Wood/paper — материалы, noun help уже явно разрешён.",
+      "requires": [
+        "quantities"
+      ],
+      "covers": [
+        "quantity",
+        "passive"
+      ],
+      "rules": [
+        {
+          "id": "portions-and-material.model",
+          "explanation": "Bit/piece/pair с of выделяют небольшую часть, кусок/лист или пару. Pair — две соотнесённые вещи; piece сочетается с массой без превращения mass noun в обычный plural. Wood/paper — материалы, noun help уже явно разрешён."
+        }
+      ],
+      "words": [
+        "noun:bit",
+        "noun:piece",
+        "noun:pair",
+        "noun:wood",
+        "noun:paper"
+      ],
+      "forms": [],
+      "contractions": [],
+      "senses": [],
+      "derived": [],
+      "unlocks": [],
+      "expressions": [],
+      "examples": [
+        "Could you give me two pieces of paper?",
+        "Yes. The paper is in this box. The wood is in that box.",
+        "Would you like a bit of cheese?",
+        "Yes, please. I have some bread too.",
+        "I'd like a pair of black shoes.",
+        "Do you want these shoes?",
+        "Yes, they're nice. Are they twenty pounds?",
+        "Yes, they are."
+      ],
+      "practiceGoal": "Попросить порцию/лист/парный набор и правильно назвать количество, затем повторить a bit of help на известном noun help; не добавлять материалы или предметы сверх списка.",
+      "review": [
+        "quantities",
+        "infinitive-own",
+        "commands-and-giving"
+      ]
+    },
+    {
+      "id": "comparatives",
+      "title": "This phone is better. I have less money: сравниваем два",
+      "focus": "Regular и irregular comparative, качество и количество.",
+      "summary": "Сначала сравниваем два известных предмета/признака: -er или more + adjective, spelling y→ier/doubling, than для второго объекта. Нужные easy/hard/heavy/long/short/young/interesting/expensive уже использовались в понятных контекстах. В ту же модель включаем особые good→better и bad→worse, а не выносим их в каталог после всей темы. Superlative выбирает среди группы и будет отдельной задачей. Для количества much/many дают more, little — less. Эти количественные роли объявлены явно: more/less + noun + than, возможна знакомая часть subject+verb: less money than she has. Не добавляем новые nouns поверх форм.",
+      "requires": [
+        "portions-and-material"
+      ],
+      "covers": [
+        "comparison",
+        "comparison-exceptions"
+      ],
+      "rules": [
+        {
+          "id": "comparatives.stage-1",
+          "explanation": "Сначала сравниваем два известных предмета/признака: -er или more + adjective, spelling y→ier/doubling, than для второго объекта. Нужные easy/hard/heavy/long/short/young/interesting/expensive уже использовались в понятных контекстах."
+        },
+        {
+          "id": "comparatives.stage-2",
+          "explanation": "В ту же модель включаем особые good→better и bad→worse, а не выносим их в каталог после всей темы. Superlative выбирает среди группы и будет отдельной задачей."
+        },
+        {
+          "id": "comparatives.stage-3",
+          "explanation": "Для количества much/many дают more, little — less. Эти количественные роли объявлены явно: more/less + noun + than, возможна знакомая часть subject+verb: less money than she has. Не добавляем новые nouns поверх форм."
+        }
+      ],
+      "words": [
+        "conjunction:than",
+        "adverb:more"
+      ],
+      "forms": [
+        [
+          "adjective:good",
+          "comparative.irregular",
+          "better"
+        ],
+        [
+          "adjective:bad",
+          "comparative.irregular",
+          "worse"
+        ],
+        [
+          "quantifier:little",
+          "comparative",
+          "less"
+        ],
+        [
+          "quantifier:much",
+          "comparative",
+          "more"
+        ],
+        [
+          "quantifier:many",
+          "comparative",
+          "more"
+        ]
+      ],
+      "contractions": [],
+      "senses": [
+        [
+          "quantifier:more",
+          "больше по количеству; знакомый adverb more становится количественным словом"
+        ]
+      ],
+      "derived": [],
+      "unlocks": [
+        "adjective.comparative"
+      ],
+      "expressions": [],
+      "examples": [
+        "Is this phone better than that phone?",
+        "Yes, it's better, but it's more expensive.",
+        "I have less money than my sister has.",
+        "Then this cheap phone is better for you.",
+        "Is this bag heavier than your bag?",
+        "Yes, it is. I need more help with it."
+      ],
+      "practiceGoal": "Выбрать между двумя вещами/задачами, сравнить качество и количество в одной ситуации и правильно использовать regular либо особую сравнительную форму.",
+      "review": [
+        "quantities",
+        "ability",
+        "reading-messages",
+        "having-things"
+      ]
+    },
+    {
+      "id": "superlatives",
+      "title": "This is the best book: выбираем среди группы",
+      "focus": "Regular и irregular superlative, включая наибольшее/наименьшее количество.",
+      "summary": "После сравнительной модели переходим к выбору среди группы: -est/most, обычно the; у my/our артикля нет. Область сравнения задаётся знакомыми family/group/team, не отдельной новой пачкой nouns. Сразу внутри задачи показываем good→best, bad→worst, little→least, much/many→most. Две роли most — степень признака и количество — различаются явно; fewer/fewest и elder/eldest не открываем. Практика сначала выделяет предмет по признаку, затем сравнивает количество у нескольких людей; не повторяет все combinations comparative/superlative механически.",
+      "requires": [
+        "comparatives"
+      ],
+      "covers": [
+        "comparison",
+        "agreement",
+        "comparison-exceptions"
+      ],
+      "rules": [
+        {
+          "id": "superlatives.stage-1",
+          "explanation": "После сравнительной модели переходим к выбору среди группы: -est/most, обычно the; у my/our артикля нет. Область сравнения задаётся знакомыми family/group/team, не отдельной новой пачкой nouns."
+        },
+        {
+          "id": "superlatives.stage-2",
+          "explanation": "Сразу внутри задачи показываем good→best, bad→worst, little→least, much/many→most. Две роли most — степень признака и количество — различаются явно; fewer/fewest и elder/eldest не открываем."
+        },
+        {
+          "id": "superlatives.stage-3",
+          "explanation": "Практика сначала выделяет предмет по признаку, затем сравнивает количество у нескольких людей; не повторяет все combinations comparative/superlative механически."
+        }
+      ],
+      "words": [
+        "adverb:most"
+      ],
+      "forms": [
+        [
+          "adjective:good",
+          "superlative.irregular",
+          "best"
+        ],
+        [
+          "adjective:bad",
+          "superlative.irregular",
+          "worst"
+        ],
+        [
+          "quantifier:little",
+          "superlative",
+          "least"
+        ],
+        [
+          "quantifier:much",
+          "superlative",
+          "most"
+        ],
+        [
+          "quantifier:many",
+          "superlative",
+          "most"
+        ]
+      ],
+      "contractions": [],
+      "senses": [
+        [
+          "quantifier:most",
+          "больше всего по количеству; знакомый adverb most становится количественным словом"
+        ]
+      ],
+      "derived": [],
+      "unlocks": [
+        "adjective.superlative"
+      ],
+      "expressions": [],
+      "examples": [
+        "Which book is the best?",
+        "This is the most interesting book.",
+        "Is the most expensive book always the best?",
+        "No, it isn't.",
+        "Who has the most books in your family?",
+        "Our father has the most books.",
+        "Who has the least money?",
+        "My brother has the least money."
+      ],
+      "practiceGoal": "Выделить подходящий предмет среди группы и назвать наибольшее/наименьшее количество, выбирая regular или особую форму по той же задаче.",
+      "review": [
+        "comparatives",
+        "quantities",
+        "every-and-both"
+      ]
+    },
+    {
+      "id": "adverbs-action",
+      "title": "She speaks quietly. He works hard: как выполняется действие",
+      "focus": "Регулярные -ly, hard/hardly, almost; familiar well/fast.",
+      "summary": "Adjective описывает предмет, adverb — действие; регулярное -ly, happy→happily, gentle→gently выводятся явно. Well/fast уже знакомы. Hard теперь усердно, hardly почти не, almost почти: эти значения не выводятся простой заменой окончания.",
+      "requires": [
+        "superlatives"
+      ],
+      "covers": [
+        "adverbs"
+      ],
+      "rules": [
+        {
+          "id": "adverbs-action.model",
+          "explanation": "Adjective описывает предмет, adverb — действие; регулярное -ly, happy→happily, gentle→gently выводятся явно. Well/fast уже знакомы. Hard теперь усердно, hardly почти не, almost почти: эти значения не выводятся простой заменой окончания."
+        }
+      ],
+      "words": [
+        "adjective:quick",
+        "adjective:quiet",
+        "adjective:careful",
+        "adjective:gentle",
+        "adverb:hardly",
+        "adverb:almost",
+        "verb:hear"
+      ],
+      "forms": [],
+      "contractions": [],
+      "senses": [
+        [
+          "adverb:hard",
+          "усердно; hard, hard"
+        ]
+      ],
+      "derived": [
+        [
+          "adjective:happy",
+          "happily"
+        ],
+        [
+          "adjective:slow",
+          "slowly"
+        ],
+        [
+          "adjective:quick",
+          "quickly"
+        ],
+        [
+          "adjective:quiet",
+          "quietly"
+        ],
+        [
+          "adjective:careful",
+          "carefully"
+        ],
+        [
+          "adjective:polite",
+          "politely"
+        ],
+        [
+          "adjective:gentle",
+          "gently"
+        ]
+      ],
+      "unlocks": [],
+      "expressions": [],
+      "examples": [
+        "Please speak slowly. I'm learning English.",
+        "Can you hear me now?",
+        "Yes, I can hear you well.",
+        "I'll talk quietly. The children are sleeping.",
+        "My brother works hard.",
+        "I can hardly hear him when he's in that room."
+      ],
+      "practiceGoal": "Описать способ действия и разобрать именно hard/hardly/almost; увидеть производные семи знакомых/новых adjective отдельно от W, не заучивать все возможные -ly-слова словаря.",
+      "review": [
+        "ability",
+        "actions-now",
+        "past-regular"
+      ]
+    },
+    {
+      "id": "enough-and-too",
+      "title": "This bag is too heavy to carry: достаточно и слишком",
+      "focus": "Too/enough, position перед noun/после adjective, продолжение с to.",
+      "summary": "Too перед признаком означает чрезмерность, enough после adjective — достаточность, перед noun — достаточное количество. To-infinitive показывает действие, для которого степени достаточно/слишком много: too heavy to carry; это не произвольное adjective + to.",
+      "requires": [
+        "adverbs-action"
+      ],
+      "covers": [
+        "degree"
+      ],
+      "rules": [
+        {
+          "id": "enough-and-too.model",
+          "explanation": "Too перед признаком означает чрезмерность, enough после adjective — достаточность, перед noun — достаточное количество. To-infinitive показывает действие, для которого степени достаточно/слишком много: too heavy to carry; это не произвольное adjective + to."
+        }
+      ],
+      "words": [
+        "quantifier:enough",
+        "adjective:deep",
+        "adjective:thin",
+        "adjective:thick",
+        "adjective:high",
+        "adjective:low",
+        "adjective:light",
+        "adjective:dark",
+        "adjective:full",
+        "adjective:empty"
+      ],
+      "forms": [],
+      "contractions": [],
+      "senses": [
+        [
+          "adverb:too",
+          "слишком, а не тоже"
+        ],
+        [
+          "adverb:enough",
+          "достаточно после признака"
+        ]
+      ],
+      "derived": [],
+      "unlocks": [],
+      "expressions": [],
+      "examples": [
+        "This box is too heavy for me.",
+        "Can you carry this box?",
+        "No, but that box is light enough.",
+        "Do we have enough time to eat?",
+        "Yes, we have twenty minutes.",
+        "My sister is old enough to drive."
+      ],
+      "practiceGoal": "Оценить возможность действия по весу/размеру/времени, различить very и too и два порядка enough, не открывая light=bright по знакомому написанию.",
+      "review": [
+        "comparatives",
+        "infinitive-own",
+        "quantities"
+      ]
+    },
+    {
+      "id": "equal-and-similar",
+      "title": "This room is as big as that room: одинаковый и похожий",
+      "focus": "As…as для степени, like для сходства; без as-role.",
+      "summary": "As + adjective + as сравнивает одинаковую степень, not as…as — отсутствие равенства. Like перед noun означает сходство, а не verb «нравится». Different — отличие; as в роли профессии не вводим только ради контраста.",
+      "requires": [
+        "enough-and-too"
+      ],
+      "covers": [
+        "likeness"
+      ],
+      "rules": [
+        {
+          "id": "equal-and-similar.model",
+          "explanation": "As + adjective + as сравнивает одинаковую степень, not as…as — отсутствие равенства. Like перед noun означает сходство, а не verb «нравится». Different — отличие; as в роли профессии не вводим только ради контраста."
+        }
+      ],
+      "words": [
+        "conjunction:as",
+        "adjective:soft",
+        "adjective:beautiful"
+      ],
+      "forms": [],
+      "contractions": [],
+      "senses": [
+        [
+          "preposition:like",
+          "похож на"
+        ]
+      ],
+      "derived": [],
+      "unlocks": [],
+      "expressions": [],
+      "examples": [
+        "Is your bag as heavy as my bag?",
+        "No, my bag isn't as heavy as your bag.",
+        "This toy is like a cat.",
+        "Is it as soft as your cat?",
+        "No, it's different.",
+        "It's a beautiful toy."
+      ],
+      "practiceGoal": "Сравнить степень и сходство предметов/людей, отличить like noun от like doing; не добавлять look-sense до следующего шага.",
+      "review": [
+        "comparatives",
+        "activities",
+        "having-things"
+      ]
+    },
+    {
+      "id": "impressions",
+      "title": "The food smells good. You seem tired: впечатления",
+      "focus": "Look/smell/taste/sound/seem/feel + adjective; like не значит «нравится».",
+      "summary": "Look/smell/taste/sound/seem/feel соединяются с adjective: looks tired, tastes sweet. Здесь adjective, не автоматически -ly. Look теперь «выглядеть» явно, look like повторяет сходство; seem to/feel that и другие поздние конструкции не вводим.",
+      "requires": [
+        "equal-and-similar"
+      ],
+      "covers": [
+        "likeness",
+        "embedded"
+      ],
+      "rules": [
+        {
+          "id": "impressions.model",
+          "explanation": "Look/smell/taste/sound/seem/feel соединяются с adjective: looks tired, tastes sweet. Здесь adjective, не автоматически -ly. Look теперь «выглядеть» явно, look like повторяет сходство; seem to/feel that и другие поздние конструкции не вводим."
+        }
+      ],
+      "words": [
+        "verb:smell",
+        "verb:taste",
+        "verb:sound",
+        "verb:seem",
+        "verb:feel",
+        "adjective:sweet",
+        "adjective:normal",
+        "adjective:strange"
+      ],
+      "forms": [],
+      "contractions": [],
+      "senses": [
+        [
+          "verb:look",
+          "выглядеть"
+        ]
+      ],
+      "derived": [],
+      "unlocks": [],
+      "expressions": [],
+      "examples": [
+        "You look tired.",
+        "I feel tired. I worked late last night.",
+        "Does the food smell good?",
+        "Yes, it smells good.",
+        "The milk tastes strange.",
+        "Don't drink it.",
+        "That sounds like a good idea."
+      ],
+      "practiceGoal": "Описать впечатление и состояние, различить воспринимаемое качество и способ действия, не подменить noun/adjective новыми неучтёнными ролями.",
+      "review": [
+        "equal-and-similar",
+        "adverbs-action",
+        "past-regular"
+      ]
+    },
+    {
+      "id": "noun-pairs",
+      "title": "The kitchen door is white: название и уточнение",
+      "focus": "Noun+noun: главное последнее; материал/назначение без новых adjective-ролей.",
+      "summary": "В noun+noun главное слово последнее: car door, school bag. Первое уточняет тип/назначение/связь, а не автоматически превращается в adjective. Article и plural определяются главным noun; сравниваем red bag/school bag.",
+      "requires": [
+        "impressions"
+      ],
+      "covers": [
+        "noun-compounds"
+      ],
+      "rules": [
+        {
+          "id": "noun-pairs.model",
+          "explanation": "В noun+noun главное слово последнее: car door, school bag. Первое уточняет тип/назначение/связь, а не автоматически превращается в adjective. Article и plural определяются главным noun; сравниваем red bag/school bag."
+        }
+      ],
+      "words": [
+        "noun:door",
+        "noun:floor",
+        "noun:kitchen",
+        "noun:bedroom",
+        "noun:office",
+        "noun:screen",
+        "noun:seat",
+        "noun:house",
+        "noun:garden",
+        "noun:street"
+      ],
+      "forms": [],
+      "contractions": [],
+      "senses": [],
+      "derived": [],
+      "unlocks": [],
+      "expressions": [],
+      "examples": [
+        "Where is your school bag?",
+        "It's on the bedroom floor.",
+        "Are your books in it?",
+        "Yes, they are.",
+        "Could you close the kitchen door?",
+        "Yes, I'll close it quietly."
+      ],
+      "practiceGoal": "Назвать и найти часть дома/машины, выбрать главное слово в сочетании и повторить знакомые предлоги/вежливую просьбу без новых слов для мебели.",
+      "review": [
+        "where-things-are",
+        "polite-requests",
+        "adverbs-action"
+      ]
+    },
+    {
+      "id": "possessive-s",
+      "title": "My mother's phone: один или несколько владельцев",
+      "focus": "'s, s' и irregular plural; тип предмета против владельца.",
+      "summary": "После singular owner — 's, после regular plural на -s — апостроф, после children/people — 's. Владелец и предмет могут иметь разные числа. Сравниваем type school bag и owner my sister's bag, не вводим relative whose.",
+      "requires": [
+        "noun-pairs"
+      ],
+      "covers": [
+        "possessive-s"
+      ],
+      "rules": [
+        {
+          "id": "possessive-s.model",
+          "explanation": "После singular owner — 's, после regular plural на -s — апостроф, после children/people — 's. Владелец и предмет могут иметь разные числа. Сравниваем type school bag и owner my sister's bag, не вводим relative whose."
+        }
+      ],
+      "words": [
+        "noun:neighbour",
+        "noun:shop",
+        "noun:city",
+        "noun:place"
+      ],
+      "forms": [],
+      "contractions": [],
+      "senses": [],
+      "derived": [],
+      "unlocks": [
+        "noun.possessive"
+      ],
+      "expressions": [],
+      "examples": [
+        "Is this your mother's phone?",
+        "No, it's my sister's phone.",
+        "Where is the teachers' room?",
+        "It's near the school office.",
+        "Are these the students' books?",
+        "Yes, they're on the table in the teachers' room.",
+        "Where are the children's bags?",
+        "They're in our neighbour's car."
+      ],
+      "practiceGoal": "Установить владельца вещи и место общих предметов, различить один/несколько владельцев и noun compound; повторить independent possessives на тех же вещах.",
+      "review": [
+        "family-ownership",
+        "choice-and-owner",
+        "noun-pairs",
+        "plural-people"
+      ]
+    },
+    {
+      "id": "ordinal-start",
+      "title": "It's her twenty-first birthday: который по счёту",
+      "focus": "Единая система порядковых: особые формы, regular endings, составление и дата.",
+      "summary": "Сначала объясняем место в последовательности: first/second/third/fifth/eighth/ninth/twelfth запоминаются, остальные знакомые числа получают -th. Обычно перед ordinal the, после my/her его нет. Затем выводим regular teen-ordinal и -ty→-tieth из уже знакомых cardinal, включая fourteenth/sixteenth/seventeenth/eighteenth/nineteenth, twentieth/thirtieth/fortieth/sixtieth/hundredth. Это продуктивные образования, а не пятнадцать несвязанных новых корней. В compound меняется последняя часть: twenty-first, twenty-third, thirty-second. После понятного порядка применяем систему к date/calendar/birthday; дату можно назвать It's the twelfth, без ещё не введённых месяцев. Внутренние этапы практики: найти место в коротком ряду → сопоставить regular и особое написание → составить номер вопроса → уточнить дату/день рождения. Не превращаем занятие в полную таблицу всех чисел и не открываем ненужный ordinal gate.",
+      "requires": [
+        "possessive-s"
+      ],
+      "covers": [
+        "ordinals"
+      ],
+      "rules": [
+        {
+          "id": "ordinal-start.stage-1",
+          "explanation": "Сначала объясняем место в последовательности: first/second/third/fifth/eighth/ninth/twelfth запоминаются, остальные знакомые числа получают -th. Обычно перед ordinal the, после my/her его нет."
+        },
+        {
+          "id": "ordinal-start.stage-2",
+          "explanation": "Затем выводим regular teen-ordinal и -ty→-tieth из уже знакомых cardinal, включая fourteenth/sixteenth/seventeenth/eighteenth/nineteenth, twentieth/thirtieth/fortieth/sixtieth/hundredth. Это продуктивные образования, а не пятнадцать несвязанных новых корней."
+        },
+        {
+          "id": "ordinal-start.stage-3",
+          "explanation": "В compound меняется последняя часть: twenty-first, twenty-third, thirty-second. После понятного порядка применяем систему к date/calendar/birthday; дату можно назвать It's the twelfth, без ещё не введённых месяцев."
+        },
+        {
+          "id": "ordinal-start.stage-4",
+          "explanation": "Внутренние этапы практики: найти место в коротком ряду → сопоставить regular и особое написание → составить номер вопроса → уточнить дату/день рождения. Не превращаем занятие в полную таблицу всех чисел и не открываем ненужный ordinal gate."
+        }
+      ],
+      "words": [
+        "numeral:first",
+        "numeral:second",
+        "numeral:third",
+        "numeral:fifth",
+        "numeral:eighth",
+        "numeral:ninth",
+        "numeral:twelfth",
+        "noun:date",
+        "noun:calendar",
+        "noun:birthday"
+      ],
+      "forms": [],
+      "contractions": [],
+      "senses": [],
+      "derived": [
+        [
+          "numeral:four",
+          "fourth"
+        ],
+        [
+          "numeral:six",
+          "sixth"
+        ],
+        [
+          "numeral:seven",
+          "seventh"
+        ],
+        [
+          "numeral:ten",
+          "tenth"
+        ],
+        [
+          "numeral:eleven",
+          "eleventh"
+        ],
+        [
+          "numeral:fourteen",
+          "fourteenth"
+        ],
+        [
+          "numeral:sixteen",
+          "sixteenth"
+        ],
+        [
+          "numeral:seventeen",
+          "seventeenth"
+        ],
+        [
+          "numeral:eighteen",
+          "eighteenth"
+        ],
+        [
+          "numeral:nineteen",
+          "nineteenth"
+        ],
+        [
+          "numeral:twenty",
+          "twentieth"
+        ],
+        [
+          "numeral:thirty",
+          "thirtieth"
+        ],
+        [
+          "numeral:forty",
+          "fortieth"
+        ],
+        [
+          "numeral:sixty",
+          "sixtieth"
+        ],
+        [
+          "numeral:hundred",
+          "hundredth"
+        ]
+      ],
+      "unlocks": [],
+      "expressions": [],
+      "examples": [
+        "Read the first question, please.",
+        "Is the eighth question easy?",
+        "Yes, it is easier than the ninth question.",
+        "Can you help me with the tenth question?",
+        "Yes, I can.",
+        "Is this the twentieth question?",
+        "No, it's the twenty-first question.",
+        "What's the date?",
+        "It's the twelfth.",
+        "It's our neighbour's fortieth birthday today."
+      ],
+      "practiceGoal": "Определить порядок, составить ordinal и уточнить дату в одной системе; закрепить несколько разных regular/irregular примеров вместо полного механического ряда.",
+      "review": [
+        "small-numbers",
+        "teens-and-age",
+        "tens-and-money",
+        "calendar-week",
+        "comparatives"
+      ]
+    },
+    {
+      "id": "passive",
+      "title": "The table is made of wood: важен предмет действия",
+      "focus": "Be + PP в настоящем/прошлом, by, вопросы/отрицания.",
+      "summary": "Passive — be + PP: важен объект действия. Be меняется в present/past/questions/negative, by называет исполнителя. Regular PP совпадает с -ed; made/built/sold/written открыты именно PP, не как simple Past. Of в made of — материал, use…to — назначение: Wood is used to make chairs означает, для чего используют материал; это не be used to doing.",
+      "requires": [
+        "ordinal-start"
+      ],
+      "covers": [
+        "passive"
+      ],
+      "rules": [
+        {
+          "id": "passive.model",
+          "explanation": "Passive — be + PP: важен объект действия. Be меняется в present/past/questions/negative, by называет исполнителя. Regular PP совпадает с -ed; made/built/sold/written открыты именно PP, не как simple Past. Of в made of — материал, use…to — назначение: Wood is used to make chairs означает, для чего используют материал; это не be used to doing."
+        }
+      ],
+      "words": [
+        "preposition:by",
+        "verb:make",
+        "verb:build",
+        "verb:sell"
+      ],
+      "forms": [
+        [
+          "verb:make",
+          "participle.past",
+          "made"
+        ],
+        [
+          "verb:build",
+          "participle.past",
+          "built"
+        ],
+        [
+          "verb:sell",
+          "participle.past",
+          "sold"
+        ],
+        [
+          "verb:write",
+          "participle.past",
+          "written"
+        ]
+      ],
+      "contractions": [],
+      "senses": [],
+      "derived": [],
+      "unlocks": [
+        "verb.participle.regular"
+      ],
+      "expressions": [],
+      "examples": [
+        "Is this table made of wood?",
+        "Yes, it is. It was made by my brother.",
+        "Were the chairs made by him too?",
+        "Yes, they were.",
+        "The school was built ten years ago.",
+        "These messages were written by our teacher."
+      ],
+      "practiceGoal": "Описать сделанные/построенные/продаваемые вещи и исполнителя, перейти между present/past passive без intransitive passive или perfect passive.",
+      "review": [
+        "past-be-and-can",
+        "past-regular",
+        "portions-and-material",
+        "object-people"
+      ]
+    },
+    {
+      "id": "perfect-results",
+      "title": "I've finished. Has she eaten: результат сейчас",
+      "focus": "Present Perfect, вопросы/отрицания, already/just/yet; пять особых PP.",
+      "summary": "Have/has + PP сообщает о прошлом действии с результатом сейчас. Вопрос/negative через have/has; contractions уже известны из have got, но смысл конструкции другой. Already/just/yet дают текущую опору; только пять явно заданных irregular PP плюс уже regular/written/made/built/sold.",
+      "requires": [
+        "passive"
+      ],
+      "covers": [
+        "perfect"
+      ],
+      "rules": [
+        {
+          "id": "perfect-results.model",
+          "explanation": "Have/has + PP сообщает о прошлом действии с результатом сейчас. Вопрос/negative через have/has; contractions уже известны из have got, но смысл конструкции другой. Already/just/yet дают текущую опору; только пять явно заданных irregular PP плюс уже regular/written/made/built/sold."
+        }
+      ],
+      "words": [
+        "adverb:already",
+        "adverb:just",
+        "adverb:yet"
+      ],
+      "forms": [
+        [
+          "verbBe:be",
+          "participle.past",
+          "been"
+        ],
+        [
+          "verb:go",
+          "participle.past",
+          "gone"
+        ],
+        [
+          "verb:see",
+          "participle.past",
+          "seen"
+        ],
+        [
+          "verb:eat",
+          "participle.past",
+          "eaten"
+        ],
+        [
+          "verb:do",
+          "participle.past",
+          "done"
+        ]
+      ],
+      "contractions": [],
+      "senses": [],
+      "derived": [],
+      "unlocks": [],
+      "expressions": [],
+      "examples": [
+        "Have you washed the cups yet?",
+        "Yes, I've just washed them.",
+        "The children have eaten.",
+        "They aren't hungry now.",
+        "Has your sister gone home?",
+        "Yes, she's already gone home.",
+        "Have you done it yet?",
+        "Yes, I've just done it."
+      ],
+      "practiceGoal": "Обсудить готовность/результат сейчас, услышать пять новых PP; не использовать did с PP, yesterday с тем же Perfect-событием и закрытые read/put/heard/taken.",
+      "review": [
+        "have-got",
+        "passive",
+        "past-questions"
+      ]
+    },
+    {
+      "id": "perfect-experience",
+      "title": "Have you ever been here: опыт и конкретное прошлое",
+      "focus": "Ever/never, recently/still и контраст Perfect с Past Simple.",
+      "summary": "Ever/never спрашивают об опыте до настоящего, Past с определённым временем — о конкретном событии. Been и gone различаются текущим положением человека; recently/still не открывают автоматически Perfect Continuous. Experience — опыт, не countable событие по умолчанию.",
+      "requires": [
+        "perfect-results"
+      ],
+      "covers": [
+        "perfect",
+        "duration"
+      ],
+      "rules": [
+        {
+          "id": "perfect-experience.model",
+          "explanation": "Ever/never спрашивают об опыте до настоящего, Past с определённым временем — о конкретном событии. Been и gone различаются текущим положением человека; recently/still не открывают автоматически Perfect Continuous. Experience — опыт, не countable событие по умолчанию."
+        }
+      ],
+      "words": [
+        "adverb:ever",
+        "adverb:never",
+        "adverb:recently",
+        "adverb:still",
+        "noun:experience"
+      ],
+      "forms": [],
+      "contractions": [],
+      "senses": [],
+      "derived": [],
+      "unlocks": [],
+      "expressions": [],
+      "examples": [
+        "Have you ever been here?",
+        "No, I've never been here.",
+        "My sister has been here.",
+        "When did she come?",
+        "She came last year.",
+        "She's recently helped our teacher.",
+        "Has she seen the school?",
+        "Yes, she's seen it. She has experience with children."
+      ],
+      "practiceGoal": "Расспросить об опыте, затем уточнить конкретное прошлое и сравнить отсутствие/наличие человека сейчас; не требовать каждый ответ в Perfect.",
+      "review": [
+        "perfect-results",
+        "past-questions",
+        "elapsed-time"
+      ]
+    },
+    {
+      "id": "perfect-duration",
+      "title": "I've known her for years: до сих пор или уже закончилось",
+      "focus": "Since и for, продолжающееся состояние против завершённого периода.",
+      "summary": "For называет длительность, since — стартовую точку. Present Perfect подходит, если состояние продолжается сейчас; законченный период — Past. Known/had/come открываются только PP, had/come уже знакомы как Past/base в других слотах. Since I was… использует знакомую придаточную структуру.",
+      "requires": [
+        "perfect-experience"
+      ],
+      "covers": [
+        "duration"
+      ],
+      "rules": [
+        {
+          "id": "perfect-duration.model",
+          "explanation": "For называет длительность, since — стартовую точку. Present Perfect подходит, если состояние продолжается сейчас; законченный период — Past. Known/had/come открываются только PP, had/come уже знакомы как Past/base в других слотах. Since I was… использует знакомую придаточную структуру."
+        }
+      ],
+      "words": [
+        "preposition:since"
+      ],
+      "forms": [
+        [
+          "verb:know",
+          "participle.past",
+          "known"
+        ],
+        [
+          "verb:have",
+          "participle.past",
+          "had"
+        ],
+        [
+          "verb:come",
+          "participle.past",
+          "come"
+        ]
+      ],
+      "contractions": [],
+      "senses": [],
+      "derived": [],
+      "unlocks": [],
+      "expressions": [],
+      "examples": [
+        "How long have you lived here?",
+        "I've lived here for three years.",
+        "Have you known her since you were a child?",
+        "Yes, I have.",
+        "My sister has had this phone since last year. It still works well.",
+        "I worked at the hospital for two years. Now I work at school.",
+        "Has your brother come home?",
+        "Yes, he's come home. He's here now."
+      ],
+      "practiceGoal": "Отличить продолжающуюся ситуацию от завершённой и выбрать for/since, явно закрепить все три PP без перехода к have been doing.",
+      "review": [
+        "elapsed-time",
+        "perfect-experience",
+        "past-in-progress"
+      ]
+    },
+    {
+      "id": "thoughts",
+      "title": "I think that it's true: содержание мысли",
+      "focus": "That-clause после think/know/believe, that можно опустить.",
+      "summary": "Think/know/believe/guess/notice могут передавать содержание clause с that; в этих моделях that опускается. Conversation/truth задают обсуждение того, что человек думает и знает; agree with person/opinion — отдельное понятное управление. Это не relative that и не embedded question.",
+      "requires": [
+        "perfect-duration"
+      ],
+      "covers": [
+        "embedded"
+      ],
+      "rules": [
+        {
+          "id": "thoughts.content",
+          "explanation": "Think/know/believe/guess/notice могут передавать содержание clause с that; в этих моделях that опускается. Conversation/truth задают обсуждение того, что человек думает и знает; agree with person/opinion — отдельное понятное управление. Это не relative that и не embedded question."
+        }
+      ],
+      "words": [
+        "verb:believe",
+        "verb:guess",
+        "verb:notice",
+        "verb:agree",
+        "adjective:true",
+        "adjective:false",
+        "noun:opinion",
+        "noun:conversation",
+        "noun:truth",
+        "verb:think"
+      ],
+      "forms": [],
+      "contractions": [],
+      "senses": [
+        [
+          "conjunction:that",
+          "что: содержание мысли"
+        ]
+      ],
+      "derived": [],
+      "unlocks": [],
+      "expressions": [],
+      "examples": [
+        "I think that this book is interesting.",
+        "Do you agree with me?",
+        "Yes, I think it's interesting too.",
+        "My sister believes the answer is false.",
+        "I don't agree with her.",
+        "Our teacher has checked it. It's true.",
+        "I want to know the truth.",
+        "This conversation is about our school."
+      ],
+      "practiceGoal": "Высказать и сопоставить мнение о знакомой информации, услышать that и вариант без него, не добавляя raising seem to/believe him to.",
+      "review": [
+        "reading-messages",
+        "impressions",
+        "perfect-results"
+      ]
+    },
+    {
+      "id": "embedded-questions",
+      "title": "Do you know where he is: вопрос внутри фразы",
+      "focus": "Statement order во вложенном wh-вопросе, не direct inversion.",
+      "summary": "Во вложенном wh-вопросе порядок statement: where he is/where she works. Внешнее Do you know… не возвращает внутреннюю инверсию; full noun сохраняется, когда pronoun неясен. If/whether как embedded yes/no ещё не вводим.",
+      "requires": [
+        "thoughts"
+      ],
+      "covers": [
+        "embedded"
+      ],
+      "rules": [
+        {
+          "id": "embedded-questions.model",
+          "explanation": "Во вложенном wh-вопросе порядок statement: where he is/where she works. Внешнее Do you know… не возвращает внутреннюю инверсию; full noun сохраняется, когда pronoun неясен. If/whether как embedded yes/no ещё не вводим."
+        }
+      ],
+      "words": [],
+      "forms": [],
+      "contractions": [],
+      "senses": [],
+      "derived": [],
+      "unlocks": [],
+      "expressions": [],
+      "examples": [
+        "Where is your brother?",
+        "I don't know where he is.",
+        "Do you know where he works?",
+        "Yes, he works at the shop.",
+        "When will he come home?",
+        "I don't know when he'll come.",
+        "Do you know where everybody is?",
+        "Yes, everybody is at school."
+      ],
+      "practiceGoal": "Запросить неизвестное через I know/I don't know/Do you know, сравнить direct и embedded вопрос на одних фактах; использовать чьи-то вещи без relative whose.",
+      "review": [
+        "what-and-who",
+        "choice-and-owner",
+        "thoughts",
+        "future-will",
+        "every-and-both"
+      ]
+    },
+    {
+      "id": "relative-people",
+      "title": "The woman who works here is our host: уточняем человека, предмет и место",
+      "focus": "Единый restrictive relative-механизм для человека, предмета и места.",
+      "summary": "После noun добавляем уточняющую часть: who для человека, which для предмета, that в обоих случаях. Это restrictive описание нужного referent, не мысль с conjunction that; pronoun-роль that открывается явно. Внутри той же системы отдельно показываем subject-relative без лишнего he/it: The woman who works here; object-relative с уже имеющимся subject: The book that she bought. Не делим механизм по людям/вещам на независимые уроки. Where уточняет место после noun: the library where she works. Это отличается от embedded question Do you know where she works? по внешней задаче, хотя знакомые формы помогают чтению. Этапы практики: опознать человека → выбрать предмет → различить subject/object → уточнить место; затем связать два referents в понятном диалоге. Whose/whom и nonrestrictive clauses не добавляем.",
+      "requires": [
+        "embedded-questions"
+      ],
+      "covers": [
+        "relative",
+        "indefinite-pronouns"
+      ],
+      "rules": [
+        {
+          "id": "relative-people.stage-1",
+          "explanation": "После noun добавляем уточняющую часть: who для человека, which для предмета, that в обоих случаях. Это restrictive описание нужного referent, не мысль с conjunction that; pronoun-роль that открывается явно."
+        },
+        {
+          "id": "relative-people.stage-2",
+          "explanation": "Внутри той же системы отдельно показываем subject-relative без лишнего he/it: The woman who works here; object-relative с уже имеющимся subject: The book that she bought. Не делим механизм по людям/вещам на независимые уроки."
+        },
+        {
+          "id": "relative-people.stage-3",
+          "explanation": "Where уточняет место после noun: the library where she works. Это отличается от embedded question Do you know where she works? по внешней задаче, хотя знакомые формы помогают чтению."
+        },
+        {
+          "id": "relative-people.stage-4",
+          "explanation": "Этапы практики: опознать человека → выбрать предмет → различить subject/object → уточнить место; затем связать два referents в понятном диалоге. Whose/whom и nonrestrictive clauses не добавляем."
+        }
+      ],
+      "words": [
+        "noun:guest",
+        "noun:host",
+        "noun:village",
+        "noun:country",
+        "noun:factory",
+        "noun:farm",
+        "noun:library",
+        "noun:restaurant",
+        "noun:bank",
+        "noun:company"
+      ],
+      "forms": [],
+      "contractions": [],
+      "senses": [
+        [
+          "pronoun:that",
+          "связывает уточнение с существительным"
+        ]
+      ],
+      "derived": [],
+      "unlocks": [],
+      "expressions": [],
+      "examples": [
+        "The woman who works here is our host.",
+        "Is the guest who came with her your brother?",
+        "Yes, he is. He lives in a village near our city.",
+        "The book that she bought is interesting.",
+        "Is it the book which you read last week?",
+        "Yes, it is.",
+        "The library where my sister works is near the bank.",
+        "My brother works at the factory which is near the school.",
+        "Is there anything that you need?",
+        "Yes, I need the book which is on that table."
+      ],
+      "practiceGoal": "Уточнить человека, вещь и место одним механизмом и осознанно выбрать subject/object/place-конструкцию без лишних местоимений и без поздних типов relative.",
+      "review": [
+        "embedded-questions",
+        "thoughts",
+        "possessive-s",
+        "things-indefinite"
+      ]
+    },
+    {
+      "id": "one-ones",
+      "title": "I like the grey one: не повторяем название",
+      "focus": "One/ones только вместо countable nouns; описание цвета/размера/формы.",
+      "summary": "One/ones заменяют понятный countable noun и сохраняют его число; не заменяют mass wood/water. Gold/silver — материалы-nouns в уже знакомой модели, не объявляем новые adjectives ради gold one. What about… предлагается только как осмысленное уточнение на известных словах.",
+      "requires": [
+        "relative-people"
+      ],
+      "covers": [
+        "one-substitute"
+      ],
+      "rules": [
+        {
+          "id": "one-ones.model",
+          "explanation": "One/ones заменяют понятный countable noun и сохраняют его число; не заменяют mass wood/water. Gold/silver — материалы-nouns в уже знакомой модели, не объявляем новые adjectives ради gold one. What about… предлагается только как осмысленное уточнение на известных словах."
+        }
+      ],
+      "words": [
+        "adjective:purple",
+        "adjective:grey",
+        "adjective:bright",
+        "adjective:round",
+        "adjective:straight",
+        "noun:gold",
+        "noun:silver",
+        "noun:size",
+        "noun:shape"
+      ],
+      "forms": [
+        [
+          "numeral:one",
+          "substitute",
+          "ones"
+        ]
+      ],
+      "contractions": [],
+      "senses": [
+        [
+          "pronoun:one",
+          "заменитель исчисляемого предмета"
+        ]
+      ],
+      "derived": [],
+      "unlocks": [],
+      "expressions": [],
+      "examples": [
+        "Which shirt would you like?",
+        "I'd like the grey one.",
+        "Do you like the purple one too?",
+        "Yes, but the grey one is cheaper.",
+        "These pens are made of silver.",
+        "The small ones are expensive."
+      ],
+      "practiceGoal": "Выбрать вещь по цвету/размеру/форме и не повторять noun, повторить mine/yours и made of, не использовать one как универсальное «что-то».",
+      "review": [
+        "choice-and-owner",
+        "relative-people",
+        "portions-and-material"
+      ]
+    },
+    {
+      "id": "reflexive",
+      "title": "She sees herself: себя, сам и без помощи",
+      "focus": "Reflexive, emphasis, by oneself; не каждое русское -ся.",
+      "summary": "Myself/yourself/himself/herself/itself/ourselves/yourselves/themselves возвращают действие к subject. Myself также подчёркивает исполнителя; by oneself — без помощи/в одиночку, by itself может обозначать самостоятельное срабатывание. Не всякое русское -ся требует self. В The door opened by itself open употреблён непереходно: дверь открылась, а не кто-то открыл её; этот контекст поясняем прямо. Body и face называют тело и лицо в тех же действиях wash/see; body не служит наполнителем к иной грамматике.",
+      "requires": [
+        "one-ones"
+      ],
+      "covers": [
+        "reflexives"
+      ],
+      "rules": [
+        {
+          "id": "reflexive.model",
+          "explanation": "Myself/yourself/himself/herself/itself/ourselves/yourselves/themselves возвращают действие к subject. Myself также подчёркивает исполнителя; by oneself — без помощи/в одиночку, by itself может обозначать самостоятельное срабатывание. Не всякое русское -ся требует self. В The door opened by itself open употреблён непереходно: дверь открылась, а не кто-то открыл её; этот контекст поясняем прямо. Body и face называют тело и лицо в тех же действиях wash/see; body не служит наполнителем к иной грамматике."
+        }
+      ],
+      "words": [
+        "noun:mirror",
+        "noun:face",
+        "noun:body"
+      ],
+      "forms": [
+        [
+          "pronoun:I",
+          "reflexive",
+          "myself"
+        ],
+        [
+          "pronoun:you",
+          "reflexive",
+          "yourself"
+        ],
+        [
+          "pronoun:you",
+          "reflexive",
+          "yourselves"
+        ],
+        [
+          "pronoun:he",
+          "reflexive",
+          "himself"
+        ],
+        [
+          "pronoun:she",
+          "reflexive",
+          "herself"
+        ],
+        [
+          "pronoun:it",
+          "reflexive",
+          "itself"
+        ],
+        [
+          "pronoun:we",
+          "reflexive",
+          "ourselves"
+        ],
+        [
+          "pronoun:they",
+          "reflexive",
+          "themselves"
+        ]
+      ],
+      "contractions": [],
+      "senses": [
+        [
+          "preposition:by",
+          "самостоятельно в by myself"
+        ]
+      ],
+      "derived": [],
+      "unlocks": [],
+      "expressions": [],
+      "examples": [
+        "Can you see yourself in the mirror?",
+        "Yes, I can see my face.",
+        "Did your sister prepare the food herself?",
+        "Yes, she did it by herself.",
+        "I can wash myself. I don't need help.",
+        "The door opened by itself."
+      ],
+      "practiceGoal": "Различить действие на себя, акцент «сам» и самостоятельность, услышать singular/plural you-пары и не смешать him/himself.",
+      "review": [
+        "object-people",
+        "infinitive-own",
+        "choice-and-owner"
+      ]
+    },
+    {
+      "id": "negative-questions",
+      "title": "Isn't she ready? Yes, she is: проверяем ожидание",
+      "focus": "Negative questions, ответ по фактам, не по согласию с отрицанием.",
+      "summary": "Отрицательный вопрос проверяет ожидание/удивление. Yes подтверждает положительный факт, No — отрицательный, а не согласие с формой вопроса: Isn't she ready? Yes, she is / No, she isn't. Right здесь правильный/прав, alone — adjective, free — свободен по времени.",
+      "requires": [
+        "reflexive"
+      ],
+      "covers": [
+        "negative-questions"
+      ],
+      "rules": [
+        {
+          "id": "negative-questions.model",
+          "explanation": "Отрицательный вопрос проверяет ожидание/удивление. Yes подтверждает положительный факт, No — отрицательный, а не согласие с формой вопроса: Isn't she ready? Yes, she is / No, she isn't. Right здесь правильный/прав, alone — adjective, free — свободен по времени."
+        }
+      ],
+      "words": [
+        "adjective:right",
+        "adjective:wrong",
+        "adjective:sure",
+        "adjective:afraid",
+        "adjective:funny",
+        "adjective:silly",
+        "adjective:alone",
+        "adjective:strong",
+        "adjective:weak",
+        "adjective:free"
+      ],
+      "forms": [],
+      "contractions": [],
+      "senses": [],
+      "derived": [],
+      "unlocks": [],
+      "expressions": [],
+      "examples": [
+        "Isn't she ready?",
+        "Yes, she is. She's waiting near the car.",
+        "Doesn't she need her bag?",
+        "No, she doesn't. Her bag is in the car.",
+        "Aren't you free tomorrow?",
+        "No, I'm not. I have to work."
+      ],
+      "practiceGoal": "Ответить по фактам на вопрос с отрицанием и проверить ожидание собеседника; не добавлять новые времена/роли только ради примера.",
+      "review": [
+        "present-questions",
+        "past-questions",
+        "necessity",
+        "reflexive"
+      ]
+    },
+    {
+      "id": "tags",
+      "title": "She's ready, isn't she? — проверяем знакомый факт",
+      "focus": "Tag выбирает известный helper и pronoun; новых действий и Past-форм нет.",
+      "summary": "После affirmative обычно negative tag, после negative — affirmative tag. Helper и pronoun соответствуют основной части: be/do/can/will и известный past did, не случайный универсальный do. Все main verbs и их Past уже встречались в рассказах/маршрутах/поиске вещей. Задача теперь проверить ожидаемый факт и ответить по действительности, без дополнительной пятёрки новых глаголов и без открытия PP. Не включаем специальные aren't I, let's/imperative tags, perfect tags или тонкости всей интонационной системы в один ввод.",
+      "requires": [
+        "negative-questions"
+      ],
+      "covers": [
+        "tags"
+      ],
+      "rules": [
+        {
+          "id": "tags.stage-1",
+          "explanation": "После affirmative обычно negative tag, после negative — affirmative tag. Helper и pronoun соответствуют основной части: be/do/can/will и известный past did, не случайный универсальный do."
+        },
+        {
+          "id": "tags.stage-2",
+          "explanation": "Все main verbs и их Past уже встречались в рассказах/маршрутах/поиске вещей. Задача теперь проверить ожидаемый факт и ответить по действительности, без дополнительной пятёрки новых глаголов и без открытия PP."
+        },
+        {
+          "id": "tags.stage-3",
+          "explanation": "Не включаем специальные aren't I, let's/imperative tags, perfect tags или тонкости всей интонационной системы в один ввод."
+        }
+      ],
+      "words": [],
+      "forms": [],
+      "contractions": [],
+      "senses": [],
+      "derived": [],
+      "unlocks": [],
+      "expressions": [],
+      "examples": [
+        "You forgot your book, didn't you?",
+        "Yes, I did. It's at home.",
+        "Your sister met our teacher yesterday, didn't she?",
+        "Yes, she met her near the library.",
+        "You can use my book, can't you?",
+        "Yes, I can. Thanks.",
+        "You'll come on Friday, won't you?",
+        "Yes, I will."
+      ],
+      "practiceGoal": "Подтвердить/уточнить знакомый факт, выбрать be/do/can/will в tag и ответить по фактам, не учить новые verbs одновременно с helper.",
+      "review": [
+        "negative-questions",
+        "elapsed-time",
+        "past-questions",
+        "ability",
+        "future-will"
+      ]
+    },
+    {
+      "id": "agreement",
+      "title": "So do I. Neither do I: я тоже и я тоже не",
+      "focus": "So/neither с нужным helper; too/either и singular news.",
+      "summary": "So/neither + matching helper + subject дают согласие с положительной/отрицательной репликой; either после negative, Me too после positive. Same обычно the same + noun, news — singular mass noun, не «всегда только is».",
+      "requires": [
+        "tags"
+      ],
+      "covers": [
+        "agreement"
+      ],
+      "rules": [
+        {
+          "id": "agreement.model",
+          "explanation": "So/neither + matching helper + subject дают согласие с положительной/отрицательной репликой; either после negative, Me too после positive. Same обычно the same + noun, news — singular mass noun, не «всегда только is»."
+        }
+      ],
+      "words": [
+        "adverb:neither",
+        "adverb:either",
+        "adverb:perhaps",
+        "adjective:same",
+        "noun:news"
+      ],
+      "forms": [],
+      "contractions": [],
+      "senses": [
+        [
+          "adverb:so",
+          "согласие, не следствие"
+        ]
+      ],
+      "derived": [],
+      "unlocks": [],
+      "expressions": [],
+      "examples": [
+        "I like this story.",
+        "So do I. It's my favourite story.",
+        "I don't know the news.",
+        "Neither do I. Let's ask our teacher.",
+        "I can't speak this language well.",
+        "I can't speak it well either."
+      ],
+      "practiceGoal": "Согласиться с разными известными helper без механического So do I на любую реплику; добавить too/either и обсудить знакомую историю/новость.",
+      "review": [
+        "tags",
+        "reflexive",
+        "infinitive-own",
+        "negative-questions"
+      ]
+    }
+  ]
+}

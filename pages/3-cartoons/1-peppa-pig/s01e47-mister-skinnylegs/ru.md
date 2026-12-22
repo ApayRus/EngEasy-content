@@ -5,6 +5,6 @@ description: >
   Пеппа пугается.
 type: richVideo
 mediaLink: >-
-  https://archive.org/download/peppa-pig-all-episodes/s01e47-mister-skinnylegs.mp4
+  https://firebasestorage.googleapis.com/v0/b/svinkap-b2b17.firebasestorage.app/o/peppa-pig%2Fs01e47-mister-skinnylegs.mp4?alt=media
 ---
 

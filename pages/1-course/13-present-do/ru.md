@@ -32,8 +32,8 @@ titleFormat: markdown
 
 ## Сокращения {new|contraction}
 
-не (с do), не (с do)
-не (с does), не (с does)
+не (с do)
+не (с does)
 
 ## Образцы {new}
 

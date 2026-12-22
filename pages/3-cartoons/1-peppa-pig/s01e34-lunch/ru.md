@@ -1,7 +1,8 @@
 ---
+type: richVideo
 title: "Обед."
 description: "Во время поездки к бабушке Свинке и дедушке Свину Джордж не хочет есть овощи и привередничает."
-mediaLink: "https://archive.org/download/peppa-pig-all-episodes/s01e34-lunch.mp4"
+mediaLink: "https://firebasestorage.googleapis.com/v0/b/svinkap-b2b17.firebasestorage.app/o/peppa-pig%2Fs01e34-lunch.mp4?alt=media"
 ---
 
 Я — Свинка Пеппа.

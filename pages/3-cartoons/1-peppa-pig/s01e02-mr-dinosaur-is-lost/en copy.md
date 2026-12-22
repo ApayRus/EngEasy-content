@@ -2,7 +2,7 @@
 type: richVideo
 title: "Mr Dinosaur Is Lost (s01e02)"
 description: "George is distraught as he has lost his favourite toy, Mr. Dinosaur. The rest of the family look for it."
-mediaLink: "https://archive.org/download/peppa-pig-all-episodes/s01e02-mr-dinosaur-is-lost.mp4"
+mediaLink: "https://firebasestorage.googleapis.com/v0/b/svinkap-b2b17.firebasestorage.app/o/peppa-pig%2Fs01e02-mr-dinosaur-is-lost.mp4?alt=media"
 ---
 
 I'm Peppa Pig. 

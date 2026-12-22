@@ -1,8 +1,9 @@
 ---
+type: richVideo
 title: "1.32. Thunderstorm"
 description: "Peppa and George learn about thunderstorms."
-mediaLink: "https://archive.org/download/peppa-pig-all-episodes/s01e32-thunderstorm.mp4"
-peaksLink: "https://archive.org/download/peppa-pig-all-episodes/s01e32-thunderstorm.json"
+mediaLink: "https://firebasestorage.googleapis.com/v0/b/svinkap-b2b17.firebasestorage.app/o/peppa-pig%2Fs01e32-thunderstorm.mp4?alt=media"
+peaksLink: "https://firebasestorage.googleapis.com/v0/b/svinkap-b2b17.firebasestorage.app/o/peppa-pig%2Fs01e32-thunderstorm.json?alt=media"
 ---
 
 I'm Peppa Pig.

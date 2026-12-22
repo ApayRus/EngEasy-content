@@ -35,7 +35,7 @@ titleFormat: markdown
 
 ## Сокращения {new|contraction}
 
-это (там), это (там)
+это (там)
 
 ## Образцы {new}
 

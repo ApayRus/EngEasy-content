@@ -1,7 +1,7 @@
 ---
 type: richVideo
 title: 4.42. Garden Games
-mediaLink: 'https://archive.org/download/peppa-pig-all-episodes/s04e42-garden-games.mp4'
-peaksLink: 'https://archive.org/download/peppa-pig-all-episodes/s04e42-garden-games.json'
+mediaLink: 'https://firebasestorage.googleapis.com/v0/b/svinkap-b2b17.firebasestorage.app/o/peppa-pig%2Fs04e42-garden-games.mp4?alt=media'
+peaksLink: 'https://firebasestorage.googleapis.com/v0/b/svinkap-b2b17.firebasestorage.app/o/peppa-pig%2Fs04e42-garden-games.json?alt=media'
 ---
 

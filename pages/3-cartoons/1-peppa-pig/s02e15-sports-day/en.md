@@ -2,6 +2,6 @@
 title: "2.15. Sports Day"
 description: ""
 type: "richVideo"
-mediaLink: "https://archive.org/download/peppa-pig-all-episodes/s02e15-sports-day.mp4"
-peaksLink: "https://archive.org/download/peppa-pig-all-episodes/s02e15-sports-day.json"
+mediaLink: "https://firebasestorage.googleapis.com/v0/b/svinkap-b2b17.firebasestorage.app/o/peppa-pig%2Fs02e15-sports-day.mp4?alt=media"
+peaksLink: "https://firebasestorage.googleapis.com/v0/b/svinkap-b2b17.firebasestorage.app/o/peppa-pig%2Fs02e15-sports-day.json?alt=media"
 ---

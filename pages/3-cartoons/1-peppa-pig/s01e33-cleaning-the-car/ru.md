@@ -1,7 +1,8 @@
 ---
+type: richVideo
 title: "Моем машину."
 description: "Семья собирается поехать на прогулку, но машина совсем грязная.\n"
-mediaLink: "https://archive.org/download/peppa-pig-all-episodes/s01e33-cleaning-the-car.mp4"
+mediaLink: "https://firebasestorage.googleapis.com/v0/b/svinkap-b2b17.firebasestorage.app/o/peppa-pig%2Fs01e33-cleaning-the-car.mp4?alt=media"
 ---
 
 Я — Свинка Пеппа.

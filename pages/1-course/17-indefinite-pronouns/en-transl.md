@@ -54,10 +54,21 @@ nəʊ wʌn
 
 ## ˈfæməliz {new}
 
-ˈsʌmwʌn, ˈsʌmbədi, ˈsʌmθɪŋ, ˈsʌmweə
-ˈeniwʌn, ˈenibɒdi, ˈeniθɪŋ, ˈeniweə
-ˈevriwʌn, ˈevribɒdi, ˈevriθɪŋ, ˈevriweə
-nəʊ wʌn, ˈnəʊbədi, ˈnʌθɪŋ, ˈnəʊweə
+ˈsʌmwʌn
+ˈsʌmbədi
+ˈsʌmθɪŋ
+ˈsʌmweə
+ˈeniwʌn
+ˈenibɒdi
+ˈeniθɪŋ
+ˈeniweə
+ˈevriwʌn
+ˈevribɒdi
+ˈevriθɪŋ
+ˈevriweə
+ˈnəʊbədi
+ˈnʌθɪŋ
+ˈnəʊweə
 
 ## ˈsʌmwʌn / ˈeniwʌn / ˈnəʊbədi
 

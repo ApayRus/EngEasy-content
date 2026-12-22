@@ -1,0 +1,509 @@
+{
+  "purpose": "Literal predictable derivations. Teaching a productive rule can group these forms without counting each as an unrelated new word; examples still need an explicit available base and declared output. Not a learning-difficulty score.",
+  "entries": [
+    {
+      "base": "adjective:happy",
+      "target": "adverb:happily",
+      "surface": "happily",
+      "sourceSlot": "adverb"
+    },
+    {
+      "base": "adjective:angry",
+      "target": "adverb:angrily",
+      "surface": "angrily",
+      "sourceSlot": "adverb"
+    },
+    {
+      "base": "adjective:kind",
+      "target": "adverb:kindly",
+      "surface": "kindly",
+      "sourceSlot": "adverb"
+    },
+    {
+      "base": "adjective:sad",
+      "target": "adverb:sadly",
+      "surface": "sadly",
+      "sourceSlot": "adverb"
+    },
+    {
+      "base": "adjective:strong",
+      "target": "adverb:strongly",
+      "surface": "strongly",
+      "sourceSlot": "adverb"
+    },
+    {
+      "base": "adjective:weak",
+      "target": "adverb:weakly",
+      "surface": "weakly",
+      "sourceSlot": "adverb"
+    },
+    {
+      "base": "adjective:easy",
+      "target": "adverb:easily",
+      "surface": "easily",
+      "sourceSlot": "adverb"
+    },
+    {
+      "base": "adjective:heavy",
+      "target": "adverb:heavily",
+      "surface": "heavily",
+      "sourceSlot": "adverb"
+    },
+    {
+      "base": "adjective:cheap",
+      "target": "adverb:cheaply",
+      "surface": "cheaply",
+      "sourceSlot": "adverb"
+    },
+    {
+      "base": "adjective:different",
+      "target": "adverb:differently",
+      "surface": "differently",
+      "sourceSlot": "adverb"
+    },
+    {
+      "base": "adjective:slow",
+      "target": "adverb:slowly",
+      "surface": "slowly",
+      "sourceSlot": "adverb"
+    },
+    {
+      "base": "adjective:quick",
+      "target": "adverb:quickly",
+      "surface": "quickly",
+      "sourceSlot": "adverb"
+    },
+    {
+      "base": "adjective:quiet",
+      "target": "adverb:quietly",
+      "surface": "quietly",
+      "sourceSlot": "adverb"
+    },
+    {
+      "base": "adjective:careful",
+      "target": "adverb:carefully",
+      "surface": "carefully",
+      "sourceSlot": "adverb"
+    },
+    {
+      "base": "adjective:polite",
+      "target": "adverb:politely",
+      "surface": "politely",
+      "sourceSlot": "adverb"
+    },
+    {
+      "base": "adjective:gentle",
+      "target": "adverb:gently",
+      "surface": "gently",
+      "sourceSlot": "adverb"
+    },
+    {
+      "base": "numeral:zero",
+      "target": "numeral:zeroth",
+      "surface": "zeroth",
+      "sourceSlot": "ordinal"
+    },
+    {
+      "base": "numeral:four",
+      "target": "numeral:fourth",
+      "surface": "fourth",
+      "sourceSlot": "ordinal"
+    },
+    {
+      "base": "numeral:four",
+      "target": "numeral:fourteen",
+      "surface": "fourteen",
+      "sourceSlot": "cardinal.teens"
+    },
+    {
+      "base": "numeral:four",
+      "target": "numeral:fourteenth",
+      "surface": "fourteenth",
+      "sourceSlot": "ordinal.fourteen"
+    },
+    {
+      "base": "numeral:six",
+      "target": "numeral:sixth",
+      "surface": "sixth",
+      "sourceSlot": "ordinal"
+    },
+    {
+      "base": "numeral:six",
+      "target": "numeral:sixteen",
+      "surface": "sixteen",
+      "sourceSlot": "cardinal.teens"
+    },
+    {
+      "base": "numeral:six",
+      "target": "numeral:sixty",
+      "surface": "sixty",
+      "sourceSlot": "cardinal.tens"
+    },
+    {
+      "base": "numeral:six",
+      "target": "numeral:sixteenth",
+      "surface": "sixteenth",
+      "sourceSlot": "ordinal.sixteen"
+    },
+    {
+      "base": "numeral:six",
+      "target": "numeral:sixtieth",
+      "surface": "sixtieth",
+      "sourceSlot": "ordinal.sixty"
+    },
+    {
+      "base": "numeral:seven",
+      "target": "numeral:seventh",
+      "surface": "seventh",
+      "sourceSlot": "ordinal"
+    },
+    {
+      "base": "numeral:seven",
+      "target": "numeral:seventeen",
+      "surface": "seventeen",
+      "sourceSlot": "cardinal.teens"
+    },
+    {
+      "base": "numeral:seven",
+      "target": "numeral:seventy",
+      "surface": "seventy",
+      "sourceSlot": "cardinal.tens"
+    },
+    {
+      "base": "numeral:seven",
+      "target": "numeral:seventeenth",
+      "surface": "seventeenth",
+      "sourceSlot": "ordinal.seventeen"
+    },
+    {
+      "base": "numeral:seven",
+      "target": "numeral:seventieth",
+      "surface": "seventieth",
+      "sourceSlot": "ordinal.seventy"
+    },
+    {
+      "base": "numeral:nine",
+      "target": "numeral:nineteen",
+      "surface": "nineteen",
+      "sourceSlot": "cardinal.teens"
+    },
+    {
+      "base": "numeral:nine",
+      "target": "numeral:ninety",
+      "surface": "ninety",
+      "sourceSlot": "cardinal.tens"
+    },
+    {
+      "base": "numeral:nine",
+      "target": "numeral:nineteenth",
+      "surface": "nineteenth",
+      "sourceSlot": "ordinal.nineteen"
+    },
+    {
+      "base": "numeral:nine",
+      "target": "numeral:ninetieth",
+      "surface": "ninetieth",
+      "sourceSlot": "ordinal.ninety"
+    },
+    {
+      "base": "numeral:ten",
+      "target": "numeral:tenth",
+      "surface": "tenth",
+      "sourceSlot": "ordinal"
+    },
+    {
+      "base": "numeral:eleven",
+      "target": "numeral:eleventh",
+      "surface": "eleventh",
+      "sourceSlot": "ordinal"
+    },
+    {
+      "base": "numeral:thirteen",
+      "target": "numeral:thirteenth",
+      "surface": "thirteenth",
+      "sourceSlot": "ordinal"
+    },
+    {
+      "base": "numeral:thirteen",
+      "target": "numeral:thirty",
+      "surface": "thirty",
+      "sourceSlot": "cardinal.tens"
+    },
+    {
+      "base": "numeral:thirteen",
+      "target": "numeral:thirtieth",
+      "surface": "thirtieth",
+      "sourceSlot": "ordinal.thirty"
+    },
+    {
+      "base": "numeral:fifteen",
+      "target": "numeral:fifteenth",
+      "surface": "fifteenth",
+      "sourceSlot": "ordinal"
+    },
+    {
+      "base": "numeral:fifteen",
+      "target": "numeral:fifty",
+      "surface": "fifty",
+      "sourceSlot": "cardinal.tens"
+    },
+    {
+      "base": "numeral:fifteen",
+      "target": "numeral:fiftieth",
+      "surface": "fiftieth",
+      "sourceSlot": "ordinal.fifty"
+    },
+    {
+      "base": "numeral:eighteen",
+      "target": "numeral:eighteenth",
+      "surface": "eighteenth",
+      "sourceSlot": "ordinal"
+    },
+    {
+      "base": "numeral:eighteen",
+      "target": "numeral:eighty",
+      "surface": "eighty",
+      "sourceSlot": "cardinal.tens"
+    },
+    {
+      "base": "numeral:eighteen",
+      "target": "numeral:eightieth",
+      "surface": "eightieth",
+      "sourceSlot": "ordinal.eighty"
+    },
+    {
+      "base": "numeral:twenty",
+      "target": "numeral:twentieth",
+      "surface": "twentieth",
+      "sourceSlot": "ordinal"
+    },
+    {
+      "base": "numeral:forty",
+      "target": "numeral:fortieth",
+      "surface": "fortieth",
+      "sourceSlot": "ordinal"
+    },
+    {
+      "base": "numeral:hundred",
+      "target": "numeral:hundredth",
+      "surface": "hundredth",
+      "sourceSlot": "ordinal"
+    },
+    {
+      "base": "numeral:thousand",
+      "target": "numeral:thousandth",
+      "surface": "thousandth",
+      "sourceSlot": "ordinal"
+    },
+    {
+      "base": "numeral:million",
+      "target": "numeral:millionth",
+      "surface": "millionth",
+      "sourceSlot": "ordinal"
+    },
+    {
+      "base": "numeral:billion",
+      "target": "numeral:billionth",
+      "surface": "billionth",
+      "sourceSlot": "ordinal"
+    },
+    {
+      "base": "quantifier:some",
+      "target": "pronoun:someone",
+      "surface": "someone",
+      "sourceSlot": "indefinite.one"
+    },
+    {
+      "base": "quantifier:some",
+      "target": "pronoun:somebody",
+      "surface": "somebody",
+      "sourceSlot": "indefinite.body"
+    },
+    {
+      "base": "quantifier:some",
+      "target": "pronoun:something",
+      "surface": "something",
+      "sourceSlot": "indefinite.thing"
+    },
+    {
+      "base": "quantifier:some",
+      "target": "adverb:somewhere",
+      "surface": "somewhere",
+      "sourceSlot": "indefinite.where"
+    },
+    {
+      "base": "quantifier:any",
+      "target": "pronoun:anyone",
+      "surface": "anyone",
+      "sourceSlot": "indefinite.one"
+    },
+    {
+      "base": "quantifier:any",
+      "target": "pronoun:anybody",
+      "surface": "anybody",
+      "sourceSlot": "indefinite.body"
+    },
+    {
+      "base": "quantifier:any",
+      "target": "pronoun:anything",
+      "surface": "anything",
+      "sourceSlot": "indefinite.thing"
+    },
+    {
+      "base": "quantifier:any",
+      "target": "adverb:anywhere",
+      "surface": "anywhere",
+      "sourceSlot": "indefinite.where"
+    },
+    {
+      "base": "quantifier:every",
+      "target": "pronoun:everyone",
+      "surface": "everyone",
+      "sourceSlot": "indefinite.one"
+    },
+    {
+      "base": "quantifier:every",
+      "target": "pronoun:everybody",
+      "surface": "everybody",
+      "sourceSlot": "indefinite.body"
+    },
+    {
+      "base": "quantifier:every",
+      "target": "pronoun:everything",
+      "surface": "everything",
+      "sourceSlot": "indefinite.thing"
+    },
+    {
+      "base": "quantifier:every",
+      "target": "adverb:everywhere",
+      "surface": "everywhere",
+      "sourceSlot": "indefinite.where"
+    },
+    {
+      "base": "quantifier:no",
+      "target": "pronoun:nobody",
+      "surface": "nobody",
+      "sourceSlot": "indefinite.body"
+    },
+    {
+      "base": "quantifier:no",
+      "target": "pronoun:nothing",
+      "surface": "nothing",
+      "sourceSlot": "indefinite.thing"
+    },
+    {
+      "base": "quantifier:no",
+      "target": "adverb:nowhere",
+      "surface": "nowhere",
+      "sourceSlot": "indefinite.where"
+    },
+    {
+      "base": "adjective:nice",
+      "target": "adverb:nicely",
+      "surface": "nicely",
+      "sourceSlot": "adverb"
+    },
+    {
+      "base": "adjective:safe",
+      "target": "adverb:safely",
+      "surface": "safely",
+      "sourceSlot": "adverb"
+    },
+    {
+      "base": "adjective:dangerous",
+      "target": "adverb:dangerously",
+      "surface": "dangerously",
+      "sourceSlot": "adverb"
+    },
+    {
+      "base": "adjective:soft",
+      "target": "adverb:softly",
+      "surface": "softly",
+      "sourceSlot": "adverb"
+    },
+    {
+      "base": "adjective:beautiful",
+      "target": "adverb:beautifully",
+      "surface": "beautifully",
+      "sourceSlot": "adverb"
+    },
+    {
+      "base": "adjective:normal",
+      "target": "adverb:normally",
+      "surface": "normally",
+      "sourceSlot": "adverb"
+    },
+    {
+      "base": "adjective:strange",
+      "target": "adverb:strangely",
+      "surface": "strangely",
+      "sourceSlot": "adverb"
+    },
+    {
+      "base": "adjective:bright",
+      "target": "adverb:brightly",
+      "surface": "brightly",
+      "sourceSlot": "adverb"
+    },
+    {
+      "base": "numeral:fourteen",
+      "target": "numeral:fourteenth",
+      "surface": "fourteenth",
+      "sourceSlot": "base-to-ordinal"
+    },
+    {
+      "base": "numeral:sixteen",
+      "target": "numeral:sixteenth",
+      "surface": "sixteenth",
+      "sourceSlot": "base-to-ordinal"
+    },
+    {
+      "base": "numeral:sixty",
+      "target": "numeral:sixtieth",
+      "surface": "sixtieth",
+      "sourceSlot": "base-to-ordinal"
+    },
+    {
+      "base": "numeral:seventeen",
+      "target": "numeral:seventeenth",
+      "surface": "seventeenth",
+      "sourceSlot": "base-to-ordinal"
+    },
+    {
+      "base": "numeral:seventy",
+      "target": "numeral:seventieth",
+      "surface": "seventieth",
+      "sourceSlot": "base-to-ordinal"
+    },
+    {
+      "base": "numeral:nineteen",
+      "target": "numeral:nineteenth",
+      "surface": "nineteenth",
+      "sourceSlot": "base-to-ordinal"
+    },
+    {
+      "base": "numeral:ninety",
+      "target": "numeral:ninetieth",
+      "surface": "ninetieth",
+      "sourceSlot": "base-to-ordinal"
+    },
+    {
+      "base": "numeral:thirty",
+      "target": "numeral:thirtieth",
+      "surface": "thirtieth",
+      "sourceSlot": "base-to-ordinal"
+    },
+    {
+      "base": "numeral:fifty",
+      "target": "numeral:fiftieth",
+      "surface": "fiftieth",
+      "sourceSlot": "base-to-ordinal"
+    },
+    {
+      "base": "numeral:eighty",
+      "target": "numeral:eightieth",
+      "surface": "eightieth",
+      "sourceSlot": "base-to-ordinal"
+    }
+  ]
+}

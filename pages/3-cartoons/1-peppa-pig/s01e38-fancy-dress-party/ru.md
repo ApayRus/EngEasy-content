@@ -1,7 +1,8 @@
 ---
+type: richVideo
 title: "Костюмированная вечеринка"
 description: "Пеппа устраивает у себя дома костюмированную вечеринку, но вскоре понимает, что выбрать лучший костюм совсем непросто.\n"
-mediaLink: "https://archive.org/download/peppa-pig-all-episodes/s01e38-fancy-dress-party.mp4"
+mediaLink: "https://firebasestorage.googleapis.com/v0/b/svinkap-b2b17.firebasestorage.app/o/peppa-pig%2Fs01e38-fancy-dress-party.mp4?alt=media"
 ---
 
 Я — Свинка Пеппа.

@@ -1,8 +1,9 @@
 ---
+type: richVideo
 title: "1.36. The Sleepy Princess"
 description: "Mummy and Daddy Pig make up a story for Peppa and George to go to sleep."
-mediaLink: "https://archive.org/download/peppa-pig-all-episodes/s01e36-the-sleepy-princess.mp4"
-peaksLink: "https://archive.org/download/peppa-pig-all-episodes/s01e36-the-sleepy-princess.json"
+mediaLink: "https://firebasestorage.googleapis.com/v0/b/svinkap-b2b17.firebasestorage.app/o/peppa-pig%2Fs01e36-the-sleepy-princess.mp4?alt=media"
+peaksLink: "https://firebasestorage.googleapis.com/v0/b/svinkap-b2b17.firebasestorage.app/o/peppa-pig%2Fs01e36-the-sleepy-princess.json?alt=media"
 ---
 
 I'm Peppa Pig.

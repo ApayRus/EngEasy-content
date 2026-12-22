@@ -1,8 +1,9 @@
 ---
+type: richVideo
 title: "1.35. Camping"
 description: "Daddy Pig is too big to get inside the tent, so he sleeps outside, but not for long."
-mediaLink: "https://archive.org/download/peppa-pig-all-episodes/s01e35-camping.mp4"
-peaksLink: "https://archive.org/download/peppa-pig-all-episodes/s01e35-camping.json"
+mediaLink: "https://firebasestorage.googleapis.com/v0/b/svinkap-b2b17.firebasestorage.app/o/peppa-pig%2Fs01e35-camping.mp4?alt=media"
+peaksLink: "https://firebasestorage.googleapis.com/v0/b/svinkap-b2b17.firebasestorage.app/o/peppa-pig%2Fs01e35-camping.json?alt=media"
 ---
 
 I'm Peppa Pig.

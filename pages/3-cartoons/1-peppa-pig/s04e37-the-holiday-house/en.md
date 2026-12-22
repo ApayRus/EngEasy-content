@@ -2,8 +2,8 @@
 type: richVideo
 title: 4.37. The Holiday House
 mediaLink: >-
-  https://archive.org/download/peppa-pig-all-episodes/s04e37-the-holiday-house.mp4
+  https://firebasestorage.googleapis.com/v0/b/svinkap-b2b17.firebasestorage.app/o/peppa-pig%2Fs04e37-the-holiday-house.mp4?alt=media
 peaksLink: >-
-  https://archive.org/download/peppa-pig-all-episodes/s04e37-the-holiday-house.json
+  https://firebasestorage.googleapis.com/v0/b/svinkap-b2b17.firebasestorage.app/o/peppa-pig%2Fs04e37-the-holiday-house.json?alt=media
 ---
 

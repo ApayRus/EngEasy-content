@@ -2,6 +2,6 @@
 title: "3.39. Grampy Rabbit's Boatyard"
 description: ""
 type: "richVideo"
-mediaLink: "https://archive.org/download/peppa-pig-all-episodes/s03e39-grampy-rabbits-boatyard.mp4"
-peaksLink: "https://archive.org/download/peppa-pig-all-episodes/s03e39-grampy-rabbits-boatyard.json"
+mediaLink: "https://firebasestorage.googleapis.com/v0/b/svinkap-b2b17.firebasestorage.app/o/peppa-pig%2Fs03e39-grampy-rabbits-boatyard.mp4?alt=media"
+peaksLink: "https://firebasestorage.googleapis.com/v0/b/svinkap-b2b17.firebasestorage.app/o/peppa-pig%2Fs03e39-grampy-rabbits-boatyard.json?alt=media"
 ---

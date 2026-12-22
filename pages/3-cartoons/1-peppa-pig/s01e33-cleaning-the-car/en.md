@@ -1,8 +1,9 @@
 ---
+type: richVideo
 title: "1.33. Cleaning the Car"
 description: "The family want to go out for a drive, but the car is filthy."
-mediaLink: "https://archive.org/download/peppa-pig-all-episodes/s01e33-cleaning-the-car.mp4"
-peaksLink: "https://archive.org/download/peppa-pig-all-episodes/s01e33-cleaning-the-car.json"
+mediaLink: "https://firebasestorage.googleapis.com/v0/b/svinkap-b2b17.firebasestorage.app/o/peppa-pig%2Fs01e33-cleaning-the-car.mp4?alt=media"
+peaksLink: "https://firebasestorage.googleapis.com/v0/b/svinkap-b2b17.firebasestorage.app/o/peppa-pig%2Fs01e33-cleaning-the-car.json?alt=media"
 ---
 
 I'm Peppa Pig.

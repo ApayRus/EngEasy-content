@@ -1,0 +1,33 @@
+{
+  "date": "2026-11-05",
+  "lessons": 71,
+  "examples": 514,
+  "totals": {
+    "words": 491,
+    "explicitFormEntries": 89,
+    "derived": 47,
+    "contractions": 42,
+    "senses": 25
+  },
+  "checks": [
+    "literal known vocabulary in every diagnostic line and English title",
+    "dated literal forms",
+    "explicit predictable derivations from familiar bases",
+    "no duplicate introductions",
+    "earlier prerequisites and review targets",
+    "coverage of prior words, forms, contraction pairs, senses and topics"
+  ],
+  "limits": [
+    "No syntactic parser: word roles and teaching order also received manual editorial review.",
+    "Counts describe material; they do not measure student difficulty or mastery.",
+    "Diagnostic lines are not complete authored lessons."
+  ],
+  "hashes": {
+    "plan.json": "178432d297bca8382b953b9ae45cd5af05279ba941aefdd9a5dd3a63293e2762",
+    "lexicon.json": "fdb06ef87c0ae5d8b6e43dd5d06112651430069d3c7acc965a78ab6dba1d5e4a",
+    "derivations.json": "fec9bfd81f538a44a807a5f3d12e52ecc740c402f96e6e67ffe1f8e905ad1460",
+    "coverage.json": "530b0b8af410845f0b96d9b80865e64b84be485636e239fea148f48df51c5a5a",
+    "engine.mjs": "e164d0a00f919a276db930831c4c453c4433258c8665890b05fd30b0cdc7a2c7",
+    "build.mjs": "a321ce33d0e3b3f6f08088e786e2159072b490942e99cf143cbffd6c3d385a72"
+  }
+}

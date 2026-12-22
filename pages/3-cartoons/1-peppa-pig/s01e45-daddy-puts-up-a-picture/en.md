@@ -5,8 +5,8 @@ description: >-
   Daddy Pig makes a simple job like putting up a picture more difficult than it
   should be.
 mediaLink: >-
-  https://archive.org/download/peppa-pig-all-episodes/s01e45-daddy-puts-up-a-picture.mp4
+  https://firebasestorage.googleapis.com/v0/b/svinkap-b2b17.firebasestorage.app/o/peppa-pig%2Fs01e45-daddy-puts-up-a-picture.mp4?alt=media
 peaksLink: >-
-  https://archive.org/download/peppa-pig-all-episodes/s01e45-daddy-puts-up-a-picture.json
+  https://firebasestorage.googleapis.com/v0/b/svinkap-b2b17.firebasestorage.app/o/peppa-pig%2Fs01e45-daddy-puts-up-a-picture.json?alt=media
 ---
 

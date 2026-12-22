@@ -1,0 +1,858 @@
+{
+  "date": "2026-11-06",
+  "beforeLessons": 80,
+  "afterLessons": 71,
+  "diagnosticLines": 514,
+  "preservedMaterial": {
+    "words": 491,
+    "forms": 89,
+    "derived": 47,
+    "contractions": 42,
+    "senses": 25,
+    "expressions": 5
+  },
+  "liveFilesUnchanged": 293,
+  "mergedOrDistributed": {
+    "be-people": "be-start",
+    "articles-known": "articles-first",
+    "plural-animals": "plural-people",
+    "possessive-independent": "choice-and-owner",
+    "infinitive-other": "infinitive-own",
+    "places-indefinite": "things-indefinite",
+    "large-numbers": "tens-and-money",
+    "ordinal-compound": "ordinal-start",
+    "relative-things": "relative-people",
+    "comparison-irregular": [
+      "comparatives",
+      "superlatives"
+    ]
+  },
+  "addedLessons": [
+    "objects-and-colours"
+  ],
+  "moves": {
+    "words": [
+      {
+        "value": "pronoun:he",
+        "from": "be-people",
+        "to": "be-start"
+      },
+      {
+        "value": "pronoun:she",
+        "from": "be-people",
+        "to": "be-start"
+      },
+      {
+        "value": "pronoun:it",
+        "from": "be-people",
+        "to": "be-start"
+      },
+      {
+        "value": "pronoun:we",
+        "from": "be-people",
+        "to": "be-start"
+      },
+      {
+        "value": "pronoun:they",
+        "from": "be-people",
+        "to": "be-start"
+      },
+      {
+        "value": "adjective:ready",
+        "from": "be-start",
+        "to": "be-questions"
+      },
+      {
+        "value": "adjective:happy",
+        "from": "be-people",
+        "to": "be-questions"
+      },
+      {
+        "value": "adjective:good",
+        "from": "be-people",
+        "to": "be-questions"
+      },
+      {
+        "value": "adjective:bad",
+        "from": "be-people",
+        "to": "be-questions"
+      },
+      {
+        "value": "adjective:tired",
+        "from": "be-questions",
+        "to": "be-short"
+      },
+      {
+        "value": "adjective:busy",
+        "from": "be-questions",
+        "to": "be-short"
+      },
+      {
+        "value": "adjective:hungry",
+        "from": "be-questions",
+        "to": "be-short"
+      },
+      {
+        "value": "adjective:old",
+        "from": "articles-known",
+        "to": "articles-first"
+      },
+      {
+        "value": "article:the",
+        "from": "articles-known",
+        "to": "articles-first"
+      },
+      {
+        "value": "noun:bag",
+        "from": "articles-known",
+        "to": "objects-and-colours"
+      },
+      {
+        "value": "noun:key",
+        "from": "articles-known",
+        "to": "objects-and-colours"
+      },
+      {
+        "value": "noun:box",
+        "from": "articles-known",
+        "to": "objects-and-colours"
+      },
+      {
+        "value": "adjective:green",
+        "from": "articles-known",
+        "to": "objects-and-colours"
+      },
+      {
+        "value": "adjective:blue",
+        "from": "articles-known",
+        "to": "objects-and-colours"
+      },
+      {
+        "value": "adjective:yellow",
+        "from": "articles-first",
+        "to": "objects-and-colours"
+      },
+      {
+        "value": "adjective:red",
+        "from": "articles-first",
+        "to": "objects-and-colours"
+      },
+      {
+        "value": "adjective:black",
+        "from": "be-short",
+        "to": "objects-and-colours"
+      },
+      {
+        "value": "adjective:white",
+        "from": "be-short",
+        "to": "objects-and-colours"
+      },
+      {
+        "value": "adjective:brown",
+        "from": "be-short",
+        "to": "objects-and-colours"
+      },
+      {
+        "value": "noun:battery",
+        "from": "articles-known",
+        "to": "plural-patterns"
+      },
+      {
+        "value": "noun:watch",
+        "from": "articles-known",
+        "to": "family-ownership"
+      },
+      {
+        "value": "adjective:new",
+        "from": "articles-known",
+        "to": "family-ownership"
+      },
+      {
+        "value": "adjective:orange",
+        "from": "plural-patterns",
+        "to": "pointing"
+      },
+      {
+        "value": "adjective:pink",
+        "from": "plural-patterns",
+        "to": "pointing"
+      },
+      {
+        "value": "verb:write",
+        "from": "reading-messages",
+        "to": "present-habits"
+      },
+      {
+        "value": "adjective:easy",
+        "from": "comparatives",
+        "to": "present-questions"
+      },
+      {
+        "value": "adjective:hard",
+        "from": "comparatives",
+        "to": "present-questions"
+      },
+      {
+        "value": "adjective:expensive",
+        "from": "comparatives",
+        "to": "having-things"
+      },
+      {
+        "value": "adjective:young",
+        "from": "comparatives",
+        "to": "teens-and-age"
+      },
+      {
+        "value": "numeral:hundred",
+        "from": "large-numbers",
+        "to": "tens-and-money"
+      },
+      {
+        "value": "numeral:thousand",
+        "from": "large-numbers",
+        "to": "tens-and-money"
+      },
+      {
+        "value": "numeral:million",
+        "from": "large-numbers",
+        "to": "tens-and-money"
+      },
+      {
+        "value": "numeral:billion",
+        "from": "large-numbers",
+        "to": "tens-and-money"
+      },
+      {
+        "value": "noun:mouse",
+        "from": "plural-animals",
+        "to": "plural-people"
+      },
+      {
+        "value": "noun:fish",
+        "from": "plural-animals",
+        "to": "plural-people"
+      },
+      {
+        "value": "noun:sheep",
+        "from": "plural-animals",
+        "to": "plural-people"
+      },
+      {
+        "value": "noun:clothes",
+        "from": "plural-animals",
+        "to": "plural-people"
+      },
+      {
+        "value": "noun:world",
+        "from": "relative-people",
+        "to": "reading-messages"
+      },
+      {
+        "value": "noun:story",
+        "from": "infinitive-other",
+        "to": "reading-messages"
+      },
+      {
+        "value": "noun:language",
+        "from": "infinitive-other",
+        "to": "reading-messages"
+      },
+      {
+        "value": "verb:remember",
+        "from": "past-questions",
+        "to": "reading-messages"
+      },
+      {
+        "value": "verb:forget",
+        "from": "tags",
+        "to": "reading-messages"
+      },
+      {
+        "value": "adjective:long",
+        "from": "comparatives",
+        "to": "reading-messages"
+      },
+      {
+        "value": "adjective:short",
+        "from": "comparatives",
+        "to": "reading-messages"
+      },
+      {
+        "value": "noun:question",
+        "from": "reading-messages",
+        "to": "what-and-who"
+      },
+      {
+        "value": "noun:answer",
+        "from": "reading-messages",
+        "to": "what-and-who"
+      },
+      {
+        "value": "noun:jacket",
+        "from": "having-things",
+        "to": "choice-and-owner"
+      },
+      {
+        "value": "adjective:own",
+        "from": "possessive-independent",
+        "to": "choice-and-owner"
+      },
+      {
+        "value": "verb:meet",
+        "from": "tags",
+        "to": "movement"
+      },
+      {
+        "value": "verb:leave",
+        "from": "tags",
+        "to": "movement"
+      },
+      {
+        "value": "adverb:up",
+        "from": "commands-and-giving",
+        "to": "movement"
+      },
+      {
+        "value": "adverb:down",
+        "from": "commands-and-giving",
+        "to": "movement"
+      },
+      {
+        "value": "preposition:from",
+        "from": "where-things-are",
+        "to": "movement"
+      },
+      {
+        "value": "verb:lose",
+        "from": "tags",
+        "to": "commands-and-giving"
+      },
+      {
+        "value": "verb:find",
+        "from": "tags",
+        "to": "commands-and-giving"
+      },
+      {
+        "value": "adjective:heavy",
+        "from": "comparatives",
+        "to": "ability"
+      },
+      {
+        "value": "noun:team",
+        "from": "superlatives",
+        "to": "every-and-both"
+      },
+      {
+        "value": "noun:group",
+        "from": "superlatives",
+        "to": "every-and-both"
+      },
+      {
+        "value": "adjective:interesting",
+        "from": "comparatives",
+        "to": "activities"
+      },
+      {
+        "value": "adjective:favourite",
+        "from": "superlatives",
+        "to": "activities"
+      },
+      {
+        "value": "adverb:probably",
+        "from": "thoughts",
+        "to": "possibility"
+      },
+      {
+        "value": "noun:life",
+        "from": "reasons-health",
+        "to": "past-be-and-can"
+      },
+      {
+        "value": "adjective:different",
+        "from": "equal-and-similar",
+        "to": "past-be-and-can"
+      },
+      {
+        "value": "verb:fix",
+        "from": "activities",
+        "to": "past-regular"
+      },
+      {
+        "value": "preposition:before",
+        "from": "past-regular",
+        "to": "elapsed-time"
+      },
+      {
+        "value": "preposition:after",
+        "from": "past-regular",
+        "to": "elapsed-time"
+      },
+      {
+        "value": "adjective:full",
+        "from": "places-indefinite",
+        "to": "enough-and-too"
+      },
+      {
+        "value": "adjective:empty",
+        "from": "places-indefinite",
+        "to": "enough-and-too"
+      },
+      {
+        "value": "noun:house",
+        "from": "places-indefinite",
+        "to": "noun-pairs"
+      },
+      {
+        "value": "noun:garden",
+        "from": "places-indefinite",
+        "to": "noun-pairs"
+      },
+      {
+        "value": "noun:street",
+        "from": "places-indefinite",
+        "to": "noun-pairs"
+      },
+      {
+        "value": "noun:conversation",
+        "from": "infinitive-other",
+        "to": "thoughts"
+      },
+      {
+        "value": "noun:truth",
+        "from": "infinitive-other",
+        "to": "thoughts"
+      },
+      {
+        "value": "verb:think",
+        "from": "reading-messages",
+        "to": "thoughts"
+      },
+      {
+        "value": "noun:factory",
+        "from": "relative-things",
+        "to": "relative-people"
+      },
+      {
+        "value": "noun:farm",
+        "from": "relative-things",
+        "to": "relative-people"
+      },
+      {
+        "value": "noun:library",
+        "from": "relative-things",
+        "to": "relative-people"
+      },
+      {
+        "value": "noun:restaurant",
+        "from": "relative-things",
+        "to": "relative-people"
+      },
+      {
+        "value": "noun:bank",
+        "from": "relative-things",
+        "to": "relative-people"
+      },
+      {
+        "value": "noun:company",
+        "from": "relative-things",
+        "to": "relative-people"
+      },
+      {
+        "value": "noun:body",
+        "from": "reasons-health",
+        "to": "reflexive"
+      }
+    ],
+    "forms": [
+      {
+        "value": [
+          "verbBe:be",
+          "present.singular.third",
+          "is"
+        ],
+        "from": "be-people",
+        "to": "be-start"
+      },
+      {
+        "value": [
+          "noun:mouse",
+          "plural",
+          "mice"
+        ],
+        "from": "plural-animals",
+        "to": "plural-people"
+      },
+      {
+        "value": [
+          "noun:fish",
+          "plural",
+          "fish"
+        ],
+        "from": "plural-animals",
+        "to": "plural-people"
+      },
+      {
+        "value": [
+          "noun:sheep",
+          "plural",
+          "sheep"
+        ],
+        "from": "plural-animals",
+        "to": "plural-people"
+      },
+      {
+        "value": [
+          "pronoun:I",
+          "possessivePronoun",
+          "mine"
+        ],
+        "from": "possessive-independent",
+        "to": "choice-and-owner"
+      },
+      {
+        "value": [
+          "pronoun:you",
+          "possessivePronoun",
+          "yours"
+        ],
+        "from": "possessive-independent",
+        "to": "choice-and-owner"
+      },
+      {
+        "value": [
+          "pronoun:she",
+          "possessivePronoun",
+          "hers"
+        ],
+        "from": "possessive-independent",
+        "to": "choice-and-owner"
+      },
+      {
+        "value": [
+          "pronoun:we",
+          "possessivePronoun",
+          "ours"
+        ],
+        "from": "possessive-independent",
+        "to": "choice-and-owner"
+      },
+      {
+        "value": [
+          "pronoun:they",
+          "possessivePronoun",
+          "theirs"
+        ],
+        "from": "possessive-independent",
+        "to": "choice-and-owner"
+      },
+      {
+        "value": [
+          "pronoun:he",
+          "possessivePronoun",
+          "his"
+        ],
+        "from": "possessive-independent",
+        "to": "choice-and-owner"
+      },
+      {
+        "value": [
+          "verb:do",
+          "past",
+          "did"
+        ],
+        "from": "past-irregular",
+        "to": "past-regular"
+      },
+      {
+        "value": [
+          "verb:forget",
+          "past",
+          "forgot"
+        ],
+        "from": "tags",
+        "to": "elapsed-time"
+      },
+      {
+        "value": [
+          "verb:meet",
+          "past",
+          "met"
+        ],
+        "from": "tags",
+        "to": "elapsed-time"
+      },
+      {
+        "value": [
+          "verb:leave",
+          "past",
+          "left"
+        ],
+        "from": "tags",
+        "to": "elapsed-time"
+      },
+      {
+        "value": [
+          "verb:lose",
+          "past",
+          "lost"
+        ],
+        "from": "tags",
+        "to": "elapsed-time"
+      },
+      {
+        "value": [
+          "verb:find",
+          "past",
+          "found"
+        ],
+        "from": "tags",
+        "to": "elapsed-time"
+      },
+      {
+        "value": [
+          "adjective:good",
+          "comparative.irregular",
+          "better"
+        ],
+        "from": "comparison-irregular",
+        "to": "comparatives"
+      },
+      {
+        "value": [
+          "adjective:bad",
+          "comparative.irregular",
+          "worse"
+        ],
+        "from": "comparison-irregular",
+        "to": "comparatives"
+      },
+      {
+        "value": [
+          "quantifier:little",
+          "comparative",
+          "less"
+        ],
+        "from": "comparison-irregular",
+        "to": "comparatives"
+      },
+      {
+        "value": [
+          "quantifier:much",
+          "comparative",
+          "more"
+        ],
+        "from": "comparison-irregular",
+        "to": "comparatives"
+      },
+      {
+        "value": [
+          "quantifier:many",
+          "comparative",
+          "more"
+        ],
+        "from": "comparison-irregular",
+        "to": "comparatives"
+      },
+      {
+        "value": [
+          "adjective:good",
+          "superlative.irregular",
+          "best"
+        ],
+        "from": "comparison-irregular",
+        "to": "superlatives"
+      },
+      {
+        "value": [
+          "adjective:bad",
+          "superlative.irregular",
+          "worst"
+        ],
+        "from": "comparison-irregular",
+        "to": "superlatives"
+      },
+      {
+        "value": [
+          "quantifier:little",
+          "superlative",
+          "least"
+        ],
+        "from": "comparison-irregular",
+        "to": "superlatives"
+      },
+      {
+        "value": [
+          "quantifier:much",
+          "superlative",
+          "most"
+        ],
+        "from": "comparison-irregular",
+        "to": "superlatives"
+      },
+      {
+        "value": [
+          "quantifier:many",
+          "superlative",
+          "most"
+        ],
+        "from": "comparison-irregular",
+        "to": "superlatives"
+      }
+    ],
+    "derived": [
+      {
+        "value": [
+          "quantifier:some",
+          "somewhere"
+        ],
+        "from": "places-indefinite",
+        "to": "things-indefinite"
+      },
+      {
+        "value": [
+          "quantifier:any",
+          "anywhere"
+        ],
+        "from": "places-indefinite",
+        "to": "things-indefinite"
+      },
+      {
+        "value": [
+          "quantifier:no",
+          "nowhere"
+        ],
+        "from": "places-indefinite",
+        "to": "things-indefinite"
+      },
+      {
+        "value": [
+          "numeral:fourteen",
+          "fourteenth"
+        ],
+        "from": "ordinal-compound",
+        "to": "ordinal-start"
+      },
+      {
+        "value": [
+          "numeral:sixteen",
+          "sixteenth"
+        ],
+        "from": "ordinal-compound",
+        "to": "ordinal-start"
+      },
+      {
+        "value": [
+          "numeral:seventeen",
+          "seventeenth"
+        ],
+        "from": "ordinal-compound",
+        "to": "ordinal-start"
+      },
+      {
+        "value": [
+          "numeral:eighteen",
+          "eighteenth"
+        ],
+        "from": "ordinal-compound",
+        "to": "ordinal-start"
+      },
+      {
+        "value": [
+          "numeral:nineteen",
+          "nineteenth"
+        ],
+        "from": "ordinal-compound",
+        "to": "ordinal-start"
+      },
+      {
+        "value": [
+          "numeral:twenty",
+          "twentieth"
+        ],
+        "from": "ordinal-compound",
+        "to": "ordinal-start"
+      },
+      {
+        "value": [
+          "numeral:thirty",
+          "thirtieth"
+        ],
+        "from": "ordinal-compound",
+        "to": "ordinal-start"
+      },
+      {
+        "value": [
+          "numeral:forty",
+          "fortieth"
+        ],
+        "from": "ordinal-compound",
+        "to": "ordinal-start"
+      },
+      {
+        "value": [
+          "numeral:sixty",
+          "sixtieth"
+        ],
+        "from": "ordinal-compound",
+        "to": "ordinal-start"
+      },
+      {
+        "value": [
+          "numeral:hundred",
+          "hundredth"
+        ],
+        "from": "ordinal-compound",
+        "to": "ordinal-start"
+      }
+    ],
+    "contractions": [
+      {
+        "value": [
+          "didn't",
+          "did not"
+        ],
+        "from": "past-questions",
+        "to": "past-regular"
+      }
+    ],
+    "senses": [
+      {
+        "value": [
+          "noun:help",
+          "помощь как неисчисляемое существительное; знакомое help ранее глагол"
+        ],
+        "from": "infinitive-other",
+        "to": "infinitive-own"
+      },
+      {
+        "value": [
+          "verb:answer",
+          "отвечать на вопрос; знакомое answer ранее существительное"
+        ],
+        "from": "infinitive-other",
+        "to": "infinitive-own"
+      },
+      {
+        "value": [
+          "quantifier:more",
+          "больше по количеству; знакомый adverb more становится количественным словом"
+        ],
+        "from": "comparison-irregular",
+        "to": "comparatives"
+      },
+      {
+        "value": [
+          "quantifier:most",
+          "больше всего по количеству; знакомый adverb most становится количественным словом"
+        ],
+        "from": "comparison-irregular",
+        "to": "superlatives"
+      }
+    ],
+    "expressions": []
+  },
+  "sourceHashes": {
+    "reviews/before-cohesion-2026-11-06.json": "3552f231caf7e9eda34ab127112448b317ec14f9e6e99818e2ace6ce79c982e0",
+    "plan.json": "178432d297bca8382b953b9ae45cd5af05279ba941aefdd9a5dd3a63293e2762"
+  }
+}

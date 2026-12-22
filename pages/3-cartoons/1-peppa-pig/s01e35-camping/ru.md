@@ -1,7 +1,8 @@
 ---
+type: richVideo
 title: "Поход"
 description: "Папа Свин слишком большой, чтобы поместиться в палатке, поэтому он ложится спать снаружи. Но ненадолго.\n"
-mediaLink: "https://archive.org/download/peppa-pig-all-episodes/s01e35-camping.mp4"
+mediaLink: "https://firebasestorage.googleapis.com/v0/b/svinkap-b2b17.firebasestorage.app/o/peppa-pig%2Fs01e35-camping.mp4?alt=media"
 ---
 
 Я — Свинка Пеппа.

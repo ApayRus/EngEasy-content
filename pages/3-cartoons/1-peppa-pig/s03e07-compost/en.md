@@ -2,6 +2,6 @@
 title: "3.7. Compost"
 description: ""
 type: "richVideo"
-mediaLink: "https://archive.org/download/peppa-pig-all-episodes/s03e07-compost.mp4"
-peaksLink: "https://archive.org/download/peppa-pig-all-episodes/s03e07-compost.json"
+mediaLink: "https://firebasestorage.googleapis.com/v0/b/svinkap-b2b17.firebasestorage.app/o/peppa-pig%2Fs03e07-compost.mp4?alt=media"
+peaksLink: "https://firebasestorage.googleapis.com/v0/b/svinkap-b2b17.firebasestorage.app/o/peppa-pig%2Fs03e07-compost.json?alt=media"
 ---

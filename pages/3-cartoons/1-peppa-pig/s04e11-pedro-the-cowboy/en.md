@@ -2,8 +2,8 @@
 type: richVideo
 title: 4.11. Pedro the Cowboy
 mediaLink: >-
-  https://archive.org/download/peppa-pig-all-episodes/s04e11-pedro-the-cowboy.mp4
+  https://firebasestorage.googleapis.com/v0/b/svinkap-b2b17.firebasestorage.app/o/peppa-pig%2Fs04e11-pedro-the-cowboy.mp4?alt=media
 peaksLink: >-
-  https://archive.org/download/peppa-pig-all-episodes/s04e11-pedro-the-cowboy.json
+  https://firebasestorage.googleapis.com/v0/b/svinkap-b2b17.firebasestorage.app/o/peppa-pig%2Fs04e11-pedro-the-cowboy.json?alt=media
 ---
 

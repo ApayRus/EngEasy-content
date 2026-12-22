@@ -1,7 +1,7 @@
 ---
-type: richVideo
-title: 4.6. Mr. Fox's Shop
-mediaLink: 'https://archive.org/download/peppa-pig-all-episodes/s04e06-mr-foxs-shop.mp4'
-peaksLink: 'https://archive.org/download/peppa-pig-all-episodes/s04e06-mr-foxs-shop.json'
+title: "4.6. Mr. Fox's Shop"
+description: ""
+type: "richVideo"
+mediaLink: "https://firebasestorage.googleapis.com/v0/b/svinkap-b2b17.firebasestorage.app/o/peppa-pig%2Fs04e06-mr-foxs-shop.mp4?alt=media"
+peaksLink: "https://firebasestorage.googleapis.com/v0/b/svinkap-b2b17.firebasestorage.app/o/peppa-pig%2Fs04e06-mr-foxs-shop.json?alt=media"
 ---
-

@@ -2,5 +2,5 @@
 title: "Природная тропа"
 description: ""
 type: "richVideo"
-mediaLink: "https://archive.org/download/peppa-pig-all-episodes/s02e40-nature-trail.mp4"
+mediaLink: "https://firebasestorage.googleapis.com/v0/b/svinkap-b2b17.firebasestorage.app/o/peppa-pig%2Fs02e40-nature-trail.mp4?alt=media"
 ---

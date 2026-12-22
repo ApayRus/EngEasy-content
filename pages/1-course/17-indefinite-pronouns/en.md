@@ -54,10 +54,21 @@ no one
 
 ## Families {new}
 
-someone, somebody, something, somewhere
-anyone, anybody, anything, anywhere
-everyone, everybody, everything, everywhere
-no one, nobody, nothing, nowhere
+someone
+somebody
+something
+somewhere
+anyone
+anybody
+anything
+anywhere
+everyone
+everybody
+everything
+everywhere
+nobody
+nothing
+nowhere
 
 ## Someone / anyone / nobody
 

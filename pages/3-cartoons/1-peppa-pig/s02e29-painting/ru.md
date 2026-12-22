@@ -2,5 +2,5 @@
 title: "Рисование"
 description: ""
 type: "richVideo"
-mediaLink: "https://archive.org/download/peppa-pig-all-episodes/s02e29-painting.mp4"
+mediaLink: "https://firebasestorage.googleapis.com/v0/b/svinkap-b2b17.firebasestorage.app/o/peppa-pig%2Fs02e29-painting.mp4?alt=media"
 ---

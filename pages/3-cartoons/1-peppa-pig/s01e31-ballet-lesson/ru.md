@@ -2,6 +2,6 @@
 type: richVideo
 title: Урок балета
 description: Пеппа идет на ее первый урок по балету
-mediaLink: 'https://archive.org/download/peppa-pig-all-episodes/s01e31-ballet-lesson.mp4'
+mediaLink: 'https://firebasestorage.googleapis.com/v0/b/svinkap-b2b17.firebasestorage.app/o/peppa-pig%2Fs01e31-ballet-lesson.mp4?alt=media'
 ---
 

@@ -1,7 +1,8 @@
 ---
+type: richVideo
 title: "Музей"
 description: "Семья идет в музей."
-mediaLink: "https://archive.org/download/peppa-pig-all-episodes/s01e39-the-museum.mp4"
+mediaLink: "https://firebasestorage.googleapis.com/v0/b/svinkap-b2b17.firebasestorage.app/o/peppa-pig%2Fs01e39-the-museum.mp4?alt=media"
 ---
 
 Я — Свинка Пеппа.

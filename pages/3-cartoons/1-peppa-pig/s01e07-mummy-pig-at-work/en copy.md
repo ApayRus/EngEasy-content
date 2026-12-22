@@ -2,7 +2,7 @@
 type: richVideo
 title: "Mummy Pig at Work (s01e07)"
 description: "Peppa breaks Mummy Pig's computer while she is working."
-mediaLink: "https://archive.org/download/peppa-pig-all-episodes/s01e07-mummy-pig-at-work.mp4"
+mediaLink: "https://firebasestorage.googleapis.com/v0/b/svinkap-b2b17.firebasestorage.app/o/peppa-pig%2Fs01e07-mummy-pig-at-work.mp4?alt=media"
 ---
 
 I'm Peppa Pig.

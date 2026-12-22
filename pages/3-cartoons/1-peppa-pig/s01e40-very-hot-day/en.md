@@ -1,8 +1,9 @@
 ---
+type: richVideo
 title: "1.40. Very Hot Day"
 description: "The family find ways to stay cool on a hot day after the muddy puddles dry up."
-mediaLink: "https://archive.org/download/peppa-pig-all-episodes/s01e40-very-hot-day.mp4"
-peaksLink: "https://archive.org/download/peppa-pig-all-episodes/s01e40-very-hot-day.json"
+mediaLink: "https://firebasestorage.googleapis.com/v0/b/svinkap-b2b17.firebasestorage.app/o/peppa-pig%2Fs01e40-very-hot-day.mp4?alt=media"
+peaksLink: "https://firebasestorage.googleapis.com/v0/b/svinkap-b2b17.firebasestorage.app/o/peppa-pig%2Fs01e40-very-hot-day.json?alt=media"
 ---
 
 I'm Peppa Pig.

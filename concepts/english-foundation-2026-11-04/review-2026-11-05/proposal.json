@@ -1,0 +1,2504 @@
+{
+  "status": "SUPERSEDED_NOT_APPLIED",
+  "date": "2026-11-05",
+  "oldLessonCount": 56,
+  "proposedLessonCount": 63,
+  "scope": "Editor and author read all 56 EN bodies; structural checks cover 4 layers. This is not a fresh full linguistic review of all RU/IPA lines.",
+  "countMeaning": "Target items actually presented/used; not a psychometric score. Regular inflections, contractions, new senses and algorithms require separate assessment.",
+  "sourceHashes": {
+    "content/concepts/english-foundation-2026-11-04/plan.json": "a98c2932c04c7e97df86ea13223c4e334a358939cbaaea1dbb7908b8b6544ff7",
+    "content/pages/1-course/1-be/en.md": "63d261c63196b327ba62cd5bba959cca86c20ec2b0dde6e928419fd8fc3d7b2e",
+    "content/pages/1-course/1-be/ru.md": "3c30c69e2017a295f1244791627fc79b072b26bd82e5fddb99699c294a7aed1f",
+    "content/pages/1-course/1-be/en-transl.md": "5ddc93d2e7df8e5e24a1011819d80453d8d1207f2a4479b5db5bc8464855177b",
+    "content/pages/1-course/1-be/ru-transl.md": "cabf0647ab4b37e8225646a1f79aacb70aec5bc52344b4fca67f3668ddd4f783",
+    "content/pages/1-course/2-be-questions/en.md": "3752926baa6dc1807ce3cc6fce4815ecd63a8becaa955cfa8cacba7ef4da5eaa",
+    "content/pages/1-course/2-be-questions/ru.md": "0dde7181caa5a51a61a0d9134a48cfa765c94165cbed74f6dda41f68252e1e3e",
+    "content/pages/1-course/2-be-questions/en-transl.md": "95be818a7283ced3dde9e8d1874a5fde72758613bbf95ee6592c95e20d193b90",
+    "content/pages/1-course/2-be-questions/ru-transl.md": "70dfa5660847418c7c952566e59b3bc7d7db0954bc7d35ab3432a3e0f0e10bd9",
+    "content/pages/1-course/3-be-contractions/en.md": "794ba548f9cba11499fa86a87d5d93499708e15995c4e1812066764f9a4c84f1",
+    "content/pages/1-course/3-be-contractions/ru.md": "2b62012ea37fbcb4809479b9bc63c30dfaca8dd660eadfae0391f985972e28a7",
+    "content/pages/1-course/3-be-contractions/en-transl.md": "6a02da1f0c6ba92ae3c71611b8535fedeb1dfdcfe79d75357558115401830b66",
+    "content/pages/1-course/3-be-contractions/ru-transl.md": "ec12cf1524bd9f7e1366054a43a39e0f5af8ef679c1a44750773014eb042f26b",
+    "content/pages/1-course/4-articles/en.md": "9bcdc0f0781d16c2789d9d5186372a0579c4eb02913ff2a879307b501966b4ea",
+    "content/pages/1-course/4-articles/ru.md": "faa6e497c2898cd91540accef13e301241df0ddd4cfe4b7dd239f01e06e0be3e",
+    "content/pages/1-course/4-articles/en-transl.md": "711de5bac2f292910746382924e3f8d0665b2db0fb7c1ac6635692aa6720d077",
+    "content/pages/1-course/4-articles/ru-transl.md": "b5a0908306f31532c2da13e5ef03a231f2297dc7dba948e74547218b3ede1c56",
+    "content/pages/1-course/5-plural-regular/en.md": "76d43f96cf95c9a558069a08ffe71e9b58c8e8df2c7ce2ab212af57f207d907b",
+    "content/pages/1-course/5-plural-regular/ru.md": "6274e097047c4ff800a0f35d434476c822eb3e548254ebf8585159f721863dd1",
+    "content/pages/1-course/5-plural-regular/en-transl.md": "9931f6eedc70cc0d6ebac03e00baf25dea7702f201015ea1f2145c99e04a5a29",
+    "content/pages/1-course/5-plural-regular/ru-transl.md": "47ad6c531e1f2604863401ab8b0b29f6f1371cd946a62f58712ffb2b4b1ba356",
+    "content/pages/1-course/6-plural-irregular/en.md": "aa77de0ad95839961556f9747d6c13b38b5a7d4ae9ff822b8fc5bc55cb291346",
+    "content/pages/1-course/6-plural-irregular/ru.md": "9dff991b17348a73b28df64bfbdac7a1dcbbc180f9592870969f75eb9bf19f14",
+    "content/pages/1-course/6-plural-irregular/en-transl.md": "9437cf4a00cc2e25687b55394cefb06b9acf0e88efbf790e1646b7ef203ed291",
+    "content/pages/1-course/6-plural-irregular/ru-transl.md": "3183d3a8530d9e494150830fe6e90fe820015bddf4c6954d85b6a3e27cd61e25",
+    "content/pages/1-course/7-demonstratives/en.md": "099ecf741ea406f051b7c7898482a2aa8e03aab3e804efba9ce38216bfe6aa36",
+    "content/pages/1-course/7-demonstratives/ru.md": "7ef7d3f46ab928edcad633e7c39bae1bcec0579b2ac35f0f1517c196df6ca45d",
+    "content/pages/1-course/7-demonstratives/en-transl.md": "dcc54ada8e63cd49ed1b0bd1a4dc7a95fc337a4b61900c9f892ea820c3969da1",
+    "content/pages/1-course/7-demonstratives/ru-transl.md": "34c98b93547f293caf25149a553234ae0c138ce1b7e409bb5db6370a0c89141c",
+    "content/pages/1-course/8-possessives/en.md": "cb14cad9446d196f51035f1776a79ba3051337233afbd0745a76cbd4ce6643c0",
+    "content/pages/1-course/8-possessives/ru.md": "3c98ac4a45854f52bfeac8d98bdb7418b4e9f09e8c42110d15c4c147342a9fdb",
+    "content/pages/1-course/8-possessives/en-transl.md": "118d5608e2fbb9b6beb1c885c8af36d1804502d72ccb0787ca8b0d04d5a4d4f4",
+    "content/pages/1-course/8-possessives/ru-transl.md": "5da0b61d9dace6d300f50c13c00836b93feeed99ed76e9047d7d04e16c479095",
+    "content/pages/1-course/9-numbers/en.md": "d3ce3c886f68313a18afb8afd6a9dc535b64ced18bed8b9fbf6293eb6198bd10",
+    "content/pages/1-course/9-numbers/ru.md": "3b3e87049385ebc5a036897ad70691189188c71a4d04a9d35ba95383ede515e0",
+    "content/pages/1-course/9-numbers/en-transl.md": "2288a1b55ca72c56036eb2cef2af21519ceadd88b5364a04c5fe1ece026139c7",
+    "content/pages/1-course/9-numbers/ru-transl.md": "6bca68a86051c1ff479796157637664436a6978043b45f5f9e41a956a36cfe13",
+    "content/pages/1-course/10-connections/en.md": "5c4360ac62d197f69b6204fc6462a5a4c5696454400e1c5c24dfa7deb13ddd13",
+    "content/pages/1-course/10-connections/ru.md": "c1b1f75eaaa57f47c12558e2484d91cda5d8e4ec9a5645d885f44c92b50442cc",
+    "content/pages/1-course/10-connections/en-transl.md": "22cb8d06954947e6e49ce9c5197ad16f31fd9614b630ef1e0f37faafdcedd82e",
+    "content/pages/1-course/10-connections/ru-transl.md": "1d99d7f6704e016c07f3dfd767ef214680cda6b0f841861bc4007e48b84cc47e",
+    "content/pages/1-course/11-place/en.md": "86b7fbc3edc2c517f54d75b62984309de8fe1ddb482c3bf55e8557296da763c6",
+    "content/pages/1-course/11-place/ru.md": "5b5b4b80846766c8fd4d51e102ad60a01ee662c5fcfb9c1249d751d27899e779",
+    "content/pages/1-course/11-place/en-transl.md": "e8a17708b73dd746b8d1bedf49c5bafaf57dfb0f123e6634f9601635ad7adb3f",
+    "content/pages/1-course/11-place/ru-transl.md": "4fb6c508d944fa1eebe7b9a02df3a884fe5c0656c1a8455c69685b120bb784ed",
+    "content/pages/1-course/12-present/en.md": "0655056ea0abf579b7d87fb55da2bee4228cf3e1cfbc1c13171852e452a634b4",
+    "content/pages/1-course/12-present/ru.md": "3ec35a9119228c393f2bd03c7b2a59e94591e302a046f801691f39c90226fe7c",
+    "content/pages/1-course/12-present/en-transl.md": "439866763ca0242c52e84b83b4cf05f158be869745a149f066d7ad756aa778d1",
+    "content/pages/1-course/12-present/ru-transl.md": "48b98c4e332a591b09a55421c85da6985d19a5ef552ff2cba8b0f19e24be217c",
+    "content/pages/1-course/13-present-do/en.md": "726023c64eed47f1f599bf03bb76dc8f60228015f1ea57b8485f4753a762de0a",
+    "content/pages/1-course/13-present-do/ru.md": "1948d63ecbf1df628041bac6c90af08f82486740508409fa92e747f4a92de25a",
+    "content/pages/1-course/13-present-do/en-transl.md": "1657fb9912778284e6c8c9b2c45f20065f2c33e0f018231f1986c3b50410da10",
+    "content/pages/1-course/13-present-do/ru-transl.md": "1414ae987ce9a07ca5fded489e91f924441aabd8dfbd63a094ab961b7dee42ad",
+    "content/pages/1-course/14-continuous/en.md": "c40b61dd7b06a58e252803c2184c5ca8ea7cd0037570da9625e06d5f9435c025",
+    "content/pages/1-course/14-continuous/ru.md": "75df1aa8af81bc543a60658e3b90daa69fe6960279a31bbe76d04f7f2a308157",
+    "content/pages/1-course/14-continuous/en-transl.md": "1b0dd63eb4d5f50373bc511cb2a0dc679b65d2e12dbe87fd2931e6d5606ee900",
+    "content/pages/1-course/14-continuous/ru-transl.md": "7893fdc2b22c99d2681ff2a72fb5f25afca95f2abfcf2e5b0e644657048b033b",
+    "content/pages/1-course/15-wh/en.md": "6f6f427200f5de88261d305603fd9d5a8d45697a6034c797e0e617c18a659b06",
+    "content/pages/1-course/15-wh/ru.md": "69c4d1a0ffaa9b763cd843168dc5f89647f13fc12442ddc199bf03f961a0d9ca",
+    "content/pages/1-course/15-wh/en-transl.md": "21ee770773f726129f6fe0d548fe2335d0fef6b0e8db6e8c1a2b24bf4ee51705",
+    "content/pages/1-course/15-wh/ru-transl.md": "ddf069df9f10b02200dfbca9e05d1bc5730eb74ba547ce89863f98db4cefd6d5",
+    "content/pages/1-course/16-there/en.md": "3db169792d38a8ce45223fce661416401442bbc3c5d81fd341c4750a786fc99b",
+    "content/pages/1-course/16-there/ru.md": "d776a3d3c33df071b4702da29f0d1299ddc7d57d9a4d7657b4ea5a7acdb21b45",
+    "content/pages/1-course/16-there/en-transl.md": "a5da6f0775e6bbb60894a8626ed37d0631c7924d5340c9cd3c6044fcbf877688",
+    "content/pages/1-course/16-there/ru-transl.md": "1e739433ed8bbcca400c52d326b9aa83f0b4e0f4287e4bc551b0a23ef49c0c29",
+    "content/pages/1-course/17-indefinite-pronouns/en.md": "f742217122e071a86f166faf572179c40fb35b583cc5d48a0df8ec6d221c9c29",
+    "content/pages/1-course/17-indefinite-pronouns/ru.md": "6cd66e6dbbde71d19fc1389ec7b6247fbc9c5ac0b787bc181696f8c6086c248e",
+    "content/pages/1-course/17-indefinite-pronouns/en-transl.md": "524cc9650580125b51e5e3f1a2d42e38bbebc381ca59c2cca3e5a8831deeb03e",
+    "content/pages/1-course/17-indefinite-pronouns/ru-transl.md": "577f45d876a0409122c09b71ab7cd873968e24c5eb7a815f976302a11c3d1c00",
+    "content/pages/1-course/18-object-pronouns/en.md": "603381edd171dcf48132cccd27f0a4b828bdaaeb8d37b8feb7b50055d98fddeb",
+    "content/pages/1-course/18-object-pronouns/ru.md": "46f3d2c4cb2c1509516b5cf186f523bcb217397fc9ae9f92eda7b343aefefcf2",
+    "content/pages/1-course/18-object-pronouns/en-transl.md": "8211848dd89dd6334284e6db09849a2b9bb4c274eefb9c7e8bcfcec1c5b837bd",
+    "content/pages/1-course/18-object-pronouns/ru-transl.md": "300bd3084b9299b97d076c5844b671360abf92ece9de51021bdc8d72d761a458",
+    "content/pages/1-course/19-have/en.md": "de6de6e9928f3fcdb0da0ea6d1817abb3e7c405416279f3bdfdb16ddeadb13b4",
+    "content/pages/1-course/19-have/ru.md": "2d094264201249d6ffe01eee12a5394e35bec4330cb01b80ab52d891d7124988",
+    "content/pages/1-course/19-have/en-transl.md": "97bf76c05d7367ec607afface72048061ea51600fe09d12a5a7def497f0ebf3d",
+    "content/pages/1-course/19-have/ru-transl.md": "3741f30b4f25a36e7d33d7bda0a4dfbcff56106d1ff0a6f89798ccebaaebb62f",
+    "content/pages/1-course/20-have-got/en.md": "3aec80ee6828ac24e3910b81f202d1bc2280c16057b2ffcbf4ba7b727e06d6e2",
+    "content/pages/1-course/20-have-got/ru.md": "5499cfb690172b6ae2faca97cf8be93fb3f2c25c4c23aaf6883d6f5e413b31be",
+    "content/pages/1-course/20-have-got/en-transl.md": "d1408d80d85ff279c5516ab2d49737b303d6e2089272471f5a08c9a9ef61aefd",
+    "content/pages/1-course/20-have-got/ru-transl.md": "6a527deab61db3f4f60e69d9cbb39b40a3be3c861d577c0fb043739e070351ba",
+    "content/pages/1-course/21-imperative/en.md": "2006ff4cd1a1e859c9c1bbfd40912cdc566c90a83ebd97382c68efae9bca5fbd",
+    "content/pages/1-course/21-imperative/ru.md": "5cbd6aee845f81875b01b6240bcae852b53ed7141662a759b5b47ec454a61b70",
+    "content/pages/1-course/21-imperative/en-transl.md": "68871d8c02ecebc11536189f88b0cede222e90412d32bdbf268643c47b74d8d4",
+    "content/pages/1-course/21-imperative/ru-transl.md": "83d4270a403abb1958203d7681b877a142d97afbd6f291666ab41023653108f0",
+    "content/pages/1-course/22-infinitive/en.md": "072e2d422dcf3ecde71bd1be2e5f4cef887ec8c59f3d44b9433c2863e182ce8d",
+    "content/pages/1-course/22-infinitive/ru.md": "1bdb20acc2e968281bfc585c04a41e95d92eabb4ca14bd99c4c8021918243ce5",
+    "content/pages/1-course/22-infinitive/en-transl.md": "1d288a4f985959da0736ec5856f1ed4199e50dcf17c390a1a4cdac92fa52f890",
+    "content/pages/1-course/22-infinitive/ru-transl.md": "be233440e839eecc615a293361d271d2190ef7739605f9274f6ef623ffeab6e9",
+    "content/pages/1-course/23-ing-activity/en.md": "e17525c8802b0d6ad8e5395876e73c4059674055b7f60821db4c21c83cf66c2a",
+    "content/pages/1-course/23-ing-activity/ru.md": "35614f705d85cdd0584fa93724097b04e82f039200434e719fc09eb34e9fcfea",
+    "content/pages/1-course/23-ing-activity/en-transl.md": "426dd470593a42d515d61133b10a559d91fab6c7849a985c99dfeed4d047e58c",
+    "content/pages/1-course/23-ing-activity/ru-transl.md": "5e670a02af02d7e1838e4ac57f2ab2ce3aa0bf1148d1d8e10374e3f599d62bf4",
+    "content/pages/1-course/24-can/en.md": "ac7ff5d9b302b1d4a97c60d0acbaaaddfb55d4cba5337c5b12b4aafca774bec6",
+    "content/pages/1-course/24-can/ru.md": "2a1a169fd956df1a0de9735e97a7ea99c264c5fa856d8207fc2d1bd25663204d",
+    "content/pages/1-course/24-can/en-transl.md": "55cd9c3baa643999de175da0333d53b993395f371b82a7c3d00ddbe4dfde242d",
+    "content/pages/1-course/24-can/ru-transl.md": "872d460219d092e7c4b19343d792e325542fa76a13572e4783636bd1474e5064",
+    "content/pages/1-course/25-will/en.md": "d192f597d029178ce5538c3e5bf2b903a0e7ec31d3fb0f7bc4d5338acfff5350",
+    "content/pages/1-course/25-will/ru.md": "c7b595df656436cedaff8c3b1ff2e62183993803dcd0caa76a3c21636b961766",
+    "content/pages/1-course/25-will/en-transl.md": "95bdf96e556de8241186d6540b258b69282781805c8095d9a8545088958ba7aa",
+    "content/pages/1-course/25-will/ru-transl.md": "3c205bf8f7c495b5ea2aeae036c9591d77d521a3f98d1c241570dccca987e5a7",
+    "content/pages/1-course/26-modal-family/en.md": "357739d7a51cb215d7d552a86bc2f424c20bf9c24e4b7ab3d0e8d371cbb9ce3e",
+    "content/pages/1-course/26-modal-family/ru.md": "bdff9290caa9ebad9cb3b9f94969714c33fa68fc50f031c521d06c3075b37a49",
+    "content/pages/1-course/26-modal-family/en-transl.md": "97ea0d785b2bb462c32e9444721030d620985e61f78589da25622953f260607c",
+    "content/pages/1-course/26-modal-family/ru-transl.md": "5b37527a8a66b98e4648f73916690e0acea8cda85cf2cd1892ce14cb953a8d91",
+    "content/pages/1-course/27-have-to/en.md": "45ebdc98f5e5ed453d0c3e7f449a0466dd3253024cd73897d6447833e1b84592",
+    "content/pages/1-course/27-have-to/ru.md": "92a12b696f31aea2e293a1754a063de5501c232357492b7df7bbf82c625c81c4",
+    "content/pages/1-course/27-have-to/en-transl.md": "4ec0cdeaffdf3a89f0f12d666088aec63ff51e647d08e51e3c5dc4e6bf8f35fa",
+    "content/pages/1-course/27-have-to/ru-transl.md": "dfaaa55d7baf4f24bba4a4219f33e641e237f0024943a3401a5edd61806327dd",
+    "content/pages/1-course/28-past-regular/en.md": "b34fd8d19b09383f22ce4b8be9fb8bdbe36aecdfec3b400b6dcf0d4652570260",
+    "content/pages/1-course/28-past-regular/ru.md": "3050c258cde6a64ac0518c2b5e855d56dfa28e581924a51d68e7f9c55351fb82",
+    "content/pages/1-course/28-past-regular/en-transl.md": "68dfe0d01a34b53bdd41fdb57755bd918f5e51a2399a5350c7542d99770f83a3",
+    "content/pages/1-course/28-past-regular/ru-transl.md": "4d375f441258d0201fc937e9570d2696de1bb1d3095b28655d30f14fb37b8c12",
+    "content/pages/1-course/29-past-irregular/en.md": "3280bc3d570a2145d6140df0fa3432f26b4a6fdf5d5b8fc14f39c9c06da2afba",
+    "content/pages/1-course/29-past-irregular/ru.md": "90e7f05eaa1b72571a94c89ce81de0880007e9040c1567cafee2ec0790483352",
+    "content/pages/1-course/29-past-irregular/en-transl.md": "0adc079c6fa81acb015e94d02feb9cf33ad088710a49403237ea0a9824b2eb3d",
+    "content/pages/1-course/29-past-irregular/ru-transl.md": "0529011ae81d840d5635dc9e8f76c2800d27debb6cb1110c1f4fcd3221fb74f4",
+    "content/pages/1-course/30-past-do/en.md": "c7f3e76baf75801d9eda9df962844db11c12e2b12842f164be4fe1402bc83355",
+    "content/pages/1-course/30-past-do/ru.md": "9402988a30e11d4a579262b849df5760db4cb9551ffe136befc697ba2e365b06",
+    "content/pages/1-course/30-past-do/en-transl.md": "2d7f3c65d9bbac4f840cdc4bb4b8b560c270493d52845e84fd8e662530cfd9be",
+    "content/pages/1-course/30-past-do/ru-transl.md": "2e78ed3f654740a56e4203e40019c81a2d44aecd79552fb284ae099d5ad2e9da",
+    "content/pages/1-course/31-past-continuous/en.md": "169eb0c30cdab70d9cf460af1a9da189f86e86d52ce4ec13f7561add42aef6d9",
+    "content/pages/1-course/31-past-continuous/ru.md": "e3f58cd4febb6fc4561c8cadbefebb69806a3fd34e1f277d6035457149feae00",
+    "content/pages/1-course/31-past-continuous/en-transl.md": "12a5ec855a7793aec1951d7a382afb3a80d7a8c32644134ee4feae16a2e0021b",
+    "content/pages/1-course/31-past-continuous/ru-transl.md": "e9ec9a3de4d45859d495773846e4145c06f7d691e8c2b958496164c2a97067b5",
+    "content/pages/1-course/32-going-to/en.md": "15b6d924dde49e60db8ca40bb5a63cf3e1008f8833db932cd06ea09f7d850fa1",
+    "content/pages/1-course/32-going-to/ru.md": "399925f8e2fd18a11ac8663cc343496fbda77f5d0cb99b1144fd2346204112a7",
+    "content/pages/1-course/32-going-to/en-transl.md": "176800ebfa1c9d1edd1165c2868e6ce9a06ee09e16939386c9cb257ae441b38d",
+    "content/pages/1-course/32-going-to/ru-transl.md": "3ac0a0caa50c3750df52585901dfb5eb3b7cb4b22f37bdb9c9c1a39963c08c47",
+    "content/pages/1-course/33-if-time/en.md": "502da8439efd106e844055c4fb05f9dc1ce5747dafec65a4c0dfb4cd150f31be",
+    "content/pages/1-course/33-if-time/ru.md": "3faddea96cf0338f8fbda9e157eef998cd18e2b861179f46192ff1a2293a937e",
+    "content/pages/1-course/33-if-time/en-transl.md": "403de6c108e4d2a3c489dac5bd85bfe4ffc6b2a8493da41e429792efb600bbbe",
+    "content/pages/1-course/33-if-time/ru-transl.md": "7921914da9bb1419ffb33805f965bf56a5abc72dadbcec2a1d67d76c21655f05",
+    "content/pages/1-course/34-teens/en.md": "89be2f40e130d825200f5a1d5191c8e964ee27e165566cec0d8bdac57338b5c5",
+    "content/pages/1-course/34-teens/ru.md": "34de400bc80cb99442ace2d0dce8d5c43350dd5ae1ff55a2e646113ea8680cf8",
+    "content/pages/1-course/34-teens/en-transl.md": "d60c58a42562d7c86adc1d3dfac52cd5314c59e9a98e94f07b011c3f14a5c244",
+    "content/pages/1-course/34-teens/ru-transl.md": "bec83ff9a42d78c9a9d8857817b8ad66cf60496af8cdf4490755511e34cf2d1c",
+    "content/pages/1-course/35-large-numbers/en.md": "e95633666f19a9643e6b0294f5bc1b43d8a5e5c89d4dd48382cb28827c0d5356",
+    "content/pages/1-course/35-large-numbers/ru.md": "c6e3f681afd39297dfdef4409b1da07b9f2561407b947049b2d5455de8327f77",
+    "content/pages/1-course/35-large-numbers/en-transl.md": "481d5e7d0ed427d9f78f896074bf18a90505fc6a5a0a3f58aa5e2df7f1d312f0",
+    "content/pages/1-course/35-large-numbers/ru-transl.md": "38b962f1a5e469cd64868ddac01ec043bb6a21d579489b5ecf1c3e8117add19c",
+    "content/pages/1-course/36-comparison/en.md": "22f7a7ee91ef1a85ece1ca9026547964ad38cf00b156ff346af6384c46bbe954",
+    "content/pages/1-course/36-comparison/ru.md": "e4111c1cc9d45592dcb0cd5c7c8f2ac20e9d649d7be5c2e30338bb438158122a",
+    "content/pages/1-course/36-comparison/en-transl.md": "9eda1a6ae3c0828818f0a595e02950f6e758c224e64781df3377f96314dd46b9",
+    "content/pages/1-course/36-comparison/ru-transl.md": "3df9afbe73137de75d43cb6c7a2a1999c9343cd0221a6d24e5bcb476c234b411",
+    "content/pages/1-course/37-comparison-exceptions/en.md": "21a4a4f9ad9cf278c92731b85c83f6ee2f9d28e230b222492e74970ada8fb954",
+    "content/pages/1-course/37-comparison-exceptions/ru.md": "b5b0f153db051bb9e2326433e57fd05fd6b1dd007ec36f7f21eb20dfb828642f",
+    "content/pages/1-course/37-comparison-exceptions/en-transl.md": "817259dbe7f97673c0cbc3faaae9c50c3a20223c27e33f48e0b2a3a791ab847b",
+    "content/pages/1-course/37-comparison-exceptions/ru-transl.md": "fa00d453ab180cccf225bda754164096db768be3f8df18e5ca247bd8837c0e7d",
+    "content/pages/1-course/38-adverbs/en.md": "69afe480490b42069aae04f7c6ad96d12079e5a1f967ba6e1c55cf139431fffd",
+    "content/pages/1-course/38-adverbs/ru.md": "7f579c9f88283ef2d973a4a200fd4faae913870bffca78e68b18984d4fdd1dd6",
+    "content/pages/1-course/38-adverbs/en-transl.md": "82f0d122c39e2d660b7cdf59ee31c83266a6908d61558326f98e9817ab875f1f",
+    "content/pages/1-course/38-adverbs/ru-transl.md": "20c27ee1d608d6b4b1bcfc0a3584d563e7c626cf9e3bbc935718a9a7f21a46dd",
+    "content/pages/1-course/39-noun-compounds/en.md": "5e9e0fdb2b2f527f95104d820fb6ca289223e02ccda74687746eb402630eda03",
+    "content/pages/1-course/39-noun-compounds/ru.md": "58b92e54f27f0cfcfcba7994079a574c7c7b7924671c30d161fe098a82be1642",
+    "content/pages/1-course/39-noun-compounds/en-transl.md": "0682d9a1e69bc8a374fdd6b9b4a9c675c91779c8f18e680483860203399f7db4",
+    "content/pages/1-course/39-noun-compounds/ru-transl.md": "40522284b08813641ebf8be1531ebae83beea7200de4db227ee8cce90f66fc21",
+    "content/pages/1-course/40-possessive-s/en.md": "e3a1c7aeed51fc40f53fd7a0d6154cf8b42cd3ad38285d734565c5efe000d3fb",
+    "content/pages/1-course/40-possessive-s/ru.md": "10b70b5ed4f4ca17d35139d5cf1f4d8897553c4b65eb30eea6250f058e5023f2",
+    "content/pages/1-course/40-possessive-s/en-transl.md": "f8f050ec2cf2ea7ea70c5e2e8728f897eb2b91f22511fd5ba6e60f519ae21bae",
+    "content/pages/1-course/40-possessive-s/ru-transl.md": "37a90f9977ec2a422aefd8f3bd814026a1665f601240a750af7d76443daaa866",
+    "content/pages/1-course/41-passive/en.md": "fe49f27d0e0b74c152ec34c9152883440d2c43e9477850b6593b75a740b55fc7",
+    "content/pages/1-course/41-passive/ru.md": "95dbf695fa0ca17ab05c7538387b754c7d4d76dfad2a8ac204f091bb0a48ef59",
+    "content/pages/1-course/41-passive/en-transl.md": "5637c343dbcf267c3fb33a4ec89721976f5d22711805cd696236763b7a47b272",
+    "content/pages/1-course/41-passive/ru-transl.md": "5e83bcba5f1f87ee480db1496dec92d11b021d3d92d997e94d2b3528f9fca62c",
+    "content/pages/1-course/42-perfect/en.md": "bab25c37ca4d0f208aa8cfa358697d3c9afbc1e90baae5960be14e8ec1314956",
+    "content/pages/1-course/42-perfect/ru.md": "bbbbe6fb38f5e200a2b5d100fd6db9b45dd8a7d8b01446d8c7389bf068479c9d",
+    "content/pages/1-course/42-perfect/en-transl.md": "2713091e8b3f7bc23d39af57ea62debd5059e721b54c3a0735777c15e170f221",
+    "content/pages/1-course/42-perfect/ru-transl.md": "dc41cf8e214aa89c87b7659abecb046a14c4b9984056b1f5652f586ac619c414",
+    "content/pages/1-course/43-duration/en.md": "d7634028c91b6e29e4e0be7a4556d659111c4d60bcc205989e06022da3a4d591",
+    "content/pages/1-course/43-duration/ru.md": "807aec5909a7bd77cadb6b621a1950f344c501ed3c9ab4c8d6a9295156defdf8",
+    "content/pages/1-course/43-duration/en-transl.md": "39520388ae46b5a5166164730ff034e63196cfe6905aee208db009978e1bfea2",
+    "content/pages/1-course/43-duration/ru-transl.md": "cb5fc60b6248debd1831219ace2931bec6d9bf3c779c7d1731f494780917c7f9",
+    "content/pages/1-course/44-quantity/en.md": "84bba8f52eb617e69b88d6d493e1988725b53f9b645d98bc11101f575f299fc6",
+    "content/pages/1-course/44-quantity/ru.md": "91f4e1a248550fcf4de43168f23db9f60b74b470e4db81da9fe1e3bbb10f41bb",
+    "content/pages/1-course/44-quantity/en-transl.md": "d099e72ae0425a91bcedd9302d7d5bc7065fcb9f65a0652acef46adb862bfe23",
+    "content/pages/1-course/44-quantity/ru-transl.md": "c1d7aa4950b301a670901c9a2a028fb14275a8cf395cc2ba91b9098c2aa0cbb8",
+    "content/pages/1-course/45-degree/en.md": "c8737459ca240f6cc12e706e386d9516175c9695fe5ad256e12fbc36bd033957",
+    "content/pages/1-course/45-degree/ru.md": "10306bade5d2a46c738c61e448263f197b7ba4100b9005e86b004cd46e464066",
+    "content/pages/1-course/45-degree/en-transl.md": "b5f476ef8e0d400cebeded1d3000603b239134aa8bd74fdf3d4f4fc41c5c1c3d",
+    "content/pages/1-course/45-degree/ru-transl.md": "02d3a8e5ba47365ee1ff3b426f54b79875c43f6b5e8d7756236509e92827fac1",
+    "content/pages/1-course/46-likeness/en.md": "00949a9dc8ed33b4033c3e773c8fb2a3b24f59e70c512c7a2d13a7bd3402b520",
+    "content/pages/1-course/46-likeness/ru.md": "cac662e1c70ac1bd5e03bc650b39ce22e7f3a9b26d7b3a57bcc0536356780752",
+    "content/pages/1-course/46-likeness/en-transl.md": "3251c885d0141c1553fa825222a35c6e470a3134c7806685202484750ca2a598",
+    "content/pages/1-course/46-likeness/ru-transl.md": "a6fa86d0ab7f7c5a18118b26b308872927bf0bef825d122183a713aea069ccfd",
+    "content/pages/1-course/47-ordinals/en.md": "7c722181d28f7b08804b53430680e35ac3e195e533ca44884b84813664a3bc55",
+    "content/pages/1-course/47-ordinals/ru.md": "01183b174c72f50a6055aaf43ad33b4b634a3feb15858358d2ce31231f6567cd",
+    "content/pages/1-course/47-ordinals/en-transl.md": "d183e86932fe2f024248073c0ddaaa1dc060a789666ab6fd5538f8fc836c0f0e",
+    "content/pages/1-course/47-ordinals/ru-transl.md": "10082f1a55cf2a9d178db64b405b103af4730c96a556eadb7451aa351ac0f910",
+    "content/pages/1-course/48-time-prepositions/en.md": "463c110a3cc61b5948da2ca5b9873ac34126e1970cd82fc893c7f96fbfa5a7fd",
+    "content/pages/1-course/48-time-prepositions/ru.md": "c9c6b16880b9b4397ce0df6b84ce2df5181404714960d718dc0a427ab2f5f237",
+    "content/pages/1-course/48-time-prepositions/en-transl.md": "62fdcef7d82f29ff9f9214c9b7da5eed1ebbd685d3771029657efed1fbcbfe4e",
+    "content/pages/1-course/48-time-prepositions/ru-transl.md": "f3a9b0d7cbc2bbfdc7f74e10388ed600930ccc1be9f664d628eb97022b69a348",
+    "content/pages/1-course/49-embedded/en.md": "865f1550d7e9353b02e4b8440983b4691c2ef1737e097dc2844767d74f4d1baa",
+    "content/pages/1-course/49-embedded/ru.md": "626ad87a0ea55c003153ea2dbbeab63d488e5f8f0e18bb9ff56530cc74fba572",
+    "content/pages/1-course/49-embedded/en-transl.md": "4539bb495ce15191356b14f4062f41616417a42d1e031409c6e1841eaa919a76",
+    "content/pages/1-course/49-embedded/ru-transl.md": "96b90f8a104973393a46495df759fb37d86e02f3b0bc1c752475e93da66aede3",
+    "content/pages/1-course/50-relative/en.md": "236b6cf465c083b556252f53f5fcafed7083494689dd7a4348f77c3716115c59",
+    "content/pages/1-course/50-relative/ru.md": "0556086eba66db708ee8db5915300d05498934801ba204df1f165f97045a5912",
+    "content/pages/1-course/50-relative/en-transl.md": "32072653da7edaf6e9a4dc467b06090b24d3cd135193eab34de0c5a098d261f5",
+    "content/pages/1-course/50-relative/ru-transl.md": "82169aa3360dc9bfdc4a132b61e36b2f3ac540fb69f1f88d0fabb2114ea4c421",
+    "content/pages/1-course/51-independent-possessives/en.md": "887d42f388d60ad122f971feade9ac9f5a145295ebe964083d310672964c64e3",
+    "content/pages/1-course/51-independent-possessives/ru.md": "71de5072d7417693e0a2b59a73f4df5fbda85150a7375665bb82b8b3024f5bc6",
+    "content/pages/1-course/51-independent-possessives/en-transl.md": "fe1cc67e04565725597dea5aac7d879723ebec2c182ab67d8316581d15fd9eec",
+    "content/pages/1-course/51-independent-possessives/ru-transl.md": "4b8c43a16c45b029771ea7909993de09a5ec83a3d32d06899a402b0d3b5531ca",
+    "content/pages/1-course/52-one-substitute/en.md": "91e0f02d9e77be68dd590859ea03072e757ec13890d4d890b18d2cc5d12f8454",
+    "content/pages/1-course/52-one-substitute/ru.md": "3b40c8d8d0360b5df94184918e840313c76b095268a0559733c813eacbd8c6cc",
+    "content/pages/1-course/52-one-substitute/en-transl.md": "3e66bbb3e3b65190c065ad4ed088778fca6ea1689f1ad78bac10922aae004316",
+    "content/pages/1-course/52-one-substitute/ru-transl.md": "73e3df9124287386027d026d384c1c4beab02d2a63ae0be535d31c41935bad9a",
+    "content/pages/1-course/53-reflexives/en.md": "848368622a65862ce6578f09279f82488e034b759f587033bc54cb7b027c663e",
+    "content/pages/1-course/53-reflexives/ru.md": "a25937278c5bedf804e80f27ad0ccb1d642ff249bff689581c1a5ba9ddecd1fe",
+    "content/pages/1-course/53-reflexives/en-transl.md": "3010564fcc1a28aa793976b35331f8fcfc8956e76eed035d459e96612c5e12e0",
+    "content/pages/1-course/53-reflexives/ru-transl.md": "3557d599d4c2746124d64b23c976cb8881f1737be9ed603b6b51a16e536fb6d0",
+    "content/pages/1-course/54-negative-questions/en.md": "42f1bdd162fa3d7fc3f732635c758fa23eeb0ceb9f0bec2282db52ce53acce68",
+    "content/pages/1-course/54-negative-questions/ru.md": "699fbb171ac84861041536a1ccbcb20eb267f22406d774b680e548e186384d51",
+    "content/pages/1-course/54-negative-questions/en-transl.md": "462ec9263d56f2eb65419aa5060feb90cc224c2bb368cf7d1ff8408c323e3a02",
+    "content/pages/1-course/54-negative-questions/ru-transl.md": "4d210c8ea71271cb14a9a96469964336dd605abc4a46f60ef73e5907f5823db1",
+    "content/pages/1-course/55-tags/en.md": "f9be92b460a594f68f70747d41b5fd2ff4b56e67020bfb557a6a13c2dda5496a",
+    "content/pages/1-course/55-tags/ru.md": "003755255f0f6758e52b8ab12bae517cabd2af5d8f70468b703e68ddf89f989d",
+    "content/pages/1-course/55-tags/en-transl.md": "e792f895685fb4ad018014318630c561321a4536f7fccbad66f668038d78d9e0",
+    "content/pages/1-course/55-tags/ru-transl.md": "b99345bdf5cedbdeefe406bbca446c8c1cd77d48c417a584b0174a18467a869c",
+    "content/pages/1-course/56-agreement/en.md": "860b8c0c388bd039b0caeaad54ff5aa91fa82ecf59505ab60aae55e025a43605",
+    "content/pages/1-course/56-agreement/ru.md": "44fedd141b4d70e287fd2b63cef9770745f21f2e87aa471645f7fd8252bf547f",
+    "content/pages/1-course/56-agreement/en-transl.md": "2c5e589ff125d69f3bcf2b2ab0db38c7d416904c30c92d33731f6a42bcf1deef",
+    "content/pages/1-course/56-agreement/ru-transl.md": "51219ee97ddbe82249c0bff69c1e9c8d16850aeec0a304bca876153c38c55909",
+    "content/lexemes/adjective/en.md": "0ba28437dbd87c3e5f0e6875eddf76a87b550326d1d25953aeb33de79d06a37d",
+    "content/lexemes/adjective/ru.md": "ed3dc8f1ec1be787d779ffbc0129e44c1720c1489d6c48bfbce9bd1e3e68d1de",
+    "content/lexemes/adjective/en-transl.md": "b5ef324b3cb6303bea59f5daccb2263f36644e4370cc3a27e8f252a5e6945d3e",
+    "content/lexemes/adjective/ru-transl.md": "b56dcd6b7318f5c47894de6d6fa93dfdce42b14e5fa1d6e5b69bdedf73256c82",
+    "content/lexemes/adverb/en.md": "858c1eaf04b8f5aaed6509b78308e35d1f1d39fe5f9f472e25f5e82aa5673a12",
+    "content/lexemes/adverb/ru.md": "a76ce67059f6c716733bfe4480575d6d86423ef46265fcca65927da181689e06",
+    "content/lexemes/adverb/en-transl.md": "3657207d4d84563805f1f40ac6eb4f5f4b0e34720afe28004a1c1778ee801d3b",
+    "content/lexemes/adverb/ru-transl.md": "291c0bf09e3426ce96b945b069007fd6a209189d0c14c90cd44279d8ec7ae2df",
+    "content/lexemes/article/en.md": "f8dd20daea3a08e39c4d438dcff01461690e10d4da6e3a14c1b5d8342c787061",
+    "content/lexemes/article/ru.md": "ff4df21b07aa5539acdb62a8c8cb815caf52c9f09c2628498c702d8a36dc27af",
+    "content/lexemes/article/en-transl.md": "fe7bb022a1218c3353ec7a359775cc06744d0e125037720eb6a991b1c01806df",
+    "content/lexemes/article/ru-transl.md": "d8930e7dd75be46c59b350ac71b8411b5f396ee993f742c3d0feab69daa4e8c3",
+    "content/lexemes/conjunction/en.md": "c61b1024eec891b5521950ff4754c5dcd735913684cf31f3380cca03bd569a40",
+    "content/lexemes/conjunction/ru.md": "102a2a758ab89a1ab0bf941cdcd890ffaf9d00ce1ec9d60ebbfceee91c799053",
+    "content/lexemes/conjunction/en-transl.md": "e142cc6e1cf976a5a803fa7cf913361b18a599b459c0245e6ec13bdb2e5a7b95",
+    "content/lexemes/conjunction/ru-transl.md": "463ef3f501c4425af0bca82d555256cd03e78cdeeb5aaf7666671a258f384a91",
+    "content/lexemes/contraction/en.md": "2cdc310e808c50ba4085dd704415a9c7c79e2ccdc934ef91ef5a626cbbba44d3",
+    "content/lexemes/contraction/ru.md": "9c925f42ace0433379bf373844c9d38101efa10913facba7e8f207858a542a60",
+    "content/lexemes/contraction/en-transl.md": "27431693e23f4147c5de722efea24c5a2a4a2b82c2c92f4dcc78261e9571bff3",
+    "content/lexemes/contraction/ru-transl.md": "c26e26086eaa7ee697887d2343bbe868111a87f942e9889bc5390c4ebd0af036",
+    "content/lexemes/demonstrative/en.md": "13afe400ca7b45598cb2e7ba6fe6106a298c0b0f6e2670a1f788f8696ace6feb",
+    "content/lexemes/demonstrative/ru.md": "e8954a643707e0e60e88ea10e3f8ea82e33487ae4bb708ca92f3c5c727c6bf0f",
+    "content/lexemes/demonstrative/en-transl.md": "6c79d81a595a227ed110c691d145b523a254946fe987f38f19869604feb93ce4",
+    "content/lexemes/demonstrative/ru-transl.md": "05509b6f38ff47704b0858500af95db548e4f061e9677ea2b73cefae25584121",
+    "content/lexemes/fixedAdverb/en.md": "95038b0d957a8762cdf9cd7908aae3e5af25e0d4856cae3f28d94b3426761a18",
+    "content/lexemes/fixedAdverb/ru.md": "9ba9a5403c5699582d7310b3f3902bc07e408a410bcefa56a22faadd43c08d8e",
+    "content/lexemes/fixedAdverb/en-transl.md": "2e7f09a5374ef7240edbb094f98644c59fa4705458c42b7540dc3d2e74236d0d",
+    "content/lexemes/fixedAdverb/ru-transl.md": "73a26d9ba3d5a651a91f6720b77228607b763f8251c7dcc64d473b371cf6cea0",
+    "content/lexemes/interjection/en.md": "686f7ca9ed947b80ea36a9db30f665e8d3bfa064bd9f7727f779e1323dccc89a",
+    "content/lexemes/interjection/ru.md": "ab2de31e16c2ef5a60eaaf94cc27a78f95f0bc8411ea4fad78cd6cff3b2db4d2",
+    "content/lexemes/interjection/en-transl.md": "c77f79cf4adf3499fefc5ef7e867b6b852ad96af10a938b1079c1e6e6d1c0a80",
+    "content/lexemes/interjection/ru-transl.md": "20f149d4bf6442424a249baeeab476d40191e3256b783b739102189e0c254b56",
+    "content/lexemes/modalVerb/en.md": "f4ec720019680dd7b770473bd18a42bef304ecb6334cf8e4e6706a20ccc20ffb",
+    "content/lexemes/modalVerb/ru.md": "7ed3635d24fa98ee11295f4b914c2f90f5d45e31d2e82a965628883ed642c550",
+    "content/lexemes/modalVerb/en-transl.md": "0b8d0cfef890378fade8a6639408083ae0e8c9cec36ef23167a394427f1f1a21",
+    "content/lexemes/modalVerb/ru-transl.md": "b2c32670cd02e2dad684830a6e0e2132f9d4f62742926ff54c0cccc5240bb78a",
+    "content/lexemes/noun/en.md": "385e6742bb326e14d1707d6be781051ae1557876a77cb257d89698102960bf65",
+    "content/lexemes/noun/ru.md": "9b8d1ffc8501af60913749afd0e6965c2043c23164e58f999dec8828b8020ff7",
+    "content/lexemes/noun/en-transl.md": "7a8c9573d9802c125900b4d55b20be7344846f5b12c4518ba81fb3ecdb7026d9",
+    "content/lexemes/noun/ru-transl.md": "2f960f6830c82618f23c3c50b250c41729eed8a5ae4d1f164dca62a8b717e99d",
+    "content/lexemes/numeral/en.md": "1bf56c20b96a9e25a8d5b7434d8ecaa9382ebf76325f3b8415a8f40140406ca4",
+    "content/lexemes/numeral/ru.md": "786299d914b3e534e0e3ab1c431a084d37eb916ca2061fc6401684bad2d6aa30",
+    "content/lexemes/numeral/en-transl.md": "0be726d6aa215a79d97d60e2c3bcad9162c39af0e1b733c21cd601c6a1428dcb",
+    "content/lexemes/numeral/ru-transl.md": "6648b28ac90cfccb6558db972fec3f4bcfe69df8dd6cdaf7b702890a10484fa8",
+    "content/lexemes/preposition/en.md": "effa48f0062c48f49bf5680a4b1ed6a5d488607e31f39b3b0ac3b5b7448cc674",
+    "content/lexemes/preposition/ru.md": "64ce7cca3d6f8aa816b85263632af0ae76ecfc7f9c4d020835ef56b814cf0980",
+    "content/lexemes/preposition/en-transl.md": "7225cd230f94088e648bd400fc29aba1c93eb108aabf2164f3607db0a718211a",
+    "content/lexemes/preposition/ru-transl.md": "b4cead471209c989a2b05fbd528d3959c1d071507c2f0077a3a01115f8ac54cb",
+    "content/lexemes/pronoun/en.md": "006ed96e68deb7ebd217fbc743c34b86fdcb6b54f47cdd7e2e3b52fa5af6346f",
+    "content/lexemes/pronoun/ru.md": "9c38a088c49ea60570560c2b7590ed20ff902aa502fc3ec557d5e24e4a7e9268",
+    "content/lexemes/pronoun/en-transl.md": "c75141b7d020cee617d851d49f46c5ee59137bfa6cfa29ff04422a76ecc19ca1",
+    "content/lexemes/pronoun/ru-transl.md": "159068188da0878fa4fb54ac2558a2a89012ba0ccb4c8a15b73c79e49989ccd9",
+    "content/lexemes/quantifier/en.md": "2a225951da667e65bd7ea5eacf96fda6cd61913070e2846aafd6f87ff0b17c91",
+    "content/lexemes/quantifier/ru.md": "40c1177c53de49ef3bd8cc254c33d7636e00b2b0a319bba7abb5be986ad51dea",
+    "content/lexemes/quantifier/en-transl.md": "efbf552b6e5591696eded31a2ed222590f8c34ef0fa9400d55e65f74cb57bc15",
+    "content/lexemes/quantifier/ru-transl.md": "8ecfae1f42228dac5b5483fcc29c858facfc733b2a0a0001d2ac24d212dd1b85",
+    "content/lexemes/questionWord/en.md": "980f8ff40fed3f9f6d618ff4dacee82a3085cf14475c45b2afb62295c23b8a4f",
+    "content/lexemes/questionWord/ru.md": "f654537fec611bf2615cf461cabb7b3f90dd33eee553c160eec015687ad6f5ca",
+    "content/lexemes/questionWord/en-transl.md": "43b758c03568d132b53fc9edefe12061e04a30895de09e6f3f261a6414466dc6",
+    "content/lexemes/questionWord/ru-transl.md": "8fdce5244a540e6cf468726f40a28743d4a0946eb6e50e2ff9b415877e39408f",
+    "content/lexemes/verb/en.md": "e1c839b9e8a475530a7f94209afaccb724116c519c7084a20845961a6a506b3b",
+    "content/lexemes/verb/ru.md": "4df473139dad62338249317ef88c741f6ca66ac41c534145966c45dd95d48f66",
+    "content/lexemes/verb/en-transl.md": "29334488ba0d1dcba2fc746b29144246f9f1d754223602d3c6de39536061a070",
+    "content/lexemes/verb/ru-transl.md": "3e82d65540d044cdd27b5ca088e620e9f63f7b795af8a028389505fe795037f4",
+    "content/lexemes/verbBe/en.md": "1e6fc35ddbfae9373febd1b8926f8400e08b6c35a36e7e0b0fda5c830f475a6c",
+    "content/lexemes/verbBe/ru.md": "81766ba74de3c57422fc8b00b92ed20924d63327657d2b7bec1961b7a2de9834",
+    "content/lexemes/verbBe/en-transl.md": "3b581122f5524ef93cc987ddc7583040cbf5870d582b9c3475fd3e17264b4692",
+    "content/lexemes/verbBe/ru-transl.md": "8dd0cccbef52e043d43891452a690da0abaa5140b187d303047fbe431acbe0af"
+  },
+  "groups": [
+    {
+      "oldNumber": 17,
+      "planId": "indefinite-pronouns",
+      "totalTargetItems": 25,
+      "parts": [
+        {
+          "draftId": "indefinite-pronouns-part-1",
+          "title": "Люди и базовые потребности",
+          "items": [
+            "someone",
+            "somebody",
+            "anyone",
+            "anybody",
+            "no one",
+            "nobody",
+            "body",
+            "life"
+          ],
+          "itemCount": 8
+        },
+        {
+          "draftId": "indefinite-pronouns-part-2",
+          "title": "Вещи и места",
+          "items": [
+            "something",
+            "anything",
+            "nothing",
+            "somewhere",
+            "anywhere",
+            "nowhere",
+            "thing",
+            "else",
+            "world"
+          ],
+          "itemCount": 9
+        },
+        {
+          "draftId": "indefinite-pronouns-part-3",
+          "title": "Все, каждый, оба; своё",
+          "items": [
+            "every",
+            "everyone",
+            "everybody",
+            "everything",
+            "everywhere",
+            "each",
+            "both",
+            "own"
+          ],
+          "itemCount": 8
+        }
+      ],
+      "newSenses": [
+        [
+          "quantifier:no",
+          "никакой / ни одного; основа nobody, nothing, nowhere"
+        ]
+      ],
+      "expectedTargets": [
+        "every",
+        "thing",
+        "body",
+        "else",
+        "each",
+        "both",
+        "own",
+        "life",
+        "world",
+        "no one",
+        "someone",
+        "somebody",
+        "something",
+        "somewhere",
+        "anyone",
+        "anybody",
+        "anything",
+        "anywhere",
+        "everyone",
+        "everybody",
+        "everything",
+        "everywhere",
+        "nobody",
+        "nothing",
+        "nowhere"
+      ]
+    },
+    {
+      "oldNumber": 34,
+      "planId": "teens",
+      "totalTargetItems": 14,
+      "parts": [
+        {
+          "draftId": "teens-part-1",
+          "title": "Числа 11–20",
+          "items": [
+            "eleven",
+            "twelve",
+            "thirteen",
+            "fourteen",
+            "fifteen",
+            "sixteen",
+            "seventeen",
+            "eighteen",
+            "nineteen",
+            "twenty"
+          ],
+          "itemCount": 10
+        },
+        {
+          "draftId": "teens-part-2",
+          "title": "Возраст и время",
+          "items": [
+            "year",
+            "hour",
+            "minute",
+            "ago"
+          ],
+          "itemCount": 4
+        }
+      ],
+      "newSenses": [],
+      "expectedTargets": [
+        "eleven",
+        "twelve",
+        "thirteen",
+        "fifteen",
+        "eighteen",
+        "twenty",
+        "ago",
+        "year",
+        "hour",
+        "minute",
+        "fourteen",
+        "sixteen",
+        "seventeen",
+        "nineteen"
+      ]
+    },
+    {
+      "oldNumber": 35,
+      "planId": "large-numbers",
+      "totalTargetItems": 16,
+      "parts": [
+        {
+          "draftId": "large-numbers-part-1",
+          "title": "Десятки, составные числа до 99 и деньги",
+          "items": [
+            "forty",
+            "thirty",
+            "fifty",
+            "sixty",
+            "seventy",
+            "eighty",
+            "ninety",
+            "number",
+            "dollar",
+            "pound"
+          ],
+          "itemCount": 10
+        },
+        {
+          "draftId": "large-numbers-part-2",
+          "title": "Большие разряды и периоды",
+          "items": [
+            "hundred",
+            "thousand",
+            "million",
+            "billion",
+            "week",
+            "month"
+          ],
+          "itemCount": 6
+        }
+      ],
+      "newSenses": [],
+      "expectedTargets": [
+        "forty",
+        "hundred",
+        "thousand",
+        "million",
+        "billion",
+        "week",
+        "month",
+        "dollar",
+        "number",
+        "pound",
+        "thirty",
+        "fifty",
+        "sixty",
+        "seventy",
+        "eighty",
+        "ninety"
+      ]
+    },
+    {
+      "oldNumber": 38,
+      "planId": "adverbs",
+      "totalTargetItems": 17,
+      "parts": [
+        {
+          "draftId": "adverbs-part-1",
+          "title": "Наречия: -ly и y → ily",
+          "items": [
+            "quick",
+            "quickly",
+            "quiet",
+            "quietly",
+            "careful",
+            "carefully",
+            "happily",
+            "slowly"
+          ],
+          "itemCount": 8
+        },
+        {
+          "draftId": "adverbs-part-2",
+          "title": "Остальные пары; hard / hardly и частотность",
+          "items": [
+            "polite",
+            "politely",
+            "gentle",
+            "gently",
+            "hardly",
+            "almost",
+            "often",
+            "usually",
+            "hear"
+          ],
+          "itemCount": 9
+        }
+      ],
+      "newSenses": [
+        [
+          "adverb:hard",
+          "усердно; hard, hard"
+        ]
+      ],
+      "expectedTargets": [
+        "quick",
+        "quiet",
+        "careful",
+        "polite",
+        "gentle",
+        "hardly",
+        "almost",
+        "often",
+        "usually",
+        "hear",
+        "quickly",
+        "quietly",
+        "carefully",
+        "politely",
+        "gently",
+        "happily",
+        "slowly"
+      ]
+    },
+    {
+      "oldNumber": 47,
+      "planId": "ordinals",
+      "totalTargetItems": 25,
+      "parts": [
+        {
+          "draftId": "ordinals-part-1",
+          "title": "Порядковые числа 1–10",
+          "items": [
+            "first",
+            "second",
+            "third",
+            "fourth",
+            "fifth",
+            "sixth",
+            "seventh",
+            "eighth",
+            "ninth",
+            "tenth"
+          ],
+          "itemCount": 10
+        },
+        {
+          "draftId": "ordinals-part-2",
+          "title": "Порядковые числа второго десятка",
+          "items": [
+            "eleventh",
+            "twelfth",
+            "fourteenth",
+            "sixteenth",
+            "seventeenth",
+            "eighteenth",
+            "nineteenth"
+          ],
+          "itemCount": 7
+        },
+        {
+          "draftId": "ordinals-part-3",
+          "title": "Десятки, сотый, составные порядковые и даты",
+          "items": [
+            "twentieth",
+            "thirtieth",
+            "fortieth",
+            "sixtieth",
+            "hundredth",
+            "date",
+            "calendar",
+            "birthday"
+          ],
+          "itemCount": 8
+        }
+      ],
+      "newSenses": [],
+      "expectedTargets": [
+        "first",
+        "second",
+        "third",
+        "fifth",
+        "eighth",
+        "ninth",
+        "twelfth",
+        "date",
+        "calendar",
+        "birthday",
+        "fourth",
+        "sixth",
+        "seventh",
+        "tenth",
+        "twentieth",
+        "hundredth",
+        "fourteenth",
+        "thirtieth",
+        "sixtieth",
+        "eleventh",
+        "sixteenth",
+        "seventeenth",
+        "eighteenth",
+        "nineteenth",
+        "fortieth"
+      ]
+    }
+  ],
+  "mapping": [
+    {
+      "oldNumber": 1,
+      "planId": "be",
+      "newNumbers": [
+        1
+      ]
+    },
+    {
+      "oldNumber": 2,
+      "planId": "be-questions",
+      "newNumbers": [
+        2
+      ]
+    },
+    {
+      "oldNumber": 3,
+      "planId": "be-contractions",
+      "newNumbers": [
+        3
+      ]
+    },
+    {
+      "oldNumber": 4,
+      "planId": "articles",
+      "newNumbers": [
+        4
+      ]
+    },
+    {
+      "oldNumber": 5,
+      "planId": "plural-regular",
+      "newNumbers": [
+        5
+      ]
+    },
+    {
+      "oldNumber": 6,
+      "planId": "plural-irregular",
+      "newNumbers": [
+        6
+      ]
+    },
+    {
+      "oldNumber": 7,
+      "planId": "demonstratives",
+      "newNumbers": [
+        7
+      ]
+    },
+    {
+      "oldNumber": 8,
+      "planId": "possessives",
+      "newNumbers": [
+        8
+      ]
+    },
+    {
+      "oldNumber": 9,
+      "planId": "numbers",
+      "newNumbers": [
+        9
+      ]
+    },
+    {
+      "oldNumber": 10,
+      "planId": "connections",
+      "newNumbers": [
+        10
+      ]
+    },
+    {
+      "oldNumber": 11,
+      "planId": "place",
+      "newNumbers": [
+        11
+      ]
+    },
+    {
+      "oldNumber": 12,
+      "planId": "present",
+      "newNumbers": [
+        12
+      ]
+    },
+    {
+      "oldNumber": 13,
+      "planId": "present-do",
+      "newNumbers": [
+        13
+      ]
+    },
+    {
+      "oldNumber": 14,
+      "planId": "continuous",
+      "newNumbers": [
+        14
+      ]
+    },
+    {
+      "oldNumber": 15,
+      "planId": "wh",
+      "newNumbers": [
+        15
+      ]
+    },
+    {
+      "oldNumber": 16,
+      "planId": "there",
+      "newNumbers": [
+        16
+      ]
+    },
+    {
+      "oldNumber": 17,
+      "planId": "indefinite-pronouns",
+      "newNumbers": [
+        17,
+        18,
+        19
+      ]
+    },
+    {
+      "oldNumber": 18,
+      "planId": "object-pronouns",
+      "newNumbers": [
+        20
+      ]
+    },
+    {
+      "oldNumber": 19,
+      "planId": "have",
+      "newNumbers": [
+        21
+      ]
+    },
+    {
+      "oldNumber": 20,
+      "planId": "have-got",
+      "newNumbers": [
+        22
+      ]
+    },
+    {
+      "oldNumber": 21,
+      "planId": "imperative",
+      "newNumbers": [
+        23
+      ]
+    },
+    {
+      "oldNumber": 22,
+      "planId": "infinitive",
+      "newNumbers": [
+        24
+      ]
+    },
+    {
+      "oldNumber": 23,
+      "planId": "ing-activity",
+      "newNumbers": [
+        25
+      ]
+    },
+    {
+      "oldNumber": 24,
+      "planId": "can",
+      "newNumbers": [
+        26
+      ]
+    },
+    {
+      "oldNumber": 25,
+      "planId": "will",
+      "newNumbers": [
+        27
+      ]
+    },
+    {
+      "oldNumber": 26,
+      "planId": "modal-family",
+      "newNumbers": [
+        28
+      ]
+    },
+    {
+      "oldNumber": 27,
+      "planId": "have-to",
+      "newNumbers": [
+        29
+      ]
+    },
+    {
+      "oldNumber": 28,
+      "planId": "past-regular",
+      "newNumbers": [
+        30
+      ]
+    },
+    {
+      "oldNumber": 29,
+      "planId": "past-irregular",
+      "newNumbers": [
+        31
+      ]
+    },
+    {
+      "oldNumber": 30,
+      "planId": "past-do",
+      "newNumbers": [
+        32
+      ]
+    },
+    {
+      "oldNumber": 31,
+      "planId": "past-continuous",
+      "newNumbers": [
+        33
+      ]
+    },
+    {
+      "oldNumber": 32,
+      "planId": "going-to",
+      "newNumbers": [
+        34
+      ]
+    },
+    {
+      "oldNumber": 33,
+      "planId": "if-time",
+      "newNumbers": [
+        35
+      ]
+    },
+    {
+      "oldNumber": 34,
+      "planId": "teens",
+      "newNumbers": [
+        36,
+        37
+      ]
+    },
+    {
+      "oldNumber": 35,
+      "planId": "large-numbers",
+      "newNumbers": [
+        38,
+        39
+      ]
+    },
+    {
+      "oldNumber": 36,
+      "planId": "comparison",
+      "newNumbers": [
+        40
+      ]
+    },
+    {
+      "oldNumber": 37,
+      "planId": "comparison-exceptions",
+      "newNumbers": [
+        41
+      ]
+    },
+    {
+      "oldNumber": 38,
+      "planId": "adverbs",
+      "newNumbers": [
+        42,
+        43
+      ]
+    },
+    {
+      "oldNumber": 39,
+      "planId": "noun-compounds",
+      "newNumbers": [
+        44
+      ]
+    },
+    {
+      "oldNumber": 40,
+      "planId": "possessive-s",
+      "newNumbers": [
+        45
+      ]
+    },
+    {
+      "oldNumber": 41,
+      "planId": "passive",
+      "newNumbers": [
+        46
+      ]
+    },
+    {
+      "oldNumber": 42,
+      "planId": "perfect",
+      "newNumbers": [
+        47
+      ]
+    },
+    {
+      "oldNumber": 43,
+      "planId": "duration",
+      "newNumbers": [
+        48
+      ]
+    },
+    {
+      "oldNumber": 44,
+      "planId": "quantity",
+      "newNumbers": [
+        49
+      ]
+    },
+    {
+      "oldNumber": 45,
+      "planId": "degree",
+      "newNumbers": [
+        50
+      ]
+    },
+    {
+      "oldNumber": 46,
+      "planId": "likeness",
+      "newNumbers": [
+        51
+      ]
+    },
+    {
+      "oldNumber": 47,
+      "planId": "ordinals",
+      "newNumbers": [
+        52,
+        53,
+        54
+      ]
+    },
+    {
+      "oldNumber": 48,
+      "planId": "time-prepositions",
+      "newNumbers": [
+        55
+      ]
+    },
+    {
+      "oldNumber": 49,
+      "planId": "embedded",
+      "newNumbers": [
+        56
+      ]
+    },
+    {
+      "oldNumber": 50,
+      "planId": "relative",
+      "newNumbers": [
+        57
+      ]
+    },
+    {
+      "oldNumber": 51,
+      "planId": "independent-possessives",
+      "newNumbers": [
+        58
+      ]
+    },
+    {
+      "oldNumber": 52,
+      "planId": "one-substitute",
+      "newNumbers": [
+        59
+      ]
+    },
+    {
+      "oldNumber": 53,
+      "planId": "reflexives",
+      "newNumbers": [
+        60
+      ]
+    },
+    {
+      "oldNumber": 54,
+      "planId": "negative-questions",
+      "newNumbers": [
+        61
+      ]
+    },
+    {
+      "oldNumber": 55,
+      "planId": "tags",
+      "newNumbers": [
+        62
+      ]
+    },
+    {
+      "oldNumber": 56,
+      "planId": "agreement",
+      "newNumbers": [
+        63
+      ]
+    }
+  ],
+  "preservationProof": "Each selected group partitions its original words + derived and actually used extra derivations without additions/omissions/duplicates. Every old boundary precedes the next old boundary. This proves cross-boundary order preservation, not validity of unwritten new lesson bodies.",
+  "lessons": [
+    {
+      "number": 1,
+      "id": "be",
+      "file": "content/pages/1-course/1-be/en.md",
+      "metrics": {
+        "words": 10,
+        "formEntries": 3,
+        "derived": 0,
+        "contractions": 0,
+        "senses": 0,
+        "rows": 31,
+        "newRows": 20,
+        "practiceRows": 11
+      },
+      "grammar": [
+        "be.present.statement"
+      ],
+      "morphology": [
+        "pronoun.subject",
+        "verbBe.base",
+        "verbBe.present.singular.first",
+        "verbBe.present.singular.second",
+        "verbBe.present.singular.third",
+        "verbBe.present.plural",
+        "adjective.base"
+      ],
+      "senses": []
+    },
+    {
+      "number": 2,
+      "id": "be-questions",
+      "file": "content/pages/1-course/2-be-questions/en.md",
+      "metrics": {
+        "words": 11,
+        "formEntries": 0,
+        "derived": 0,
+        "contractions": 0,
+        "senses": 0,
+        "rows": 72,
+        "newRows": 14,
+        "practiceRows": 58
+      },
+      "grammar": [
+        "be.present.question",
+        "be.present.negative",
+        "answer.be"
+      ],
+      "morphology": [
+        "interjection.base",
+        "adverb.base"
+      ],
+      "senses": []
+    },
+    {
+      "number": 3,
+      "id": "be-contractions",
+      "file": "content/pages/1-course/3-be-contractions/en.md",
+      "metrics": {
+        "words": 6,
+        "formEntries": 0,
+        "derived": 0,
+        "contractions": 9,
+        "senses": 0,
+        "rows": 75,
+        "newRows": 20,
+        "practiceRows": 55
+      },
+      "grammar": [
+        "be.present.contraction"
+      ],
+      "morphology": [
+        "contraction.short",
+        "contraction.full"
+      ],
+      "senses": []
+    },
+    {
+      "number": 4,
+      "id": "articles",
+      "file": "content/pages/1-course/4-articles/en.md",
+      "metrics": {
+        "words": 12,
+        "formEntries": 0,
+        "derived": 0,
+        "contractions": 0,
+        "senses": 0,
+        "rows": 81,
+        "newRows": 21,
+        "practiceRows": 60
+      },
+      "grammar": [
+        "article.indefinite",
+        "article.definite",
+        "noun.singular",
+        "adjective.beforeNoun"
+      ],
+      "morphology": [
+        "article.indefinite",
+        "article.definite",
+        "noun.singular"
+      ],
+      "senses": []
+    },
+    {
+      "number": 5,
+      "id": "plural-regular",
+      "file": "content/pages/1-course/5-plural-regular/en.md",
+      "metrics": {
+        "words": 11,
+        "formEntries": 0,
+        "derived": 0,
+        "contractions": 0,
+        "senses": 0,
+        "rows": 84,
+        "newRows": 22,
+        "practiceRows": 62
+      },
+      "grammar": [
+        "noun.plural.regular"
+      ],
+      "morphology": [
+        "noun.plural"
+      ],
+      "senses": []
+    },
+    {
+      "number": 6,
+      "id": "plural-irregular",
+      "file": "content/pages/1-course/6-plural-irregular/en.md",
+      "metrics": {
+        "words": 7,
+        "formEntries": 7,
+        "derived": 0,
+        "contractions": 0,
+        "senses": 0,
+        "rows": 69,
+        "newRows": 9,
+        "practiceRows": 60
+      },
+      "grammar": [
+        "noun.plural.irregular",
+        "noun.pluralOnly"
+      ],
+      "morphology": [],
+      "senses": []
+    },
+    {
+      "number": 7,
+      "id": "demonstratives",
+      "file": "content/pages/1-course/7-demonstratives/en.md",
+      "metrics": {
+        "words": 9,
+        "formEntries": 2,
+        "derived": 0,
+        "contractions": 1,
+        "senses": 0,
+        "rows": 77,
+        "newRows": 16,
+        "practiceRows": 61
+      },
+      "grammar": [
+        "demonstrative.number"
+      ],
+      "morphology": [
+        "demonstrative.singular",
+        "demonstrative.plural"
+      ],
+      "senses": []
+    },
+    {
+      "number": 8,
+      "id": "possessives",
+      "file": "content/pages/1-course/8-possessives/en.md",
+      "metrics": {
+        "words": 5,
+        "formEntries": 7,
+        "derived": 0,
+        "contractions": 0,
+        "senses": 0,
+        "rows": 77,
+        "newRows": 16,
+        "practiceRows": 61
+      },
+      "grammar": [
+        "pronoun.possessiveAdjective"
+      ],
+      "morphology": [
+        "pronoun.possessiveAdjective"
+      ],
+      "senses": []
+    },
+    {
+      "number": 9,
+      "id": "numbers",
+      "file": "content/pages/1-course/9-numbers/en.md",
+      "metrics": {
+        "words": 11,
+        "formEntries": 0,
+        "derived": 0,
+        "contractions": 0,
+        "senses": 0,
+        "rows": 79,
+        "newRows": 17,
+        "practiceRows": 62
+      },
+      "grammar": [
+        "numeral.cardinal"
+      ],
+      "morphology": [
+        "numeral.cardinal"
+      ],
+      "senses": []
+    },
+    {
+      "number": 10,
+      "id": "connections",
+      "file": "content/pages/1-course/10-connections/en.md",
+      "metrics": {
+        "words": 11,
+        "formEntries": 0,
+        "derived": 0,
+        "contractions": 0,
+        "senses": 0,
+        "rows": 87,
+        "newRows": 15,
+        "practiceRows": 72
+      },
+      "grammar": [
+        "clause.coordination",
+        "adjective.degree.basic",
+        "adverb.addition"
+      ],
+      "morphology": [
+        "conjunction.base",
+        "fixedAdverb.base"
+      ],
+      "senses": []
+    },
+    {
+      "number": 11,
+      "id": "place",
+      "file": "content/pages/1-course/11-place/en.md",
+      "metrics": {
+        "words": 11,
+        "formEntries": 0,
+        "derived": 0,
+        "contractions": 0,
+        "senses": 0,
+        "rows": 87,
+        "newRows": 15,
+        "practiceRows": 72
+      },
+      "grammar": [
+        "questionWord.where",
+        "be.location",
+        "preposition.place",
+        "preposition.from"
+      ],
+      "morphology": [
+        "questionWord.base",
+        "preposition.base"
+      ],
+      "senses": []
+    },
+    {
+      "number": 12,
+      "id": "present",
+      "file": "content/pages/1-course/12-present/en.md",
+      "metrics": {
+        "words": 12,
+        "formEntries": 0,
+        "derived": 0,
+        "contractions": 0,
+        "senses": 1,
+        "rows": 87,
+        "newRows": 18,
+        "practiceRows": 69
+      },
+      "grammar": [
+        "verb.present.statement",
+        "verb.present.third",
+        "adverb.frequency.position"
+      ],
+      "morphology": [
+        "verb.base",
+        "verb.present.singular.third"
+      ],
+      "senses": [
+        {
+          "headword": "home",
+          "partOfSpeech": "adverb",
+          "meaning": "домой без предлога: go home"
+        }
+      ]
+    },
+    {
+      "number": 13,
+      "id": "present-do",
+      "file": "content/pages/1-course/13-present-do/en.md",
+      "metrics": {
+        "words": 9,
+        "formEntries": 1,
+        "derived": 0,
+        "contractions": 2,
+        "senses": 0,
+        "rows": 93,
+        "newRows": 18,
+        "practiceRows": 75
+      },
+      "grammar": [
+        "verb.present.question",
+        "verb.present.negative",
+        "answer.do"
+      ],
+      "morphology": [],
+      "senses": []
+    },
+    {
+      "number": 14,
+      "id": "continuous",
+      "file": "content/pages/1-course/14-continuous/en.md",
+      "metrics": {
+        "words": 11,
+        "formEntries": 0,
+        "derived": 0,
+        "contractions": 0,
+        "senses": 0,
+        "rows": 79,
+        "newRows": 25,
+        "practiceRows": 54
+      },
+      "grammar": [
+        "verb.ing.formation",
+        "verb.continuous.present.statement",
+        "verb.continuous.present.question",
+        "verb.continuous.present.negative",
+        "answer.continuous"
+      ],
+      "morphology": [
+        "verb.participle.present"
+      ],
+      "senses": []
+    },
+    {
+      "number": 15,
+      "id": "wh",
+      "file": "content/pages/1-course/15-wh/en.md",
+      "metrics": {
+        "words": 10,
+        "formEntries": 0,
+        "derived": 0,
+        "contractions": 3,
+        "senses": 0,
+        "rows": 75,
+        "newRows": 17,
+        "practiceRows": 58
+      },
+      "grammar": [
+        "question.wh.be",
+        "question.wh.do",
+        "question.subject",
+        "clause.because",
+        "question.choice",
+        "question.possession"
+      ],
+      "morphology": [],
+      "senses": []
+    },
+    {
+      "number": 16,
+      "id": "there",
+      "file": "content/pages/1-course/16-there/en.md",
+      "metrics": {
+        "words": 10,
+        "formEntries": 0,
+        "derived": 0,
+        "contractions": 1,
+        "senses": 0,
+        "rows": 67,
+        "newRows": 17,
+        "practiceRows": 50
+      },
+      "grammar": [
+        "existential.thereIs",
+        "existence.statement",
+        "existence.question",
+        "existence.negative",
+        "quantifier.someAny.basic",
+        "noun.mass",
+        "preposition.of"
+      ],
+      "morphology": [
+        "quantifier.base"
+      ],
+      "senses": []
+    },
+    {
+      "number": 17,
+      "id": "indefinite-pronouns",
+      "file": "content/pages/1-course/17-indefinite-pronouns/en.md",
+      "metrics": {
+        "words": 10,
+        "formEntries": 0,
+        "derived": 15,
+        "contractions": 0,
+        "senses": 1,
+        "rows": 84,
+        "newRows": 25,
+        "practiceRows": 59
+      },
+      "grammar": [
+        "pronoun.indefinite.composition",
+        "pronoun.indefinite.agreement",
+        "determiner.eachBoth"
+      ],
+      "morphology": [
+        "quantifier.indefinite.one",
+        "quantifier.indefinite.body",
+        "quantifier.indefinite.thing",
+        "quantifier.indefinite.where",
+        "pronoun.indefinite"
+      ],
+      "senses": [
+        {
+          "headword": "no",
+          "partOfSpeech": "quantifier",
+          "meaning": "никакой / ни одного; основа nobody, nothing, nowhere"
+        }
+      ]
+    },
+    {
+      "number": 18,
+      "id": "object-pronouns",
+      "file": "content/pages/1-course/18-object-pronouns/en.md",
+      "metrics": {
+        "words": 3,
+        "formEntries": 7,
+        "derived": 0,
+        "contractions": 0,
+        "senses": 0,
+        "rows": 65,
+        "newRows": 14,
+        "practiceRows": 51
+      },
+      "grammar": [
+        "pronoun.object.use",
+        "preposition.with",
+        "preposition.for.beneficiary"
+      ],
+      "morphology": [
+        "pronoun.object"
+      ],
+      "senses": []
+    },
+    {
+      "number": 19,
+      "id": "have",
+      "file": "content/pages/1-course/19-have/en.md",
+      "metrics": {
+        "words": 10,
+        "formEntries": 1,
+        "derived": 0,
+        "contractions": 0,
+        "senses": 0,
+        "rows": 68,
+        "newRows": 14,
+        "practiceRows": 54
+      },
+      "grammar": [
+        "have.present.statement",
+        "have.present.question",
+        "have.present.negative",
+        "verb.get.basic"
+      ],
+      "morphology": [],
+      "senses": []
+    },
+    {
+      "number": 20,
+      "id": "have-got",
+      "file": "content/pages/1-course/20-have-got/en.md",
+      "metrics": {
+        "words": 6,
+        "formEntries": 0,
+        "derived": 0,
+        "contractions": 9,
+        "senses": 0,
+        "rows": 75,
+        "newRows": 21,
+        "practiceRows": 54
+      },
+      "grammar": [
+        "haveGot.possession",
+        "haveGot.question",
+        "haveGot.negative"
+      ],
+      "morphology": [],
+      "senses": []
+    },
+    {
+      "number": 21,
+      "id": "imperative",
+      "file": "content/pages/1-course/21-imperative/en.md",
+      "metrics": {
+        "words": 11,
+        "formEntries": 0,
+        "derived": 0,
+        "contractions": 1,
+        "senses": 0,
+        "rows": 72,
+        "newRows": 18,
+        "practiceRows": 54
+      },
+      "grammar": [
+        "verb.imperative",
+        "verb.imperative.negative",
+        "imperative.lets",
+        "verb.ditransitive",
+        "preposition.to.destination",
+        "verb.direction"
+      ],
+      "morphology": [],
+      "senses": []
+    },
+    {
+      "number": 22,
+      "id": "infinitive",
+      "file": "content/pages/1-course/22-infinitive/en.md",
+      "metrics": {
+        "words": 11,
+        "formEntries": 0,
+        "derived": 0,
+        "contractions": 0,
+        "senses": 0,
+        "rows": 70,
+        "newRows": 15,
+        "practiceRows": 55
+      },
+      "grammar": [
+        "verb.infinitive.to",
+        "verb.infinitive.object"
+      ],
+      "morphology": [],
+      "senses": []
+    },
+    {
+      "number": 23,
+      "id": "ing-activity",
+      "file": "content/pages/1-course/23-ing-activity/en.md",
+      "metrics": {
+        "words": 10,
+        "formEntries": 0,
+        "derived": 0,
+        "contractions": 0,
+        "senses": 1,
+        "rows": 71,
+        "newRows": 15,
+        "practiceRows": 56
+      },
+      "grammar": [
+        "verb.gerund.activity",
+        "verb.gerund.afterPreposition"
+      ],
+      "morphology": [],
+      "senses": [
+        {
+          "headword": "watch",
+          "partOfSpeech": "verb",
+          "meaning": "смотреть; ранее watch — часы"
+        }
+      ]
+    },
+    {
+      "number": 24,
+      "id": "can",
+      "file": "content/pages/1-course/24-can/en.md",
+      "metrics": {
+        "words": 10,
+        "formEntries": 1,
+        "derived": 0,
+        "contractions": 2,
+        "senses": 1,
+        "rows": 80,
+        "newRows": 18,
+        "practiceRows": 62
+      },
+      "grammar": [
+        "modal.base",
+        "modal.question",
+        "modal.negative",
+        "answer.modal",
+        "modal.could.request",
+        "adverb.wellFast"
+      ],
+      "morphology": [
+        "modalVerb.base",
+        "modalVerb.negative"
+      ],
+      "senses": [
+        {
+          "headword": "fast",
+          "partOfSpeech": "adverb",
+          "meaning": "быстро"
+        }
+      ]
+    },
+    {
+      "number": 25,
+      "id": "will",
+      "file": "content/pages/1-course/25-will/en.md",
+      "metrics": {
+        "words": 7,
+        "formEntries": 0,
+        "derived": 0,
+        "contractions": 9,
+        "senses": 0,
+        "rows": 80,
+        "newRows": 21,
+        "practiceRows": 59
+      },
+      "grammar": [
+        "modal.will.future",
+        "modal.would.request",
+        "modal.wouldLike"
+      ],
+      "morphology": [],
+      "senses": []
+    },
+    {
+      "number": 26,
+      "id": "modal-family",
+      "file": "content/pages/1-course/26-modal-family/en.md",
+      "metrics": {
+        "words": 10,
+        "formEntries": 0,
+        "derived": 0,
+        "contractions": 2,
+        "senses": 0,
+        "rows": 79,
+        "newRows": 18,
+        "practiceRows": 61
+      },
+      "grammar": [
+        "modal.should.advice",
+        "modal.must.necessity",
+        "modal.mustNot.prohibition",
+        "modal.mayMight.possibility",
+        "modal.may.permission"
+      ],
+      "morphology": [],
+      "senses": []
+    },
+    {
+      "number": 27,
+      "id": "have-to",
+      "file": "content/pages/1-course/27-have-to/en.md",
+      "metrics": {
+        "words": 10,
+        "formEntries": 0,
+        "derived": 0,
+        "contractions": 0,
+        "senses": 0,
+        "rows": 75,
+        "newRows": 16,
+        "practiceRows": 59
+      },
+      "grammar": [
+        "haveTo.necessity",
+        "haveTo.question",
+        "haveTo.negative"
+      ],
+      "morphology": [],
+      "senses": []
+    },
+    {
+      "number": 28,
+      "id": "past-regular",
+      "file": "content/pages/1-course/28-past-regular/en.md",
+      "metrics": {
+        "words": 10,
+        "formEntries": 0,
+        "derived": 0,
+        "contractions": 0,
+        "senses": 0,
+        "rows": 72,
+        "newRows": 19,
+        "practiceRows": 53
+      },
+      "grammar": [
+        "verb.past.regular.statement",
+        "verb.past.ed.pronunciation",
+        "time.past.basic"
+      ],
+      "morphology": [
+        "verb.past"
+      ],
+      "senses": []
+    },
+    {
+      "number": 29,
+      "id": "past-irregular",
+      "file": "content/pages/1-course/29-past-irregular/en.md",
+      "metrics": {
+        "words": 0,
+        "formEntries": 10,
+        "derived": 0,
+        "contractions": 0,
+        "senses": 1,
+        "rows": 75,
+        "newRows": 13,
+        "practiceRows": 62
+      },
+      "grammar": [
+        "be.past",
+        "verb.past.irregular.statement",
+        "modal.could.pastAbility"
+      ],
+      "morphology": [
+        "verbBe.past.singular.firstThird",
+        "verbBe.past.singular.second",
+        "verbBe.past.plural"
+      ],
+      "senses": [
+        {
+          "headword": "could",
+          "partOfSpeech": "modalVerb",
+          "meaning": "общее умение в прошлом; не только вежливая просьба"
+        }
+      ]
+    },
+    {
+      "number": 30,
+      "id": "past-do",
+      "file": "content/pages/1-course/30-past-do/en.md",
+      "metrics": {
+        "words": 4,
+        "formEntries": 4,
+        "derived": 0,
+        "contractions": 3,
+        "senses": 0,
+        "rows": 76,
+        "newRows": 13,
+        "practiceRows": 63
+      },
+      "grammar": [
+        "verb.past.question",
+        "verb.past.negative",
+        "be.past.question",
+        "be.past.negative",
+        "answer.past"
+      ],
+      "morphology": [],
+      "senses": []
+    },
+    {
+      "number": 31,
+      "id": "past-continuous",
+      "file": "content/pages/1-course/31-past-continuous/en.md",
+      "metrics": {
+        "words": 9,
+        "formEntries": 2,
+        "derived": 0,
+        "contractions": 0,
+        "senses": 1,
+        "rows": 72,
+        "newRows": 16,
+        "practiceRows": 56
+      },
+      "grammar": [
+        "verb.continuous.past.statement",
+        "verb.continuous.past.question",
+        "verb.continuous.past.negative",
+        "clause.time.past"
+      ],
+      "morphology": [],
+      "senses": [
+        {
+          "headword": "when",
+          "partOfSpeech": "conjunction",
+          "meaning": "когда: связывает прошлое событие с процессом"
+        }
+      ]
+    },
+    {
+      "number": 32,
+      "id": "going-to",
+      "file": "content/pages/1-course/32-going-to/en.md",
+      "metrics": {
+        "words": 10,
+        "formEntries": 0,
+        "derived": 0,
+        "contractions": 0,
+        "senses": 0,
+        "rows": 72,
+        "newRows": 15,
+        "practiceRows": 57
+      },
+      "grammar": [
+        "future.goingTo.intention",
+        "future.goingTo.prediction",
+        "future.goingTo.questionNegative"
+      ],
+      "morphology": [],
+      "senses": []
+    },
+    {
+      "number": 33,
+      "id": "if-time",
+      "file": "content/pages/1-course/33-if-time/en.md",
+      "metrics": {
+        "words": 10,
+        "formEntries": 0,
+        "derived": 0,
+        "contractions": 0,
+        "senses": 0,
+        "rows": 67,
+        "newRows": 14,
+        "practiceRows": 53
+      },
+      "grammar": [
+        "clause.if.real",
+        "clause.time.future",
+        "clause.until",
+        "clause.while"
+      ],
+      "morphology": [],
+      "senses": []
+    },
+    {
+      "number": 34,
+      "id": "teens",
+      "file": "content/pages/1-course/34-teens/en.md",
+      "metrics": {
+        "words": 10,
+        "formEntries": 0,
+        "derived": 4,
+        "contractions": 0,
+        "senses": 0,
+        "rows": 77,
+        "newRows": 18,
+        "practiceRows": 59
+      },
+      "grammar": [
+        "numeral.teens",
+        "age.cardinal",
+        "age.yearsOld",
+        "time.ago"
+      ],
+      "morphology": [
+        "numeral.cardinal.teens"
+      ],
+      "senses": []
+    },
+    {
+      "number": 35,
+      "id": "large-numbers",
+      "file": "content/pages/1-course/35-large-numbers/en.md",
+      "metrics": {
+        "words": 10,
+        "formEntries": 0,
+        "derived": 6,
+        "contractions": 0,
+        "senses": 0,
+        "rows": 81,
+        "newRows": 21,
+        "practiceRows": 60
+      },
+      "grammar": [
+        "numeral.tens",
+        "numeral.compound.tens",
+        "numeral.compound.scales"
+      ],
+      "morphology": [
+        "numeral.cardinal.tens"
+      ],
+      "senses": []
+    },
+    {
+      "number": 36,
+      "id": "comparison",
+      "file": "content/pages/1-course/36-comparison/en.md",
+      "metrics": {
+        "words": 11,
+        "formEntries": 0,
+        "derived": 0,
+        "contractions": 0,
+        "senses": 0,
+        "rows": 74,
+        "newRows": 18,
+        "practiceRows": 56
+      },
+      "grammar": [
+        "adjective.comparison.regular",
+        "comparison.than"
+      ],
+      "morphology": [
+        "adjective.comparative",
+        "adjective.superlative"
+      ],
+      "senses": []
+    },
+    {
+      "number": 37,
+      "id": "comparison-exceptions",
+      "file": "content/pages/1-course/37-comparison-exceptions/en.md",
+      "metrics": {
+        "words": 4,
+        "formEntries": 10,
+        "derived": 0,
+        "contractions": 0,
+        "senses": 2,
+        "rows": 66,
+        "newRows": 12,
+        "practiceRows": 54
+      },
+      "grammar": [
+        "adjective.comparison.irregular",
+        "quantity.comparison"
+      ],
+      "morphology": [
+        "adjective.comparative.irregular",
+        "adjective.superlative.irregular",
+        "quantifier.comparative",
+        "quantifier.superlative"
+      ],
+      "senses": [
+        {
+          "headword": "more",
+          "partOfSpeech": "quantifier",
+          "meaning": "больше по количеству"
+        },
+        {
+          "headword": "most",
+          "partOfSpeech": "quantifier",
+          "meaning": "больше всего по количеству"
+        }
+      ]
+    },
+    {
+      "number": 38,
+      "id": "adverbs",
+      "file": "content/pages/1-course/38-adverbs/en.md",
+      "metrics": {
+        "words": 10,
+        "formEntries": 0,
+        "derived": 0,
+        "contractions": 0,
+        "senses": 1,
+        "rows": 77,
+        "newRows": 17,
+        "practiceRows": 60
+      },
+      "grammar": [
+        "adverb.manner",
+        "adverb.hardly"
+      ],
+      "morphology": [
+        "adjective.adverb"
+      ],
+      "senses": [
+        {
+          "headword": "hard",
+          "partOfSpeech": "adverb",
+          "meaning": "усердно; hard, hard"
+        }
+      ]
+    },
+    {
+      "number": 39,
+      "id": "noun-compounds",
+      "file": "content/pages/1-course/39-noun-compounds/en.md",
+      "metrics": {
+        "words": 10,
+        "formEntries": 0,
+        "derived": 0,
+        "contractions": 0,
+        "senses": 0,
+        "rows": 71,
+        "newRows": 15,
+        "practiceRows": 56
+      },
+      "grammar": [
+        "noun.compound"
+      ],
+      "morphology": [],
+      "senses": []
+    },
+    {
+      "number": 40,
+      "id": "possessive-s",
+      "file": "content/pages/1-course/40-possessive-s/en.md",
+      "metrics": {
+        "words": 10,
+        "formEntries": 0,
+        "derived": 0,
+        "contractions": 0,
+        "senses": 0,
+        "rows": 71,
+        "newRows": 15,
+        "practiceRows": 56
+      },
+      "grammar": [
+        "noun.possessiveS",
+        "noun.possessivePlural"
+      ],
+      "morphology": [],
+      "senses": []
+    },
+    {
+      "number": 41,
+      "id": "passive",
+      "file": "content/pages/1-course/41-passive/en.md",
+      "metrics": {
+        "words": 6,
+        "formEntries": 4,
+        "derived": 0,
+        "contractions": 0,
+        "senses": 0,
+        "rows": 65,
+        "newRows": 11,
+        "practiceRows": 54
+      },
+      "grammar": [
+        "passive.statement",
+        "passive.questionNegative",
+        "passive.by"
+      ],
+      "morphology": [
+        "verb.participle.past"
+      ],
+      "senses": []
+    },
+    {
+      "number": 42,
+      "id": "perfect",
+      "file": "content/pages/1-course/42-perfect/en.md",
+      "metrics": {
+        "words": 5,
+        "formEntries": 5,
+        "derived": 0,
+        "contractions": 0,
+        "senses": 0,
+        "rows": 68,
+        "newRows": 15,
+        "practiceRows": 53
+      },
+      "grammar": [
+        "perfect.present.statement",
+        "perfect.present.questionNegative",
+        "perfect.experienceResult"
+      ],
+      "morphology": [
+        "verbBe.participle.past"
+      ],
+      "senses": []
+    },
+    {
+      "number": 43,
+      "id": "duration",
+      "file": "content/pages/1-course/43-duration/en.md",
+      "metrics": {
+        "words": 7,
+        "formEntries": 3,
+        "derived": 0,
+        "contractions": 0,
+        "senses": 1,
+        "rows": 69,
+        "newRows": 14,
+        "practiceRows": 55
+      },
+      "grammar": [
+        "duration.forSince",
+        "duration.perfectPast"
+      ],
+      "morphology": [],
+      "senses": [
+        {
+          "headword": "for",
+          "partOfSpeech": "preposition",
+          "meaning": "длительность, а не получатель"
+        }
+      ]
+    },
+    {
+      "number": 44,
+      "id": "quantity",
+      "file": "content/pages/1-course/44-quantity/en.md",
+      "metrics": {
+        "words": 10,
+        "formEntries": 0,
+        "derived": 0,
+        "contractions": 0,
+        "senses": 0,
+        "rows": 65,
+        "newRows": 15,
+        "practiceRows": 50
+      },
+      "grammar": [
+        "quantity.fewLittle",
+        "quantity.lotOf",
+        "quantity.piecePair"
+      ],
+      "morphology": [],
+      "senses": []
+    },
+    {
+      "number": 45,
+      "id": "degree",
+      "file": "content/pages/1-course/45-degree/en.md",
+      "metrics": {
+        "words": 10,
+        "formEntries": 0,
+        "derived": 0,
+        "contractions": 0,
+        "senses": 2,
+        "rows": 65,
+        "newRows": 14,
+        "practiceRows": 51
+      },
+      "grammar": [
+        "degree.too",
+        "degree.enough",
+        "degree.infinitive"
+      ],
+      "morphology": [],
+      "senses": [
+        {
+          "headword": "too",
+          "partOfSpeech": "adverb",
+          "meaning": "слишком, а не тоже"
+        },
+        {
+          "headword": "enough",
+          "partOfSpeech": "adverb",
+          "meaning": "достаточно после признака"
+        }
+      ]
+    },
+    {
+      "number": 46,
+      "id": "likeness",
+      "file": "content/pages/1-course/46-likeness/en.md",
+      "metrics": {
+        "words": 10,
+        "formEntries": 0,
+        "derived": 0,
+        "contractions": 0,
+        "senses": 2,
+        "rows": 69,
+        "newRows": 14,
+        "practiceRows": 55
+      },
+      "grammar": [
+        "comparison.asAs",
+        "comparison.like",
+        "verb.senseLinking"
+      ],
+      "morphology": [],
+      "senses": [
+        {
+          "headword": "like",
+          "partOfSpeech": "preposition",
+          "meaning": "похож на"
+        },
+        {
+          "headword": "look",
+          "partOfSpeech": "verb",
+          "meaning": "выглядеть"
+        }
+      ]
+    },
+    {
+      "number": 47,
+      "id": "ordinals",
+      "file": "content/pages/1-course/47-ordinals/en.md",
+      "metrics": {
+        "words": 10,
+        "formEntries": 0,
+        "derived": 6,
+        "contractions": 0,
+        "senses": 0,
+        "rows": 73,
+        "newRows": 23,
+        "practiceRows": 50
+      },
+      "grammar": [
+        "numeral.ordinal",
+        "numeral.ordinal.compound"
+      ],
+      "morphology": [
+        "numeral.ordinal",
+        "numeral.ordinal.teens",
+        "numeral.ordinal.tens"
+      ],
+      "senses": []
+    },
+    {
+      "number": 48,
+      "id": "time-prepositions",
+      "file": "content/pages/1-course/48-time-prepositions/en.md",
+      "metrics": {
+        "words": 10,
+        "formEntries": 0,
+        "derived": 0,
+        "contractions": 0,
+        "senses": 3,
+        "rows": 68,
+        "newRows": 15,
+        "practiceRows": 53
+      },
+      "grammar": [
+        "preposition.time.atOnIn",
+        "preposition.beforeAfter"
+      ],
+      "morphology": [],
+      "senses": [
+        {
+          "headword": "at",
+          "partOfSpeech": "preposition",
+          "meaning": "временное значение"
+        },
+        {
+          "headword": "on",
+          "partOfSpeech": "preposition",
+          "meaning": "временное значение"
+        },
+        {
+          "headword": "in",
+          "partOfSpeech": "preposition",
+          "meaning": "временное значение"
+        }
+      ]
+    },
+    {
+      "number": 49,
+      "id": "embedded",
+      "file": "content/pages/1-course/49-embedded/en.md",
+      "metrics": {
+        "words": 10,
+        "formEntries": 0,
+        "derived": 0,
+        "contractions": 0,
+        "senses": 1,
+        "rows": 66,
+        "newRows": 14,
+        "practiceRows": 52
+      },
+      "grammar": [
+        "question.embedded",
+        "clause.content.that"
+      ],
+      "morphology": [],
+      "senses": [
+        {
+          "headword": "that",
+          "partOfSpeech": "conjunction",
+          "meaning": "что: содержание мысли"
+        }
+      ]
+    },
+    {
+      "number": 50,
+      "id": "relative",
+      "file": "content/pages/1-course/50-relative/en.md",
+      "metrics": {
+        "words": 10,
+        "formEntries": 0,
+        "derived": 0,
+        "contractions": 0,
+        "senses": 1,
+        "rows": 62,
+        "newRows": 14,
+        "practiceRows": 48
+      },
+      "grammar": [
+        "clause.relative.subject",
+        "clause.relative.object",
+        "clause.relative.where"
+      ],
+      "morphology": [
+        "pronoun.relative"
+      ],
+      "senses": [
+        {
+          "headword": "that",
+          "partOfSpeech": "pronoun",
+          "meaning": "связывает уточнение с существительным"
+        }
+      ]
+    },
+    {
+      "number": 51,
+      "id": "independent-possessives",
+      "file": "content/pages/1-course/51-independent-possessives/en.md",
+      "metrics": {
+        "words": 5,
+        "formEntries": 6,
+        "derived": 0,
+        "contractions": 0,
+        "senses": 0,
+        "rows": 65,
+        "newRows": 15,
+        "practiceRows": 50
+      },
+      "grammar": [
+        "pronoun.possessiveIndependent"
+      ],
+      "morphology": [
+        "pronoun.possessivePronoun"
+      ],
+      "senses": []
+    },
+    {
+      "number": 52,
+      "id": "one-substitute",
+      "file": "content/pages/1-course/52-one-substitute/en.md",
+      "metrics": {
+        "words": 9,
+        "formEntries": 1,
+        "derived": 0,
+        "contractions": 0,
+        "senses": 1,
+        "rows": 65,
+        "newRows": 14,
+        "practiceRows": 51
+      },
+      "grammar": [
+        "pronoun.oneSubstitute"
+      ],
+      "morphology": [
+        "numeral.substitute",
+        "pronoun.substitute"
+      ],
+      "senses": [
+        {
+          "headword": "one",
+          "partOfSpeech": "pronoun",
+          "meaning": "заменитель исчисляемого предмета"
+        }
+      ]
+    },
+    {
+      "number": 53,
+      "id": "reflexives",
+      "file": "content/pages/1-course/53-reflexives/en.md",
+      "metrics": {
+        "words": 2,
+        "formEntries": 8,
+        "derived": 0,
+        "contractions": 0,
+        "senses": 1,
+        "rows": 64,
+        "newRows": 14,
+        "practiceRows": 50
+      },
+      "grammar": [
+        "pronoun.reflexive",
+        "pronoun.reflexive.byMyself"
+      ],
+      "morphology": [
+        "pronoun.reflexive"
+      ],
+      "senses": [
+        {
+          "headword": "by",
+          "partOfSpeech": "preposition",
+          "meaning": "самостоятельно в by myself"
+        }
+      ]
+    },
+    {
+      "number": 54,
+      "id": "negative-questions",
+      "file": "content/pages/1-course/54-negative-questions/en.md",
+      "metrics": {
+        "words": 10,
+        "formEntries": 0,
+        "derived": 0,
+        "contractions": 0,
+        "senses": 0,
+        "rows": 65,
+        "newRows": 16,
+        "practiceRows": 49
+      },
+      "grammar": [
+        "question.negative",
+        "answer.negativeQuestion"
+      ],
+      "morphology": [],
+      "senses": []
+    },
+    {
+      "number": 55,
+      "id": "tags",
+      "file": "content/pages/1-course/55-tags/en.md",
+      "metrics": {
+        "words": 5,
+        "formEntries": 5,
+        "derived": 0,
+        "contractions": 0,
+        "senses": 0,
+        "rows": 57,
+        "newRows": 9,
+        "practiceRows": 48
+      },
+      "grammar": [
+        "question.tags.beDo",
+        "question.tags.canWill"
+      ],
+      "morphology": [],
+      "senses": []
+    },
+    {
+      "number": 56,
+      "id": "agreement",
+      "file": "content/pages/1-course/56-agreement/en.md",
+      "metrics": {
+        "words": 10,
+        "formEntries": 0,
+        "derived": 0,
+        "contractions": 0,
+        "senses": 1,
+        "rows": 69,
+        "newRows": 14,
+        "practiceRows": 55
+      },
+      "grammar": [
+        "agreement.soNeither",
+        "agreement.meTooEither",
+        "noun.news.singular"
+      ],
+      "morphology": [],
+      "senses": [
+        {
+          "headword": "so",
+          "partOfSpeech": "adverb",
+          "meaning": "согласие, не следствие"
+        }
+      ]
+    }
+  ],
+  "checks": {
+    "course": "pass: 56 lessons, 17 lexeme categories, 4 layers, current generated data",
+    "vocabulary": "pass: 56 lessons",
+    "ruStructure": "pass: 1–56",
+    "pronunciationStructure": "pass: 1–56; no claim of fresh linguistic IPA validation",
+    "pilot": "pass: all 56 match existing plan; all 4 layer body shapes match",
+    "conceptArtifacts": "pass: build.mjs --check",
+    "proposedLocalCorrections": "pass: all 7 proposed local corrections checked against current vocabulary; word roles manually reviewed; transport sense of take rejected"
+  },
+  "limitations": [
+    "Exact-spelling vocabulary checker does not disambiguate word class, sense or grammar in a sentence.",
+    "Available productive forms are not proof of practice or mastery.",
+    "Proposal parts do not yet contain rewritten exercises; intra-group dependencies must be checked after authoring.",
+    "New form dates, word classes and numerical references still require migration if approved."
+  ],
+  "supersededBy": "../../english-foundation-2026-11-05/plan.json",
+  "supersededReason": "Пользователь поручил составить новый гармоничный порядок без привязки к 56 или 63 урокам; предсказуемые производные не считать равными несвязанным новым словам."
+}

@@ -1,8 +1,9 @@
 ---
+type: richVideo
 title: "1.41. Chloé's Puppet Show"
 description: "Peppa and George make puppets for Chloe Pig's new puppet theatre, and put on a play about Uncle Pig sleeping all the time."
-mediaLink: "https://archive.org/download/peppa-pig-all-episodes/s01e41-chloes-puppet-show.mp4"
-peaksLink: "https://archive.org/download/peppa-pig-all-episodes/s01e41-chloes-puppet-show.json"
+mediaLink: "https://firebasestorage.googleapis.com/v0/b/svinkap-b2b17.firebasestorage.app/o/peppa-pig%2Fs01e41-chloes-puppet-show.mp4?alt=media"
+peaksLink: "https://firebasestorage.googleapis.com/v0/b/svinkap-b2b17.firebasestorage.app/o/peppa-pig%2Fs01e41-chloes-puppet-show.json?alt=media"
 ---
 
 I'm Peppa Pig.

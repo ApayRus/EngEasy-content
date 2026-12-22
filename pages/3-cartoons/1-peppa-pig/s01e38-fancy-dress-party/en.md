@@ -1,8 +1,9 @@
 ---
+type: richVideo
 title: "1.38. Fancy Dress Party"
 description: "Peppa holds a fancy dress party at her house, but she notices it is hard to pick the best costume."
-mediaLink: "https://archive.org/download/peppa-pig-all-episodes/s01e38-fancy-dress-party.mp4"
-peaksLink: "https://archive.org/download/peppa-pig-all-episodes/s01e38-fancy-dress-party.json"
+mediaLink: "https://firebasestorage.googleapis.com/v0/b/svinkap-b2b17.firebasestorage.app/o/peppa-pig%2Fs01e38-fancy-dress-party.mp4?alt=media"
+peaksLink: "https://firebasestorage.googleapis.com/v0/b/svinkap-b2b17.firebasestorage.app/o/peppa-pig%2Fs01e38-fancy-dress-party.json?alt=media"
 ---
 
 I'm Peppa Pig.

@@ -1,7 +1,8 @@
 ---
+type: richVideo
 title: "Очень жаркий день."
 description: "Семья придумывает способы охладиться в жаркий день после того, как грязные лужи высохли."
-mediaLink: "https://archive.org/download/peppa-pig-all-episodes/s01e40-very-hot-day.mp4"
+mediaLink: "https://firebasestorage.googleapis.com/v0/b/svinkap-b2b17.firebasestorage.app/o/peppa-pig%2Fs01e40-very-hot-day.mp4?alt=media"
 ---
 
 Я — Свинка Пеппа.

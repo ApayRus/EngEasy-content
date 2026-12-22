@@ -2,7 +2,7 @@
 type: richVideo
 title: "Polly Parrot (s01e04)"
 description: "Peppa and George meet their Granny and Grandpa's new pet: a green parrot called Polly."
-mediaLink: "https://archive.org/download/peppa-pig-all-episodes/s01e04-polly-parrot.mp4"
+mediaLink: "https://firebasestorage.googleapis.com/v0/b/svinkap-b2b17.firebasestorage.app/o/peppa-pig%2Fs01e04-polly-parrot.mp4?alt=media"
 ---
 
 I'm Peppa Pig.

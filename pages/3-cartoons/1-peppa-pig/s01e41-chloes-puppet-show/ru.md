@@ -1,7 +1,8 @@
 ---
+type: richVideo
 title: "Кукольное представление Хлои"
 description: "Пеппа и Джордж делают кукол для нового кукольного театра Хлои Свинки и устраивают представление о том, как Дядя Свин всё время спит."
-mediaLink: "https://archive.org/download/peppa-pig-all-episodes/s01e41-chloes-puppet-show.mp4"
+mediaLink: "https://firebasestorage.googleapis.com/v0/b/svinkap-b2b17.firebasestorage.app/o/peppa-pig%2Fs01e41-chloes-puppet-show.mp4?alt=media"
 ---
 
 Я Свинка Пеппа.
