@@ -5,16 +5,25 @@ forms:
     name: base form
 ---
 
-# 11
+# 2
 
-where
+how
+
+# 13
+
+whose
 
 # 15
 
 what
 who
-when
-why
-how
 which
-whose
+when
+
+# 19
+
+where
+
+# 20
+
+why

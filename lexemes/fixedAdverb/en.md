@@ -5,32 +5,40 @@ forms:
     name: base form
 ---
 
-# 10
+# 15
 
 today
 
-# 11
+# 19
 
 here
 there
 
-# 14
+# 21
 
-now
-
-# 25
-
-tomorrow
-tonight
+home
 
 # 28
 
-yesterday
+now
 
-# 34
+# 36
 
-ago
+o'clock
 
 # 48
 
-o'clock
+yesterday
+
+# 55
+
+abroad
+
+# 56
+
+ago
+
+# 62
+
+tonight
+tomorrow

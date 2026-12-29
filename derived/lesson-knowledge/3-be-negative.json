@@ -1,0 +1,47 @@
+{
+  "generatedAt": "2026-12-29T21:46:32.566Z",
+  "lesson": 3,
+  "slug": "3-be-negative",
+  "path": [
+    "course",
+    "be-negative"
+  ],
+  "sourceFile": "content/pages/1-course/3-be-negative/en.md",
+  "grammarIntroductions": {
+    "be.present.statement": 1,
+    "be.present.question": 2,
+    "answer.be": 2,
+    "be.present.negative": 3
+  },
+  "sentenceCount": 63,
+  "knowledge": {
+    "added": {
+      "grammar": [
+        "be.present.negative"
+      ],
+      "morphology": [
+        "adverb.base"
+      ]
+    },
+    "cumulative": {
+      "grammar": [
+        "be.present.statement",
+        "be.present.question",
+        "answer.be",
+        "be.present.negative"
+      ],
+      "morphology": [
+        "pronoun.subject",
+        "verbBe.base",
+        "verbBe.present.singular.first",
+        "verbBe.present.singular.second",
+        "verbBe.present.singular.third",
+        "verbBe.present.plural",
+        "adjective.base",
+        "interjection.base",
+        "questionWord.base",
+        "adverb.base"
+      ]
+    }
+  }
+}

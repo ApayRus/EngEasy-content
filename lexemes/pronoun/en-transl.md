@@ -21,22 +21,24 @@ forms:
 
 # 1
 
-aɪ | miː | maɪ | maɪn | maɪˈself | | |
-juː | juː | jɔː | jɔːz | jɔːˈself / jɔːˈselvz | | |
-hiː | hɪm | hɪz | hɪz | hɪmˈself | | |
-ʃiː | hɜː | hɜː | hɜːz | hɜːˈself | | |
-ɪt | ɪt | ɪts | | ɪtˈself | | |
-wiː | ʌs | aʊə | aʊəz | aʊəˈselvz | | |
-ðeɪ | ðem | ðeə | ðeəz | ðəmˈselvz | | |
+aɪ | miː | maɪ | maɪn | maɪˈself |  |  |
+juː | juː | jɔː | jɔːz | jɔːˈself / jɔːˈselvz |  |  |
+hiː | hɪm | hɪz | hɪz | hɪmˈself |  |  |
+ʃiː | hɜː | hɜː | hɜːz | hɜːˈself |  |  |
+ɪt | ɪt | ɪts |  | ɪtˈself |  |  |
+wiː | ʌs | aʊə | aʊəz | aʊəˈselvz |  |  |
+ðeɪ | ðem | ðeə | ðeəz | ðəmˈselvz |  |  |
 
-# 17
+# 59
 
-| | | | | nəʊ wʌn | |
+|  |  |  |  | nəʊ wʌn |  |
 
-# 50
+# 88
 
-| | | | | | ðæt |
+|  |  |  |  |  |  | wʌn
 
-# 52
+# 95
 
-| | | | | | | wʌn
+|  |  |  |  |  | huː |
+|  |  |  |  |  | wɪtʃ |
+|  |  |  |  |  | ðæt |

@@ -9,17 +9,19 @@ forms:
 
 jes
 nəʊ
+həˈləʊ
+haɪ
+baɪ
+
+# 3
+
+ˈsɒri
+əʊ
 
 # 4
 
-pliːz
-
-# 7
-
-baɪ
-həˈləʊ
-
-# 10
-
 θæŋks
-ˌəʊˈkeɪ
+
+# 33
+
+pliːz

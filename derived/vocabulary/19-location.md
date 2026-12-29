@@ -1,0 +1,365 @@
+# 1
+ready
+happy
+hungry
+I | my | mine
+you | your | yours
+he | his | his
+she | her | hers
+it | its
+we | our | ours
+they | their | theirs
+be | am | are | is | are
+
+# 2
+tired
+busy
+okay
+fine
+yes
+no
+hello
+hi
+bye
+how
+
+# 3
+sad
+angry
+afraid
+sick
+late
+hot
+cold
+great
+not
+sorry
+oh
+
+# 4
+I'm | I am
+you're | you are
+he's | he is
+she's | she is
+it's | it is
+we're | we are
+they're | they are
+isn't | is not
+aren't | are not
+thanks
+
+# 5
+a
+an
+the
+apple | apples
+egg | eggs
+animal | animals
+book | books
+bag | bags
+friend | friends
+teacher | teachers
+pen | pens
+
+# 6
+big
+small
+old
+new
+good
+bad
+red
+green
+blue
+yellow
+
+# 7
+black
+white
+grey
+brown
+pink
+purple
+orange
+also
+and
+or
+but
+
+# 8
+zero
+one
+two
+three
+four | fourteen
+five
+six | sixteen | sixty
+seven | seventeen | seventy
+eight
+nine | nineteen | ninety
+ten
+
+# 9
+box | boxes
+bus | buses
+watch | watches
+key | keys
+battery | batteries
+phone | phones
+ball | balls
+cup
+toy | toys
+pencil | pencils
+
+# 10
+man | men
+woman | women
+child | children
+person | people
+foot | feet
+tooth | teeth
+mouse | mice
+goose | geese
+sheep | sheep
+fish | fish
+
+# 11
+that's | that is
+this | these
+that | those
+dog | dogs
+cat | cats
+boy | boys
+girl | girls
+car | cars
+
+# 12
+mother | mothers
+father | fathers
+brother | brothers
+sister | sisters
+
+# 13
+shirt | shirts
+dress | dresses
+jacket | jackets
+jeans
+sock | socks
+clothes
+pocket | pockets
+whose
+
+# 14
+aunt | aunts
+uncle | uncles
+grandma | grandmas
+grandpa | grandpas
+wife | wives
+husband | husbands
+daughter | daughters
+son | sons
+partner | partners
+guest | guests
+apple's
+apples'
+egg's
+eggs'
+animal's
+animals'
+book's
+books'
+bag's
+bags'
+friend's
+friends'
+teacher's
+teachers'
+pen's
+pens'
+box's
+boxes'
+bus's
+buses'
+watch's
+watches'
+key's
+keys'
+battery's
+batteries'
+phone's
+phones'
+ball's
+balls'
+cup's
+toy's
+toys'
+pencil's
+pencils'
+man's
+men's
+woman's
+women's
+child's
+children's
+person's
+people's
+foot's
+feet's
+tooth's
+teeth's
+mouse's
+mice's
+goose's
+geese's
+sheep's
+sheep's
+fish's
+fish's
+dog's
+dogs'
+cat's
+cats'
+boy's
+boys'
+girl's
+girls'
+car's
+cars'
+mother's
+mothers'
+father's
+fathers'
+brother's
+brothers'
+sister's
+sisters'
+shirt's
+shirts'
+dress's
+dresses'
+jacket's
+jackets'
+jeans'
+sock's
+socks'
+clothes'
+pocket's
+pockets'
+aunt's
+aunts'
+uncle's
+uncles'
+grandma's
+grandmas'
+grandpa's
+grandpas'
+wife's
+wives'
+husband's
+husbands'
+daughter's
+daughters'
+son's
+sons'
+partner's
+partners'
+guest's
+guests'
+
+# 15
+what's | what is
+who's | who is
+today
+name | names
+colour | colours
+what
+who
+which
+when
+name's
+names'
+colour's
+colours'
+
+# 16
+year | years
+month | months
+age | ages
+birthday | birthdays
+teenager | teenagers
+kid | kids
+eleven
+twelve
+thirteen | thirty
+fifteen | fifty
+eighteen | eighty
+year's
+years'
+month's
+months'
+age's
+ages'
+birthday's
+birthdays'
+teenager's
+teenagers'
+kid's
+kids'
+
+# 17
+number | numbers
+cent | cents
+change
+sale | sales
+total | totals
+twenty
+forty
+number's
+numbers'
+cent's
+cents'
+change's
+sale's
+sales'
+total's
+totals'
+
+# 18
+count | counts
+town | towns
+city | cities
+country | countries
+population | populations
+island | islands
+hundred
+thousand
+million
+billion
+count's
+counts'
+town's
+towns'
+city's
+cities'
+country's
+countries'
+population's
+populations'
+island's
+islands'
+
+# 19
+where's | where is
+here
+there
+table | tables
+chair
+in
+on
+under
+behind
+near
+where
+table's
+tables'
+chair's

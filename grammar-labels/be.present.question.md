@@ -1,7 +1,5 @@
-# Вопрос с am / is / are
+# Are you ready?
 
-Чтобы задать вопрос с **am / is / are**, ставим эту форму перед тем, о ком спрашиваем. Остальные слова остаются на своих местах: **You are ready. → Are you ready?** Никакого дополнительного глагола не нужно.
+To ask a yes or no question, put am, is or are first. “You are ready.” becomes “Are you ready?” Try it again with “She is busy.”
 
-- Am I ready?
-- Is he happy?
-- Are they good?
+Learn “How are you?” as a greeting. A natural answer is “Fine.” If you want to say more, try “I am tired.”

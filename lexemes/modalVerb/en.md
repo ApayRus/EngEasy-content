@@ -7,19 +7,31 @@ forms:
     name: negative form
 ---
 
-# 24
+# 45
 
 can | cannot
 could |
 
-# 25
+# 47
+
+may |
+
+# 63
 
 will |
+
+# 64
+
 would |
 
-# 26
+# 65
+
+might |
+
+# 66
 
 should |
+
+# 67
+
 must |
-may |
-might |

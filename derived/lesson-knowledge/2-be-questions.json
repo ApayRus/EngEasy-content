@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-11-27T16:34:30.517Z",
+  "generatedAt": "2026-12-29T21:46:32.566Z",
   "lesson": 2,
   "slug": "2-be-questions",
   "path": [
@@ -10,27 +10,24 @@
   "grammarIntroductions": {
     "be.present.statement": 1,
     "be.present.question": 2,
-    "be.present.negative": 2,
     "answer.be": 2
   },
-  "sentenceCount": 58,
+  "sentenceCount": 68,
   "knowledge": {
     "added": {
       "grammar": [
         "be.present.question",
-        "be.present.negative",
         "answer.be"
       ],
       "morphology": [
         "interjection.base",
-        "adverb.base"
+        "questionWord.base"
       ]
     },
     "cumulative": {
       "grammar": [
         "be.present.statement",
         "be.present.question",
-        "be.present.negative",
         "answer.be"
       ],
       "morphology": [
@@ -42,7 +39,7 @@
         "verbBe.present.plural",
         "adjective.base",
         "interjection.base",
-        "adverb.base"
+        "questionWord.base"
       ]
     }
   }

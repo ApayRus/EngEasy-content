@@ -1,6 +1,7 @@
-# Children / people / men: особое множественное число
+# One child · two children
 
-У некоторых частых существительных вместо окончания **-s** появляется особая форма. Их запоминаем парами: **child — children**, **person — people**, **man — men**, **woman — women**, **mouse — mice**. У **fish** и **sheep** в обычном значении множественное число совпадает с единственным. С несколькими предметами или людьми используем **are**, даже если слово не заканчивается на **-s**.
+Some words change inside, like “man, men” and “foot, feet”. Others have a special partner. Learn “person, people” and “child, children” together.
 
-- He is a man. — They are men.
-- It is a sheep. — They are sheep.
+For sheep and fish, the word can stay the same. Listen for the number or the verb. “The sheep is hungry.” One sheep. “The sheep are hungry.” More than one.
+
+Try saying each pair with one and two. Then change the number without looking at the list.

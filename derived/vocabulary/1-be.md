@@ -1,6 +1,7 @@
 # 1
-big
-small
+ready
+happy
+hungry
 I
 you
 he

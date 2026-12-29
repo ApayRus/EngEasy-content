@@ -1,6 +1,5 @@
-# The: понятно, о каком предмете речь
+# Which one?
 
-**The** ставим, когда собеседнику понятно, какой именно предмет или человек имеется в виду. Сначала можно назвать предмет с **a / an**, а затем говорить о нём с **the**: **It is a room. The room is small.** Собеседник понимает, что речь о той самой комнате. Слово **the** не меняется из-за того, большой предмет или маленький.
+Imagine taking an apple out of a bag. “It's an apple.” Now you both know which apple you mean. “The apple is cold.”
 
-- It is a book. The book is good.
-- She is a teacher. The teacher is busy.
+You can also use “the” when the other person can already see which thing you mean. Point to a bag and ask “Is the bag ready?”

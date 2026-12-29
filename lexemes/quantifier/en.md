@@ -17,29 +17,43 @@ forms:
     name: place adverb with -where
 ---
 
-# 16
+# 28
+
+every |  |  | everyone | everybody | everything | everywhere
+
+# 32
+
+many | !more | !most |  |  |  |
+much | !more | !most |  |  |  |
+
+# 34
+
+each |  |  |  |  |  |
+
+# 35
+
+both |  |  |  |  |  |
+all |  |  |  |  |  |
+
+# 57
 
 some |  |  | someone | somebody | something | somewhere
 any |  |  | anyone | anybody | anything | anywhere
 
-# 17
-
-every | | | everyone | everybody | everything | everywhere
-each | | | | | |
-both | | | | | |
-no | | | | nobody | nothing | nowhere
-
-# 37
-
-much | !more | !most |  |  |  |
-many | !more | !most |  |  |  |
-little | !less | !least |  |  |  |
-
-# 44
+# 58
 
 few |  |  |  |  |  |
-all |  |  |  |  |  |
+little | !less | !least |  |  |  |
 
-# 45
+# 59
+
+no |  |  |  | nobody | nothing | nowhere
+
+# 89
+
+another |  |  |  |  |  |
+other |  |  |  |  |  |
+
+# 91
 
 enough |  |  |  |  |  |

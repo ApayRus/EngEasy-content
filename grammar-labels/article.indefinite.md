@@ -1,7 +1,5 @@
-# A / an: один предмет или человек
+# A book · an apple
 
-Перед названием одного неопределённого исчисляемого предмета или человека обычно ставим **a / an**: **a teacher**, **an apple**. **An** выбираем перед гласным звуком, **a** — перед согласным. Смотрим на слово сразу после артикля: **an apple**, но **a small apple**. С прилагательным без существительного артикль не нужен: **She is kind**.
+Use “a” or “an” when you first name one thing. Listen to the next sound. Say “a” before a consonant sound and “an” before a vowel sound.
 
-- He is a teacher.
-- It is an apple.
-- She is a good teacher.
+Try “a pen”, then “an egg”. You can use the same pattern for a person. “She's a teacher.”

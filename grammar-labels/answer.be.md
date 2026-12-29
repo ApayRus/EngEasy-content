@@ -1,7 +1,5 @@
-# Короткий ответ с be
+# A short answer
 
-На вопрос с **am / is / are** можно ответить коротко: **Yes + местоимение + am / is / are** или **No + местоимение + am / is / are + not**. Говорим от лица отвечающего: на **Are you ready?** отвечаем **Yes, I am**, а на **Am I ready?** — **Yes, you are**.
+When someone asks “Are you hungry?”, you can say “Yes, I am.” The question is about you, so your answer starts with “I”.
 
-- Are you happy? — Yes, I am.
-- Is she ready? — No, she is not.
-- Are they good? — Yes, they are.
+Listen for the person in the question. “Is she ready?” goes with “Yes, she is.” “Are they ready?” goes with “Yes, they are.” You can also answer with just “Yes” or “No”.

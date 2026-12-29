@@ -9,101 +9,142 @@ forms:
     name: superlative form
 ---
 
-# 2
+# 3
 
-not | |
+not |  |
 
-# 10
+# 7
 
-very | |
-really | |
-also | |
-too | |
-
-# 12
-
-always | |
-sometimes | |
-home | |
-
-# 17
-
-else | |
+also |  |
 
 # 21
 
-out | |
-up | |
-down | |
+up |  |
+down |  |
 
-# 22
-
-again | |
-together | |
-
-# 24
-
-well | |
-fast | |
-
-# 25
-
-soon | |
-
-# 26
-
-maybe | |
-
-# 31
-
-early | earlier | earliest
-late | later | latest
-
-# 32
-
-back |  |
-
-# 33
-
-then |  |
-
-# 36
+# 41
 
 more |  |
 most |  |
 
-# 38
+# 44
 
-hardly |  |
-almost |  |
-often |  |
-usually |  |
-hard | harder | hardest
+together |  |
+outside |  |
+inside |  |
+again |  |
 
-# 42
+# 48
 
-already |  |
+then |  |
+away |  |
+early | earlier | earliest
+
+# 53
+
 just |  |
-ever |  |
-never |  |
+already |  |
+
+# 54
+
 yet |  |
 
-# 43
+# 55
 
-still |  |
-recently |  |
-
-# 45
-
-enough |  |
-
-# 49
-
-probably |  |
+ever |  |
+never |  |
+once |  |
+twice |  |
 
 # 56
 
+recently |  |
+
+# 58
+
+only |  |
+
+# 60
+
+else |  |
+
+# 62
+
+soon |  |
+later |  |
+
+# 65
+
+maybe |  |
+
+# 70
+
+very |  |
+really |  |
+
+# 72
+
+often |  |
+always |  |
+usually |  |
+sometimes |  |
+rarely |  |
+
+# 79
+
+out |  |
+
+# 82
+
+well | !better | !best
+fast | faster | fastest
+hard | harder | hardest
+hardly |  |
+
+# 84
+
+still |  |
+
+# 86
+
+suddenly |  |
+
+# 90
+
+too |  |
+
+# 93
+
+left |  |
+right |  |
+north |  |
+south |  |
+east |  |
+west |  |
+
+# 94
+
+online |  |
+
+# 97
+
+where |  |
+
+# 99
+
+probably |  |
+certainly |  |
+of course |  |
+perhaps |  |
+exactly |  |
+almost |  |
+even |  |
+finally |  |
+actually |  |
+anyway |  |
+
+# 100
+
+so |  |
 neither |  |
 either |  |
-perhaps |  |
-so | |

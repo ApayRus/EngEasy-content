@@ -21,22 +21,24 @@ forms:
 
 # 1
 
-I | me | my | mine | myself | | |
-you | you | your | yours | yourself / yourselves | | |
-he | him | his | his | himself | | |
-she | her | her | hers | herself | | |
-it | it | its | | itself | | |
-we | us | our | ours | ourselves | | |
-they | them | their | theirs | themselves | | |
+I | me | my | mine | myself |  |  |
+you | you | your | yours | yourself / yourselves |  |  |
+he | him | his | his | himself |  |  |
+she | her | her | hers | herself |  |  |
+it | it | its |  | itself |  |  |
+we | us | our | ours | ourselves |  |  |
+they | them | their | theirs | themselves |  |  |
 
-# 17
+# 59
 
-| | | | | no one | |
+|  |  |  |  | no one |  |
 
-# 50
+# 88
 
-| | | | | | that |
+|  |  |  |  |  |  | one
 
-# 52
+# 95
 
-| | | | | | | one
+|  |  |  |  |  | who |
+|  |  |  |  |  | which |
+|  |  |  |  |  | that |

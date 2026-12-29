@@ -1,7 +1,5 @@
-# Too: чрезмерная степень
+# When very becomes a problem
 
-**Too** перед признаком означает «слишком». Это новое значение знакомого too, которое раньше означало «тоже». Too не означает просто very: признак мешает ситуации или превышает нужную степень.
+A very big bag can be useful. A bag that is too big causes a problem. You might say “It's too big. I can't carry it.”
 
-- This bag is too heavy.
-- The room is too dark.
-- This cup is too full.
+Listen for the problem after too. “The soup is too hot. I can't eat it.” You can use the same pattern for distance. “It's too far. Let's take the bus.”

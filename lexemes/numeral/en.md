@@ -17,33 +17,36 @@ forms:
     name: plural substitute form
 ---
 
-# 9
+# 8
 
-zero | zeroth |  | |  |  | 
-one | !first |  | |  |  | ones
-two | !second |  | |  |  | 
-three | !third |  | |  |  | 
-four | fourth | fourteen | | fourteenth |  | 
-five | !fifth |  | |  |  | 
-six | sixth | sixteen | sixty | sixteenth | sixtieth | 
-seven | seventh | seventeen | seventy | seventeenth | seventieth | 
-eight | !eighth |  | |  |  | 
-nine | !ninth | nineteen | ninety | nineteenth | ninetieth | 
-ten | tenth |  | |  |  | 
+zero | zeroth |  |  |  |  |
+one | !first |  |  |  |  | ones
+two | !second |  |  |  |  |
+three | !third |  |  |  |  |
+four | fourth | fourteen |  | fourteenth |  |
+five | !fifth |  |  |  |  |
+six | sixth | sixteen | sixty | sixteenth | sixtieth |
+seven | seventh | seventeen | seventy | seventeenth | seventieth |
+eight | !eighth |  |  |  |  |
+nine | !ninth | nineteen | ninety | nineteenth | ninetieth |
+ten | tenth |  |  |  |  |
 
-# 34
+# 16
 
-eleven | eleventh |  | |  |  | 
-twelve | !twelfth |  | |  |  | 
-thirteen | thirteenth |  | thirty |  | thirtieth | 
-fifteen | fifteenth |  | fifty |  | fiftieth | 
-eighteen | eighteenth |  | eighty |  | eightieth | 
-twenty | twentieth |  | |  |  | 
+eleven | eleventh |  |  |  |  |
+twelve | !twelfth |  |  |  |  |
+thirteen | thirteenth |  | thirty |  | thirtieth |
+fifteen | fifteenth |  | fifty |  | fiftieth |
+eighteen | eighteenth |  | eighty |  | eightieth |
 
-# 35
+# 17
 
-forty | fortieth |  | |  |  | 
-hundred | hundredth |  | |  |  | 
-thousand | thousandth |  | |  |  | 
-million | millionth |  | |  |  | 
-billion | billionth |  | |  |  | 
+twenty | twentieth |  |  |  |  |
+forty | fortieth |  |  |  |  |
+
+# 18
+
+hundred | hundredth |  |  |  |  |
+thousand | thousandth |  |  |  |  |
+million | millionth |  |  |  |  |
+billion | billionth |  |  |  |  |

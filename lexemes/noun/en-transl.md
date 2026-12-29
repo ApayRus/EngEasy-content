@@ -7,66 +7,104 @@ forms:
     name: ˈplʊərəl fɔːm
 formLessons:
   plural:
-    children: 6
-    people: 6
-    men: 6
-    women: 6
-    mice: 6
-    fish: 6
-    sheep: 6
+    apples: 11
+    eggs: 11
+    animals: 11
+    books: 11
+    bags: 9
+    friends: 12
+    teachers: 11
+    pens: 11
+    cups: 32
+    men: 10
+    women: 10
+    children: 10
+    people: 10
+    feet: 10
+    teeth: 10
+    mice: 10
+    geese: 10
+    sheep: 10
+    fish: 10
+    girls: 14
+    glasses: 33
+    chairs: 52
 ---
-
-# 4
-
-bʊk | bʊks
-ˈæpəl | ˈæpəlz
-frend | frendz
-ˈtiːtʃə | ˈtiːtʃəz
-tʃaɪld | ˈtʃɪldrən
-ˈpɜːsən | ˈpiːpəl
-ruːm | ruːmz
 
 # 5
 
+ˈæpəl | ˈæpəlz
+eɡ | eɡz
+ˈænɪməl | ˈænɪməlz
+bʊk | bʊks
 bæɡ | bæɡz
-kiː | kiːz
-bɒks | ˈbɒksɪz
-wɒtʃ | ˈwɒtʃɪz
-bʌs | ˈbʌsɪz
-ˈbætəri | ˈbætəriz
-ʃelf | ʃelvz
-naɪf | naɪvz
+frend | frendz
+ˈtiːtʃə | ˈtiːtʃəz
+pen | penz
 
-# 6
+# 9
+
+bɒks | ˈbɒksɪz
+bʌs | ˈbʌsɪz
+wɒtʃ | ˈwɒtʃɪz
+kiː | kiːz
+ˈbætəri | ˈbætəriz
+fəʊn | fəʊnz
+bɔːl | bɔːlz
+kʌp | kʌps
+tɔɪ | tɔɪz
+ˈpensəl | ˈpensəlz
+
+# 10
 
 mæn | men
 ˈwʊmən | ˈwɪmɪn
+tʃaɪld | ˈtʃɪldrən
+ˈpɜːsən | ˈpiːpəl
+fʊt | fiːt
+tuːθ | tiːθ
 maʊs | maɪs
-fɪʃ | fɪʃ
+ɡuːs | ɡiːs
 ʃiːp | ʃiːp
-| kləʊðz
+fɪʃ | fɪʃ
 
-# 8
+# 11
+
+dɒɡ | dɒɡz
+kæt | kæts
+bɔɪ | bɔɪz
+ɡɜːl | ɡɜːlz
+kɑː | kɑːz
+
+# 12
 
 ˈmʌðə | ˈmʌðəz
 ˈfɑːðə | ˈfɑːðəz
 ˈbrʌðə | ˈbrʌðəz
 ˈsɪstə | ˈsɪstəz
-ˈwɪndəʊ | ˈwɪndəʊz
-
-# 11
-
-həʊm | həʊmz
-skuːl | skuːlz
 
 # 13
 
-ˈɪŋɡlɪʃ |
-wɜːd | wɜːdz
+ʃɜːt | ʃɜːts
+dres | ˈdresɪz
+ˈdʒækɪt | ˈdʒækɪts
+| dʒiːnz
+sɒk | sɒks
+| kləʊðz
+ˈpɒkɪt | ˈpɒkɪts
 
 # 14
 
-bed | bedz
+ɑːnt | ɑːnts
+ˈʌŋkəl | ˈʌŋkəlz
+ˈɡrænmɑː | ˈɡrænmɑːz
+ˈɡrænpɑː | ˈɡrænpɑːz
+waɪf | waɪvz
+ˈhʌzbənd | ˈhʌzbəndz
+ˈdɔːtə | ˈdɔːtəz
+sʌn | sʌnz
+ˈpɑːtnə | ˈpɑːtnəz
+ɡest | ɡests
 
 # 15
 
@@ -75,161 +113,184 @@ neɪm | neɪmz
 
 # 16
 
-ˈwɔːtə |
-mɪlk |
-fuːd |
-ˈteɪbəl | ˈteɪbəlz
-tʃeə | tʃeəz
-kʌp | kʌps
-bred |
+jɪə | jɪəz
+mʌnθ | mʌnθs
+eɪdʒ | ˈeɪdʒɪz
+ˈbɜːθdeɪ | ˈbɜːθdeɪz
+ˈtiːneɪdʒə | ˈtiːneɪdʒəz
+kɪd | kɪdz
 
 # 17
 
-θɪŋ | θɪŋz
-ˈbɒdi | ˈbɒdiz
-laɪf | laɪvz
-wɜːld | wɜːldz
+ˈnʌmbə | ˈnʌmbəz
+sent | sents
+tʃeɪndʒ |
+seɪl | seɪlz
+ˈtəʊtəl | ˈtəʊtəlz
+
+# 18
+
+kaʊnt | kaʊnts
+taʊn | taʊnz
+ˈsɪti | ˈsɪtiz
+ˈkʌntri | ˈkʌntriz
+ˌpɒpjəˈleɪʃən | ˌpɒpjəˈleɪʃənz
+ˈaɪlənd | ˈaɪləndz
 
 # 19
 
-kɑː | kɑːz
-dɒɡ | dɒɡz
-kæt | kæts
-fəʊn | fəʊnz
-kəmˈpjuːtə | kəmˈpjuːtəz
-ˈdʒækɪt | ˈdʒækɪts
-taɪm | taɪmz
-ˈmʌni |
+ˈteɪbəl | ˈteɪbəlz
+tʃeə | tʃeəz
 
 # 20
 
-ˈfæməli | ˈfæməliz
-aɪˈdɪə | aɪˈdɪəz
-tiː |
-baɪk | baɪks
-ˈpɪktʃə | ˈpɪktʃəz
-tɔɪ | tɔɪz
+ruːm | ruːmz
+haʊs | ˈhaʊzɪz
+bed | bedz
+dɔː | dɔːz
+ˈwɪndəʊ | ˈwɪndəʊz
+ˈkɪtʃɪn | ˈkɪtʃɪnz
+ˈɡɑːdən | ˈɡɑːdənz
+wɔːl | wɔːlz
 
 # 22
 
-ˈmesɪdʒ | ˈmesɪdʒɪz
-ˈkwestʃən | ˈkwestʃənz
-ˈɑːnsə | ˈɑːnsəz
+ˈtenɪs |
+skuːl | skuːlz
+ˈɪŋɡlɪʃ |
 
 # 23
 
-fʌn |
-fɪlm | fɪlmz
+baɪk | baɪks
+kəmˈpjuːtə | kəmˈpjuːtəz
+ˈfæməli | ˈfæməliz
+ˈbeɪbi | ˈbeɪbiz
+pet | pets
+ˈlesən | ˈlesənz
+dʒɒb | dʒɒbz
+ˈprɒbləm | ˈprɒbləmz
+taɪm | taɪmz
 
 # 24
 
-ˈmjuːzɪk |
-ɡeɪm | ɡeɪmz
+desk | desks
+mæp | mæps
+ˈkæmərə | ˈkæmərəz
+ˈtʃɑːdʒə | ˈtʃɑːdʒəz
+hæt | hæts
+ʌmˈbrelə | ʌmˈbreləz
+kəʊt | kəʊts
 
-# 25
+# 26
 
-deɪ | deɪz
+ˈmɪrə | ˈmɪrəz
+feɪs | ˈfeɪsɪz
+heə |
+aɪ | aɪz
+ɪə | ɪəz
+leɡ | leɡz
+maʊθ | maʊðz
+ɑːm | ɑːmz
+ˈfɪŋɡə | ˈfɪŋɡəz
+ˈbɒdi | ˈbɒdiz
 
 # 27
 
-dʒɒb | dʒɒbz
-ruːl | ruːlz
-ˈprɒbləm | ˈprɒbləmz
-ˈriːzən | ˈriːzənz
-tʃɔɪs | ˈtʃɔɪsɪz
-ˈhɒspɪtəl | ˈhɒspɪtəlz
+ˈpeərənt | ˈpeərənts
+ˈstjuːdənt | ˈstjuːdənts
+ˈdɒktə | ˈdɒktəz
+ˈneɪbə | ˈneɪbəz
+ˈkʌzən | ˈkʌzənz
 
 # 28
 
-ˈmɔːnɪŋ | ˈmɔːnɪŋz
-ˈiːvnɪŋ | ˈiːvnɪŋz
-naɪt | naɪts
+deɪ | deɪz
+
+# 29
+
+tɒp | tɒps
+ˈbɒtəm | ˈbɒtəmz
+saɪd | saɪdz
+frʌnt | frʌnts
+bæk | bæks
+ˈmɪdəl | ˈmɪdəlz
+end | endz
+pɑːt | pɑːts
+hɑːf | hɑːvz
+
+# 30
+
+ˈhændəl | ˈhændəlz
+siːt | siːts
+ˈkʌvə | ˈkʌvəz
+ʃelf | ʃelvz
+ɡeɪt | ɡeɪts
+puːl | puːlz
+ˈtaʊəl | ˈtaʊəlz
+wiːl | wiːlz
+ˈpɑːswɜːd | ˈpɑːswɜːdz
+əˈdres | əˈdresɪz
 
 # 31
 
-ˈbʌtən | ˈbʌtənz
+bəˈnɑːnə | bəˈnɑːnəz
+ˈlemən | ˈlemənz
+ˈwɔːtə |
+mɪlk |
+bred |
+raɪs |
+tʃiːz |
+tiː |
+ˈkɒfi |
+ˈmʌni |
 
 # 32
 
-plæn | plænz
-ˈpɑːti | ˈpɑːtiz
-trɪp | trɪps
+ˈbɒtəl | ˈbɒtəlz
+pleɪt | pleɪts
+ɡlɑːs | ˈɡlɑːsɪz
+spuːn | spuːnz
+pəˈteɪtəʊ | pəˈteɪtəʊz
+təˈmɑːtəʊ | təˈmɑːtəʊz
+ˈɒrɪndʒ | ˈɒrɪndʒɪz
+dʒuːs |
 
 # 33
 
-snəʊ |
-ˈweðə |
+piːs | ˈpiːsɪz
+slaɪs | slaɪsɪz
+bəʊl | bəʊlz
+peə | peəz
+ləʊf | ləʊvz
+keɪk | keɪks
+ˈtʃɒklət |
+suːp |
+ʃuː | ʃuːz
 
 # 34
 
-jɪə | jɪəz
-ˈaʊə | ˈaʊəz
-ˈmɪnɪt | ˈmɪnɪts
+ɡruːp | ɡruːps
+ˈmembə | ˈmembəz
+ˈpleɪə | ˈpleɪəz
+pɔɪnt | pɔɪnts
+mɑːk | mɑːks
+kɔːs | kɔːsɪz
+ˈsʌbdʒekt | ˈsʌbdʒekts
+test | tests
+praɪz | praɪzɪz
 
 # 35
 
-wiːk | wiːks
-mʌnθ | mʌnθs
-ˈdɒlə | ˈdɒləz
-ˈnʌmbə | ˈnʌmbəz
-paʊnd | paʊndz
+twɪn | twɪnz
+ˈklɑːsmeɪt | ˈklɑːsmeɪts
+ˈvɪzɪtə | ˈvɪzɪtəz
+ˈwɪnə | ˈwɪnəz
+ˈpæsɪndʒə | ˈpæsɪndʒəz
+ˈkʌstəmə | ˈkʌstəməz
+ˈædʌlt | ˈædʌlts
+kəʊtʃ | kəʊtʃɪz
 
-# 39
-
-dɔː | dɔːz
-haʊs | ˈhaʊzɪz
-flɔː | flɔːz
-ˈkɪtʃɪn | ˈkɪtʃɪnz
-ˈbedruːm | ˈbedruːmz
-ˈɡɑːdən | ˈɡɑːdənz
-striːt | striːts
-ˈɒfɪs | ˈɒfɪsɪz
-skriːn | skriːnz
-siːt | siːts
-
-# 40
-
-ˈstjuːdənt | ˈstjuːdənts
-ˈdɒktə | ˈdɒktəz
-ˈwɜːkə | ˈwɜːkəz
-ˈdraɪvə | ˈdraɪvəz
-ˈneɪbə | ˈneɪbəz
-tiːm | tiːmz
-ɡruːp | ɡruːps
-ʃɒp | ʃɒps
-ˈsɪti | ˈsɪtiz
-pleɪs | ˈpleɪsɪz
-
-# 41
-
-wʊd |
-ˈpeɪpə |
-
-# 43
-
-ˈməʊmənt | ˈməʊmənts
-eɪdʒ | ˈeɪdʒɪz
-ɪkˈspɪəriəns | ɪkˈspɪəriənsɪz
-ˌwiːkˈend | ˌwiːkˈendz
-
-# 44
-
-lɒt | lɒts
-bɪt | bɪts
-piːs | ˈpiːsɪz
-peə | peəz
-raɪs |
-tʃiːz |
-fruːt |
-miːt |
-
-# 47
-
-deɪt | deɪts
-ˈkælɪndə | ˈkælɪndəz
-ˈbɜːθdeɪ | ˈbɜːθdeɪz
-
-# 48
+# 36
 
 ˈmʌndeɪ | ˈmʌndeɪz
 ˈtjuːzdeɪ | ˈtjuːzdeɪz
@@ -238,48 +299,332 @@ deɪt | deɪts
 ˈfraɪdeɪ | ˈfraɪdeɪz
 ˈsætədeɪ | ˈsætədeɪz
 ˈsʌndeɪ | ˈsʌndeɪz
+ˌɑːftəˈnuːn | ˌɑːftəˈnuːnz
 
-# 49
+# 37
 
-əˈpɪnjən | əˈpɪnjənz
+ˈkwɔːtə | ˈkwɔːtəz
+ˈmɪdnaɪt |
+ˈsekənd | ˈsekəndz
+əˈlɑːm | əˈlɑːmz
+klɒk | klɒks
+breɪk | breɪks
+nuːn |
+
+# 38
+
+flɔː | flɔːz
+rəʊ | rəʊz
+tɜːn | tɜːnz
+
+# 39
+
+ˈdʒænjuəri |
+ˈfebruəri |
+mɑːtʃ |
+ˈeɪprəl |
+meɪ |
+dʒuːn |
+dʒuˈlaɪ |
+ˈɔːɡəst |
+sepˈtembə |
+ɒkˈtəʊbə |
+nəʊˈvembə |
+dɪˈsembə |
+
+# 42
+
+triː | triːz
+dæd | dædz
+mʌm | mʌmz
+
+# 44
+
+pɑːk | pɑːks
+
+# 46
+
+wɜːd | wɜːdz
+
+# 47
+
+ˈbɑːθruːm | ˈbɑːθruːmz
+
+# 48
+
+naɪt | naɪts
+wiːk | wiːks
+ˈmɔːnɪŋ | ˈmɔːnɪŋz
+ˈiːvnɪŋ | ˈiːvnɪŋz
 
 # 50
 
-ɡest | ɡests
-həʊst | həʊsts
-ˈvɪlɪdʒ | ˈvɪlɪdʒɪz
-ˈfæktəri | ˈfæktəriz
-fɑːm | fɑːmz
-ˈlaɪbrəri | ˈlaɪbrəriz
-ˈrestrɒnt | ˈrestrɒnts
-bæŋk | bæŋks
-ˈkʌntri | ˈkʌntriz
-ˈkʌmpəni | ˈkʌmpəniz
+ʃɒp | ʃɒps
+striːt | striːts
+treɪn | treɪnz
+ˈsteɪʃən | ˈsteɪʃənz
+ˈtæksi | ˈtæksiz
+ˈtɪkɪt | ˈtɪkɪts
+ˈeəpɔːt | ˈeəpɔːts
 
 # 51
 
-ʃɜːt | ʃɜːts
-dres | ˈdresɪz
-pen | penz
-hæt | hæts
-ʃuː | ʃuːz
+ˈmesɪdʒ | ˈmesɪdʒɪz
+ˈiːmeɪl | ˈiːmeɪlz
+ˈletə | ˈletəz
+ˈpɪktʃə | ˈpɪktʃəz
+ˈfəʊtəʊ | ˈfəʊtəʊz
 
 # 52
 
-ɡəʊld |
-ˈsɪlvə |
-saɪz | ˈsaɪzɪz
-ʃeɪp | ʃeɪps
+wʊd |
+ˈmetəl | ˈmetəlz
+ˈplæstɪk |
+ˈpeɪpə |
+brɪdʒ | brɪdʒɪz
 
-# 53
+# 54
 
-ˈmɪrə | ˈmɪrəz
-feɪs | ˈfeɪsɪz
+ˈhəʊmwɜːk |
+ˈprɒdʒekt | ˈprɒdʒekts
+lɪst | lɪsts
+peɪdʒ | peɪdʒɪz
+ˈkwestʃən | ˈkwestʃənz
+ˈnəʊtbʊk | ˈnəʊtbʊks
+ˈdɪkʃənəri | ˈdɪkʃənəriz
+
+# 55
+
+siː | siːz
+biːtʃ | biːtʃɪz
+ɪkˈspɪəriəns | ɪkˈspɪəriənsɪz
+pleɪn | pleɪnz
 
 # 56
 
-ˈstɔːri | ˈstɔːriz
+ˈmɪnɪt | ˈmɪnɪts
+ˈaʊə | ˈaʊəz
+ˈməʊmənt | ˈməʊmənts
+ˌwiːkˈend | ˌwiːkˈendz
+trɪp | trɪps
+
+# 57
+
+sɔːlt |
+ˈpepə |
+ˈbʌtə |
+miːt |
+fuːd |
+fruːt |
+ˈkærət | ˈkærəts
+ˈʌnjən | ˈʌnjənz
+ˈʃʊɡə |
+
+# 58
+
+lɒt | lɒts
+speɪs | speɪsɪz
+wɜːk |
 njuːz |
+ˌɪnfəˈmeɪʃən |
+ədˈvaɪs |
+
+# 60
+
+θɪŋ | θɪŋz
+
+# 61
+
+ˈtræfɪk |
+reɪn |
+ˈriːzən | ˈriːzənz
+
+# 62
+
+deɪt | deɪts
+ˈhɒlədeɪ | ˈhɒlədeɪz
+həʊˈtel | həʊˈtelz
+
+# 64
+
+ˈmenjuː | ˈmenjuːz
+ˈsænwɪdʒ | ˈsænwɪdʒɪz
+ˈsæləd | ˈsælədz
+ˈtʃɪkɪn | ˈtʃɪkɪnz
+lʌntʃ | lʌntʃɪz
+ˈdɪnə | ˈdɪnəz
+bɪl | bɪlz
+
+# 65
+
+sʌn | sʌnz
+wɪnd | wɪndz
+ˈweðə |
+
+# 66
+
+hed | hedz
+hænd | hændz
+peɪn | peɪnz
+
+# 67
+
+rəʊd | rəʊdz
+ruːl | ruːlz
+saɪn | saɪnz
+laɪt | laɪts
+
+# 68
+
+ˈɒfɪs | ˈɒfɪsɪz
+ˈjuːnɪfɔːm | ˈjuːnɪfɔːmz
+klɑːs | ˈklɑːsɪz
+ˈmiːtɪŋ | ˈmiːtɪŋz
+ˈʃedjuːl | ˈʃedjuːlz
+
+# 69
+
+kɔːl | kɔːlz
+
+# 73
+
+ˈstɔːri | ˈstɔːriz
+fɪlm | fɪlmz
+sɒŋ | sɒŋz
+ˈmjuːzɪk |
+spɔːt | spɔːts
+ˈfʊtbɔːl | ˈfʊtbɔːlz
+ɡeɪm | ɡeɪmz
+wɜːld | wɜːldz
+
+# 74
+
+fʌn |
+
+# 78
+
+naɪf | naɪvz
+fɔːk | fɔːks
+| ˈsɪzəz
+ˈhæmə | ˈhæməz
+neɪl | neɪlz
+tuːl | tuːlz
+
+# 80
+
+ˌtiːˈviː | ˌtiːˈviːz
+ˈreɪdiəʊ | ˈreɪdiəʊz
+fæn | fænz
+skriːn | skriːnz
+ˈbʌtən | ˈbʌtənz
+læmp | læmps
+saʊnd | saʊndz
+
+# 81
+
+kɑːd | kɑːdz
+kæʃ |
+praɪs | praɪsɪz
+paʊnd | paʊndz
+ˈdɒlə | ˈdɒləz
+kɔɪn | kɔɪnz
+
+# 83
+
+ˈpɪəriəd | ˈpɪəriədz
+ˈsiːzən | ˈsiːzənz
+sprɪŋ | sprɪŋz
+ˈsʌmə | ˈsʌməz
+ˈɔːtəm | ˈɔːtəmz
+ˈwɪntə | ˈwɪntəz
+stɑːt | stɑːts
+
+# 84
+
+flæt | flæts
+ˈvɪlɪdʒ | ˈvɪlɪdʒɪz
+ˈkʌmpəni | ˈkʌmpəniz
+tiːm | tiːmz
+klʌb | klʌbz
+
+# 86
+
+nɔɪz | nɔɪzɪz
+
+# 87
+
+ˈbrekfəst | ˈbrekfəsts
+miːl | miːlz
+ˈʃaʊə | ˈʃaʊəz
+ɪɡˈzæm | ɪɡˈzæmz
+mætʃ | mætʃɪz
+ˈfɪnɪʃ | ˈfɪnɪʃɪz
+reɪs | reɪsɪz
+
+# 88
+
+ˈsɪlvə |
+ɡəʊld |
+ˈkɒtən |
+wʊl |
+saɪz | ˈsaɪzɪz
+ʃeɪp | ʃeɪps
+
+# 89
+
+ˈɒpʃən | ˈɒpʃənz
+tʃɔɪs | ˈtʃɔɪsɪz
+ɪɡˈzɑːmpəl | ɪɡˈzɑːmpəlz
+weɪ | weɪz
+ɡɪft | ɡɪfts
+kaɪnd | kaɪndz
+taɪp | taɪps
+tʃɑːns | tʃɑːnsɪz
+
+# 92
+
+aɪˈdɪə | aɪˈdɪəz
+
+# 93
+
+ˈdɪstəns | ˈdɪstənsɪz
+dɪˈrekʃən | dɪˈrekʃənz
+
+# 95
+
+ˈɑːtɪst | ˈɑːtɪsts
+nɜːs | nɜːsɪz
+ˈfɑːmə | ˈfɑːməz
+pəˈliːs ˌɒfɪsə | pəˈliːs ˌɒfɪsəz
+vet | vets
+ʃef | ʃefs
+ˈdentɪst | ˈdentɪsts
+
+# 96
+
+ˈtaɪtəl | ˈtaɪtəlz
+ˈɔːθə | ˈɔːθəz
+ˈnɒvəl | ˈnɒvəlz
+ˌmæɡəˈziːn | ˌmæɡəˈziːnz
+ˈɑːtɪkəl | ˈɑːtɪkəlz
+ˈwebsaɪt | ˈwebsaɪts
+ˈvɪdiəʊ | ˈvɪdiəʊz
 ˈlæŋɡwɪdʒ | ˈlæŋɡwɪdʒɪz
-ˌkɒnvəˈseɪʃən | ˌkɒnvəˈseɪʃənz
-truːθ |
+ˈlaɪbrəri | ˈlaɪbrəriz
+tekst | teksts
+
+# 97
+
+skweə | skweəz
+ˈrestrɒnt | ˈrestrɒnts
+ˈsɪnəmə | ˈsɪnəməz
+mjuˈziːəm | mjuˈziːəmz
+ˈpleɪɡraʊnd | ˈpleɪɡraʊndz
+fɑːm | fɑːmz
+pleɪs | ˈpleɪsɪz
+ˈrɪvə | ˈrɪvəz
+
+# 100
+
+tʃes |
+ˈʃɒpɪŋ |

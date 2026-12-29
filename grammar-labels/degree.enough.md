@@ -1,7 +1,5 @@
-# Enough: достаточно
+# Big enough · enough space
 
-Перед существительным ставим **enough** до названия: enough time. С признаком ставим enough после него: big enough. Это количественная и наречная роли одного написания.
+Listen to what enough measures. With a quality, it comes after the adjective. “Is the bag big enough?”
 
-- We have enough time.
-- The room is big enough.
-- There aren’t enough chairs.
+With a thing or amount, put enough first. “Have we got enough space?” You can also answer with enough by itself. “Is that enough?” “Yes, that's enough.”

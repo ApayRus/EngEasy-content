@@ -1,8 +1,7 @@
-# Как соединить мысли
+# Together, a choice or a surprise?
 
-**And** добавляет: «и». **But** противопоставляет: «но». **Or** предлагает выбор: «или». **So** показывает результат: «поэтому». Соединять можно как отдельные слова, так и целые предложения.
+Use “and” to put things together. “A red book and a blue pen.”
 
-- The bag is black and white.
-- The room is small, but its windows are big.
-- Is it a book or a box?
-- He is tired, so he is not ready.
+Use “or” to offer a choice. “Is the bag black or brown?” Give the colour in your answer. “It's brown.”
+
+Use “but” when the second idea changes what you might expect. “I'm tired, but I'm ready.”

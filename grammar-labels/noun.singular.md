@@ -1,6 +1,5 @@
-# Один предмет: единственное число
+# One thing
 
-Когда называем один предмет или одного человека, используем единственное число: **a child**, **an apple**. С **he / she / it** ставим **is**. В сочетании **a small apple** слово **apple** остаётся в единственном числе.
+When you name a single thing that you can count, use a little word with it. “It's a book.” “Is it an egg?” “The pen is ready.”
 
-- He is a teacher.
-- It is a red apple.
+Try picking up an object and naming it without showing it to your partner. Can your partner guess what it is?

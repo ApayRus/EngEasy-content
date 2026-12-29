@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-11-27T16:34:30.517Z",
+  "generatedAt": "2026-12-29T21:46:32.566Z",
   "lesson": 1,
   "slug": "1-be",
   "path": [
@@ -10,7 +10,7 @@
   "grammarIntroductions": {
     "be.present.statement": 1
   },
-  "sentenceCount": 11,
+  "sentenceCount": 38,
   "knowledge": {
     "added": {
       "grammar": [

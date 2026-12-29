@@ -7,12 +7,12 @@ forms:
     name: full form
 formLessons:
   full:
-    he has: 20
-    she has: 20
-    it has: 20
+    he has: 53
+    she has: 53
+    it has: 53
 ---
 
-# 3
+# 4
 
 I'm | I am
 you're | you are
@@ -24,44 +24,59 @@ they're | they are
 isn't | is not
 aren't | are not
 
-# 7
+# 11
 
 that's | that is
-
-# 13
-
-don't | do not
-doesn't | does not
 
 # 15
 
 what's | what is
-where's | where is
 who's | who is
 
-# 16
+# 19
+
+where's | where is
+
+# 20
 
 there's | there is
 
-# 20
+# 22
+
+don't | do not
+doesn't | does not
+
+# 24
+
+haven't | have not
+hasn't | has not
+
+# 44
+
+let's | let us
+
+# 45
+
+can't | cannot
+couldn't | could not
+
+# 48
+
+wasn't | was not
+weren't | were not
+
+# 51
+
+didn't | did not
+
+# 53
 
 I've | I have
 you've | you have
 we've | we have
 they've | they have
-haven't | have not
-hasn't | has not
 
-# 21
-
-let's | let us
-
-# 24
-
-can't | cannot
-couldn't | could not
-
-# 25
+# 63
 
 I'll | I will
 you'll | you will
@@ -71,15 +86,16 @@ it'll | it will
 we'll | we will
 they'll | they will
 won't | will not
-I'd | I would
 
-# 26
+# 64
+
+I'd | I would
+wouldn't | would not
+
+# 66
 
 shouldn't | should not
+
+# 67
+
 mustn't | must not
-
-# 30
-
-didn't | did not
-wasn't | was not
-weren't | were not

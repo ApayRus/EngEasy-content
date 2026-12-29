@@ -1,7 +1,7 @@
-# Am / is / are: называем признак
+# I am · you are · she is
 
-Чтобы сказать, кто какой, между человеком или предметом и его признаком ставим **am**, **is** или **are**. Выбор зависит от того, о ком говорим: **I am**, **he / she / it is**, **you / we / they are**. Это формы глагола **be** — «быть». В русском такое «есть» обычно не произносится: **I am big** — «Я большой».
+Start with the person. For yourself, say “I am”. For the person you are talking to, say “you are”.
 
-- I am big.
-- She is small.
-- They are big.
+Use “is” with he, she and it. Use “are” with we and they. You can use “it” for an animal, too.
+
+Keep the feeling and change the person. “I am hungry.” Now point to a friend. “She is hungry.” Point to both of you. “We are hungry.”

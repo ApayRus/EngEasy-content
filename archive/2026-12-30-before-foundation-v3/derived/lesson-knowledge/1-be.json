@@ -1,0 +1,44 @@
+{
+  "generatedAt": "2026-11-27T16:34:30.517Z",
+  "lesson": 1,
+  "slug": "1-be",
+  "path": [
+    "course",
+    "be"
+  ],
+  "sourceFile": "content/pages/1-course/1-be/en.md",
+  "grammarIntroductions": {
+    "be.present.statement": 1
+  },
+  "sentenceCount": 11,
+  "knowledge": {
+    "added": {
+      "grammar": [
+        "be.present.statement"
+      ],
+      "morphology": [
+        "pronoun.subject",
+        "verbBe.base",
+        "verbBe.present.singular.first",
+        "verbBe.present.singular.second",
+        "verbBe.present.singular.third",
+        "verbBe.present.plural",
+        "adjective.base"
+      ]
+    },
+    "cumulative": {
+      "grammar": [
+        "be.present.statement"
+      ],
+      "morphology": [
+        "pronoun.subject",
+        "verbBe.base",
+        "verbBe.present.singular.first",
+        "verbBe.present.singular.second",
+        "verbBe.present.singular.third",
+        "verbBe.present.plural",
+        "adjective.base"
+      ]
+    }
+  }
+}

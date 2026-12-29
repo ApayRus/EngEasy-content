@@ -1,0 +1,112 @@
+{
+  "generatedAt": "2026-12-29T21:46:32.567Z",
+  "lesson": 21,
+  "slug": "21-present-statement",
+  "path": [
+    "course",
+    "present-statement"
+  ],
+  "sourceFile": "content/pages/1-course/21-present-statement/en.md",
+  "grammarIntroductions": {
+    "be.present.statement": 1,
+    "be.present.question": 2,
+    "answer.be": 2,
+    "be.present.negative": 3,
+    "be.present.contraction": 4,
+    "article.indefinite": 5,
+    "article.definite": 5,
+    "noun.singular": 5,
+    "adjective.beforeNoun": 6,
+    "clause.coordination": 7,
+    "adverb.addition": 7,
+    "numeral.cardinal": 8,
+    "noun.plural.regular": 9,
+    "noun.plural.irregular": 10,
+    "demonstratives": 11,
+    "possessive.determiner": 12,
+    "possessive.absolute": 13,
+    "noun.possessiveS": 14,
+    "noun.possessivePlural": 14,
+    "wh.be": 15,
+    "numbers.teens": 16,
+    "numbers.tens": 17,
+    "numbers.large": 18,
+    "location": 19,
+    "existential.thereIs": 20,
+    "present.statement": 21
+  },
+  "sentenceCount": 66,
+  "knowledge": {
+    "added": {
+      "grammar": [
+        "present.statement"
+      ],
+      "morphology": [
+        "verb.base",
+        "verb.present.singular.third",
+        "particle.base"
+      ]
+    },
+    "cumulative": {
+      "grammar": [
+        "be.present.statement",
+        "be.present.question",
+        "answer.be",
+        "be.present.negative",
+        "be.present.contraction",
+        "article.indefinite",
+        "article.definite",
+        "noun.singular",
+        "adjective.beforeNoun",
+        "clause.coordination",
+        "adverb.addition",
+        "numeral.cardinal",
+        "noun.plural.regular",
+        "noun.plural.irregular",
+        "demonstratives",
+        "possessive.determiner",
+        "possessive.absolute",
+        "noun.possessiveS",
+        "noun.possessivePlural",
+        "wh.be",
+        "numbers.teens",
+        "numbers.tens",
+        "numbers.large",
+        "location",
+        "existential.thereIs",
+        "present.statement"
+      ],
+      "morphology": [
+        "pronoun.subject",
+        "verbBe.base",
+        "verbBe.present.singular.first",
+        "verbBe.present.singular.second",
+        "verbBe.present.singular.third",
+        "verbBe.present.plural",
+        "adjective.base",
+        "interjection.base",
+        "questionWord.base",
+        "adverb.base",
+        "contraction.short",
+        "contraction.full",
+        "article.indefinite",
+        "article.definite",
+        "noun.singular",
+        "conjunction.base",
+        "numeral.cardinal",
+        "noun.plural",
+        "demonstrative.singular",
+        "demonstrative.plural",
+        "pronoun.possessiveAdjective",
+        "pronoun.possessivePronoun",
+        "fixedAdverb.base",
+        "numeral.cardinal.teens",
+        "numeral.cardinal.tens",
+        "preposition.base",
+        "verb.base",
+        "verb.present.singular.third",
+        "particle.base"
+      ]
+    }
+  }
+}

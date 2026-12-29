@@ -1,0 +1,922 @@
+# 1
+ready | readier | readiest
+happy | happier | happiest
+hungry | hungrier | hungriest
+I | me | my | mine | myself
+you | you | your | yours | yourself / yourselves
+he | him | his | his | himself
+she | her | her | hers | herself
+it | it | its | itself
+we | us | our | ours | ourselves
+they | them | their | theirs | themselves
+be | am | are | is | are
+
+# 2
+tired | more tired | most tired
+busy | busier | busiest
+okay
+fine | finer | finest
+yes
+no
+hello
+hi
+bye
+how
+
+# 3
+sad | sadder | saddest
+angry | angrier | angriest
+afraid | more afraid | most afraid
+sick | sicker | sickest
+late | later | latest
+hot | hotter | hottest
+cold | colder | coldest
+great | greater | greatest
+not
+sorry
+oh
+
+# 4
+I'm | I am
+you're | you are
+he's | he is
+she's | she is
+it's | it is
+we're | we are
+they're | they are
+isn't | is not
+aren't | are not
+thanks
+
+# 5
+a
+an
+the
+apple | apples
+egg | eggs
+animal | animals
+book | books
+bag | bags
+friend | friends
+teacher | teachers
+pen | pens
+
+# 6
+big | bigger | biggest
+small | smaller | smallest
+old | older | oldest
+new | newer | newest
+good | better | best
+bad | worse | worst
+red | redder | reddest
+green | greener | greenest
+blue | bluer | bluest
+yellow | yellower | yellowest
+
+# 7
+black | blacker | blackest
+white | whiter | whitest
+grey | greyer | greyest
+brown | browner | brownest
+pink | pinker | pinkest
+purple | more purple | most purple
+orange | more orange | most orange
+also
+and
+or
+but
+
+# 8
+zero | zeroth
+one | first
+two | second
+three | third
+four | fourth | fourteen | fourteenth
+five | fifth
+six | sixth | sixteen | sixty | sixteenth | sixtieth
+seven | seventh | seventeen | seventy | seventeenth | seventieth
+eight | eighth
+nine | ninth | nineteen | ninety | nineteenth | ninetieth
+ten | tenth
+
+# 9
+box | boxes
+bus | buses
+watch | watches
+key | keys
+battery | batteries
+phone | phones
+ball | balls
+cup | cups
+toy | toys
+pencil | pencils
+
+# 10
+man | men
+woman | women
+child | children
+person | people
+foot | feet
+tooth | teeth
+mouse | mice
+goose | geese
+sheep | sheep
+fish | fish
+
+# 11
+that's | that is
+this | these
+that | those
+dog | dogs
+cat | cats
+boy | boys
+girl | girls
+car | cars
+
+# 12
+mother | mothers
+father | fathers
+brother | brothers
+sister | sisters
+
+# 13
+shirt | shirts
+dress | dresses
+jacket | jackets
+jeans
+sock | socks
+clothes
+pocket | pockets
+whose
+
+# 14
+aunt | aunts
+uncle | uncles
+grandma | grandmas
+grandpa | grandpas
+wife | wives
+husband | husbands
+daughter | daughters
+son | sons
+partner | partners
+guest | guests
+apple's
+apples'
+egg's
+eggs'
+animal's
+animals'
+book's
+books'
+bag's
+bags'
+friend's
+friends'
+teacher's
+teachers'
+pen's
+pens'
+box's
+boxes'
+bus's
+buses'
+watch's
+watches'
+key's
+keys'
+battery's
+batteries'
+phone's
+phones'
+ball's
+balls'
+cup's
+cups'
+toy's
+toys'
+pencil's
+pencils'
+man's
+men's
+woman's
+women's
+child's
+children's
+person's
+people's
+foot's
+feet's
+tooth's
+teeth's
+mouse's
+mice's
+goose's
+geese's
+sheep's
+sheep's
+fish's
+fish's
+dog's
+dogs'
+cat's
+cats'
+boy's
+boys'
+girl's
+girls'
+car's
+cars'
+mother's
+mothers'
+father's
+fathers'
+brother's
+brothers'
+sister's
+sisters'
+shirt's
+shirts'
+dress's
+dresses'
+jacket's
+jackets'
+jeans'
+sock's
+socks'
+clothes'
+pocket's
+pockets'
+aunt's
+aunts'
+uncle's
+uncles'
+grandma's
+grandmas'
+grandpa's
+grandpas'
+wife's
+wives'
+husband's
+husbands'
+daughter's
+daughters'
+son's
+sons'
+partner's
+partners'
+guest's
+guests'
+
+# 15
+what's | what is
+who's | who is
+today
+name | names
+colour | colours
+what
+who
+which
+when
+name's
+names'
+colour's
+colours'
+
+# 16
+year | years
+month | months
+age | ages
+birthday | birthdays
+teenager | teenagers
+kid | kids
+eleven | eleventh
+twelve | twelfth
+thirteen | thirteenth | thirty | thirtieth
+fifteen | fifteenth | fifty | fiftieth
+eighteen | eighteenth | eighty | eightieth
+year's
+years'
+month's
+months'
+age's
+ages'
+birthday's
+birthdays'
+teenager's
+teenagers'
+kid's
+kids'
+
+# 17
+number | numbers
+cent | cents
+change
+sale | sales
+total | totals
+twenty | twentieth
+forty | fortieth
+number's
+numbers'
+cent's
+cents'
+change's
+sale's
+sales'
+total's
+totals'
+
+# 18
+count | counts
+town | towns
+city | cities
+country | countries
+population | populations
+island | islands
+hundred | hundredth
+thousand | thousandth
+million | millionth
+billion | billionth
+count's
+counts'
+town's
+towns'
+city's
+cities'
+country's
+countries'
+population's
+populations'
+island's
+islands'
+
+# 19
+where's | where is
+here
+there
+table | tables
+chair
+in
+on
+under
+behind
+near
+where
+table's
+tables'
+chair's
+
+# 20
+there's | there is
+room | rooms
+house | houses
+bed | beds
+door | doors
+window | windows
+kitchen | kitchens
+garden | gardens
+wall | walls
+why
+there
+room's
+rooms'
+house's
+houses'
+bed's
+beds'
+door's
+doors'
+window's
+windows'
+kitchen's
+kitchens'
+garden's
+gardens'
+wall's
+walls'
+
+# 21
+up
+down
+home
+to
+work | works | working
+live | lives | living
+play | plays | playing
+go | goes | going
+come | comes | coming
+want | wants | wanting
+need | needs | needing
+
+# 22
+don't | do not
+doesn't | does not
+tennis
+school | schools
+English
+to
+from
+at
+do | does | doing
+like | likes | liking
+know | knows | knowing
+tennis's
+school's
+schools'
+English's
+
+# 23
+bike | bikes
+computer | computers
+family | families
+baby | babies
+pet | pets
+lesson | lessons
+job | jobs
+problem | problems
+time | times
+have | has | having
+bike's
+bikes'
+computer's
+computers'
+family's
+families'
+baby's
+babies'
+pet's
+pets'
+lesson's
+lessons'
+job's
+jobs'
+problem's
+problems'
+time's
+times'
+
+# 24
+haven't | have not
+hasn't | has not
+have got | has got
+desk | desks
+map | maps
+camera | cameras
+charger | chargers
+hat | hats
+umbrella | umbrellas
+coat | coats
+have got
+has got
+have I got
+have you got
+have we got
+have they got
+has he got
+has she got
+has it got
+have not got
+has not got
+desk's
+desks'
+map's
+maps'
+camera's
+cameras'
+charger's
+chargers'
+hat's
+hats'
+umbrella's
+umbrellas'
+coat's
+coats'
+
+# 25
+with
+for
+help | helps | helping
+see | sees | seeing
+call | calls | calling
+thank | thanks | thanking
+
+# 26
+mirror | mirrors
+face | faces
+hair
+eye | eyes
+ear | ears
+leg | legs
+mouth | mouths
+arm | arms
+finger | fingers
+body | bodies
+mirror's
+mirrors'
+face's
+faces'
+hair's
+eye's
+eyes'
+ear's
+ears'
+leg's
+legs'
+mouth's
+mouths'
+arm's
+arms'
+finger's
+fingers'
+body's
+bodies'
+
+# 27
+parent | parents
+student | students
+doctor | doctors
+neighbour | neighbours
+cousin | cousins
+teach | teaches | teaching
+visit | visits | visiting
+ask | asks | asking
+love | loves | loving
+understand | understands | understanding
+parent's
+parents'
+student's
+students'
+doctor's
+doctors'
+neighbour's
+neighbours'
+cousin's
+cousins'
+
+# 28
+now
+day | days
+every
+run | runs | running
+walk | walks | walking
+read | reads | reading
+eat | eats | eating
+drink | drinks | drinking
+wash | washes | washing
+day's
+days'
+
+# 29
+top | tops
+bottom | bottoms
+side | sides
+front | fronts
+back | backs
+middle | middles
+end | ends
+part | parts
+half | halves
+of
+top's
+tops'
+bottom's
+bottoms'
+side's
+sides'
+front's
+fronts'
+back's
+backs'
+middle's
+middles'
+end's
+ends'
+part's
+parts'
+half's
+halves'
+
+# 30
+handle | handles
+seat | seats
+cover | covers
+shelf | shelves
+gate | gates
+pool | pools
+towel | towels
+wheel | wheels
+password | passwords
+address | addresses
+handle's
+handles'
+seat's
+seats'
+cover's
+covers'
+shelf's
+shelves'
+gate's
+gates'
+pool's
+pools'
+towel's
+towels'
+wheel's
+wheels'
+password's
+passwords'
+address's
+addresses'
+
+# 31
+thirsty | thirstier | thirstiest
+banana | bananas
+lemon | lemons
+water
+milk
+bread
+rice
+cheese
+tea
+coffee
+money
+banana's
+bananas'
+lemon's
+lemons'
+water's
+milk's
+bread's
+rice's
+cheese's
+tea's
+coffee's
+money's
+
+# 32
+bottle | bottles
+plate | plates
+glass | glasses
+spoon | spoons
+potato | potatoes
+tomato | tomatoes
+orange | oranges
+juice
+many
+much
+bottle's
+bottles'
+plate's
+plates'
+glass's
+glasses'
+spoon's
+spoons'
+potato's
+potatoes'
+tomato's
+tomatoes'
+orange's
+oranges'
+juice's
+
+# 33
+please
+piece | pieces
+slice | slices
+bowl | bowls
+pair | pairs
+loaf | loaves
+cake | cakes
+chocolate
+soup
+shoe | shoes
+piece's
+pieces'
+slice's
+slices'
+bowl's
+bowls'
+pair's
+pairs'
+loaf's
+loaves'
+cake's
+cakes'
+chocolate's
+soup's
+shoe's
+shoes'
+
+# 34
+group | groups
+member | members
+player | players
+point | points
+mark | marks
+course | courses
+subject | subjects
+test | tests
+prize | prizes
+each
+group's
+groups'
+member's
+members'
+player's
+players'
+point's
+points'
+mark's
+marks'
+course's
+courses'
+subject's
+subjects'
+test's
+tests'
+prize's
+prizes'
+
+# 35
+twin | twins
+classmate | classmates
+visitor | visitors
+winner | winners
+passenger | passengers
+customer | customers
+adult | adults
+coach | coaches
+both
+all
+twin's
+twins'
+classmate's
+classmates'
+visitor's
+visitors'
+winner's
+winners'
+passenger's
+passengers'
+customer's
+customers'
+adult's
+adults'
+coach's
+coaches'
+
+# 36
+o'clock
+Monday | Mondays
+Tuesday | Tuesdays
+Wednesday | Wednesdays
+Thursday | Thursdays
+Friday | Fridays
+Saturday | Saturdays
+Sunday | Sundays
+afternoon | afternoons
+Monday's
+Mondays'
+Tuesday's
+Tuesdays'
+Wednesday's
+Wednesdays'
+Thursday's
+Thursdays'
+Friday's
+Fridays'
+Saturday's
+Saturdays'
+Sunday's
+Sundays'
+afternoon's
+afternoons'
+
+# 37
+quarter | quarters
+midnight
+second | seconds
+alarm | alarms
+clock | clocks
+break | breaks
+noon
+past
+until
+quarter's
+quarters'
+midnight's
+second's
+seconds'
+alarm's
+alarms'
+clock's
+clocks'
+break's
+breaks'
+noon's
+
+# 38
+floor | floors
+row | rows
+turn | turns
+floor's
+floors'
+row's
+rows'
+turn's
+turns'
+
+# 39
+January
+February
+March
+April
+May
+June
+July
+August
+September
+October
+November
+December
+January's
+February's
+March's
+April's
+May's
+June's
+July's
+August's
+September's
+October's
+November's
+December's
+
+# 40
+long | longer | longest
+short | shorter | shortest
+tall | taller | tallest
+young | younger | youngest
+fast | faster | fastest
+slow | slower | slowest
+strong | stronger | strongest
+weak | weaker | weakest
+easy | easier | easiest
+than
+
+# 41
+interesting | more interesting | most interesting
+expensive | more expensive | most expensive
+comfortable | more comfortable | most comfortable
+difficult | more difficult | most difficult
+beautiful | more beautiful | most beautiful
+important | more important | most important
+popular | more popular | most popular
+dangerous | more dangerous | most dangerous
+more
+most
+
+# 42
+high | higher | highest
+low | lower | lowest
+heavy | heavier | heaviest
+light | lighter | lightest
+soft | softer | softest
+hard | harder | hardest
+as
+tree | trees
+dad | dads
+mum | mums
+like
+tree's
+trees'
+dad's
+dads'
+mum's
+mums'
+
+# 43
+give | gives | giving
+take | takes | taking
+bring | brings | bringing
+show | shows | showing
+put | puts | putting
+open | opens | opening
+close | closes | closing
+stop | stops | stopping
+wait | waits | waiting
+look | looks | looking
+
+# 44
+together
+outside
+inside
+again
+let's | let us
+park | parks
+follow | follows | following
+start | starts | starting
+try | tries | trying
+find | finds | finding
+park's
+parks'

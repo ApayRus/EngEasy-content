@@ -5,50 +5,65 @@ forms:
     name: base form
 ---
 
-# 11
+# 19
 
 in
 on
 under
+behind
 near
-at
+
+# 22
+
+to
 from
+at
 
-# 16
-
-of
-
-# 18
+# 25
 
 with
 for
 
-# 21
+# 29
 
-to
+of
 
-# 22
+# 37
 
-about
+past
+until
 
-# 31
+# 40
 
-behind
-between
+than
 
-# 41
-
-by
-
-# 43
-
-since
-
-# 46
+# 42
 
 like
 
-# 48
+# 52
 
-before
-after
+by
+
+# 73
+
+about
+
+# 78
+
+without
+
+# 79
+
+out of
+into
+through
+across
+along
+around
+over
+towards
+
+# 84
+
+since

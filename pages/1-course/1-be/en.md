@@ -1,15 +1,15 @@
 ---
 type: lesson
-description: "The verb to be in affirmative sentences: am, is and are with subject pronouns. Describe people and their qualities, choosing the form that matches the subject."
+description: "Say how you feel. Use am, is and are to talk about yourself, another person and a group."
 hideHelp: true
-planId: be
+planId: be.statement
 grammar: [be.present.statement]
 morphology: [pronoun.subject, verbBe.base, verbBe.present.singular.first, verbBe.present.singular.second, verbBe.present.singular.third, verbBe.present.plural, adjective.base]
 ---
 
-# 1. I am big.
+# 1. I am hungry.
 
-## New words {new|pronoun}
+## People and things {new|pronoun}
 
 I
 you
@@ -19,45 +19,101 @@ it
 we
 they
 
-## Be {new|verbBe}
+## The verb {new|verbBe}
 
 be
 
-## New words {new|adjective}
+## How you feel {new|adjective}
 
-big
-small
+ready
+happy
+hungry
 
-## Forms of be {new}
+## The three forms {new}
 
 I am
-you are
+
 he is
 she is
 it is
+
+you are
 we are
 they are
 
-## Patterns {new}
+## One feeling, three voices {new}
 
-I am big.
-She is small.
-They are big.
+I am hungry.
+She is hungry.
+We are hungry.
 
-## Practice
+## Ready to go
 
-I am small.
-You are big.
+I am ready.
+You are ready.
+We are ready.
 
-He is big.
-She is big.
+He is ready.
+She is ready.
+They are ready.
 
-It is small.
-It is big.
+## At the table
 
-We are big.
-They are small.
+I am hungry.
+You are hungry.
+We are hungry.
 
-You are small.
-He is small.
-We are small.
+It is hungry.
+They are hungry.
+
+## Good news
+
+She is happy.
+I am happy.
+We are happy.
+
+He is happy.
+You are happy.
+
+## Look at the puppy
+
+It is hungry.
+
+It is happy.
+
+It is ready.
+
+## Speak for a friend
+
+I am ready.
+She is ready.
+
+I am hungry.
+He is hungry.
+
+## Change the feeling
+
+I am hungry.
+I am happy.
+
+She is happy.
+She is ready.
+
+They are ready.
+They are hungry.
+
+## Speak for the group
+
+He is hungry.
+She is hungry.
+They are hungry.
+
+You are happy.
+I am happy.
+We are happy.
+
+## Choose one that is true for you
+
+I am happy.
+I am hungry.
+I am ready.

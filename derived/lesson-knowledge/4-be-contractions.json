@@ -1,0 +1,52 @@
+{
+  "generatedAt": "2026-12-29T21:46:32.566Z",
+  "lesson": 4,
+  "slug": "4-be-contractions",
+  "path": [
+    "course",
+    "be-contractions"
+  ],
+  "sourceFile": "content/pages/1-course/4-be-contractions/en.md",
+  "grammarIntroductions": {
+    "be.present.statement": 1,
+    "be.present.question": 2,
+    "answer.be": 2,
+    "be.present.negative": 3,
+    "be.present.contraction": 4
+  },
+  "sentenceCount": 67,
+  "knowledge": {
+    "added": {
+      "grammar": [
+        "be.present.contraction"
+      ],
+      "morphology": [
+        "contraction.short",
+        "contraction.full"
+      ]
+    },
+    "cumulative": {
+      "grammar": [
+        "be.present.statement",
+        "be.present.question",
+        "answer.be",
+        "be.present.negative",
+        "be.present.contraction"
+      ],
+      "morphology": [
+        "pronoun.subject",
+        "verbBe.base",
+        "verbBe.present.singular.first",
+        "verbBe.present.singular.second",
+        "verbBe.present.singular.third",
+        "verbBe.present.plural",
+        "adjective.base",
+        "interjection.base",
+        "questionWord.base",
+        "adverb.base",
+        "contraction.short",
+        "contraction.full"
+      ]
+    }
+  }
+}

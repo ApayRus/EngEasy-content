@@ -1,123 +1,143 @@
 ---
 type: lesson
-description: "Questions, negatives and short answers with the verb to be. Ask about people and their qualities, put am, is or are before the subject, and answer yes or no."
+description: "Greet someone, ask how they are and give a short answer. Move am, is or are to the front to ask a question."
 hideHelp: true
-planId: be-questions
-grammar: [be.present.question, be.present.negative, answer.be]
-morphology: [interjection.base, adverb.base]
+planId: be.question
+grammar: [be.present.question, answer.be]
+morphology: [interjection.base, questionWord.base]
 ---
 
-# 2. Are you ready? No, I am not.
+# 2. Are you hungry?
 
-## New words {new|interjection}
+## Greetings and replies {new|interjection}
 
 yes
 no
+hello
+hi
+bye
 
-## Not {new|adverb}
+## How you feel {new|adjective}
 
-not
+tired
+busy
+okay
+fine
 
-## New words {new|adjective}
+## A question word {new|questionWord}
 
-good
-bad
-ready
-happy
-red
-blue
-green
-nice
+how
 
-## Patterns {new}
+## Make a question {new}
 
-You are happy.
-Are you happy?
-You are not happy.
-
-## Questions and short answers
-
+You are ready.
 Are you ready?
+
+She is tired.
+Is she tired?
+
+They are hungry.
+Are they hungry?
+
+## At the door
+
+Hello!
+Hi!
+How are you?
+Fine.
+Are you hungry?
 Yes, I am.
 
-Is he happy?
-No, he is not.
+Are they ready?
+Yes, they are.
 
-Is it small?
-Yes, it is.
+## Ask about a friend
 
-Are they red?
-No, they are not.
+Is he busy?
+Yes, he is.
+
+Is she okay?
+Yes, she is.
+Is she tired?
+No.
+
+Is he tired?
+No.
+
+Is she happy?
+Yes, she is.
+
+## Check on each other
+
+Hi!
+Hello!
+How are you?
+I am tired.
+Are you okay?
+Yes, I am.
+
+How are you?
+I am fine.
+Are you busy?
+Yes, I am.
+Okay. Bye!
+Bye!
+
+## Time to eat
+
+Are you hungry?
+Yes, I am.
+
+Is she hungry?
+No.
+
+Is he hungry?
+Yes, he is.
+
+Are they hungry?
+Yes, they are.
+
+## A long day
+
+Are you tired?
+Yes, I am.
+Are you ready?
+No.
+
+Is he okay?
+Yes, he is.
+Is he tired?
+Yes, he is.
+
+Are they busy?
+No.
+Are they ready?
+Yes, they are.
+
+## Asking the coach
 
 Am I ready?
 Yes, you are.
 
-Are we ready?
-No, we are not.
-
-## Not
-
-I am not ready.
-She is not happy.
-We are not bad.
-You are not small.
-
-It is not red.
-It is blue.
-
-They are not small.
-They are big.
-
-## Colours and size
-
-Is it red?
-No, it is green.
-Is it big?
-No, it is small.
-
-Are they blue?
-Yes, they are.
-Are they small?
-No, they are big.
-
-It is red.
-Is it nice?
-Yes, it is.
-
-They are small.
-Are they red?
-No, they are blue.
-
-## People
-
-Is she nice?
-Yes, she is.
-Is she happy?
-No, she is not.
-
-Are you happy?
-No, I am not.
-Is he happy?
-Yes, he is.
-
-Am I small?
-No, you are big.
-Is she small?
-Yes, she is.
-
-## Short dialogues
-
-Is it good?
-No, it is bad.
-Are they good?
-Yes, they are.
-
 Are you ready?
-Yes, I am ready.
+Yes, I am.
+
 Are we ready?
 Yes, we are.
 
-Is he ready?
-No, he is not ready.
-Is she ready?
-Yes, she is ready.
+Are you hungry?
+Yes, we are.
+
+## A quick call
+
+Hello!
+Hi! How are you?
+Fine. How are you?
+I am okay.
+
+Are you busy?
+No.
+Are you ready?
+Yes, I am.
+Okay. Bye!
+Bye!

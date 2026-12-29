@@ -1,0 +1,49 @@
+# 1
+ready
+happy
+hungry
+I
+you
+he
+she
+it
+we
+they
+be | am | are | is | are
+
+# 2
+tired
+busy
+okay
+fine
+yes
+no
+hello
+hi
+bye
+how
+
+# 3
+sad
+angry
+afraid
+sick
+late
+hot
+cold
+great
+not
+sorry
+oh
+
+# 4
+I'm | I am
+you're | you are
+he's | he is
+she's | she is
+it's | it is
+we're | we are
+they're | they are
+isn't | is not
+aren't | are not
+thanks

@@ -1,0 +1,679 @@
+# 1
+ready
+happy
+hungry
+I | me | my | mine | myself
+you | you | your | yours | yourself / yourselves
+he | him | his | his | himself
+she | her | her | hers | herself
+it | it | its | itself
+we | us | our | ours | ourselves
+they | them | their | theirs | themselves
+be | am | are | is | are
+
+# 2
+tired
+busy
+okay
+fine
+yes
+no
+hello
+hi
+bye
+how
+
+# 3
+sad
+angry
+afraid
+sick
+late
+hot
+cold
+great
+not
+sorry
+oh
+
+# 4
+I'm | I am
+you're | you are
+he's | he is
+she's | she is
+it's | it is
+we're | we are
+they're | they are
+isn't | is not
+aren't | are not
+thanks
+
+# 5
+a
+an
+the
+apple | apples
+egg | eggs
+animal | animals
+book | books
+bag | bags
+friend | friends
+teacher | teachers
+pen | pens
+
+# 6
+big
+small
+old
+new
+good
+bad
+red
+green
+blue
+yellow
+
+# 7
+black
+white
+grey
+brown
+pink
+purple
+orange
+also
+and
+or
+but
+
+# 8
+zero
+one
+two
+three
+four | fourteen
+five
+six | sixteen | sixty
+seven | seventeen | seventy
+eight
+nine | nineteen | ninety
+ten
+
+# 9
+box | boxes
+bus | buses
+watch | watches
+key | keys
+battery | batteries
+phone | phones
+ball | balls
+cup | cups
+toy | toys
+pencil | pencils
+
+# 10
+man | men
+woman | women
+child | children
+person | people
+foot | feet
+tooth | teeth
+mouse | mice
+goose | geese
+sheep | sheep
+fish | fish
+
+# 11
+that's | that is
+this | these
+that | those
+dog | dogs
+cat | cats
+boy | boys
+girl | girls
+car | cars
+
+# 12
+mother | mothers
+father | fathers
+brother | brothers
+sister | sisters
+
+# 13
+shirt | shirts
+dress | dresses
+jacket | jackets
+jeans
+sock | socks
+clothes
+pocket | pockets
+whose
+
+# 14
+aunt | aunts
+uncle | uncles
+grandma | grandmas
+grandpa | grandpas
+wife | wives
+husband | husbands
+daughter | daughters
+son | sons
+partner | partners
+guest | guests
+apple's
+apples'
+egg's
+eggs'
+animal's
+animals'
+book's
+books'
+bag's
+bags'
+friend's
+friends'
+teacher's
+teachers'
+pen's
+pens'
+box's
+boxes'
+bus's
+buses'
+watch's
+watches'
+key's
+keys'
+battery's
+batteries'
+phone's
+phones'
+ball's
+balls'
+cup's
+cups'
+toy's
+toys'
+pencil's
+pencils'
+man's
+men's
+woman's
+women's
+child's
+children's
+person's
+people's
+foot's
+feet's
+tooth's
+teeth's
+mouse's
+mice's
+goose's
+geese's
+sheep's
+sheep's
+fish's
+fish's
+dog's
+dogs'
+cat's
+cats'
+boy's
+boys'
+girl's
+girls'
+car's
+cars'
+mother's
+mothers'
+father's
+fathers'
+brother's
+brothers'
+sister's
+sisters'
+shirt's
+shirts'
+dress's
+dresses'
+jacket's
+jackets'
+jeans'
+sock's
+socks'
+clothes'
+pocket's
+pockets'
+aunt's
+aunts'
+uncle's
+uncles'
+grandma's
+grandmas'
+grandpa's
+grandpas'
+wife's
+wives'
+husband's
+husbands'
+daughter's
+daughters'
+son's
+sons'
+partner's
+partners'
+guest's
+guests'
+
+# 15
+what's | what is
+who's | who is
+today
+name | names
+colour | colours
+what
+who
+which
+when
+name's
+names'
+colour's
+colours'
+
+# 16
+year | years
+month | months
+age | ages
+birthday | birthdays
+teenager | teenagers
+kid | kids
+eleven
+twelve
+thirteen | thirty
+fifteen | fifty
+eighteen | eighty
+year's
+years'
+month's
+months'
+age's
+ages'
+birthday's
+birthdays'
+teenager's
+teenagers'
+kid's
+kids'
+
+# 17
+number | numbers
+cent | cents
+change
+sale | sales
+total | totals
+twenty
+forty
+number's
+numbers'
+cent's
+cents'
+change's
+sale's
+sales'
+total's
+totals'
+
+# 18
+count | counts
+town | towns
+city | cities
+country | countries
+population | populations
+island | islands
+hundred
+thousand
+million
+billion
+count's
+counts'
+town's
+towns'
+city's
+cities'
+country's
+countries'
+population's
+populations'
+island's
+islands'
+
+# 19
+where's | where is
+here
+there
+table | tables
+chair
+in
+on
+under
+behind
+near
+where
+table's
+tables'
+chair's
+
+# 20
+there's | there is
+room | rooms
+house | houses
+bed | beds
+door | doors
+window | windows
+kitchen | kitchens
+garden | gardens
+wall | walls
+why
+there
+room's
+rooms'
+house's
+houses'
+bed's
+beds'
+door's
+doors'
+window's
+windows'
+kitchen's
+kitchens'
+garden's
+gardens'
+wall's
+walls'
+
+# 21
+up
+down
+home
+to
+work | works | working
+live | lives | living
+play | plays | playing
+go | goes | going
+come | comes | coming
+want | wants | wanting
+need | needs | needing
+
+# 22
+don't | do not
+doesn't | does not
+tennis
+school | schools
+English
+to
+from
+at
+do | does | doing
+like | likes | liking
+know | knows | knowing
+tennis's
+school's
+schools'
+English's
+
+# 23
+bike | bikes
+computer | computers
+family | families
+baby | babies
+pet | pets
+lesson | lessons
+job | jobs
+problem | problems
+time | times
+have | has | having
+bike's
+bikes'
+computer's
+computers'
+family's
+families'
+baby's
+babies'
+pet's
+pets'
+lesson's
+lessons'
+job's
+jobs'
+problem's
+problems'
+time's
+times'
+
+# 24
+haven't | have not
+hasn't | has not
+have got | has got
+desk | desks
+map | maps
+camera | cameras
+charger | chargers
+hat | hats
+umbrella | umbrellas
+coat | coats
+have got
+has got
+have I got
+have you got
+have we got
+have they got
+has he got
+has she got
+has it got
+have not got
+has not got
+desk's
+desks'
+map's
+maps'
+camera's
+cameras'
+charger's
+chargers'
+hat's
+hats'
+umbrella's
+umbrellas'
+coat's
+coats'
+
+# 25
+with
+for
+help | helps | helping
+see | sees | seeing
+call | calls | calling
+thank | thanks | thanking
+
+# 26
+mirror | mirrors
+face | faces
+hair
+eye | eyes
+ear | ears
+leg | legs
+mouth | mouths
+arm | arms
+finger | fingers
+body | bodies
+mirror's
+mirrors'
+face's
+faces'
+hair's
+eye's
+eyes'
+ear's
+ears'
+leg's
+legs'
+mouth's
+mouths'
+arm's
+arms'
+finger's
+fingers'
+body's
+bodies'
+
+# 27
+parent | parents
+student | students
+doctor | doctors
+neighbour | neighbours
+cousin | cousins
+teach | teaches | teaching
+visit | visits | visiting
+ask | asks | asking
+love | loves | loving
+understand | understands | understanding
+parent's
+parents'
+student's
+students'
+doctor's
+doctors'
+neighbour's
+neighbours'
+cousin's
+cousins'
+
+# 28
+now
+day | days
+every
+run | runs | running
+walk | walks | walking
+read | reads | reading
+eat | eats | eating
+drink | drinks | drinking
+wash | washes | washing
+day's
+days'
+
+# 29
+top | tops
+bottom | bottoms
+side | sides
+front | fronts
+back | backs
+middle | middles
+end | ends
+part | parts
+half | halves
+of
+top's
+tops'
+bottom's
+bottoms'
+side's
+sides'
+front's
+fronts'
+back's
+backs'
+middle's
+middles'
+end's
+ends'
+part's
+parts'
+half's
+halves'
+
+# 30
+handle | handles
+seat | seats
+cover | covers
+shelf | shelves
+gate | gates
+pool | pools
+towel | towels
+wheel | wheels
+password | passwords
+address | addresses
+handle's
+handles'
+seat's
+seats'
+cover's
+covers'
+shelf's
+shelves'
+gate's
+gates'
+pool's
+pools'
+towel's
+towels'
+wheel's
+wheels'
+password's
+passwords'
+address's
+addresses'
+
+# 31
+thirsty
+banana | bananas
+lemon | lemons
+water
+milk
+bread
+rice
+cheese
+tea
+coffee
+money
+banana's
+bananas'
+lemon's
+lemons'
+water's
+milk's
+bread's
+rice's
+cheese's
+tea's
+coffee's
+money's
+
+# 32
+bottle | bottles
+plate | plates
+glass
+spoon | spoons
+potato | potatoes
+tomato | tomatoes
+orange | oranges
+juice
+many
+much
+bottle's
+bottles'
+plate's
+plates'
+glass's
+spoon's
+spoons'
+potato's
+potatoes'
+tomato's
+tomatoes'
+orange's
+oranges'
+juice's

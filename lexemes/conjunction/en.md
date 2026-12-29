@@ -5,35 +5,39 @@ forms:
     name: base form
 ---
 
-# 10
+# 7
 
 and
-but
 or
-so
+but
 
-# 15
-
-because
-
-# 33
-
-if
-until
-while
-
-# 36
-
-than
-
-# 31
-
-when
-
-# 46
+# 42
 
 as
 
-# 49
+# 61
+
+because
+so
+
+# 69
+
+if
+when
+
+# 86
+
+while
+
+# 87
+
+before
+after
+
+# 92
 
 that
+
+# 94
+
+whether

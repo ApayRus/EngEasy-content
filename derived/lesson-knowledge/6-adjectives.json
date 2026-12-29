@@ -1,0 +1,60 @@
+{
+  "generatedAt": "2026-12-29T21:46:32.566Z",
+  "lesson": 6,
+  "slug": "6-adjectives",
+  "path": [
+    "course",
+    "adjectives"
+  ],
+  "sourceFile": "content/pages/1-course/6-adjectives/en.md",
+  "grammarIntroductions": {
+    "be.present.statement": 1,
+    "be.present.question": 2,
+    "answer.be": 2,
+    "be.present.negative": 3,
+    "be.present.contraction": 4,
+    "article.indefinite": 5,
+    "article.definite": 5,
+    "noun.singular": 5,
+    "adjective.beforeNoun": 6
+  },
+  "sentenceCount": 66,
+  "knowledge": {
+    "added": {
+      "grammar": [
+        "adjective.beforeNoun"
+      ],
+      "morphology": []
+    },
+    "cumulative": {
+      "grammar": [
+        "be.present.statement",
+        "be.present.question",
+        "answer.be",
+        "be.present.negative",
+        "be.present.contraction",
+        "article.indefinite",
+        "article.definite",
+        "noun.singular",
+        "adjective.beforeNoun"
+      ],
+      "morphology": [
+        "pronoun.subject",
+        "verbBe.base",
+        "verbBe.present.singular.first",
+        "verbBe.present.singular.second",
+        "verbBe.present.singular.third",
+        "verbBe.present.plural",
+        "adjective.base",
+        "interjection.base",
+        "questionWord.base",
+        "adverb.base",
+        "contraction.short",
+        "contraction.full",
+        "article.indefinite",
+        "article.definite",
+        "noun.singular"
+      ]
+    }
+  }
+}

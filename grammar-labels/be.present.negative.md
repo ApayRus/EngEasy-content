@@ -1,7 +1,7 @@
-# Отрицание с am / is / are
+# One word changes the answer
 
-Чтобы сказать «не», добавляем **not** сразу после **am / is / are**: **I am not ready** — «Я не готов». Порядок остальных слов не меняется.
+Put “not” straight after am, is or are. Compare “I am late” and “I am not late.”
 
-- She is not happy.
-- We are not ready.
-- It is not blue.
+To correct a guess, say what is true. “Are you angry?” — “No, I am not. I am tired.”
+
+Try the same exchange with a friend. Change the feeling each time.

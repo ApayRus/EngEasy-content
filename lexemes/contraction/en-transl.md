@@ -7,12 +7,12 @@ forms:
     name: fʊl fɔːm
 formLessons:
   full:
-    he has: 20
-    she has: 20
-    it has: 20
+    he has: 53
+    she has: 53
+    it has: 53
 ---
 
-# 3
+# 4
 
 aɪm | aɪ æm
 jɔː | juː ɑː
@@ -24,44 +24,59 @@ wɪə | wiː ɑː
 ˈɪzənt | ɪz nɒt
 ɑːnt | ɑː nɒt
 
-# 7
+# 11
 
 ðæts | ðæt ɪz
-
-# 13
-
-dəʊnt | duː nɒt
-ˈdʌzənt | dʌz nɒt
 
 # 15
 
 wɒts | wɒt ɪz
-weəz | weə ɪz
 huːz | huː ɪz
 
-# 16
+# 19
+
+weəz | weə ɪz
+
+# 20
 
 ðeəz | ðeə ɪz
 
-# 20
+# 22
+
+dəʊnt | duː nɒt
+ˈdʌzənt | dʌz nɒt
+
+# 24
+
+ˈhævənt | hæv nɒt
+ˈhæzənt | hæz nɒt
+
+# 44
+
+lets | let ʌs
+
+# 45
+
+kɑːnt | ˈkænɒt
+ˈkʊdnt | kʊd nɒt
+
+# 48
+
+ˈwɒznt | wɒz nɒt
+wɜːnt | wɜː nɒt
+
+# 51
+
+ˈdɪdnt | dɪd nɒt
+
+# 53
 
 aɪv | aɪ hæv
 juːv | juː hæv
 wiːv | wiː hæv
 ðeɪv | ðeɪ hæv
-ˈhævənt | hæv nɒt
-ˈhæzənt | hæz nɒt
 
-# 21
-
-lets | let ʌs
-
-# 24
-
-kɑːnt | ˈkænɒt
-ˈkʊdnt | kʊd nɒt
-
-# 25
+# 63
 
 aɪl | aɪ wɪl
 juːl | juː wɪl
@@ -71,15 +86,16 @@ hiːl | hiː wɪl
 wiːl | wiː wɪl
 ðeɪl | ðeɪ wɪl
 wəʊnt | wɪl nɒt
-aɪd | aɪ wʊd
 
-# 26
+# 64
+
+aɪd | aɪ wʊd
+ˈwʊdənt | wʊd nɒt
+
+# 66
 
 ˈʃʊdnt | ʃʊd nɒt
+
+# 67
+
 ˈmʌsnt | mʌst nɒt
-
-# 30
-
-ˈdɪdnt | dɪd nɒt
-ˈwɒznt | wɒz nɒt
-wɜːnt | wɜː nɒt

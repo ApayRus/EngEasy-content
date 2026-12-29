@@ -1,6 +1,7 @@
 # 1
-big
-small
+ready
+happy
+hungry
 I
 you
 he
@@ -11,14 +12,13 @@ they
 be | am | are | is | are
 
 # 2
-good
-bad
-ready
-happy
-red
-blue
-green
-nice
-not
+tired
+busy
+okay
+fine
 yes
 no
+hello
+hi
+bye
+how

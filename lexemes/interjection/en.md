@@ -9,17 +9,19 @@ forms:
 
 yes
 no
+hello
+hi
+bye
+
+# 3
+
+sorry
+oh
 
 # 4
 
-please
-
-# 7
-
-bye
-hello
-
-# 10
-
 thanks
-okay
+
+# 33
+
+please

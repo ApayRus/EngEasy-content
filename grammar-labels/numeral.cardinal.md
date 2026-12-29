@@ -1,7 +1,7 @@
-# Zero — ten: числа от нуля до десяти
+# Ten and one zero
 
-**Zero** — ноль, **one** — один, **two** — два, **three** — три, **four** — четыре, **five** — пять, **six** — шесть, **seven** — семь, **eight** — восемь, **nine** — девять, **ten** — десять. Число ставим перед названием: **one book**, **two books**. После **zero** и чисел от **two** используем множественное число. Прилагательное стоит после числа: **three new books**. Перед числом можно поставить притяжательное или указательное слово: **my two brothers**, **these three books**. Число предметов не меняет автоматически число владельца: **her two brothers** — **her** обозначает одного человека, а **two** считает братьев. О других родственниках это сочетание ничего не сообщает.
+Count from zero up to ten. Now count back down. When you reach 10 on a number line, say “ten”.
 
-- This is one key.
-- These are five keys.
-- My two brothers are teachers.
+A phone number works differently. Read one digit at a time. Read 307–204 as “three zero seven, two zero four”. Pause between the groups. In the phone numbers here, say “zero” for 0.
+
+Take turns. One person reads a number, the other repeats it. Listen for the digit that changed.

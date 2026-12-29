@@ -1,3 +1,5 @@
-# Also / too: тоже
+# One more detail
 
-Чтобы добавить ещё один похожий факт, можно использовать **also** или **too**. С **be** слово **also** обычно ставим после связки, а **too** — в конце: **She is also a teacher. She is a teacher too.** Оба предложения означают: «Она тоже учительница».
+To add something with “also”, put it after am, is or are. “The bag is small. It's also new.”
+
+Now try describing a friend. Say how your friend feels, then add a second feeling.

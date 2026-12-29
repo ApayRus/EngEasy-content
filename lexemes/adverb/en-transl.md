@@ -9,101 +9,142 @@ forms:
     name: suːˈpɜːlətɪv fɔːm
 ---
 
-# 2
+# 3
 
-nɒt | |
+nɒt |  |
 
-# 10
+# 7
 
-ˈveri | |
-ˈrɪəli | |
-ˈɔːlsəʊ | |
-tuː | |
-
-# 12
-
-ˈɔːlweɪz | |
-ˈsʌmtaɪmz | |
-həʊm | |
-
-# 17
-
-els | |
+ˈɔːlsəʊ |  |
 
 # 21
 
-aʊt | |
-ʌp | |
-daʊn | |
+ʌp |  |
+daʊn |  |
 
-# 22
+# 41
 
-əˈɡen | |
-təˈɡeðə | |
+mɔː |  |
+məʊst |  |
 
-# 24
+# 44
 
-wel | |
-fɑːst | |
+təˈɡeðə |  |
+ˌaʊtˈsaɪd |  |
+ˌɪnˈsaɪd |  |
+əˈɡen |  |
 
-# 25
+# 48
 
-suːn | |
-
-# 26
-
-ˈmeɪbi | |
-
-# 31
-
+ðen |  |
+əˈweɪ |  |
 ˈɜːli | ˈɜːliə | ˈɜːliɪst
-leɪt | ˈleɪtə | ˈleɪtɪst
 
-# 32
+# 53
 
-bæk | |
+dʒʌst |  |
+ɔːlˈredi |  |
 
-# 33
+# 54
 
-ðen | |
+jet |  |
 
-# 36
+# 55
 
-mɔː | |
-məʊst | |
-
-# 38
-
-ˈhɑːdli | |
-ˈɔːlməʊst | |
-ˈɒfən | |
-ˈjuːʒuəli | |
-hɑːd | ˈhɑːdə | ˈhɑːdɪst
-
-# 42
-
-ɔːlˈredi | |
-dʒʌst | |
-ˈevə | |
-ˈnevə | |
-jet | |
-
-# 43
-
-stɪl | |
-ˈriːsəntli | |
-
-# 45
-
-ɪˈnʌf | |
-
-# 49
-
-ˈprɒbəbli | |
+ˈevə |  |
+ˈnevə |  |
+wʌns |  |
+twaɪs |  |
 
 # 56
 
-ˈnaɪðə | |
-ˈaɪðə | |
-pəˈhæps | |
-səʊ | |
+ˈriːsəntli |  |
+
+# 58
+
+ˈəʊnli |  |
+
+# 60
+
+els |  |
+
+# 62
+
+suːn |  |
+ˈleɪtə |  |
+
+# 65
+
+ˈmeɪbi |  |
+
+# 70
+
+ˈveri |  |
+ˈrɪəli |  |
+
+# 72
+
+ˈɒfən |  |
+ˈɔːlweɪz |  |
+ˈjuːʒuəli |  |
+ˈsʌmtaɪmz |  |
+ˈreəli |  |
+
+# 79
+
+aʊt |  |
+
+# 82
+
+wel | ˈbetə | best
+fɑːst | ˈfɑːstə | ˈfɑːstɪst
+hɑːd | ˈhɑːdə | ˈhɑːdɪst
+ˈhɑːdli |  |
+
+# 84
+
+stɪl |  |
+
+# 86
+
+ˈsʌdənli |  |
+
+# 90
+
+tuː |  |
+
+# 93
+
+left |  |
+raɪt |  |
+nɔːθ |  |
+saʊθ |  |
+iːst |  |
+west |  |
+
+# 94
+
+ˌɒnˈlaɪn |  |
+
+# 97
+
+weə |  |
+
+# 99
+
+ˈprɒbəbli |  |
+ˈsɜːtənli |  |
+əv ˈkɔːs |  |
+pəˈhæps |  |
+ɪɡˈzæktli |  |
+ˈɔːlməʊst |  |
+ˈiːvən |  |
+ˈfaɪnəli |  |
+ˈæktʃuəli |  |
+ˈeniweɪ |  |
+
+# 100
+
+səʊ |  |
+ˈnaɪðə |  |
+ˈaɪðə |  |

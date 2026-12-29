@@ -1,0 +1,2807 @@
+{
+  "edition": "2026-12-v3",
+  "lessons": [
+    {
+      "n": 1,
+      "tag": "be.statement",
+      "slug": "be",
+      "title": "I am hungry.",
+      "words": [
+        "I",
+        "you",
+        "he",
+        "she",
+        "it",
+        "we",
+        "they",
+        "be",
+        "ready",
+        "happy",
+        "hungry"
+      ],
+      "forms": [
+        "be → am / is / are"
+      ],
+      "refs": []
+    },
+    {
+      "n": 2,
+      "tag": "be.question",
+      "slug": "be-questions",
+      "title": "Are you hungry?",
+      "words": [
+        "yes",
+        "no",
+        "hello",
+        "hi",
+        "bye",
+        "tired",
+        "busy",
+        "okay",
+        "fine",
+        "how"
+      ],
+      "forms": [],
+      "refs": [
+        1
+      ]
+    },
+    {
+      "n": 3,
+      "tag": "be.negative",
+      "slug": "be-negative",
+      "title": "I am not ready.",
+      "words": [
+        "not",
+        "sad",
+        "angry",
+        "afraid",
+        "sick",
+        "late",
+        "hot",
+        "cold",
+        "sorry",
+        "great",
+        "oh"
+      ],
+      "forms": [],
+      "refs": [
+        1,
+        2
+      ]
+    },
+    {
+      "n": 4,
+      "tag": "be.short",
+      "slug": "be-contractions",
+      "title": "I'm ready!",
+      "words": [
+        "I'm",
+        "you're",
+        "he's",
+        "she's",
+        "it's",
+        "we're",
+        "they're",
+        "isn't",
+        "aren't",
+        "thanks"
+      ],
+      "forms": [],
+      "refs": [
+        1,
+        2,
+        3
+      ]
+    },
+    {
+      "n": 5,
+      "tag": "articles",
+      "slug": "articles",
+      "title": "It's an apple. The apple is cold.",
+      "words": [
+        "a",
+        "an",
+        "the",
+        "apple",
+        "egg",
+        "animal",
+        "book",
+        "bag",
+        "friend",
+        "teacher",
+        "pen"
+      ],
+      "forms": [],
+      "refs": [
+        1,
+        3,
+        4
+      ]
+    },
+    {
+      "n": 6,
+      "tag": "attribute",
+      "slug": "adjectives",
+      "title": "Is it a new book?",
+      "words": [
+        "big",
+        "small",
+        "old",
+        "new",
+        "good",
+        "bad",
+        "red",
+        "green",
+        "blue",
+        "yellow"
+      ],
+      "forms": [],
+      "refs": [
+        2,
+        4,
+        5
+      ]
+    },
+    {
+      "n": 7,
+      "tag": "coordination",
+      "slug": "connections",
+      "title": "Is the bag black or brown?",
+      "words": [
+        "and",
+        "or",
+        "but",
+        "black",
+        "white",
+        "grey",
+        "brown",
+        "pink",
+        "purple",
+        "orange",
+        "also"
+      ],
+      "forms": [],
+      "refs": [
+        2,
+        5,
+        6
+      ]
+    },
+    {
+      "n": 8,
+      "tag": "numbers.units",
+      "slug": "numbers",
+      "title": "Three zero seven, two zero four.",
+      "words": [
+        "zero",
+        "one",
+        "two",
+        "three",
+        "four",
+        "five",
+        "six",
+        "seven",
+        "eight",
+        "nine",
+        "ten"
+      ],
+      "forms": [],
+      "refs": []
+    },
+    {
+      "n": 9,
+      "tag": "plural.regular",
+      "slug": "plural-regular",
+      "title": "One red box, two red boxes.",
+      "words": [
+        "box",
+        "bus",
+        "watch",
+        "key",
+        "battery",
+        "phone",
+        "ball",
+        "cup",
+        "toy",
+        "pencil"
+      ],
+      "forms": [
+        "bag → bags",
+        "box → boxes",
+        "battery → batteries",
+        "key → keys"
+      ],
+      "refs": [
+        5,
+        6,
+        8
+      ]
+    },
+    {
+      "n": 10,
+      "tag": "plural.special",
+      "slug": "plural-irregular",
+      "title": "One child, two children.",
+      "words": [
+        "man",
+        "woman",
+        "child",
+        "person",
+        "foot",
+        "tooth",
+        "mouse",
+        "goose",
+        "sheep",
+        "fish"
+      ],
+      "forms": [
+        "man → men",
+        "woman → women",
+        "child → children",
+        "person → people",
+        "foot → feet",
+        "tooth → teeth",
+        "mouse → mice",
+        "goose → geese",
+        "sheep → sheep",
+        "fish → fish"
+      ],
+      "refs": [
+        8,
+        9
+      ]
+    },
+    {
+      "n": 11,
+      "tag": "demonstratives",
+      "slug": "demonstratives",
+      "title": "Are these books new?",
+      "words": [
+        "this",
+        "that",
+        "these",
+        "those",
+        "that's",
+        "dog",
+        "cat",
+        "boy",
+        "girl",
+        "car"
+      ],
+      "forms": [
+        "book → books",
+        "dog → dogs",
+        "cat → cats"
+      ],
+      "refs": [
+        5,
+        9,
+        10
+      ]
+    },
+    {
+      "n": 12,
+      "tag": "possessive.determiner",
+      "slug": "possessive-determiner",
+      "title": "Is this your bag?",
+      "words": [
+        "my",
+        "your",
+        "his",
+        "her",
+        "its",
+        "our",
+        "their",
+        "mother",
+        "father",
+        "brother",
+        "sister"
+      ],
+      "forms": [
+        "friend → friends"
+      ],
+      "refs": [
+        1,
+        5,
+        9,
+        11
+      ]
+    },
+    {
+      "n": 13,
+      "tag": "possessive.absolute",
+      "slug": "possessive-absolute",
+      "title": "Whose jacket is this?",
+      "words": [
+        "whose",
+        "mine",
+        "his",
+        "shirt",
+        "dress",
+        "jacket",
+        "jeans",
+        "sock",
+        "clothes",
+        "pocket"
+      ],
+      "forms": [
+        "your → yours",
+        "her → hers",
+        "our → ours",
+        "their → theirs"
+      ],
+      "refs": [
+        2,
+        4,
+        5,
+        11,
+        12
+      ]
+    },
+    {
+      "n": 14,
+      "tag": "possessive.s",
+      "slug": "possessive-s",
+      "title": "Is this the girl's book?",
+      "words": [
+        "aunt",
+        "uncle",
+        "grandma",
+        "grandpa",
+        "wife",
+        "husband",
+        "daughter",
+        "son",
+        "partner",
+        "guest"
+      ],
+      "forms": [
+        "girl → girls",
+        "girl → girl's",
+        "girls → girls'",
+        "children → children's",
+        "wife → wives"
+      ],
+      "refs": [
+        5,
+        9,
+        10,
+        11,
+        12,
+        13
+      ]
+    },
+    {
+      "n": 15,
+      "tag": "wh.be",
+      "slug": "wh-be",
+      "title": "What's your name?",
+      "words": [
+        "what",
+        "who",
+        "which",
+        "when",
+        "what's",
+        "who's",
+        "name",
+        "colour",
+        "today",
+        "old"
+      ],
+      "forms": [],
+      "refs": [
+        2,
+        4,
+        6,
+        8,
+        11,
+        12,
+        13
+      ]
+    },
+    {
+      "n": 16,
+      "tag": "numbers.teens",
+      "slug": "numbers-teens",
+      "title": "I'm twelve years old.",
+      "words": [
+        "eleven",
+        "twelve",
+        "thirteen",
+        "fifteen",
+        "eighteen",
+        "year",
+        "month",
+        "age",
+        "birthday",
+        "teenager",
+        "kid"
+      ],
+      "forms": [
+        "four → fourteen",
+        "six → sixteen",
+        "seven → seventeen",
+        "nine → nineteen",
+        "year → years"
+      ],
+      "refs": [
+        4,
+        8,
+        9,
+        12,
+        15
+      ]
+    },
+    {
+      "n": 17,
+      "tag": "numbers.tens",
+      "slug": "numbers-tens",
+      "title": "What's your phone number?",
+      "words": [
+        "twenty",
+        "thirty",
+        "forty",
+        "fifty",
+        "eighty",
+        "number",
+        "cent",
+        "change",
+        "sale",
+        "total"
+      ],
+      "forms": [
+        "six → sixty",
+        "seven → seventy",
+        "nine → ninety"
+      ],
+      "refs": [
+        4,
+        8,
+        9,
+        12,
+        15,
+        16
+      ]
+    },
+    {
+      "n": 18,
+      "tag": "numbers.large",
+      "slug": "numbers-large",
+      "title": "Its population is six thousand.",
+      "words": [
+        "hundred",
+        "thousand",
+        "million",
+        "billion",
+        "count",
+        "town",
+        "city",
+        "country",
+        "population",
+        "island"
+      ],
+      "forms": [],
+      "refs": [
+        5,
+        8,
+        9,
+        10,
+        11,
+        17
+      ]
+    },
+    {
+      "n": 19,
+      "tag": "location",
+      "slug": "location",
+      "title": "Where's my bag?",
+      "words": [
+        "where",
+        "where's",
+        "here",
+        "there",
+        "in",
+        "on",
+        "under",
+        "behind",
+        "near",
+        "table",
+        "chair"
+      ],
+      "forms": [],
+      "refs": [
+        12,
+        15
+      ]
+    },
+    {
+      "n": 20,
+      "tag": "existence",
+      "slug": "existence",
+      "title": "There's a mouse in the kitchen.",
+      "words": [
+        "why",
+        "there",
+        "there's",
+        "room",
+        "house",
+        "bed",
+        "door",
+        "window",
+        "kitchen",
+        "garden",
+        "wall"
+      ],
+      "forms": [],
+      "refs": [
+        2,
+        3,
+        5,
+        9,
+        10,
+        15,
+        19
+      ]
+    },
+    {
+      "n": 21,
+      "tag": "present.statement",
+      "slug": "present-statement",
+      "title": "She wants to play.",
+      "words": [
+        "work",
+        "live",
+        "play",
+        "go",
+        "come",
+        "up",
+        "down",
+        "home",
+        "want",
+        "need",
+        "to"
+      ],
+      "forms": [
+        "play → plays",
+        "go → goes",
+        "want → wants",
+        "need → needs",
+        "live → lives"
+      ],
+      "refs": [
+        1,
+        7,
+        18
+      ]
+    },
+    {
+      "n": 22,
+      "tag": "present.do",
+      "slug": "present-do",
+      "title": "Does she play tennis?",
+      "words": [
+        "do",
+        "don't",
+        "doesn't",
+        "tennis",
+        "like",
+        "know",
+        "to",
+        "from",
+        "at",
+        "school",
+        "English"
+      ],
+      "forms": [
+        "do → does"
+      ],
+      "refs": [
+        15,
+        19,
+        21
+      ]
+    },
+    {
+      "n": 23,
+      "tag": "possession.have",
+      "slug": "possession-have",
+      "title": "Does your family have a car?",
+      "words": [
+        "have",
+        "bike",
+        "computer",
+        "family",
+        "baby",
+        "pet",
+        "lesson",
+        "job",
+        "problem",
+        "time"
+      ],
+      "forms": [
+        "have → has",
+        "baby → babies"
+      ],
+      "refs": [
+        12,
+        21,
+        22
+      ]
+    },
+    {
+      "n": 24,
+      "tag": "possession.got",
+      "slug": "possession-got",
+      "title": "Have you got a charger?",
+      "words": [
+        "have got",
+        "haven't",
+        "hasn't",
+        "desk",
+        "map",
+        "camera",
+        "charger",
+        "hat",
+        "umbrella",
+        "coat"
+      ],
+      "forms": [
+        "have got → has got"
+      ],
+      "refs": [
+        2,
+        3,
+        12,
+        23
+      ]
+    },
+    {
+      "n": 25,
+      "tag": "object.pronoun",
+      "slug": "object-pronoun",
+      "title": "I see her. Does she see me?",
+      "words": [
+        "me",
+        "him",
+        "her",
+        "us",
+        "them",
+        "with",
+        "for",
+        "help",
+        "see",
+        "call",
+        "thank"
+      ],
+      "forms": [
+        "I → me",
+        "you → you",
+        "he → him",
+        "she → her",
+        "it → it",
+        "we → us",
+        "they → them"
+      ],
+      "refs": [
+        12,
+        21,
+        22
+      ]
+    },
+    {
+      "n": 26,
+      "tag": "reflexive",
+      "slug": "reflexive",
+      "title": "I see myself in the mirror.",
+      "words": [
+        "mirror",
+        "face",
+        "hair",
+        "eye",
+        "ear",
+        "leg",
+        "mouth",
+        "arm",
+        "finger",
+        "body"
+      ],
+      "forms": [
+        "my → myself",
+        "your → yourself / yourselves",
+        "him → himself",
+        "her → herself",
+        "it → itself",
+        "our → ourselves",
+        "them → themselves"
+      ],
+      "refs": [
+        1,
+        5,
+        12,
+        19,
+        25
+      ]
+    },
+    {
+      "n": 27,
+      "tag": "wh.subject",
+      "slug": "wh-subject",
+      "title": "Who helps you?",
+      "words": [
+        "teach",
+        "visit",
+        "ask",
+        "love",
+        "understand",
+        "parent",
+        "student",
+        "doctor",
+        "neighbour",
+        "cousin"
+      ],
+      "forms": [
+        "help → helps",
+        "teach → teaches"
+      ],
+      "refs": [
+        15,
+        22,
+        25
+      ]
+    },
+    {
+      "n": 28,
+      "tag": "present.progressive",
+      "slug": "present-progressive",
+      "title": "I run every day. I'm walking now.",
+      "words": [
+        "now",
+        "every",
+        "day",
+        "run",
+        "walk",
+        "read",
+        "eat",
+        "drink",
+        "wash",
+        "do"
+      ],
+      "forms": [
+        "run → running",
+        "walk → walking",
+        "read → reading",
+        "come → coming",
+        "play → playing",
+        "do → doing",
+        "go → going"
+      ],
+      "refs": [
+        4,
+        21,
+        22
+      ]
+    },
+    {
+      "n": 29,
+      "tag": "part.of",
+      "slug": "part-of",
+      "title": "The top of the box is red.",
+      "words": [
+        "of",
+        "top",
+        "bottom",
+        "side",
+        "front",
+        "back",
+        "middle",
+        "end",
+        "part",
+        "half"
+      ],
+      "forms": [],
+      "refs": [
+        5,
+        9,
+        19
+      ]
+    },
+    {
+      "n": 30,
+      "tag": "noun.modifier",
+      "slug": "noun-modifier",
+      "title": "Where's the door handle?",
+      "words": [
+        "handle",
+        "seat",
+        "cover",
+        "shelf",
+        "gate",
+        "pool",
+        "towel",
+        "wheel",
+        "password",
+        "address"
+      ],
+      "forms": [
+        "shelf → shelves"
+      ],
+      "refs": [
+        5,
+        11,
+        14,
+        17,
+        19,
+        20,
+        29
+      ]
+    },
+    {
+      "n": 31,
+      "tag": "countability",
+      "slug": "countability",
+      "title": "There's milk in the cup.",
+      "words": [
+        "banana",
+        "lemon",
+        "thirsty",
+        "water",
+        "milk",
+        "bread",
+        "rice",
+        "cheese",
+        "tea",
+        "coffee",
+        "money"
+      ],
+      "forms": [],
+      "refs": [
+        5,
+        9,
+        19,
+        20
+      ]
+    },
+    {
+      "n": 32,
+      "tag": "quantity.question",
+      "slug": "quantity-question",
+      "title": "How much milk is there?",
+      "words": [
+        "many",
+        "much",
+        "bottle",
+        "plate",
+        "glass",
+        "spoon",
+        "potato",
+        "tomato",
+        "orange",
+        "juice"
+      ],
+      "forms": [
+        "cup → cups",
+        "potato → potatoes",
+        "tomato → tomatoes"
+      ],
+      "refs": [
+        2,
+        9,
+        15,
+        20,
+        31
+      ]
+    },
+    {
+      "n": 33,
+      "tag": "measure",
+      "slug": "measure",
+      "title": "Two glasses of water, please.",
+      "words": [
+        "please",
+        "of",
+        "piece",
+        "slice",
+        "bowl",
+        "pair",
+        "loaf",
+        "cake",
+        "chocolate",
+        "soup",
+        "shoe"
+      ],
+      "forms": [
+        "glass → glasses",
+        "loaf → loaves",
+        "shoe → shoes"
+      ],
+      "refs": [
+        8,
+        9,
+        29,
+        31,
+        32
+      ]
+    },
+    {
+      "n": 34,
+      "tag": "group.each",
+      "slug": "group-each",
+      "title": "Each player has a number.",
+      "words": [
+        "each",
+        "group",
+        "member",
+        "player",
+        "point",
+        "mark",
+        "course",
+        "subject",
+        "test",
+        "prize"
+      ],
+      "forms": [],
+      "refs": [
+        5,
+        10,
+        17,
+        23,
+        28
+      ]
+    },
+    {
+      "n": 35,
+      "tag": "group.all",
+      "slug": "group-all",
+      "title": "Both girls are here.",
+      "words": [
+        "both",
+        "all",
+        "twin",
+        "classmate",
+        "visitor",
+        "winner",
+        "passenger",
+        "customer",
+        "adult",
+        "coach"
+      ],
+      "forms": [
+        "twin → twins"
+      ],
+      "refs": [
+        9,
+        10,
+        14,
+        19,
+        34
+      ]
+    },
+    {
+      "n": 36,
+      "tag": "clock",
+      "slug": "clock",
+      "title": "We play tennis on Friday at four o'clock.",
+      "words": [
+        "at",
+        "on",
+        "in",
+        "o'clock",
+        "Monday",
+        "Tuesday",
+        "Wednesday",
+        "Thursday",
+        "Friday",
+        "Saturday",
+        "Sunday",
+        "afternoon"
+      ],
+      "forms": [],
+      "refs": [
+        1,
+        5,
+        8,
+        15,
+        23
+      ],
+      "reason": "Дни недели даны целиком вместе с тремя временными предлогами, o’clock и afternoon."
+    },
+    {
+      "n": 37,
+      "tag": "clock.minutes",
+      "slug": "clock-minutes",
+      "title": "It's a quarter to three.",
+      "words": [
+        "past",
+        "to",
+        "quarter",
+        "until",
+        "midnight",
+        "second",
+        "alarm",
+        "clock",
+        "break",
+        "noon",
+        "it"
+      ],
+      "forms": [],
+      "refs": [
+        4,
+        17,
+        29,
+        36
+      ]
+    },
+    {
+      "n": 38,
+      "tag": "ordinal",
+      "slug": "ordinal",
+      "title": "It's the third door on the second floor.",
+      "words": [
+        "first",
+        "second",
+        "third",
+        "fifth",
+        "eighth",
+        "ninth",
+        "twelfth",
+        "floor",
+        "row",
+        "turn"
+      ],
+      "forms": [
+        "four → fourth",
+        "twenty → twentieth",
+        "twenty-one → twenty-first"
+      ],
+      "refs": [
+        8,
+        9,
+        11,
+        16,
+        17,
+        19,
+        20
+      ]
+    },
+    {
+      "n": 39,
+      "tag": "calendar",
+      "slug": "calendar",
+      "title": "My birthday is on the fifth of May.",
+      "words": [
+        "January",
+        "February",
+        "March",
+        "April",
+        "May",
+        "June",
+        "July",
+        "August",
+        "September",
+        "October",
+        "November",
+        "December"
+      ],
+      "forms": [],
+      "refs": [
+        12,
+        16,
+        29,
+        36,
+        38
+      ],
+      "reason": "Все двенадцать месяцев образуют один набор для записи и произнесения дат."
+    },
+    {
+      "n": 40,
+      "tag": "degree.short",
+      "slug": "degree-short",
+      "title": "This bag is bigger than mine.",
+      "words": [
+        "than",
+        "long",
+        "short",
+        "tall",
+        "young",
+        "fast",
+        "slow",
+        "strong",
+        "weak",
+        "easy"
+      ],
+      "forms": [
+        "big → bigger → the biggest",
+        "good → better → the best",
+        "bad → worse → the worst",
+        "easy → easier → the easiest"
+      ],
+      "refs": [
+        5,
+        6,
+        11,
+        12
+      ]
+    },
+    {
+      "n": 41,
+      "tag": "degree.long",
+      "slug": "degree-long",
+      "title": "This bike is more expensive than mine.",
+      "words": [
+        "more",
+        "most",
+        "interesting",
+        "expensive",
+        "comfortable",
+        "difficult",
+        "beautiful",
+        "important",
+        "popular",
+        "dangerous"
+      ],
+      "forms": [],
+      "refs": [
+        6,
+        11,
+        23,
+        40
+      ]
+    },
+    {
+      "n": 42,
+      "tag": "degree.equal",
+      "slug": "degree-equal",
+      "title": "She's as tall as her dad.",
+      "words": [
+        "as",
+        "like",
+        "high",
+        "low",
+        "heavy",
+        "light",
+        "soft",
+        "hard",
+        "tree",
+        "dad",
+        "mum"
+      ],
+      "forms": [],
+      "refs": [
+        4,
+        12,
+        40,
+        41
+      ]
+    },
+    {
+      "n": 43,
+      "tag": "imperative",
+      "slug": "imperative",
+      "title": "Give it to me, please.",
+      "words": [
+        "give",
+        "to",
+        "take",
+        "bring",
+        "show",
+        "put",
+        "open",
+        "close",
+        "stop",
+        "wait",
+        "look"
+      ],
+      "forms": [],
+      "refs": [
+        22,
+        25,
+        33
+      ]
+    },
+    {
+      "n": 44,
+      "tag": "suggest.lets",
+      "slug": "suggest-lets",
+      "title": "Let's go to the park.",
+      "words": [
+        "follow",
+        "let's",
+        "together",
+        "outside",
+        "inside",
+        "again",
+        "start",
+        "try",
+        "find",
+        "park"
+      ],
+      "forms": [],
+      "refs": [
+        21,
+        43
+      ]
+    },
+    {
+      "n": 45,
+      "tag": "modal.ability",
+      "slug": "modal-ability",
+      "title": "I can swim now.",
+      "words": [
+        "can",
+        "can't",
+        "could",
+        "couldn't",
+        "swim",
+        "sing",
+        "dance",
+        "ride",
+        "listen",
+        "last"
+      ],
+      "forms": [],
+      "refs": [
+        16,
+        21,
+        28
+      ]
+    },
+    {
+      "n": 46,
+      "tag": "modal.request",
+      "slug": "modal-request",
+      "title": "Could you repeat that, please?",
+      "words": [
+        "can",
+        "could",
+        "pass",
+        "hold",
+        "repeat",
+        "say",
+        "tell",
+        "speak",
+        "explain",
+        "write",
+        "word"
+      ],
+      "forms": [],
+      "refs": [
+        11,
+        25,
+        33,
+        43,
+        45
+      ]
+    },
+    {
+      "n": 47,
+      "tag": "modal.permission",
+      "slug": "modal-permission",
+      "title": "May I sit here?",
+      "words": [
+        "may",
+        "use",
+        "borrow",
+        "keep",
+        "change",
+        "join",
+        "sit",
+        "stand",
+        "leave",
+        "bathroom",
+        "can"
+      ],
+      "forms": [],
+      "refs": [
+        9,
+        12,
+        45,
+        46
+      ]
+    },
+    {
+      "n": 48,
+      "tag": "past.be",
+      "slug": "past-be",
+      "title": "Where were you yesterday?",
+      "words": [
+        "yesterday",
+        "wasn't",
+        "weren't",
+        "then",
+        "away",
+        "early",
+        "night",
+        "week",
+        "morning",
+        "evening"
+      ],
+      "forms": [
+        "be → was / were"
+      ],
+      "refs": [
+        2,
+        3,
+        19,
+        22,
+        36
+      ]
+    },
+    {
+      "n": 49,
+      "tag": "past.regular",
+      "slug": "past-regular",
+      "title": "I opened the door and stopped.",
+      "words": [
+        "finish",
+        "clean",
+        "cook",
+        "watch",
+        "fix",
+        "jump",
+        "turn",
+        "move",
+        "pick",
+        "lock"
+      ],
+      "forms": [
+        "open → opened",
+        "stop → stopped",
+        "want → wanted",
+        "play → played",
+        "work → worked",
+        "try → tried"
+      ],
+      "refs": [
+        7,
+        21,
+        43,
+        48
+      ]
+    },
+    {
+      "n": 50,
+      "tag": "past.irregular",
+      "slug": "past-irregular",
+      "title": "We went home and found the key.",
+      "words": [
+        "get",
+        "meet",
+        "buy",
+        "shop",
+        "street",
+        "train",
+        "station",
+        "taxi",
+        "ticket",
+        "airport"
+      ],
+      "forms": [
+        "go → went",
+        "come → came",
+        "find → found",
+        "take → took",
+        "get (получить) → got",
+        "meet → met",
+        "buy → bought"
+      ],
+      "refs": [
+        7,
+        21,
+        44,
+        49
+      ]
+    },
+    {
+      "n": 51,
+      "tag": "past.did",
+      "slug": "past-did",
+      "title": "Did she write to you?",
+      "words": [
+        "didn't",
+        "send",
+        "message",
+        "email",
+        "letter",
+        "picture",
+        "photo",
+        "answer",
+        "reply",
+        "miss"
+      ],
+      "forms": [
+        "do → did",
+        "have → had",
+        "write → wrote",
+        "see → saw",
+        "send → sent"
+      ],
+      "refs": [
+        22,
+        46,
+        49,
+        50
+      ]
+    },
+    {
+      "n": 52,
+      "tag": "passive.simple",
+      "slug": "passive-simple",
+      "title": "These chairs are made of wood.",
+      "words": [
+        "make",
+        "build",
+        "paint",
+        "by",
+        "wood",
+        "glass",
+        "metal",
+        "plastic",
+        "paper",
+        "bridge",
+        "of"
+      ],
+      "forms": [
+        "fix → fixed → fixed",
+        "write → wrote → written",
+        "take → took → taken",
+        "chair → chairs",
+        "make (делать) → made → made",
+        "build → built → built"
+      ],
+      "refs": [
+        11,
+        19,
+        23,
+        29,
+        48,
+        49,
+        50
+      ]
+    },
+    {
+      "n": 53,
+      "tag": "perfect.result",
+      "slug": "perfect-result",
+      "title": "He's lost his key.",
+      "words": [
+        "have",
+        "lose",
+        "just",
+        "already",
+        "I've",
+        "you've",
+        "we've",
+        "they've",
+        "he's",
+        "she's",
+        "it's"
+      ],
+      "forms": [
+        "find → found → found",
+        "go → went → gone",
+        "come → came → come",
+        "lose → lost → lost"
+      ],
+      "refs": [
+        4,
+        23,
+        50,
+        52
+      ]
+    },
+    {
+      "n": 54,
+      "tag": "perfect.question",
+      "slug": "perfect-question",
+      "title": "Have you finished yet?",
+      "words": [
+        "yet",
+        "check",
+        "homework",
+        "project",
+        "list",
+        "page",
+        "pack",
+        "question",
+        "notebook",
+        "dictionary"
+      ],
+      "forms": [
+        "finish → finished → finished",
+        "do → did → done",
+        "send → sent → sent"
+      ],
+      "refs": [
+        2,
+        3,
+        24,
+        53
+      ]
+    },
+    {
+      "n": 55,
+      "tag": "perfect.experience",
+      "slug": "perfect-experience",
+      "title": "Have you ever been abroad?",
+      "words": [
+        "ever",
+        "never",
+        "once",
+        "twice",
+        "abroad",
+        "travel",
+        "sea",
+        "beach",
+        "experience",
+        "plane"
+      ],
+      "forms": [
+        "be → was / were → been",
+        "swim → swam → swum",
+        "ride → rode → ridden"
+      ],
+      "refs": [
+        16,
+        22,
+        53,
+        54
+      ]
+    },
+    {
+      "n": 56,
+      "tag": "perfect.or.past",
+      "slug": "perfect-or-past",
+      "title": "I've lost my key. I lost it yesterday.",
+      "words": [
+        "recently",
+        "ago",
+        "minute",
+        "hour",
+        "moment",
+        "weekend",
+        "trip",
+        "remember",
+        "forget",
+        "happen"
+      ],
+      "forms": [
+        "get → got → got",
+        "buy → bought → bought",
+        "see → saw → seen",
+        "forget → forgot → forgotten"
+      ],
+      "refs": [
+        23,
+        48,
+        50,
+        53,
+        55
+      ]
+    },
+    {
+      "n": 57,
+      "tag": "quantity.indefinite",
+      "slug": "quantity-indefinite",
+      "title": "Is there any milk?",
+      "words": [
+        "some",
+        "any",
+        "salt",
+        "pepper",
+        "butter",
+        "meat",
+        "food",
+        "fruit",
+        "carrot",
+        "onion",
+        "sugar"
+      ],
+      "forms": [],
+      "refs": [
+        20,
+        22,
+        31
+      ]
+    },
+    {
+      "n": 58,
+      "tag": "quantity.degree",
+      "slug": "quantity-degree",
+      "title": "We have a few chairs and a little room.",
+      "words": [
+        "lot",
+        "few",
+        "little",
+        "space",
+        "room",
+        "work",
+        "news",
+        "information",
+        "advice",
+        "only"
+      ],
+      "forms": [],
+      "refs": [
+        10,
+        31,
+        32,
+        52,
+        57
+      ]
+    },
+    {
+      "n": 59,
+      "tag": "indefinite.people",
+      "slug": "indefinite-people",
+      "title": "Is anyone here?",
+      "words": [
+        "someone",
+        "somebody",
+        "anyone",
+        "anybody",
+        "everyone",
+        "everybody",
+        "no one",
+        "nobody",
+        "knock",
+        "hear"
+      ],
+      "forms": [
+        "hear → heard → heard"
+      ],
+      "refs": [
+        20,
+        22,
+        57
+      ]
+    },
+    {
+      "n": 60,
+      "tag": "indefinite.things",
+      "slug": "indefinite-things",
+      "title": "I can't see anything.",
+      "words": [
+        "something",
+        "anything",
+        "everything",
+        "nothing",
+        "somewhere",
+        "anywhere",
+        "everywhere",
+        "nowhere",
+        "else",
+        "thing"
+      ],
+      "forms": [
+        "know → knew → known",
+        "understand → understood → understood"
+      ],
+      "refs": [
+        20,
+        25,
+        45,
+        59
+      ]
+    },
+    {
+      "n": 61,
+      "tag": "reason.result",
+      "slug": "reason-result",
+      "title": "I'm late because I missed the bus.",
+      "words": [
+        "because",
+        "so",
+        "traffic",
+        "rain",
+        "wrong",
+        "ill",
+        "worried",
+        "alone",
+        "sleepy",
+        "reason"
+      ],
+      "forms": [
+        "leave → left → left",
+        "run → ran → run",
+        "miss → missed"
+      ],
+      "refs": [
+        2,
+        3,
+        4,
+        7,
+        9,
+        20,
+        49,
+        51
+      ]
+    },
+    {
+      "n": 62,
+      "tag": "future.plan",
+      "slug": "future-plan",
+      "title": "I'm going to call her tonight.",
+      "words": [
+        "tonight",
+        "tomorrow",
+        "soon",
+        "next",
+        "later",
+        "stay",
+        "date",
+        "plan",
+        "holiday",
+        "hotel"
+      ],
+      "forms": [
+        "meet → met → met",
+        "say → said → said"
+      ],
+      "refs": [
+        21,
+        25,
+        28
+      ]
+    },
+    {
+      "n": 63,
+      "tag": "future.will",
+      "slug": "future-will",
+      "title": "I'll help you. I won't forget.",
+      "words": [
+        "will",
+        "I'll",
+        "you'll",
+        "he'll",
+        "she'll",
+        "it'll",
+        "we'll",
+        "they'll",
+        "won't",
+        "promise"
+      ],
+      "forms": [],
+      "refs": [
+        25,
+        51,
+        56,
+        62
+      ]
+    },
+    {
+      "n": 64,
+      "tag": "modal.would",
+      "slug": "modal-would",
+      "title": "Would you like some tea?",
+      "words": [
+        "would",
+        "I'd",
+        "wouldn't",
+        "menu",
+        "sandwich",
+        "salad",
+        "chicken",
+        "lunch",
+        "dinner",
+        "bill"
+      ],
+      "forms": [
+        "eat → ate → eaten",
+        "drink → drank → drunk"
+      ],
+      "refs": [
+        22,
+        31,
+        33,
+        57,
+        63
+      ]
+    },
+    {
+      "n": 65,
+      "tag": "modal.possibility",
+      "slug": "modal-possibility",
+      "title": "It might rain.",
+      "words": [
+        "may",
+        "might",
+        "rain",
+        "snow",
+        "sun",
+        "wind",
+        "it",
+        "weather",
+        "warm",
+        "maybe"
+      ],
+      "forms": [],
+      "refs": [
+        47,
+        61,
+        63
+      ]
+    },
+    {
+      "n": 66,
+      "tag": "modal.advice",
+      "slug": "modal-advice",
+      "title": "You should rest.",
+      "words": [
+        "should",
+        "shouldn't",
+        "rest",
+        "sleep",
+        "hurt",
+        "head",
+        "hand",
+        "worry",
+        "pain",
+        "feel"
+      ],
+      "forms": [
+        "sleep → slept → slept",
+        "hurt → hurt → hurt",
+        "feel (чувствовать) → felt → felt"
+      ],
+      "refs": [
+        25,
+        45,
+        65
+      ]
+    },
+    {
+      "n": 67,
+      "tag": "modal.must",
+      "slug": "modal-must",
+      "title": "You mustn't cross the road here.",
+      "words": [
+        "must",
+        "mustn't",
+        "road",
+        "cross",
+        "safe",
+        "touch",
+        "rule",
+        "sign",
+        "light",
+        "wear"
+      ],
+      "forms": [
+        "wear → wore → worn"
+      ],
+      "refs": [
+        43,
+        45,
+        66
+      ]
+    },
+    {
+      "n": 68,
+      "tag": "necessity",
+      "slug": "necessity",
+      "title": "You don't have to pay.",
+      "words": [
+        "have to",
+        "get up",
+        "office",
+        "uniform",
+        "class",
+        "meeting",
+        "pay",
+        "schedule",
+        "drive",
+        "practise"
+      ],
+      "forms": [
+        "have to → has to",
+        "pay → paid → paid",
+        "drive → drove → driven"
+      ],
+      "refs": [
+        22,
+        23,
+        67
+      ]
+    },
+    {
+      "n": 69,
+      "tag": "future.condition",
+      "slug": "future-condition",
+      "title": "If it rains, we'll stay here.",
+      "words": [
+        "if",
+        "when",
+        "arrive",
+        "call",
+        "text",
+        "get",
+        "dark",
+        "win",
+        "return",
+        "free"
+      ],
+      "forms": [
+        "rain → rains",
+        "win → won → won"
+      ],
+      "refs": [
+        21,
+        62,
+        63,
+        65
+      ]
+    },
+    {
+      "n": 70,
+      "tag": "intensity",
+      "slug": "intensity",
+      "title": "It's very cold, but I really like it.",
+      "words": [
+        "very",
+        "really",
+        "quiet",
+        "loud",
+        "funny",
+        "nice",
+        "pretty",
+        "bright",
+        "sweet",
+        "sure"
+      ],
+      "forms": [],
+      "refs": [
+        3,
+        6,
+        22
+      ]
+    },
+    {
+      "n": 71,
+      "tag": "senses",
+      "slug": "senses",
+      "title": "This milk smells strange.",
+      "words": [
+        "look",
+        "sound",
+        "feel",
+        "smell",
+        "taste",
+        "fresh",
+        "delicious",
+        "bitter",
+        "strange",
+        "smooth"
+      ],
+      "forms": [
+        "smell → smells",
+        "taste → tastes",
+        "smell → smelt → smelt"
+      ],
+      "refs": [
+        6,
+        31,
+        33,
+        43,
+        66,
+        70
+      ]
+    },
+    {
+      "n": 72,
+      "tag": "frequency",
+      "slug": "frequency",
+      "title": "I'm usually at home on Fridays.",
+      "words": [
+        "often",
+        "always",
+        "usually",
+        "sometimes",
+        "rarely",
+        "talk",
+        "study",
+        "exercise",
+        "smile",
+        "laugh"
+      ],
+      "forms": [
+        "read → read → read (вторая и третья формы звучат как red)",
+        "study → studies"
+      ],
+      "refs": [
+        21,
+        22,
+        28,
+        55
+      ]
+    },
+    {
+      "n": 73,
+      "tag": "topic",
+      "slug": "topic",
+      "title": "What are you talking about?",
+      "words": [
+        "about",
+        "think",
+        "story",
+        "film",
+        "song",
+        "music",
+        "sport",
+        "football",
+        "game",
+        "world"
+      ],
+      "forms": [
+        "tell → told → told",
+        "speak → spoke → spoken",
+        "talk → talking",
+        "think → thought → thought"
+      ],
+      "refs": [
+        15,
+        22,
+        28,
+        72
+      ]
+    },
+    {
+      "n": 74,
+      "tag": "activity.ing",
+      "slug": "activity-ing",
+      "title": "I enjoy swimming.",
+      "words": [
+        "enjoy",
+        "prefer",
+        "hate",
+        "draw",
+        "cycle",
+        "climb",
+        "skate",
+        "fly",
+        "favourite",
+        "fun"
+      ],
+      "forms": [
+        "swim → swimming",
+        "ride → riding",
+        "sing → sang → sung",
+        "draw → drew → drawn",
+        "fly → flew → flown"
+      ],
+      "refs": [
+        21,
+        27,
+        28,
+        45
+      ]
+    },
+    {
+      "n": 75,
+      "tag": "infinitive.subject",
+      "slug": "infinitive-subject",
+      "title": "Do you want me to help?",
+      "words": [
+        "invite",
+        "remind",
+        "allow",
+        "carry",
+        "choose",
+        "feed",
+        "expect",
+        "careful",
+        "kind",
+        "patient"
+      ],
+      "forms": [
+        "give → gave → given",
+        "bring → brought → brought",
+        "choose → chose → chosen",
+        "feed → fed → fed"
+      ],
+      "refs": [
+        21,
+        25,
+        27,
+        62
+      ]
+    },
+    {
+      "n": 76,
+      "tag": "let.make",
+      "slug": "let-make",
+      "title": "Let me try.",
+      "words": [
+        "let",
+        "make",
+        "decide",
+        "add",
+        "share",
+        "continue",
+        "begin",
+        "stay up",
+        "leave",
+        "pick"
+      ],
+      "forms": [
+        "let → let → let",
+        "begin → began → begun"
+      ],
+      "refs": [
+        25,
+        43,
+        44,
+        52,
+        75
+      ]
+    },
+    {
+      "n": 77,
+      "tag": "infinitive.purpose",
+      "slug": "infinitive-purpose",
+      "title": "I came here to help you.",
+      "words": [
+        "learn",
+        "save",
+        "order",
+        "collect",
+        "pick up",
+        "catch",
+        "sell",
+        "spend",
+        "improve",
+        "earn"
+      ],
+      "forms": [
+        "teach → taught → taught",
+        "hold → held → held",
+        "learn → learnt → learnt",
+        "catch → caught → caught",
+        "sell → sold → sold",
+        "spend → spent → spent"
+      ],
+      "refs": [
+        21,
+        25,
+        50,
+        75
+      ]
+    },
+    {
+      "n": 78,
+      "tag": "instrument",
+      "slug": "instrument",
+      "title": "Cut the bread with a knife.",
+      "words": [
+        "with",
+        "without",
+        "cut",
+        "knife",
+        "fork",
+        "scissors",
+        "hit",
+        "hammer",
+        "nail",
+        "tool"
+      ],
+      "forms": [
+        "knife → knives",
+        "put → put → put",
+        "cut → cut → cut",
+        "hit → hit → hit"
+      ],
+      "refs": [
+        25,
+        31,
+        43,
+        52
+      ]
+    },
+    {
+      "n": 79,
+      "tag": "path",
+      "slug": "path",
+      "title": "Pour the milk into the glass.",
+      "words": [
+        "pour",
+        "out",
+        "out of",
+        "into",
+        "through",
+        "across",
+        "along",
+        "around",
+        "over",
+        "past",
+        "towards"
+      ],
+      "forms": [
+        "stand → stood → stood",
+        "sit → sat → sat"
+      ],
+      "refs": [
+        19,
+        22,
+        29,
+        31,
+        32,
+        43
+      ]
+    },
+    {
+      "n": 80,
+      "tag": "particles",
+      "slug": "particles",
+      "title": "Turn it off, please.",
+      "words": [
+        "turn on",
+        "turn off",
+        "switch",
+        "TV",
+        "radio",
+        "fan",
+        "screen",
+        "button",
+        "lamp",
+        "sound"
+      ],
+      "forms": [
+        "keep → kept → kept",
+        "show → showed → shown"
+      ],
+      "refs": [
+        25,
+        49,
+        67
+      ]
+    },
+    {
+      "n": 81,
+      "tag": "means",
+      "slug": "means",
+      "title": "Can I pay by card?",
+      "words": [
+        "by",
+        "card",
+        "cash",
+        "price",
+        "pound",
+        "dollar",
+        "coin",
+        "cost",
+        "cheap",
+        "in",
+        "on"
+      ],
+      "forms": [
+        "pound → pounds",
+        "cost → cost → cost"
+      ],
+      "refs": [
+        4,
+        9,
+        10,
+        17,
+        21,
+        22,
+        32,
+        45,
+        47,
+        68
+      ]
+    },
+    {
+      "n": 82,
+      "tag": "manner",
+      "slug": "manner",
+      "title": "She sings beautifully.",
+      "words": [
+        "well",
+        "fast",
+        "hard",
+        "quick",
+        "gentle",
+        "polite",
+        "calm",
+        "honest",
+        "hardly",
+        "serious"
+      ],
+      "forms": [
+        "beautiful → beautifully",
+        "careful → carefully",
+        "easy → easily",
+        "sing → sings",
+        "quick → quickly",
+        "good → well"
+      ],
+      "refs": [
+        21,
+        41,
+        45,
+        75
+      ]
+    },
+    {
+      "n": 83,
+      "tag": "duration.past",
+      "slug": "duration-past",
+      "title": "I lived there for a year.",
+      "words": [
+        "for",
+        "whole",
+        "period",
+        "season",
+        "spring",
+        "summer",
+        "autumn",
+        "winter",
+        "start",
+        "end"
+      ],
+      "forms": [
+        "live → lived",
+        "start → started"
+      ],
+      "refs": [
+        16,
+        48,
+        56,
+        61
+      ]
+    },
+    {
+      "n": 84,
+      "tag": "duration.open",
+      "slug": "duration-open",
+      "title": "I've lived here since May.",
+      "words": [
+        "since",
+        "still",
+        "own",
+        "rent",
+        "flat",
+        "village",
+        "local",
+        "company",
+        "team",
+        "club"
+      ],
+      "forms": [
+        "have → had → had",
+        "live → lived → lived"
+      ],
+      "refs": [
+        16,
+        21,
+        39,
+        53,
+        83
+      ]
+    },
+    {
+      "n": 85,
+      "tag": "past.progressive",
+      "slug": "past-progressive",
+      "title": "I was preparing dinner at six.",
+      "words": [
+        "prepare",
+        "push",
+        "pull",
+        "hurry",
+        "tidy",
+        "chase",
+        "search",
+        "throw",
+        "kick",
+        "chat"
+      ],
+      "forms": [
+        "prepare → preparing",
+        "chat → chatting",
+        "sit → sitting",
+        "throw → threw → thrown"
+      ],
+      "refs": [
+        28,
+        36,
+        48,
+        49,
+        64
+      ]
+    },
+    {
+      "n": 86,
+      "tag": "past.background",
+      "slug": "past-background",
+      "title": "I was reading when you called.",
+      "words": [
+        "while",
+        "drop",
+        "fall",
+        "ring",
+        "break",
+        "wake",
+        "suddenly",
+        "cry",
+        "shout",
+        "noise"
+      ],
+      "forms": [
+        "call → called",
+        "stop → stopping",
+        "fall → fell → fallen",
+        "ring → rang → rung",
+        "break (ломать) → broke → broken",
+        "wake → woke → woken"
+      ],
+      "refs": [
+        25,
+        28,
+        51,
+        69,
+        85
+      ]
+    },
+    {
+      "n": 87,
+      "tag": "sequence",
+      "slug": "sequence",
+      "title": "I checked the door before I left.",
+      "words": [
+        "before",
+        "after",
+        "then",
+        "breakfast",
+        "meal",
+        "shower",
+        "exam",
+        "match",
+        "finish",
+        "race"
+      ],
+      "forms": [
+        "check → checked"
+      ],
+      "refs": [
+        48,
+        54,
+        61,
+        86
+      ]
+    },
+    {
+      "n": 88,
+      "tag": "substitute",
+      "slug": "substitute",
+      "title": "Which ones do you like?",
+      "words": [
+        "one",
+        "plain",
+        "light",
+        "silver",
+        "gold",
+        "cotton",
+        "wool",
+        "size",
+        "shape",
+        "round"
+      ],
+      "forms": [
+        "one → ones"
+      ],
+      "refs": [
+        6,
+        9,
+        15,
+        22
+      ]
+    },
+    {
+      "n": 89,
+      "tag": "other",
+      "slug": "other",
+      "title": "Can I have another one?",
+      "words": [
+        "another",
+        "other",
+        "have",
+        "option",
+        "choice",
+        "example",
+        "way",
+        "gift",
+        "kind",
+        "type",
+        "chance"
+      ],
+      "forms": [],
+      "refs": [
+        5,
+        19,
+        23,
+        45,
+        47,
+        88
+      ]
+    },
+    {
+      "n": 90,
+      "tag": "degree.too",
+      "slug": "degree-too",
+      "title": "This jacket is too tight.",
+      "words": [
+        "too",
+        "tight",
+        "loose",
+        "wide",
+        "narrow",
+        "deep",
+        "far",
+        "close",
+        "thick",
+        "thin"
+      ],
+      "forms": [],
+      "refs": [
+        6,
+        13,
+        70,
+        88
+      ]
+    },
+    {
+      "n": 91,
+      "tag": "degree.enough",
+      "slug": "degree-enough",
+      "title": "Have we got enough time?",
+      "words": [
+        "enough",
+        "full",
+        "empty",
+        "clear",
+        "clean",
+        "useful",
+        "large",
+        "brave",
+        "fit",
+        "healthy"
+      ],
+      "forms": [],
+      "refs": [
+        23,
+        24,
+        40,
+        90
+      ]
+    },
+    {
+      "n": 92,
+      "tag": "content.clause",
+      "slug": "content-clause",
+      "title": "I think that she's right.",
+      "words": [
+        "that",
+        "believe",
+        "agree",
+        "guess",
+        "hope",
+        "mean",
+        "true",
+        "right",
+        "wrong",
+        "idea"
+      ],
+      "forms": [
+        "mean → meant → meant"
+      ],
+      "refs": [
+        4,
+        11,
+        73
+      ]
+    },
+    {
+      "n": 93,
+      "tag": "embedded.wh",
+      "slug": "embedded-wh",
+      "title": "Do you know where the north gate is?",
+      "words": [
+        "wonder",
+        "distance",
+        "way",
+        "direction",
+        "left",
+        "right",
+        "north",
+        "south",
+        "east",
+        "west"
+      ],
+      "forms": [],
+      "refs": [
+        15,
+        19,
+        22,
+        30,
+        92
+      ]
+    },
+    {
+      "n": 94,
+      "tag": "embedded.if",
+      "slug": "embedded-if",
+      "title": "Do you know if the shop is open?",
+      "words": [
+        "if",
+        "open",
+        "closed",
+        "free",
+        "available",
+        "online",
+        "possible",
+        "certain",
+        "correct",
+        "whether"
+      ],
+      "forms": [],
+      "refs": [
+        22,
+        69,
+        93
+      ]
+    },
+    {
+      "n": 95,
+      "tag": "relative.subject",
+      "slug": "relative-subject",
+      "title": "She's the nurse who helped me.",
+      "words": [
+        "who",
+        "which",
+        "that",
+        "artist",
+        "nurse",
+        "farmer",
+        "police officer",
+        "vet",
+        "chef",
+        "dentist"
+      ],
+      "forms": [
+        "help → helped"
+      ],
+      "refs": [
+        27,
+        49,
+        92
+      ]
+    },
+    {
+      "n": 96,
+      "tag": "relative.object",
+      "slug": "relative-object",
+      "title": "This is the book I told you about.",
+      "words": [
+        "title",
+        "author",
+        "novel",
+        "magazine",
+        "article",
+        "website",
+        "video",
+        "language",
+        "library",
+        "text"
+      ],
+      "forms": [],
+      "refs": [
+        25,
+        73,
+        95
+      ]
+    },
+    {
+      "n": 97,
+      "tag": "relative.place",
+      "slug": "relative-place",
+      "title": "That's the house where I grew up.",
+      "words": [
+        "grow up",
+        "where",
+        "square",
+        "restaurant",
+        "cinema",
+        "museum",
+        "playground",
+        "farm",
+        "place",
+        "river"
+      ],
+      "forms": [
+        "grow up → grew up → grown up"
+      ],
+      "refs": [
+        19,
+        21,
+        95
+      ]
+    },
+    {
+      "n": 98,
+      "tag": "negative.question",
+      "slug": "negative-question",
+      "title": "Isn't she ready?",
+      "words": [
+        "surprised",
+        "glad",
+        "awake",
+        "nervous",
+        "excited",
+        "bored",
+        "upset",
+        "proud",
+        "interested",
+        "scared"
+      ],
+      "forms": [],
+      "refs": [
+        4,
+        22,
+        25
+      ]
+    },
+    {
+      "n": 99,
+      "tag": "tag.question",
+      "slug": "tag-question",
+      "title": "You know her, don't you?",
+      "words": [
+        "probably",
+        "certainly",
+        "of course",
+        "perhaps",
+        "exactly",
+        "almost",
+        "even",
+        "finally",
+        "actually",
+        "anyway"
+      ],
+      "forms": [],
+      "refs": [
+        4,
+        22,
+        65,
+        98
+      ]
+    },
+    {
+      "n": 100,
+      "tag": "agreement",
+      "slug": "agreement",
+      "title": "I play chess. So do I.",
+      "words": [
+        "so",
+        "neither",
+        "either",
+        "too",
+        "same",
+        "different",
+        "mind",
+        "chess",
+        "shopping",
+        "spicy"
+      ],
+      "forms": [],
+      "refs": [
+        3,
+        4,
+        21,
+        22,
+        98,
+        99
+      ]
+    }
+  ]
+}
