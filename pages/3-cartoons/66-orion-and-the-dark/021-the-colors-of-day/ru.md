@@ -1,0 +1,6 @@
+---
+type: richVideo
+title: "Краски дня"
+mediaLink: 'http://127.0.0.1:4166/orion-and-the-dark/21.mp4'
+peaksLink: 'http://127.0.0.1:4166/orion-and-the-dark/21.json'
+---

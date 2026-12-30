@@ -1,0 +1,6 @@
+---
+type: richVideo
+title: "The Last Mile"
+mediaLink: 'http://127.0.0.1:4197/arthur-christmas/33.mp4'
+peaksLink: 'http://127.0.0.1:4197/arthur-christmas/33.json'
+---

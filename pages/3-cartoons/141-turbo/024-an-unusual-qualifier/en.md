@@ -1,0 +1,6 @@
+---
+type: richVideo
+title: "An Unusual Qualifier"
+mediaLink: 'http://127.0.0.1:4241/turbo/24.mp4'
+peaksLink: 'http://127.0.0.1:4241/turbo/24.json'
+---

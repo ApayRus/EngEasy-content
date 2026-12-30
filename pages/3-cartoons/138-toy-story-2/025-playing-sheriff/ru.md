@@ -1,0 +1,6 @@
+---
+type: richVideo
+title: "Игра в шерифа"
+mediaLink: 'http://127.0.0.1:4238/toy-story-2/25.mp4'
+peaksLink: 'http://127.0.0.1:4238/toy-story-2/25.json'
+---

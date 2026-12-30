@@ -1,0 +1,6 @@
+---
+type: richVideo
+title: "A Temporary Room"
+mediaLink: 'http://127.0.0.1:4151/turning-red/11.mp4'
+peaksLink: 'http://127.0.0.1:4151/turning-red/11.json'
+---

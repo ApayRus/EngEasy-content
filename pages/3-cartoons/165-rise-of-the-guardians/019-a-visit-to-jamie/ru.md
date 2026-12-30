@@ -1,0 +1,6 @@
+---
+type: richVideo
+title: "В гостях у Джейми"
+mediaLink: 'http://127.0.0.1:4265/rise-of-the-guardians/19.mp4'
+peaksLink: 'http://127.0.0.1:4265/rise-of-the-guardians/19.json'
+---

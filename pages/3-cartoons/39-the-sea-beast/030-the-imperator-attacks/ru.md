@@ -1,0 +1,6 @@
+---
+type: richVideo
+title: "Атака «Императора»"
+mediaLink: 'http://127.0.0.1:4139/the-sea-beast/30.mp4'
+peaksLink: 'http://127.0.0.1:4139/the-sea-beast/30.json'
+---

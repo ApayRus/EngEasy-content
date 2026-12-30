@@ -1,0 +1,6 @@
+---
+type: richVideo
+title: "Вино вечности"
+mediaLink: 'http://127.0.0.1:4205/corpse-bride/23.mp4'
+peaksLink: 'http://127.0.0.1:4205/corpse-bride/23.json'
+---

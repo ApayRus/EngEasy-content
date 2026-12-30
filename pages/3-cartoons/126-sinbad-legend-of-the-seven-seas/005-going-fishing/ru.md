@@ -1,0 +1,6 @@
+---
+type: richVideo
+title: "На рыбалку"
+mediaLink: 'http://127.0.0.1:4226/sinbad-legend-of-the-seven-seas/5.mp4'
+peaksLink: 'http://127.0.0.1:4226/sinbad-legend-of-the-seven-seas/5.json'
+---

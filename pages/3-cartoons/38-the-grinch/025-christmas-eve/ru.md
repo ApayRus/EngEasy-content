@@ -1,0 +1,6 @@
+---
+type: richVideo
+title: "Сочельник"
+mediaLink: 'http://127.0.0.1:4138/the-grinch/25.mp4'
+peaksLink: 'http://127.0.0.1:4138/the-grinch/25.json'
+---

@@ -1,0 +1,6 @@
+---
+type: richVideo
+title: "Meet Forky"
+mediaLink: 'http://127.0.0.1:4171/toy-story-4/7.mp4'
+peaksLink: 'http://127.0.0.1:4171/toy-story-4/7.json'
+---

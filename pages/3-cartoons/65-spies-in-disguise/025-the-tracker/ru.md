@@ -1,0 +1,6 @@
+---
+type: richVideo
+title: "Маячок"
+mediaLink: 'http://127.0.0.1:4165/spies-in-disguise/25.mp4'
+peaksLink: 'http://127.0.0.1:4165/spies-in-disguise/25.json'
+---

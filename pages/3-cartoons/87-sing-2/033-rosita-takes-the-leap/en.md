@@ -1,0 +1,6 @@
+---
+type: richVideo
+title: "Rosita Takes the Leap"
+mediaLink: 'http://127.0.0.1:4187/sing-2/33.mp4'
+peaksLink: 'http://127.0.0.1:4187/sing-2/33.json'
+---

@@ -1,0 +1,6 @@
+---
+type: richVideo
+title: "Слёзы Эмили"
+mediaLink: 'http://127.0.0.1:4205/corpse-bride/16.mp4'
+peaksLink: 'http://127.0.0.1:4205/corpse-bride/16.json'
+---

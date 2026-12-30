@@ -1,0 +1,6 @@
+---
+type: richVideo
+title: "В гостях у Фреда"
+mediaLink: 'http://127.0.0.1:4198/big-hero-6/19.mp4'
+peaksLink: 'http://127.0.0.1:4198/big-hero-6/19.json'
+---

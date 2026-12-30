@@ -1,0 +1,6 @@
+---
+type: richVideo
+title: "Hot Chocolate"
+mediaLink: 'http://127.0.0.1:4185/guillermo-del-toros-pinocchio/8.mp4'
+peaksLink: 'http://127.0.0.1:4185/guillermo-del-toros-pinocchio/8.json'
+---

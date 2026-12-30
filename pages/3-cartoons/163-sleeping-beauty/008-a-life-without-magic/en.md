@@ -1,0 +1,6 @@
+---
+type: richVideo
+title: "A Life Without Magic"
+mediaLink: 'http://127.0.0.1:4263/sleeping-beauty/8.mp4'
+peaksLink: 'http://127.0.0.1:4263/sleeping-beauty/8.json'
+---

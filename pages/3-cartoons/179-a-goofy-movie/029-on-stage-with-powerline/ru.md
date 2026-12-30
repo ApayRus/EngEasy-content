@@ -1,0 +1,6 @@
+---
+type: richVideo
+title: "На сцене с Пауэрлайном"
+mediaLink: 'http://127.0.0.1:4279/a-goofy-movie/29.mp4'
+peaksLink: 'http://127.0.0.1:4279/a-goofy-movie/29.json'
+---

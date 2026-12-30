@@ -1,0 +1,6 @@
+---
+type: richVideo
+title: "A Guest Pilot"
+mediaLink: 'http://127.0.0.1:4146/elio/27.mp4'
+peaksLink: 'http://127.0.0.1:4146/elio/27.json'
+---

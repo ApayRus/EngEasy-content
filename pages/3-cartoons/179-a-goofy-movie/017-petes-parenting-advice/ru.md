@@ -1,0 +1,6 @@
+---
+type: richVideo
+title: "Советы Пита"
+mediaLink: 'http://127.0.0.1:4279/a-goofy-movie/17.mp4'
+peaksLink: 'http://127.0.0.1:4279/a-goofy-movie/17.json'
+---

@@ -1,0 +1,6 @@
+---
+type: richVideo
+title: "Asha Makes a Wish"
+mediaLink: 'http://127.0.0.1:4174/wish/11.mp4'
+peaksLink: 'http://127.0.0.1:4174/wish/11.json'
+---
