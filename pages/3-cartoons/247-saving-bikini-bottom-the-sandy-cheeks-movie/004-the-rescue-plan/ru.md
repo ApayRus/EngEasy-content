@@ -1,0 +1,6 @@
+---
+type: richVideo
+title: "План спасения"
+mediaLink: 'http://127.0.0.1:4347/saving-bikini-bottom-the-sandy-cheeks-movie/4.mp4'
+peaksLink: 'http://127.0.0.1:4347/saving-bikini-bottom-the-sandy-cheeks-movie/4.json'
+---

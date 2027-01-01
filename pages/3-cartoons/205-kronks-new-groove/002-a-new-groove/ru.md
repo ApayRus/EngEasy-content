@@ -1,0 +1,6 @@
+---
+type: richVideo
+title: "Новый ритм"
+mediaLink: 'http://127.0.0.1:4305/kronks-new-groove/2.mp4'
+peaksLink: 'http://127.0.0.1:4305/kronks-new-groove/2.json'
+---

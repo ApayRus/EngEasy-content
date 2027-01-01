@@ -1,0 +1,6 @@
+---
+type: richVideo
+title: "Правда о зелье"
+mediaLink: 'http://127.0.0.1:4305/kronks-new-groove/12.mp4'
+peaksLink: 'http://127.0.0.1:4305/kronks-new-groove/12.json'
+---

@@ -1,0 +1,6 @@
+---
+type: richVideo
+title: "Урок танцев"
+mediaLink: 'http://127.0.0.1:4342/cinderella-ii-dreams-come-true/8.mp4'
+peaksLink: 'http://127.0.0.1:4342/cinderella-ii-dreams-come-true/8.json'
+---

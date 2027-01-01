@@ -1,0 +1,6 @@
+---
+type: richVideo
+title: "Сквидвард поёт"
+mediaLink: 'http://127.0.0.1:4347/saving-bikini-bottom-the-sandy-cheeks-movie/35.mp4'
+peaksLink: 'http://127.0.0.1:4347/saving-bikini-bottom-the-sandy-cheeks-movie/35.json'
+---

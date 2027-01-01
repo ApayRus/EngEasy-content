@@ -1,0 +1,6 @@
+---
+type: richVideo
+title: "Мадлен выходит на канат"
+mediaLink: 'http://127.0.0.1:4320/the-hunchback-of-notre-dame-ii/29.mp4'
+peaksLink: 'http://127.0.0.1:4320/the-hunchback-of-notre-dame-ii/29.json'
+---

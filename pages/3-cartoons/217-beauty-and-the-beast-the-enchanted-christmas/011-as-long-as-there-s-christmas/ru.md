@@ -1,0 +1,6 @@
+---
+type: richVideo
+title: "Пока есть Рождество"
+mediaLink: 'http://127.0.0.1:4317/beauty-and-the-beast-the-enchanted-christmas/11.mp4'
+peaksLink: 'http://127.0.0.1:4317/beauty-and-the-beast-the-enchanted-christmas/11.json'
+---

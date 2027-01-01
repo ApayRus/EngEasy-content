@@ -1,0 +1,6 @@
+---
+type: richVideo
+title: "Неожиданная помолвка"
+mediaLink: 'http://127.0.0.1:4296/the-little-mermaid/27.mp4'
+peaksLink: 'http://127.0.0.1:4296/the-little-mermaid/27.json'
+---

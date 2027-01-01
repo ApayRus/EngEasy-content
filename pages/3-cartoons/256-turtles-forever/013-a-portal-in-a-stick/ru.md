@@ -1,0 +1,6 @@
+---
+type: richVideo
+title: "Портал в палочке"
+mediaLink: 'http://127.0.0.1:4356/turtles-forever/13.mp4'
+peaksLink: 'http://127.0.0.1:4356/turtles-forever/13.json'
+---

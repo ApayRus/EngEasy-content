@@ -1,0 +1,6 @@
+---
+type: richVideo
+title: "Эрик находит Ариэль"
+mediaLink: 'http://127.0.0.1:4296/the-little-mermaid/20.mp4'
+peaksLink: 'http://127.0.0.1:4296/the-little-mermaid/20.json'
+---

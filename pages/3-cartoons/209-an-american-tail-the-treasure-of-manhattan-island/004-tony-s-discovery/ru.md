@@ -1,0 +1,6 @@
+---
+type: richVideo
+title: "Открытие Тони"
+mediaLink: 'http://127.0.0.1:4309/an-american-tail-the-treasure-of-manhattan-island/4.mp4'
+peaksLink: 'http://127.0.0.1:4309/an-american-tail-the-treasure-of-manhattan-island/4.json'
+---

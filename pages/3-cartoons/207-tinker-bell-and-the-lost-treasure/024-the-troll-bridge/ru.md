@@ -1,0 +1,6 @@
+---
+type: richVideo
+title: "Мост троллей"
+mediaLink: 'http://127.0.0.1:4307/tinker-bell-and-the-lost-treasure/24.mp4'
+peaksLink: 'http://127.0.0.1:4307/tinker-bell-and-the-lost-treasure/24.json'
+---
