@@ -1,0 +1,6 @@
+---
+type: richVideo
+title: "Тайна котов"
+mediaLink: 'http://127.0.0.1:4360/an-american-tail-fievel-goes-west/11.mp4'
+peaksLink: 'http://127.0.0.1:4360/an-american-tail-fievel-goes-west/11.json'
+---
